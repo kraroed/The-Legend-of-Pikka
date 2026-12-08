@@ -13,8 +13,24 @@ const renderer=new THREE.WebGLRenderer({antialias:true,alpha:false}); renderer.s
 scene.add(new THREE.HemisphereLight(0xe5f4df,0x536447,2));
 const sun=new THREE.DirectionalLight(0xffedc7,2.2); sun.position.set(-7,13,8); sun.castShadow=true; sun.shadow.mapSize.set(1024,1024); scene.add(sun);
 const world=new THREE.Group();scene.add(world);
-const mat=(c,r=.9)=>new THREE.MeshStandardMaterial({color:c,roughness:r});
+// A compact stepped light ramp gives the world the painted, cel-shaded
+// Nintendo handheld-adventure look rather than flat default 3D shading.
+const toonRampData=new Uint8Array([72,76,91,255, 142,145,151,255, 205,204,190,255, 255,255,244,255]);
+const toonRamp=new THREE.DataTexture(toonRampData,4,1,THREE.RGBAFormat);
+toonRamp.magFilter=THREE.NearestFilter;toonRamp.minFilter=THREE.NearestFilter;toonRamp.needsUpdate=true;
+const mat=(c)=>new THREE.MeshToonMaterial({color:c,gradientMap:toonRamp});
+function pixelTexture(base, flecks, seed=1){
+ const canvas=document.createElement('canvas');canvas.width=64;canvas.height=64;
+ const ctx=canvas.getContext('2d');ctx.fillStyle=base;ctx.fillRect(0,0,64,64);
+ let n=seed;const rand=()=>{n=(n*1664525+1013904223)>>>0;return n/4294967296};
+ for(let i=0;i<260;i++){ctx.globalAlpha=.18+rand()*.32;ctx.fillStyle=flecks[Math.floor(rand()*flecks.length)];const size=1+Math.floor(rand()*3);ctx.fillRect(Math.floor(rand()*64),Math.floor(rand()*64),size,size)}
+ ctx.globalAlpha=1;const tex=new THREE.CanvasTexture(canvas);tex.magFilter=THREE.NearestFilter;tex.minFilter=THREE.NearestMipmapNearestFilter;tex.wrapS=tex.wrapT=THREE.RepeatWrapping;tex.repeat.set(5,5);tex.colorSpace=THREE.SRGBColorSpace;return tex;
+}
 const mats={grass:mat('#6d9b62'),darkGrass:mat('#527d50'),path:mat('#b8a071'),bark:mat('#75523b'),leaf:mat('#326b4b'),leaf2:mat('#548b52'),stone:mat('#858b7b'),gold:mat('#e8bd5c'),hero:mat('#e6c36d'),red:mat('#a94c3d'),blue:mat('#5b93a0'),enemy:mat('#b65d40'),crow:mat('#303c42'),boss:mat('#3d354c'),white:mat('#fff0cf')};
+mats.grass.map=pixelTexture('#6d9b62',['#82ae6c','#557e50','#9abb75','#52794b'],17);
+mats.path.map=pixelTexture('#b8a071',['#d0b985','#9f875c','#c6ae7d','#aa9166'],29);
+mats.stone.map=pixelTexture('#858b7b',['#a5a895','#686f67','#b8b9a7','#74796f'],41);
+mats.darkGrass.map=pixelTexture('#527d50',['#658e59','#3f6843','#75965c'],53);
 function mesh(geo,material,x,y,z,group=world){const m=new THREE.Mesh(geo,material);m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;group.add(m);return m}
 const box=(w,h,d,material,x,y,z,g)=>mesh(new THREE.BoxGeometry(w,h,d),material,x,y,z,g);
 const sphere=(r,material,x,y,z,g)=>mesh(new THREE.SphereGeometry(r,12,10),material,x,y,z,g);
@@ -26,10 +42,36 @@ function toast(t){$('toast').textContent=t;$('toast').classList.add('show');clea
 function audio(freq=440,duration=.08,type='square'){if(muted)return;try{audioCtx??=new (window.AudioContext||window.webkitAudioContext)();const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type=type;o.frequency.value=freq;g.gain.setValueAtTime(.07,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+duration);o.connect(g).connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+duration)}catch{}}
 function updateHUD(){$('hearts').textContent='♥ '.repeat(health)+'♡ '.repeat(6-health);$('nuts').textContent='🌰 '+nuts;$('room').textContent=roomLabel();$('weapon-label').textContent=weapon===2?'ELVISH SWORD':'WOODEN SWORD'}
 function clearWorld(){while(world.children.length)world.remove(world.children[0]);enemies=[];pickups=[];projectiles=[];hostileProjectiles=[];boss=null;slash=null}
-function makeTree(x,z,scale=1){box(.55*scale,1.5*scale,.55*scale,mats.bark,x,.75*scale,z);const crown=sphere(.95*scale,mats.leaf2,x,2*scale,z);crown.scale.set(1,1.1,1);sphere(.67*scale,mats.leaf,x-.45*scale,1.9*scale,z+.1*scale)}
+function makeTree(x,z,scale=1){
+ const trunk=mesh(new THREE.CylinderGeometry(.22*scale,.34*scale,1.45*scale,7),mats.bark,x,.72*scale,z);trunk.rotation.z=(Math.random()-.5)*.12;
+ // Faceted overlapping crowns create a clustered, hand-painted canopy silhouette.
+ const crown=mesh(new THREE.IcosahedronGeometry(.9*scale,1),mats.leaf2,x,1.95*scale,z);crown.scale.set(1.02,1.08,.94);
+ const crownL=mesh(new THREE.IcosahedronGeometry(.62*scale,1),mats.leaf,x-.48*scale,1.83*scale,z+.13*scale);crownL.scale.set(1,.92,1);
+ const crownR=mesh(new THREE.IcosahedronGeometry(.56*scale,1),mats.leaf,x+.42*scale,2.05*scale,z-.12*scale);crownR.scale.set(1,1.08,.95);
+ sphere(.09*scale,mats.gold,x-.2*scale,2.55*scale,z+.62*scale);
+}
 function makeRock(x,z,s=1){const r=mesh(new THREE.DodecahedronGeometry(.65*s,0),mats.stone,x,.45*s,z);r.rotation.set(.2,.4,.1)}
 function makePickup(type,x,z){const g=new THREE.Group();g.position.set(x,0,z);world.add(g);const m= type==='heart'?sphere(.25,mats.red,0,.45,0,g):sphere(.22,mats.gold,0,.35,0,g);if(type==='key')box(.12,.55,.12,mats.gold,.28,.42,0,g);pickups.push({type,x,z,node:g,baseY:.3})}
-function makeEnemy(type,x,z){const g=new THREE.Group();g.position.set(x,0,z);world.add(g);const material=type==='crow'?mats.crow:mats.enemy;const body=sphere(type==='crow'?.42:.38,material,0,.48,0,g);body.scale.set(1,.8,1.15);sphere(.16,mats.white,0,.75,.23,g);sphere(.055,mat('#20231f'),.07,.76,.35,g);const e={type,x,z,hp:type==='crow'?3:2,node:g,hit:0,phase:Math.random()*5};enemies.push(e)}
+function makeEnemy(type,x,z){
+ const g=new THREE.Group();g.position.set(x,0,z);world.add(g);
+ if(type==='crow'){
+  const body=sphere(.37,mats.crow,0,.55,0,g);body.scale.set(.82,1,1.18);
+  const head=sphere(.23,mats.crow,0,.86,.22,g);
+  const beak=mesh(new THREE.ConeGeometry(.11,.3,5),mats.gold,0,.82,.5,g);beak.rotation.x=Math.PI/2;
+  const left=mesh(new THREE.BufferGeometry(),mats.crow,0,0,0,g);
+  const wingL=box(.68,.1,.36,mats.crow,-.55,.62,0,g),wingR=box(.68,.1,.36,mats.crow,.55,.62,0,g);wingL.rotation.z=-.18;wingR.rotation.z=.18;
+  sphere(.065,mats.white,-.12,.91,.39,g);sphere(.065,mats.white,.12,.91,.39,g);
+  sphere(.028,mat('#171a1c'),-.12,.91,.45,g);sphere(.028,mat('#171a1c'),.12,.91,.45,g);
+  g.userData.wings=[wingL,wingR];
+ }else{
+  const shell=mesh(new THREE.SphereGeometry(.43,10,7),mat('#c45b38'),0,.48,0,g);shell.scale.set(1.12,.72,1.28);
+  sphere(.23,mat('#7f392b'),0,.42,.43,g);
+  sphere(.075,mats.gold,-.13,.57,.52,g);sphere(.075,mats.gold,.13,.57,.52,g);
+  for(let side of [-1,1])for(let i=0;i<3;i++){const leg=box(.12,.09,.38,mat('#633d2d'),side*.39,.29,(i-1)*.24,g);leg.rotation.z=side*.22}
+  const glint=sphere(.12,mat('#ef9b68'),-.17,.72,-.05,g);glint.scale.set(.7,.35,.8);
+ }
+ const e={type,x,z,hp:type==='crow'?3:2,node:g,hit:0,phase:Math.random()*5};enemies.push(e)
+}
 function buildRoom(index){roomIndex=Math.max(0,Math.min(8,index));clearWorld();const type=rooms[roomIndex][1];const ground=box(20,.35,20,type==='ruins'?mats.stone:mats.grass,0,-.22,0);ground.receiveShadow=true;
  // outer wall ring with clear doorways
  for(let i=-10;i<=10;i+=2){if(Math.abs(i)>1.2){box(1.8,.65,.5,mats.darkGrass,i,.18,-10);box(1.8,.65,.5,mats.darkGrass,i,.18,10);box(.5,.65,1.8,mats.darkGrass,-10,.18,i);box(.5,.65,1.8,mats.darkGrass,10,.18,i)}}
