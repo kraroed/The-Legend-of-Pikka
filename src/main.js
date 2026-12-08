@@ -61,7 +61,7 @@ function tick(dt){if(!started||paused||ended)return;elapsed+=dt;attackCooldown=M
  if(slash){slash.time-=dt;slash.node.position.set(player.position.x+facing.x*.9,.55,player.position.z+facing.z*.9);slash.node.rotation.z+=dt*8;if(slash.time<=0){world.remove(slash.node);slash=null}}
  if(Math.floor(elapsed*4)%4===0)updateHUD();
 }
-function finish(win){ended=true;$('end-screen').classList.remove('hidden');$('end-title').textContent=win?'VICTORY!':'GAME OVER';$('end-eyebrow').textContent=win?'THE WOODLAND IS SAFE':'THE FOREST GROWS QUIET';$('end-copy').textContent=win?'Shannon has fallen. Pikka is the hero of the forest.':'The forest still needs its hero. Try again!';audio(win?880:110,.35,'triangle');}
+function finish(win){ended=true;$('end-screen').classList.remove('hidden');$('end-title').textContent=win?'VICTORY!':'GAME OVER';$('end-eyebrow').textContent=win?'THE WOODLAND IS SAFE':'THE FOREST GROWS QUIET';$('end-copy').textContent=win?'Shannon has fallen. Knot has saved Princess Pikka and the woodland.':'The forest still needs Knot. Try again!';audio(win?880:110,.35,'triangle');}
 function reset(){health=6;nuts=0;weapon=1;facing={x:0,z:-1};started=true;paused=false;ended=false;elapsed=0;$('start-screen').classList.add('hidden');$('pause-screen').classList.add('hidden');$('end-screen').classList.add('hidden');buildRoom(0);updateHUD()}
 function togglePause(){if(!started||ended)return;paused=!paused;$('pause-screen').classList.toggle('hidden',!paused)}
 $('start').onclick=reset;$('again').onclick=reset;$('pause').onclick=togglePause;$('resume').onclick=togglePause;$('restart').onclick=reset;$('sound').onclick=()=>{muted=!muted;$('sound').textContent=muted?'×':'♫';if(!muted)audio(660,.08)};
