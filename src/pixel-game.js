@@ -9,7 +9,7 @@ const P={grass:'#5f9655',light:'#78a963',path:'#b99b69',pathlight:'#d0b582',tree
 let hero,npcs,enemies,pickups,chest,shots,parcelCount=0,parcelQuest=false,parcelRewarded=false,upgradePending=false,move={x:0,y:0},keys={},started=false,paused=false,ended=false,clock=0,slash=0,toast='',toastTime=0,dialog='',dialogTime=0,stickPointer=null;
 function say(s,t=2.5){toast=s;toastTime=t}
 function init(){
- hero={x:150,y:168,hp:6,nuts:0,sword:1,boomerang:false,inv:0,face:'down'};
+ hero={x:150,y:168,hp:6,nuts:0,sword:1,boomerang:false,inv:0,face:'down',moving:false};
  npcs=[{x:184,y:99,type:'beaver',name:'Bramble',line:'A good blade is worth caring for. Bring me 8 forest nuts.'},{x:105,y:70,type:'sparrow',name:'Pip',line:'Three message parcels went missing along the trail. Could you find them?'}];
  enemies=[{x:236,y:116,hp:3,kind:'lizard',cool:0},{x:72,y:137,hp:2,kind:'beetle',cool:0}];
  parcelCount=0;parcelQuest=false;parcelRewarded=false;upgradePending=false;pickups=[{x:132,y:130,type:'nuts'},{x:208,y:69,type:'nuts'},{x:258,y:142,type:'nuts'},{x:42,y:92,type:'nuts'},{x:56,y:176,type:'parcel'},{x:302,y:232,type:'parcel'},{x:438,y:292,type:'parcel'}];chest={x:270,y:78,open:false};shots=[];move={x:0,y:0};keys={};clock=0;slash=0;dialog='';dialogTime=0;started=true;paused=false;ended=false;
@@ -37,34 +37,21 @@ function tile(id,x,y){
 function ellipse(x,y,rx,ry,col){c.fillStyle=col;c.beginPath();c.ellipse(Math.round(x),Math.round(y),rx,ry,0,0,Math.PI*2);c.fill()}
 function poly(points,col){c.fillStyle=col;c.beginPath();c.moveTo(points[0][0],points[0][1]);for(let i=1;i<points.length;i++)c.lineTo(points[i][0],points[i][1]);c.closePath();c.fill()}
 function knot(x,y,face){
- // Layered original pixel-style sprite: curled tail, russet fur, expressive face,
- // pointed green cap, tailored tunic, belt, boots and a wooden sword.
- ellipse(x-9,y+1,8,8,'#573723');ellipse(x-10,y,7,7,'#a9663d');ellipse(x-12,y-2,4,5,'#d8b68b');ellipse(x-8,y-1,3,4,'#f0d7ac');
- poly([[x-7,y-9],[x-10,y-18],[x-3,y-13]],'#74452f');poly([[x+3,y-12],[x+8,y-20],[x+9,y-9]],'#74452f');
- poly([[x-5,y-11],[x-7,y-17],[x-3,y-13]],'#e69a91');poly([[x+5,y-12],[x+8,y-18],[x+7,y-11]],'#e69a91');
- ellipse(x,y-8,7,8,'#70452f');ellipse(x,y-9,6,7,'#b9794a');
- ellipse(x,y-5,5,4,'#e3c39a');ellipse(x-3,y-9,1.8,2.4,'#fff4d9');ellipse(x+3,y-9,1.8,2.4,'#fff4d9');
- ellipse(x-2.7,y-8.8,0.8,1.3,'#29221d');ellipse(x+3.2,y-8.8,0.8,1.3,'#29221d');ellipse(x,y-5.4,1.2,.8,'#513027');
- // Cap brim and folded pointed crown.
- poly([[x-8,y-13],[x-7,y-17],[x-3,y-19],[x+3,y-18],[x+7,y-14],[x+9,y-13]],'#245b39');
- poly([[x-5,y-17],[x-3,y-22],[x+3,y-21],[x+8,y-24],[x+6,y-16]],'#3d9252');
- poly([[x-3,y-19],[x+2,y-20],[x+5,y-18],[x,y-17]],'#65ad63');
- R(x-7,y-13,15,2,'#b6a05e');R(x-1,y-13,3,2,'#e5d18a');
- // Tunic silhouette, sleeves, seams and collar.
- poly([[x-6,y-3],[x-10,y-1],[x-8,y+5],[x-5,y+4],[x-5,y+9],[x+5,y+9],[x+5,y+4],[x+8,y+5],[x+10,y-1],[x+6,y-3],[x+3,y-5],[x-3,y-5]],'#245c3c');
- R(x-4,y-4,8,10,'#3f9854');R(x-3,y-3,2,7,'#64b56a');R(x+3,y-2,2,6,'#2d7546');
- poly([[x-3,y-5],[x,y-2],[x+3,y-5]],'#e8d9a8');R(x-1,y-3,2,3,'#c9ad70');
- R(x-6,y+4,12,2,'#593c2b');R(x-1,y+4,3,2,'#edc66a');R(x-1,y+4,1,1,'#fff0a7');
- // Arms, gloves and sturdy boots.
- R(x-9,y-1,3,6,'#a96d43');R(x+6,y-1,3,6,'#a96d43');R(x-9,y+4,3,2,'#ead0a1');R(x+6,y+4,3,2,'#ead0a1');
- R(x-5,y+8,4,4,'#8c5638');R(x+1,y+8,4,4,'#8c5638');R(x-6,y+11,5,2,'#49352b');R(x+1,y+11,6,2,'#49352b');
- R(x-5,y+9,2,1,'#c78b55');R(x+2,y+9,2,1,'#c78b55');
- // Wooden sword changes side with facing; blade has a highlight and crossguard.
- if(face==='left'||face==='right'){
-  const d=face==='right'?1:-1;R(x+d*8,y-1,2,8,'#76502f');R(x+d*9,y-8,2,9,'#d7c59a');R(x+d*9,y-8,1,7,'#fff0c5');R(x+d*7,y-2,6,2,'#d6a75a');
+ const moving=!!hero.moving,step=moving?Math.sin(clock*17):0,bob=moving?Math.abs(step)*1.25:Math.sin(clock*2)*.35,tailSway=Math.sin(clock*3.2)*1.4,attackPose=slash>0;
+ c.save();c.translate(0,Math.round(-bob));
+ ellipse(x-9,y+1+tailSway,8,8,'#573723');ellipse(x-10,y+tailSway,7,7,'#a9663d');ellipse(x-12,y-2+tailSway,4,5,'#d8b68b');ellipse(x-8,y-1+tailSway,3,4,'#f0d7ac');
+ const legA=moving?Math.round(step*2):0,legB=-legA;R(x-5,y+7+legA,4,5,'#8c5638');R(x+1,y+7+legB,4,5,'#8c5638');R(x-6,y+11+legA,5,2,'#49352b');R(x+1,y+11+legB,6,2,'#49352b');
+ poly([[x-6,y-3],[x-10,y-1],[x-8,y+5],[x-5,y+4],[x-5,y+9],[x+5,y+9],[x+5,y+4],[x+8,y+5],[x+10,y-1],[x+6,y-3],[x+3,y-5],[x-3,y-5]],'#245c3c');R(x-4,y-4,8,10,'#3f9854');R(x-3,y-3,2,7,'#64b56a');R(x+3,y-2,2,6,'#2d7546');poly([[x-3,y-5],[x,y-2],[x+3,y-5]],'#e8d9a8');R(x-1,y-3,2,3,'#c9ad70');R(x-6,y+4,12,2,'#593c2b');R(x-1,y+4,3,2,'#edc66a');
+ if(face==='up'){
+  poly([[x-7,y-9],[x-10,y-18],[x-3,y-13]],'#74452f');poly([[x+3,y-12],[x+8,y-20],[x+9,y-9]],'#74452f');poly([[x-5,y-11],[x-7,y-17],[x-3,y-13]],'#e69a91');poly([[x+5,y-12],[x+8,y-18],[x+7,y-11]],'#e69a91');ellipse(x,y-8,7,8,'#70452f');ellipse(x,y-9,6,7,'#9b603c');poly([[x-8,y-13],[x-7,y-17],[x-3,y-19],[x+3,y-18],[x+7,y-14],[x+9,y-13]],'#245b39');poly([[x-5,y-17],[x-3,y-22],[x+3,y-21],[x+8,y-24],[x+6,y-16]],'#3d9252');
  }else{
-  R(x+5,y-1,2,7,'#76502f');R(x+5,y-8,2,8,'#d7c59a');R(x+5,y-8,1,6,'#fff0c5');R(x+3,y-2,6,2,'#d6a75a');
+  const side=face==='left'?-1:face==='right'?1:0;poly([[x-7,y-9],[x-10,y-18],[x-3,y-13]],'#74452f');poly([[x+3,y-12],[x+8,y-20],[x+9,y-9]],'#74452f');poly([[x-5,y-11],[x-7,y-17],[x-3,y-13]],'#e69a91');poly([[x+5,y-12],[x+8,y-18],[x+7,y-11]],'#e69a91');ellipse(x,y-8,7,8,'#70452f');ellipse(x,y-9,6,7,'#b9794a');ellipse(x,y-5,5,4,'#e3c39a');
+  if(side>=0){ellipse(x-3,y-9,1.8,2.4,'#fff4d9');ellipse(x+3,y-9,1.8,2.4,'#fff4d9');ellipse(x-2.7,y-8.8,.8,1.3,'#29221d');ellipse(x+3.2,y-8.8,.8,1.3,'#29221d')}else{ellipse(x-4,y-9,1.7,2.3,'#fff4d9');ellipse(x-3.7,y-8.8,.8,1.3,'#29221d')}
+  ellipse(x+side*1.5,y-5.4,1.2,.8,'#513027');poly([[x-8,y-13],[x-7,y-17],[x-3,y-19],[x+3,y-18],[x+7,y-14],[x+9,y-13]],'#245b39');poly([[x-5,y-17],[x-3,y-22],[x+3,y-21],[x+8,y-24],[x+6,y-16]],'#3d9252');poly([[x-3,y-19],[x+2,y-20],[x+5,y-18],[x,y-17]],'#65ad63');R(x-7,y-13,15,2,'#b6a05e');R(x-1,y-13,3,2,'#e5d18a');
  }
+ const armSwing=moving?Math.round(step*2):0;R(x-9,y-1-armSwing,3,6,'#a96d43');R(x+6,y-1+armSwing,3,6,'#a96d43');R(x-9,y+4-armSwing,3,2,'#ead0a1');R(x+6,y+4+armSwing,3,2,'#ead0a1');
+ if(face==='left'||face==='right'){const d=face==='right'?1:-1,raise=attackPose?4:0;R(x+d*8,y-1-raise,2,8,'#76502f');R(x+d*9,y-8-raise,2,9,'#d7c59a');R(x+d*9,y-8-raise,1,7,'#fff0c5');R(x+d*7,y-2-raise,6,2,'#d6a75a')}else{const up=face==='up';R(x+5,y-1+(up?-3:0),2,7,'#76502f');R(x+5,y-8+(up?-3:0),2,8,'#d7c59a');R(x+5,y-8+(up?-3:0),1,6,'#fff0c5');R(x+3,y-2+(up?-3:0),6,2,'#d6a75a')}
+ c.restore();
 }
 function npc(n,x,y){
  if(n.type==='beaver'){
@@ -120,7 +107,7 @@ function render(){
  enemies.forEach(e=>{if(!e.dead)foe(e,e.x-camX,e.y-camY)});
  pickups.forEach(p=>{if(!p.got){let x=p.x-camX,y=p.y-camY+Math.sin(clock*4+p.x)*2;if(p.type==='parcel'){R(x-5,y-4,10,8,'#c89a5a');R(x-5,y-4,10,2,'#e2bd7a');R(x-1,y-4,2,8,'#8b5b36');R(x-5,y-1,10,1,'#8b5b36');R(x+3,y-6,4,3,'#6d9b63')}else{R(x-3,y-3,7,7,'#a66a32');R(x-2,y-5,4,3,'#e4b75e');R(x,y-6,2,2,'#5a8d49')}}});
  knot(hero.x-camX,hero.y-camY,hero.face);
- shots.forEach(p=>{R(p.x-camX-5,p.y-camY-2,10,4,'#b97835');R(p.x-camX-3,p.y-camY-4,6,2,'#f1d08a')});
+ shots.forEach(p=>{c.save();c.translate(p.x-camX,p.y-camY);c.rotate(clock*18);R(-5,-3,10,6,'#a66a32');R(-3,-2,6,3,'#e4b75e');R(-1,-5,2,10,'#f1d08a');c.restore()});
  if(slash>0){let sx=hero.x-camX+(hero.face==='left'?-10:hero.face==='right'?10:0),sy=hero.y-camY+(hero.face==='up'?-10:8);R(sx-5,sy-5,10,2,'#fff0a1');R(sx-7,sy-3,2,7,'#fff0a1');R(sx+5,sy-3,2,7,'#fff0a1')}
  if(toastTime>0){R(5,5,310,15,'#243b30');c.fillStyle='#fff0c4';c.font='7px monospace';c.fillText(toast.slice(0,72),10,15)}
  if(dialogTime>0){R(8,128,304,42,'#20372c');R(10,130,300,38,'#3b5940');c.fillStyle='#fff0c4';c.font='7px monospace';let words=dialog.split(' '),line='',yy=141;for(const word of words){if((line+word).length>68){c.fillText(line,16,yy);line='';yy+=9}line+=word+' '}c.fillText(line,16,yy)}
@@ -149,7 +136,7 @@ function interact(){
 }
 function update(dt){if(!started||paused||ended)return;clock+=dt;hero.inv=Math.max(0,hero.inv-dt);slash=Math.max(0,slash-dt);toastTime=Math.max(0,toastTime-dt);dialogTime=Math.max(0,dialogTime-dt);
  let dx=move.x+(keys.ArrowRight||keys.d?1:0)-(keys.ArrowLeft||keys.a?1:0),dy=move.y+(keys.ArrowDown||keys.s?1:0)-(keys.ArrowUp||keys.w?1:0),l=Math.hypot(dx,dy);if(l>1){dx/=l;dy/=l}if(Math.abs(dx)+Math.abs(dy)>.08)hero.face=Math.abs(dx)>Math.abs(dy)?(dx>0?'right':'left'):(dy>0?'down':'up');
- let nx=hero.x+dx*68*dt,ny=hero.y+dy*68*dt;if(![2,3].includes(tiles[Math.floor((hero.y+5)/T)]?.[Math.floor(nx/T)]))hero.x=nx;if(![2,3].includes(tiles[Math.floor(ny/T)]?.[Math.floor(hero.x/T)]))hero.y=ny;
+ hero.moving=Math.abs(dx)+Math.abs(dy)>.08;let nx=hero.x+dx*68*dt,ny=hero.y+dy*68*dt;if(![2,3].includes(tiles[Math.floor((hero.y+5)/T)]?.[Math.floor(nx/T)]))hero.x=nx;if(![2,3].includes(tiles[Math.floor(ny/T)]?.[Math.floor(hero.x/T)]))hero.y=ny;
  hero.x=Math.max(18,Math.min(494,hero.x));hero.y=Math.max(28,Math.min(326,hero.y));
  pickups.forEach(p=>{if(!p.got&&Math.hypot(hero.x-p.x,hero.y-p.y)<12){p.got=true;if(p.type==='parcel'){parcelCount++;say('Lost parcel recovered ('+parcelCount+'/3).')}else{hero.nuts++;say('Forest nut collected.')}hud()}});
  enemies.forEach(e=>{if(e.dead)return;let d=Math.hypot(hero.x-e.x,hero.y-e.y);e.cool=Math.max(0,e.cool-dt);if(d<50){e.x+=(hero.x-e.x)/Math.max(d,1)*14*dt;e.y+=(hero.y-e.y)/Math.max(d,1)*14*dt}if(d<12&&e.cool===0&&hero.inv===0){hero.hp=Math.max(0,hero.hp-1);hero.inv=.9;e.cool=1.1;hud();say('Ouch! Watch your hearts.');if(!hero.hp){ended=true;$('end-screen').classList.remove('hidden');$('end-title').textContent='GAME OVER';$('end-copy').textContent='The meadow still needs Knot. Try again!'}}});
