@@ -1,5 +1,7 @@
 # The Legend of Pikka — Web Edition
 
+**Story and characters:** You play as **Knot**, the woodland hero. **Princess Pikka** is the princess Knot's adventure is about. The game title remains *The Legend of Pikka*.
+
 A cross-platform, browser-playable 2.5D woodland action-adventure prototype based on the original Swift/SceneKit game design.
 
 ## Run locally
@@ -34,4 +36,4 @@ The workflow at `.github/workflows/pages.yml` validates the JavaScript and deplo
 
 ## Status
 
-This is the first playable web port/prototype. It preserves the original room names, player health/nuts, sword and boomerang combat, collectible progression, enemy types, and Shannon boss concept. It is not yet a feature-for-feature parity port of every SceneKit animation, attack, audio cue, or cutscene. Mobile Safari and Android Chrome device testing is still required.
+This is the first playable web port/prototype. It preserves the original room names, Knot's health/nuts, sword and boomerang combat, collectible progression, enemy types, and Shannon boss concept. It is not yet a feature-for-feature parity port of every SceneKit animation, attack, audio cue, or cutscene. Mobile Safari and Android Chrome device testing is still required.
