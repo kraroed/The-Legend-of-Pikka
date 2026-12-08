@@ -22,9 +22,9 @@ jobs:
       - name: Validate web files
         run: |
           test -s index.html
-          test -s src/main.js
+          test -s src/pixel-game.js
           test -s styles.css
-          node --check src/main.js
+          node --check src/pixel-game.js
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload site
