@@ -34,24 +34,83 @@ function tile(id,x,y){
   R(px,py,16,16,P.water);R(px,py+3,16,1,'#2e708c');R(px+2,py+5,5,1,'#80c2c6');R(px+9,py+10,5,1,'#65b1bd');R(px+5,py+14,3,1,'#2e708c');
  }
 }
+function ellipse(x,y,rx,ry,col){c.fillStyle=col;c.beginPath();c.ellipse(Math.round(x),Math.round(y),rx,ry,0,0,Math.PI*2);c.fill()}
+function poly(points,col){c.fillStyle=col;c.beginPath();c.moveTo(points[0][0],points[0][1]);for(let i=1;i<points.length;i++)c.lineTo(points[i][0],points[i][1]);c.closePath();c.fill()}
 function knot(x,y,face){
- // Tail, pointed ears, green cap, pale muzzle, green tunic, belt and boots.
- R(x-11,y-5,7,7,'#9a6039');R(x-13,y-9,5,6,'#d7b58b');R(x-10,y-10,4,4,'#9a6039');
- R(x-6,y-12,3,5,'#9a6039');R(x+4,y-12,3,5,'#9a6039');R(x-5,y-12,1,3,'#e39a8e');R(x+5,y-12,1,3,'#e39a8e');
- R(x-6,y-13,12,10,'#9a6039');R(x-4,y-10,8,5,'#dfbd91');R(x-4,y-9,2,2,'#fff5dc');R(x+2,y-9,2,2,'#fff5dc');R(x-3,y-9,1,1,'#27231f');R(x+3,y-9,1,1,'#27231f');R(x-1,y-6,2,1,'#573629');
- R(x-6,y-15,12,3,'#397c48');R(x-4,y-18,9,4,'#397c48');R(x+2,y-20,6,3,'#397c48');R(x+6,y-21,3,2,'#397c48');
- R(x-5,y-4,10,9,'#347d49');R(x-2,y-3,4,6,'#e2d3a0');R(x-6,y+3,12,2,'#65442c');R(x-1,y+3,3,2,'#e6c46b');
- R(x-5,y+5,4,5,'#8d5837');R(x+1,y+5,4,5,'#8d5837');R(x-6,y+9,5,2,'#513c2e');R(x+1,y+9,5,2,'#513c2e');
- if(face==='right'){R(x+6,y-2,2,7,'#8d5837');R(x+7,y-5,2,6,'#c29a62')}if(face==='left'){R(x-8,y-2,2,7,'#8d5837');R(x-9,y-5,2,6,'#c29a62')}
-}
-function npc(n,x,y){
- if(n.type==='beaver'){// apron, shirt, work trousers, tool belt
- R(x-6,y-11,12,10,'#98613b');R(x-4,y-8,8,5,'#e2bc8c');R(x-3,y-8,2,2,'#fff');R(x+2,y-8,2,2,'#fff');R(x-1,y-5,3,2,'#49332a');R(x-4,y-2,8,8,'#d1a36b');R(x-5,y+1,10,6,'#7b5438');R(x-3,y+1,6,5,'#b77d4b');R(x-6,y+6,4,4,'#64462f');R(x+2,y+6,4,4,'#64462f');R(x+5,y+2,3,2,'#e0bd70');
- }else{// sparrow courier in blue jacket, scarf and satchel
- R(x-5,y-10,10,8,'#9c693e');R(x-4,y-9,8,5,'#f2d39b');R(x-3,y-8,2,2,'#fff');R(x+2,y-8,2,2,'#fff');R(x+5,y-7,4,2,'#d9a34e');R(x-4,y-12,8,3,'#9c693e');R(x-5,y-2,10,8,'#4e83a0');R(x-2,y-1,4,6,'#e2c77b');R(x-6,y+5,4,4,'#77513a');R(x+2,y+5,4,4,'#77513a');R(x+4,y-1,3,6,'#b58a4d');
+ // Layered original pixel-style sprite: curled tail, russet fur, expressive face,
+ // pointed green cap, tailored tunic, belt, boots and a wooden sword.
+ ellipse(x-9,y+1,8,8,'#573723');ellipse(x-10,y,7,7,'#a9663d');ellipse(x-12,y-2,4,5,'#d8b68b');ellipse(x-8,y-1,3,4,'#f0d7ac');
+ poly([[x-7,y-9],[x-10,y-18],[x-3,y-13]],'#74452f');poly([[x+3,y-12],[x+8,y-20],[x+9,y-9]],'#74452f');
+ poly([[x-5,y-11],[x-7,y-17],[x-3,y-13]],'#e69a91');poly([[x+5,y-12],[x+8,y-18],[x+7,y-11]],'#e69a91');
+ ellipse(x,y-8,7,8,'#70452f');ellipse(x,y-9,6,7,'#b9794a');
+ ellipse(x,y-5,5,4,'#e3c39a');ellipse(x-3,y-9,1.8,2.4,'#fff4d9');ellipse(x+3,y-9,1.8,2.4,'#fff4d9');
+ ellipse(x-2.7,y-8.8,0.8,1.3,'#29221d');ellipse(x+3.2,y-8.8,0.8,1.3,'#29221d');ellipse(x,y-5.4,1.2,.8,'#513027');
+ // Cap brim and folded pointed crown.
+ poly([[x-8,y-13],[x-7,y-17],[x-3,y-19],[x+3,y-18],[x+7,y-14],[x+9,y-13]],'#245b39');
+ poly([[x-5,y-17],[x-3,y-22],[x+3,y-21],[x+8,y-24],[x+6,y-16]],'#3d9252');
+ poly([[x-3,y-19],[x+2,y-20],[x+5,y-18],[x,y-17]],'#65ad63');
+ R(x-7,y-13,15,2,'#b6a05e');R(x-1,y-13,3,2,'#e5d18a');
+ // Tunic silhouette, sleeves, seams and collar.
+ poly([[x-6,y-3],[x-10,y-1],[x-8,y+5],[x-5,y+4],[x-5,y+9],[x+5,y+9],[x+5,y+4],[x+8,y+5],[x+10,y-1],[x+6,y-3],[x+3,y-5],[x-3,y-5]],'#245c3c');
+ R(x-4,y-4,8,10,'#3f9854');R(x-3,y-3,2,7,'#64b56a');R(x+3,y-2,2,6,'#2d7546');
+ poly([[x-3,y-5],[x,y-2],[x+3,y-5]],'#e8d9a8');R(x-1,y-3,2,3,'#c9ad70');
+ R(x-6,y+4,12,2,'#593c2b');R(x-1,y+4,3,2,'#edc66a');R(x-1,y+4,1,1,'#fff0a7');
+ // Arms, gloves and sturdy boots.
+ R(x-9,y-1,3,6,'#a96d43');R(x+6,y-1,3,6,'#a96d43');R(x-9,y+4,3,2,'#ead0a1');R(x+6,y+4,3,2,'#ead0a1');
+ R(x-5,y+8,4,4,'#8c5638');R(x+1,y+8,4,4,'#8c5638');R(x-6,y+11,5,2,'#49352b');R(x+1,y+11,6,2,'#49352b');
+ R(x-5,y+9,2,1,'#c78b55');R(x+2,y+9,2,1,'#c78b55');
+ // Wooden sword changes side with facing; blade has a highlight and crossguard.
+ if(face==='left'||face==='right'){
+  const d=face==='right'?1:-1;R(x+d*8,y-1,2,8,'#76502f');R(x+d*9,y-8,2,9,'#d7c59a');R(x+d*9,y-8,1,7,'#fff0c5');R(x+d*7,y-2,6,2,'#d6a75a');
+ }else{
+  R(x+5,y-1,2,7,'#76502f');R(x+5,y-8,2,8,'#d7c59a');R(x+5,y-8,1,6,'#fff0c5');R(x+3,y-2,6,2,'#d6a75a');
  }
 }
-function foe(e,x,y){if(e.kind==='lizard'){R(x-7,y-5,14,9,'#6d8d45');R(x-5,y-9,10,6,'#8cae57');R(x-4,y-7,2,2,'#f8e8a8');R(x+2,y-7,2,2,'#f8e8a8');R(x-3,y-2,6,3,'#b9c77c');R(x-12,y+1,6,2,'#55713c');R(x+6,y+1,6,2,'#55713c');R(x-3,y+4,3,3,'#465c35');R(x+2,y+4,3,3,'#465c35')}else{R(x-7,y-5,14,8,'#9d5434');R(x-5,y-8,10,7,'#c87543');R(x-3,y-6,2,2,'#f8d977');R(x+2,y-6,2,2,'#f8d977');R(x-9,y+1,3,3,'#623c2d');R(x+6,y+1,3,3,'#623c2d');R(x-4,y+3,3,3,'#623c2d');R(x+2,y+3,3,3,'#623c2d')}}
+function npc(n,x,y){
+ if(n.type==='beaver'){
+  // Bramble: broad beaver muzzle, work shirt, leather apron and tool belt.
+  ellipse(x,y-7,8,8,'#70442e');ellipse(x,y-6,7,7,'#a96d43');ellipse(x,y-3,6,4,'#d7ad7d');
+  ellipse(x-3,y-9,1.5,2,'#fff0d2');ellipse(x+3,y-9,1.5,2,'#fff0d2');R(x-3,y-9,1,2,'#28211d');R(x+3,y-9,1,2,'#28211d');
+  R(x-2,y-4,4,2,'#4d3028');R(x-2,y-3,4,1,'#f0e2c2');
+  R(x-8,y-14,16,3,'#795039');R(x-7,y-16,14,2,'#b47b4b');
+  poly([[x-7,y-1],[x-9,y+2],[x-7,y+9],[x+7,y+9],[x+9,y+2],[x+7,y-1]],'#4e7951');
+  R(x-5,y+1,10,9,'#b77945');R(x-4,y+2,8,7,'#d39a5e');R(x-6,y+8,12,2,'#61422e');
+  R(x-2,y+8,4,2,'#e5c16b');R(x-9,y+10,6,3,'#553a2b');R(x+3,y+10,6,3,'#553a2b');
+  R(x+7,y+1,3,5,'#d8b16b');R(x+8,y+2,1,3,'#74502f');
+ }else{
+  // Pip: sparrow courier with feather crest, blue jacket, scarf and satchel.
+  ellipse(x,y-8,7,8,'#795035');ellipse(x,y-7,6,7,'#b47a47');ellipse(x,y-4,5,4,'#e8c995');
+  poly([[x-4,y-14],[x-2,y-19],[x+1,y-14]],'#9b633b');poly([[x,y-14],[x+4,y-18],[x+4,y-13]],'#c18a4e');
+  ellipse(x-2,y-9,1.4,2,'#fff4d5');ellipse(x+3,y-9,1.4,2,'#fff4d5');R(x-2,y-9,1,2,'#28211d');R(x+3,y-9,1,2,'#28211d');
+  poly([[x+5,y-6],[x+11,y-4],[x+5,y-2]],'#e1b14f');
+  poly([[x-7,y-1],[x-5,y-3],[x+5,y-3],[x+8,y+1],[x+6,y+9],[x-6,y+9]],'#315f87');
+  R(x-3,y-1,6,8,'#477fa5');R(x-2,y-3,4,3,'#e6d08a');R(x-1,y,y?1:1,5,'#e6d08a');
+  R(x-7,y+1,3,7,'#284d70');R(x+5,y+1,3,7,'#284d70');
+  R(x-5,y+8,4,4,'#79513a');R(x+2,y+8,4,4,'#79513a');
+  R(x+5,y-1,4,7,'#a77a43');R(x+6,y,2,5,'#d4a85f');R(x-6,y+2,3,4,'#d7b36e');
+  R(x-5,y+3,2,1,'#f1d28a');
+ }
+}
+function foe(e,x,y){
+ if(e.kind==='lizard'){
+  // Moss-scaled raider with angular head, plated back and hooked tail.
+  poly([[x-10,y-2],[x-7,y-8],[x+2,y-9],[x+8,y-5],[x+7,y+3],[x-5,y+5]],'#405d36');
+  poly([[x-8,y-5],[x-4,y-10],[x+5,y-9],[x+9,y-4],[x+5,y+1],[x-7,y+1]],'#7eaa53');
+  R(x-5,y-8,3,2,'#b5ce72');R(x+2,y-8,3,2,'#b5ce72');
+  R(x-5,y-7,1,2,'#20261d');R(x+3,y-7,1,2,'#20261d');
+  poly([[x-2,y-3],[x+6,y-3],[x+4,y],[x-1,y]],'#d2d99b');
+  poly([[x-8,y+2],[x-15,y+7],[x-12,y+8],[x-5,y+5]],'#54783d');
+  R(x-5,y+4,3,4,'#405b35');R(x+3,y+4,3,4,'#405b35');
+  R(x-2,y-11,4,2,'#a7c56a');
+ }else{
+  // Armored beetle with segmented shell, horn and tiny articulated legs.
+  ellipse(x,y,9,7,'#5e3328');ellipse(x,y-2,8,7,'#a94f32');ellipse(x-3,y-4,4,3,'#d17b48');ellipse(x+3,y-4,4,3,'#8e3e2d');
+  R(x-1,y-8,2,7,'#5a3327');R(x-3,y-10,2,3,'#d39a54');R(x+1,y-10,2,3,'#d39a54');
+  R(x-5,y-5,2,2,'#f7d777');R(x+3,y-5,2,2,'#f7d777');R(x-4,y-5,1,1,'#35231e');R(x+4,y-5,1,1,'#35231e');
+  R(x-11,y,4,2,'#5b3528');R(x+7,y,4,2,'#5b3528');R(x-8,y+4,4,2,'#5b3528');R(x+4,y+4,4,2,'#5b3528');
+  R(x-1,y-7,2,11,'#713c2c');R(x-6,y-3,3,1,'#e69a58');R(x+3,y-3,3,1,'#e69a58');
+ }
+}
 function render(){
  const camX=Math.max(0,Math.min(MW*T-W,hero.x-W/2)),camY=Math.max(0,Math.min(MH*T-H,hero.y-H/2));R(0,0,W,H,'#4f8a54');
  for(let y=Math.floor(camY/T);y<=Math.ceil((camY+H)/T);y++)for(let x=Math.floor(camX/T);x<=Math.ceil((camX+W)/T);x++)tile(tiles[y]?.[x]??2,x,y);
