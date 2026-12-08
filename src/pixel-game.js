@@ -1,0 +1,71 @@
+// Original low-resolution Canvas pixel-art prototype for The Legend of Pikka.
+const $=id=>document.getElementById(id),root=$('scene'),canvas=document.createElement('canvas');
+canvas.width=320;canvas.height=180;canvas.setAttribute('aria-label','Pixel-art woodland game world');root.replaceChildren(canvas);
+const c=canvas.getContext('2d');c.imageSmoothingEnabled=false;
+const W=320,H=180,T=16,MW=32,MH=22;
+const tiles=Array.from({length:MH},(_,y)=>Array.from({length:MW},(_,x)=>x===0||y===0||x===MW-1||y===MH-1?2:((x*13+y*7)%61===0?3:((x*5+y*11)%71===0?4:0))));
+for(let y=3;y<MH-3;y++)tiles[y][15]=1;for(let x=4;x<MW-4;x++)tiles[10][x]=1;tiles[10][15]=0;
+const P={grass:'#5f9655',light:'#78a963',path:'#b99b69',pathlight:'#d0b582',tree:'#28583d',leaf:'#39764b',bark:'#75472f',water:'#397f9a'};
+let hero,npcs,enemies,pickups,chest,shots,move={x:0,y:0},keys={},started=false,paused=false,ended=false,clock=0,slash=0,toast='',toastTime=0,dialog='',dialogTime=0,stickPointer=null;
+function say(s,t=2.5){toast=s;toastTime=t}
+function init(){
+ hero={x:150,y:168,hp:6,nuts:0,sword:1,boomerang:false,inv:0,face:'down'};
+ npcs=[{x:184,y:99,type:'beaver',name:'Bramble',line:'I can temper your blade for 8 forest nuts.'},{x:105,y:70,type:'sparrow',name:'Pip',line:'The old trail leads east. Beware thornback beetles!'}];
+ enemies=[{x:236,y:116,hp:3,kind:'lizard',cool:0},{x:72,y:137,hp:2,kind:'beetle',cool:0}];
+ pickups=[{x:132,y:130},{x:208,y:69},{x:258,y:142},{x:42,y:92}];chest={x:270,y:78,open:false};shots=[];move={x:0,y:0};keys={};clock=0;slash=0;dialog='';dialogTime=0;started=true;paused=false;ended=false;
+ $('start-screen').classList.add('hidden');$('pause-screen').classList.add('hidden');$('end-screen').classList.add('hidden');hud();say('Find Bramble, collect nuts, and open the meadow chest.');render();
+}
+function hud(){$('hearts').textContent='♥ '.repeat(hero.hp)+'♡ '.repeat(6-hero.hp);$('nuts').textContent='🌰 '+hero.nuts;$('room').textContent='Whispering Meadow';$('weapon-label').textContent=hero.sword===1?'WOODEN SWORD':'TEMPERED OAKBLADE';}
+function R(x,y,w,h,col){c.fillStyle=col;c.fillRect(Math.round(x),Math.round(y),w,h)}
+function tile(id,x,y){let px=x*T,py=y*T;if(id===0){R(px,py,16,16,P.grass);if((x*7+y*3)%5===0){R(px+3,py+5,2,2,P.light);R(px+11,py+11,2,2,'#4e854d')}if((x*3+y*5)%13===0){R(px+7,py+2,1,3,'#d4c56d');R(px+6,py+4,3,1,'#d4c56d')}}else if(id===1){R(px,py,16,16,P.path);R(px+2,py+4,4,1,P.pathlight);R(px+10,py+11,3,1,'#a98a5e')}else if(id===2){R(px,py,16,16,'#3d7048');R(px+2,py+2,12,11,P.tree);R(px+4,py+1,8,9,P.leaf);R(px+6,py+10,4,6,P.bark)}else if(id===3){R(px,py,16,16,'#4b7850');R(px+3,py+5,10,8,'#3a6845');R(px+5,py+2,6,5,'#548a51')}else{R(px,py,16,16,P.water);R(px+2,py+4,5,1,'#65b1bd');R(px+9,py+10,4,1,'#65b1bd')}}
+function knot(x,y,face){
+ // Tail, pointed ears, green cap, pale muzzle, green tunic, belt and boots.
+ R(x-11,y-5,7,7,'#9a6039');R(x-13,y-9,5,6,'#d7b58b');R(x-10,y-10,4,4,'#9a6039');
+ R(x-6,y-12,3,5,'#9a6039');R(x+4,y-12,3,5,'#9a6039');R(x-5,y-12,1,3,'#e39a8e');R(x+5,y-12,1,3,'#e39a8e');
+ R(x-6,y-13,12,10,'#9a6039');R(x-4,y-10,8,5,'#dfbd91');R(x-4,y-9,2,2,'#fff5dc');R(x+2,y-9,2,2,'#fff5dc');R(x-3,y-9,1,1,'#27231f');R(x+3,y-9,1,1,'#27231f');R(x-1,y-6,2,1,'#573629');
+ R(x-6,y-15,12,3,'#397c48');R(x-4,y-18,9,4,'#397c48');R(x+2,y-20,6,3,'#397c48');R(x+6,y-21,3,2,'#397c48');
+ R(x-5,y-4,10,9,'#347d49');R(x-2,y-3,4,6,'#e2d3a0');R(x-6,y+3,12,2,'#65442c');R(x-1,y+3,3,2,'#e6c46b');
+ R(x-5,y+5,4,5,'#8d5837');R(x+1,y+5,4,5,'#8d5837');R(x-6,y+9,5,2,'#513c2e');R(x+1,y+9,5,2,'#513c2e');
+ if(face==='right'){R(x+6,y-2,2,7,'#8d5837');R(x+7,y-5,2,6,'#c29a62')}if(face==='left'){R(x-8,y-2,2,7,'#8d5837');R(x-9,y-5,2,6,'#c29a62')}
+}
+function npc(n,x,y){
+ if(n.type==='beaver'){// apron, shirt, work trousers, tool belt
+ R(x-6,y-11,12,10,'#98613b');R(x-4,y-8,8,5,'#e2bc8c');R(x-3,y-8,2,2,'#fff');R(x+2,y-8,2,2,'#fff');R(x-1,y-5,3,2,'#49332a');R(x-4,y-2,8,8,'#d1a36b');R(x-5,y+1,10,6,'#7b5438');R(x-3,y+1,6,5,'#b77d4b');R(x-6,y+6,4,4,'#64462f');R(x+2,y+6,4,4,'#64462f');R(x+5,y+2,3,2,'#e0bd70');
+ }else{// sparrow courier in blue jacket, scarf and satchel
+ R(x-5,y-10,10,8,'#9c693e');R(x-4,y-9,8,5,'#f2d39b');R(x-3,y-8,2,2,'#fff');R(x+2,y-8,2,2,'#fff');R(x+5,y-7,4,2,'#d9a34e');R(x-4,y-12,8,3,'#9c693e');R(x-5,y-2,10,8,'#4e83a0');R(x-2,y-1,4,6,'#e2c77b');R(x-6,y+5,4,4,'#77513a');R(x+2,y+5,4,4,'#77513a');R(x+4,y-1,3,6,'#b58a4d');
+ }
+}
+function foe(e,x,y){if(e.kind==='lizard'){R(x-7,y-5,14,9,'#6d8d45');R(x-5,y-9,10,6,'#8cae57');R(x-4,y-7,2,2,'#f8e8a8');R(x+2,y-7,2,2,'#f8e8a8');R(x-3,y-2,6,3,'#b9c77c');R(x-12,y+1,6,2,'#55713c');R(x+6,y+1,6,2,'#55713c');R(x-3,y+4,3,3,'#465c35');R(x+2,y+4,3,3,'#465c35')}else{R(x-7,y-5,14,8,'#9d5434');R(x-5,y-8,10,7,'#c87543');R(x-3,y-6,2,2,'#f8d977');R(x+2,y-6,2,2,'#f8d977');R(x-9,y+1,3,3,'#623c2d');R(x+6,y+1,3,3,'#623c2d');R(x-4,y+3,3,3,'#623c2d');R(x+2,y+3,3,3,'#623c2d')}}
+function render(){
+ const camX=Math.max(0,Math.min(MW*T-W,hero.x-W/2)),camY=Math.max(0,Math.min(MH*T-H,hero.y-H/2));R(0,0,W,H,'#4f8a54');
+ for(let y=Math.floor(camY/T);y<=Math.ceil((camY+H)/T);y++)for(let x=Math.floor(camX/T);x<=Math.ceil((camX+W)/T);x++)tile(tiles[y]?.[x]??2,x,y);
+ [{x:58,y:54},{x:292,y:120},{x:300,y:260},{x:38,y:260}].forEach(p=>{let x=p.x-camX,y=p.y-camY;R(x,y,8,5,'#347447');R(x+2,y-3,4,4,'#e7c77b')});
+ let cx=chest.x-camX,cy=chest.y-camY;R(cx-7,cy-5,14,10,chest.open?'#6b5137':'#9a5b2e');R(cx-8,cy-7,16,4,chest.open?'#8b704a':'#d29a4b');R(cx-1,cy-3,3,4,'#f4d36f');
+ npcs.forEach(n=>{let x=n.x-camX,y=n.y-camY;npc(n,x,y);R(x-14,y-19,n.name.length*4+8,8,'#263b32');c.fillStyle='#f5e8bf';c.font='5px monospace';c.fillText(n.name,x-10,y-13)});
+ enemies.forEach(e=>{if(!e.dead)foe(e,e.x-camX,e.y-camY)});
+ pickups.forEach(p=>{if(!p.got){let x=p.x-camX,y=p.y-camY+Math.sin(clock*4+p.x)*2;R(x-3,y-3,7,7,'#a66a32');R(x-2,y-5,4,3,'#e4b75e');R(x,y-6,2,2,'#5a8d49')}});
+ knot(hero.x-camX,hero.y-camY,hero.face);
+ shots.forEach(p=>{R(p.x-camX-5,p.y-camY-2,10,4,'#b97835');R(p.x-camX-3,p.y-camY-4,6,2,'#f1d08a')});
+ if(slash>0){let sx=hero.x-camX+(hero.face==='left'?-10:hero.face==='right'?10:0),sy=hero.y-camY+(hero.face==='up'?-10:8);R(sx-5,sy-5,10,2,'#fff0a1');R(sx-7,sy-3,2,7,'#fff0a1');R(sx+5,sy-3,2,7,'#fff0a1')}
+ if(toastTime>0){R(5,5,310,15,'#243b30');c.fillStyle='#fff0c4';c.font='7px monospace';c.fillText(toast.slice(0,72),10,15)}
+ if(dialogTime>0){R(8,128,304,42,'#20372c');R(10,130,300,38,'#3b5940');c.fillStyle='#fff0c4';c.font='7px monospace';let words=dialog.split(' '),line='',yy=141;for(const word of words){if((line+word).length>68){c.fillText(line,16,yy);line='';yy+=9}line+=word+' '}c.fillText(line,16,yy)}
+}
+function attack(){if(!started||paused||ended||slash>0)return;slash=.22;enemies.forEach(e=>{if(!e.dead&&Math.hypot(e.x-hero.x,e.y-hero.y)<24){e.hp-=hero.sword===1?1:2;if(e.hp<=0){e.dead=true;hero.nuts+=2;say('A foe defeated. Two forest nuts!')}}});enemies=enemies.filter(e=>!e.dead);hud()}
+function throwBoomerang(){if(!hero.boomerang){say('Find the acorn boomerang in the meadow chest.');return}let d={up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]}[hero.face];shots.push({x:hero.x+d[0]*8,y:hero.y+d[1]*8,vx:d[0]*100,vy:d[1]*100,life:.75});say('Acorn away!')}
+function interact(){if(!started||paused)return;let n=npcs.find(n=>Math.hypot(hero.x-n.x,hero.y-n.y)<28);if(n){dialog=n.name+': '+n.line;dialogTime=4;say(dialog,4);if(n.type==='beaver'&&hero.nuts>=8&&hero.sword===1){hero.nuts-=8;hero.sword=2;dialog='Bramble: A sharper edge for the road ahead. Your sword is upgraded!';dialogTime=4;say(dialog,3);hud()}return}if(Math.hypot(hero.x-chest.x,hero.y-chest.y)<28&&!chest.open){chest.open=true;hero.boomerang=true;dialog='You found the Acorn Returning-boomerang! Press B to throw it.';dialogTime=4;say(dialog,3);return}say('Nothing nearby to interact with.')}
+function update(dt){if(!started||paused||ended)return;clock+=dt;hero.inv=Math.max(0,hero.inv-dt);slash=Math.max(0,slash-dt);toastTime=Math.max(0,toastTime-dt);dialogTime=Math.max(0,dialogTime-dt);
+ let dx=move.x+(keys.ArrowRight||keys.d?1:0)-(keys.ArrowLeft||keys.a?1:0),dy=move.y+(keys.ArrowDown||keys.s?1:0)-(keys.ArrowUp||keys.w?1:0),l=Math.hypot(dx,dy);if(l>1){dx/=l;dy/=l}if(Math.abs(dx)+Math.abs(dy)>.08)hero.face=Math.abs(dx)>Math.abs(dy)?(dx>0?'right':'left'):(dy>0?'down':'up');
+ let nx=hero.x+dx*68*dt,ny=hero.y+dy*68*dt;if(![2,3].includes(tiles[Math.floor((hero.y+5)/T)]?.[Math.floor(nx/T)]))hero.x=nx;if(![2,3].includes(tiles[Math.floor(ny/T)]?.[Math.floor(hero.x/T)]))hero.y=ny;
+ hero.x=Math.max(18,Math.min(494,hero.x));hero.y=Math.max(28,Math.min(326,hero.y));
+ pickups.forEach(p=>{if(!p.got&&Math.hypot(hero.x-p.x,hero.y-p.y)<12){p.got=true;hero.nuts++;say('Forest nut collected.');hud()}});
+ enemies.forEach(e=>{if(e.dead)return;let d=Math.hypot(hero.x-e.x,hero.y-e.y);e.cool=Math.max(0,e.cool-dt);if(d<50){e.x+=(hero.x-e.x)/Math.max(d,1)*14*dt;e.y+=(hero.y-e.y)/Math.max(d,1)*14*dt}if(d<12&&e.cool===0&&hero.inv===0){hero.hp=Math.max(0,hero.hp-1);hero.inv=.9;e.cool=1.1;hud();say('Ouch! Watch your hearts.');if(!hero.hp){ended=true;$('end-screen').classList.remove('hidden');$('end-title').textContent='GAME OVER';$('end-copy').textContent='The meadow still needs Knot. Try again!'}}});
+ shots.forEach(p=>{p.x+=p.vx*dt;p.y+=p.vy*dt;p.life-=dt;enemies.forEach(e=>{if(!e.dead&&Math.hypot(p.x-e.x,p.y-e.y)<10){e.hp--;p.life=0;if(e.hp<=0){e.dead=true;hero.nuts+=2;hud()}}})});shots=shots.filter(p=>p.life>0);enemies=enemies.filter(e=>!e.dead);
+}
+function frame(t){let dt=Math.min(.04,(t-(frame.last||t))/1000);frame.last=t;update(dt);if(started&&!paused&&!ended)render();requestAnimationFrame(frame)}
+$('start').onclick=init;$('again').onclick=init;$('restart').onclick=init;
+$('pause').onclick=()=>{if(!started||ended)return;paused=!paused;$('pause-screen').classList.toggle('hidden',!paused)};$('resume').onclick=()=>{paused=false;$('pause-screen').classList.add('hidden')};
+$('sound').onclick=()=>{$('sound').textContent=$('sound').textContent==='♫'?'♪̸':'♫'};$('sword').onclick=attack;$('boomerang').onclick=throwBoomerang;$('interact').onclick=interact;
+window.addEventListener('keydown',e=>{keys[e.key]=true;if(e.key===' '){e.preventDefault();attack()}if(e.key.toLowerCase()==='b')throwBoomerang();if(e.key.toLowerCase()==='x'||e.key==='Enter')interact();if(e.key==='Escape')$('pause').click()});window.addEventListener('keyup',e=>keys[e.key]=false);
+const stick=$('stick'),knob=stick.querySelector('.stick-knob');function stickMove(e){let r=stick.getBoundingClientRect(),dx=(e.clientX-r.left-r.width/2)/(r.width*.36),dy=(e.clientY-r.top-r.height/2)/(r.height*.36),l=Math.hypot(dx,dy);if(l>1){dx/=l;dy/=l}move={x:dx,y:dy};knob.style.transform='translate('+dx*27+'px,'+dy*27+'px)'}
+stick.addEventListener('pointerdown',e=>{stickPointer=e.pointerId;stick.setPointerCapture(stickPointer);stickMove(e)});stick.addEventListener('pointermove',e=>{if(e.pointerId===stickPointer)stickMove(e)});function release(){stickPointer=null;move={x:0,y:0};knob.style.transform=''}stick.addEventListener('pointerup',release);stick.addEventListener('pointercancel',release);
+function resize(){let s=Math.min(innerWidth/W,innerHeight/H);canvas.style.width=Math.floor(W*s)+'px';canvas.style.height=Math.floor(H*s)+'px';canvas.style.position='absolute';canvas.style.left='50%';canvas.style.top='50%';canvas.style.transform='translate(-50%,-50%)'}window.addEventListener('resize',resize);resize();requestAnimationFrame(frame);
