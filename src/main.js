@@ -44,7 +44,39 @@ function buildRoom(index){roomIndex=Math.max(0,Math.min(8,index));clearWorld();c
  else{const count=index===7?4:2;for(let i=0;i<count;i++)makeEnemy(rooms[index][2]==='crow'&&i%2===0?'crow':'beetle',(Math.random()-.5)*12,(Math.random()-.5)*12);if(index===5)makePickup('key',-4,-4);if(index===6)makePickup('heart',3,-3);if(index===7)makePickup('nuts',-4,3)}
  updateHUD();toast(roomLabel());
 }
-function makePlayer(){const g=new THREE.Group();world.add(g);const tunic=mesh(new THREE.CapsuleGeometry(.34,.55,4,8),mats.hero,0,.65,0,g);tunic.rotation.z=0;const head=sphere(.27,mat('#eac69c'),0,1.35,.04,g);const hat=mesh(new THREE.ConeGeometry(.35,.65,4),mat('#477e4d'),0,1.78,0,g);hat.rotation.y=Math.PI/4;box(.22,.12,.5,mat('#d9dfbd'),0,.55,.25,g);return g}
+function makePlayer(){
+ const g=new THREE.Group();world.add(g);
+ const fur=mat('#9a6039'),furLight=mat('#d8b58b'),innerEar=mat('#d98e83'),tunicMat=mat('#3f8750'),capMat=mat('#367347'),leather=mat('#68432d'),wood=mat('#9b7044'),eyeMat=mat('#fff4dc'),pupil=mat('#25231d');
+ // Large curled squirrel tail, kept behind Knot's silhouette.
+ const tail=mesh(new THREE.TorusGeometry(.52,.2,9,18),fur,-.34,.91,-.43,g);tail.rotation.y=.12;
+ sphere(.22,furLight,-.77,1.25,-.43,g);
+ // Compact body, green tunic and pale chest.
+ const body=mesh(new THREE.CapsuleGeometry(.32,.48,4,8),tunicMat,0,.66,0,g);
+ sphere(.22,furLight,0,.72,.29,g).scale.set(.8,1.05,.45);
+ // Head and squirrel muzzle.
+ sphere(.32,fur,0,1.34,.06,g);
+ sphere(.17,furLight,0,1.22,.34,g).scale.set(1.15,.72,.75);
+ sphere(.045,pupil,0,1.28,.47,g);
+ // Bright eyes looking forward.
+ sphere(.075,eyeMat,-.13,1.42,.32,g);sphere(.075,eyeMat,.13,1.42,.32,g);
+ sphere(.035,pupil,-.12,1.42,.386,g);sphere(.035,pupil,.14,1.42,.386,g);
+ // Pointed Elvish ears with pink inner details.
+ const earL=mesh(new THREE.ConeGeometry(.13,.42,5),fur,-.34,1.53,.02,g);earL.rotation.z=-.48;
+ const earR=mesh(new THREE.ConeGeometry(.13,.42,5),fur,.34,1.53,.02,g);earR.rotation.z=.48;
+ sphere(.045,innerEar,-.36,1.52,.12,g);sphere(.045,innerEar,.36,1.52,.12,g);
+ // Green pointed cap and brim.
+ box(.48,.09,.36,capMat,0,1.62,.02,g);
+ const cap=mesh(new THREE.ConeGeometry(.25,.56,5),capMat,0,1.91,-.01,g);cap.rotation.z=-.12;cap.rotation.y=.25;
+ // Belt and gold buckle.
+ box(.57,.1,.42,leather,0,.53,.01,g);box(.12,.13,.06,mats.gold,0,.53,.24,g);
+ // Short arms, legs and simple wooden sword at Knot's right side.
+ const armL=mesh(new THREE.CapsuleGeometry(.09,.27,3,6),fur,-.39,.72,.04,g);armL.rotation.z=-.55;
+ const armR=mesh(new THREE.CapsuleGeometry(.09,.27,3,6),fur,.39,.72,.04,g);armR.rotation.z=.55;
+ box(.17,.27,.2,leather,-.16,.19,.02,g);box(.17,.27,.2,leather,.16,.19,.02,g);
+ box(.09,.34,.1,wood,.53,.76,.18,g);box(.13,.48,.1,mat('#c49a62'),.53,1.12,.18,g);
+ box(.3,.07,.13,leather,.53,.91,.18,g);
+ g.userData.tail=tail;g.userData.body=body;return g
+}
 function makeBoss(){const g=new THREE.Group();world.add(g);sphere(.9,mats.boss,0,1,0,g);const wing1=box(1.4,.15,.55,mat('#645271'),-1,1.25,0,g),wing2=box(1.4,.15,.55,mat('#645271'),1,1.25,0,g);wing1.rotation.z=-.3;wing2.rotation.z=.3;sphere(.22,mats.gold,0,1.3,.72,g);g.position.set(0,0,-5);return {node:g,hp:12,timer:2,phase:0,hit:0,volleyCooldown:.5}}
 function damagePlayer(){if(invuln>0||ended)return;health=Math.max(0,health-1);invuln=1.2;audio(130,.2,'sawtooth');updateHUD();if(health<=0)finish(false);else toast('Ouch! Watch your hearts.')}
 function slashAttack(){if(!started||paused||ended||attackCooldown>0)return;attackCooldown=.42;audio(210,.09);const ring=mesh(new THREE.TorusGeometry(1.05,.12,6,18),mats.gold,player.position.x+facing.x*.9,.6,player.position.z+facing.z*.9);ring.rotation.x=Math.PI/2;slash={node:ring,time:.18};for(const e of enemies){const ex=e.x-player.position.x,ez=e.z-player.position.z,ed=Math.hypot(ex,ez)||1;if(ed<2.1&&(ex/ed*facing.x+ez/ed*facing.z)>.15){e.hp-=weapon===2?2:1;e.hit=.18;if(e.hp<=0){world.remove(e.node);e.dead=true;nuts+=2;}}}if(boss){const bx=boss.node.position.x-player.position.x,bz=boss.node.position.z-player.position.z,bd=Math.hypot(bx,bz)||1;if(bd<2.6&&(bx/bd*facing.x+bz/bd*facing.z)>.05&&boss.hit<=0){boss.hp-=weapon===2?2:1;boss.hit=.4;bossHP=boss.hp;audio(90,.12,'triangle');if(boss.hp<=0){world.remove(boss.node);boss=null;finish(true)} }}enemies=enemies.filter(e=>!e.dead);updateHUD()}
