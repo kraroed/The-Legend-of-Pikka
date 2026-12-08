@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#183b2b"><meta name="description" content="The Legend of Pikka — a tiny 2.5D woodland action adventure.">
+  <link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css"><title>The Legend of Pikka</title>
+</head>
+<body>
+  <main id="game-shell">
+    <div id="scene" aria-label="Game world"></div>
+    <header class="topbar"><div class="brand"><span class="brand-mark">✦</span><span>THE LEGEND OF <b>PIKKA</b></span></div><div class="top-actions"><button id="sound" class="icon-btn" aria-label="Toggle sound">♫</button><button id="pause" class="icon-btn" aria-label="Pause">Ⅱ</button></div></header>
+    <section class="hud"><div class="hearts" id="hearts">♥ ♥ ♥ ♥ ♥ ♥</div><div class="hud-right"><span id="nuts">🌰 0</span><span id="room">Starting Meadow</span></div></section>
+    <div id="toast" role="status"></div>
+    <section id="start-screen" class="screen"><div class="panel"><div class="eyebrow">A WOODLAND ADVENTURE</div><h1>THE LEGEND<br><em>OF PIKKA</em></h1><p>A quiet forest. An ancient evil. One very brave little hero.</p><button id="start" class="primary">BEGIN ADVENTURE <span>▶</span></button><small>Move with the stick · A to slash · B to throw</small></div></section>
+    <section id="pause-screen" class="screen hidden"><div class="panel compact"><div class="eyebrow">TAKE A BREATHER</div><h2>PAUSED</h2><button id="resume" class="primary">RESUME</button><button id="restart" class="secondary">RESTART ADVENTURE</button></div></section>
+    <section id="end-screen" class="screen hidden"><div class="panel compact"><div class="eyebrow" id="end-eyebrow">THE FOREST REMEMBERS</div><h2 id="end-title">VICTORY!</h2><p id="end-copy">Shannon has been defeated.</p><button id="again" class="primary">PLAY AGAIN</button></div></section>
+    <div class="controls" id="controls"><div class="stick-area"><div id="stick" class="stick"><div class="stick-knob"></div></div></div><div class="action-buttons"><button id="boomerang" class="action action-b">B<span>THROW</span></button><button id="sword" class="action action-a">A<span>SLASH</span></button></div></div>
+    <footer class="bottom-hint"><span>EXPLORE · FIND THE SHRINE · FACE SHANNON</span><span id="weapon-label">WOODEN SWORD</span></footer>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body></html>
