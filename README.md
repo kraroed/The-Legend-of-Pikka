@@ -1,20 +1,21 @@
 # The Legend of Pikka
 
-A SwiftUI and SceneKit iOS action-adventure game built with procedural 3D assets and generated audio.
+A cross-platform 2.5D woodland action-adventure game for mobile and desktop browsers.
 
-## Project status
+## Play
 
-The original Swift source files supplied for this project are included in this repository. The Xcode project and continuous-integration build workflow are being added so the app can be built and validated on macOS with Xcode.
+The web edition is being deployed with GitHub Pages. Once Pages is enabled for GitHub Actions, the game will be available at:
 
-## Build
+**https://kraroed.github.io/The-Legend-of-Pikka/**
 
-Open `TheLegendOfPikka.xcodeproj` in Xcode, select the `TheLegendOfPikka` scheme, choose an iOS Simulator or device, and build. Device deployment requires an Apple development team and signing configuration.
+## Web edition
 
-## Technology
+The playable browser port uses Three.js, JavaScript modules, Web Audio, responsive touch controls, and Progressive Web App support. It is designed for iPhone, Android, and desktop browsers. See [README-WEB.md](README-WEB.md) for local setup, controls, features, and deployment details.
 
-- SwiftUI for the app shell and interface
-- SceneKit for the 3D scene
-- AVFoundation for generated audio
-- UIKit for iOS interaction and haptics
+## Original Swift source
 
-No external game art or audio assets are required by the supplied source files.
+The original Swift/SceneKit source archive supplied for the project remains the reference for the web port. The current repository's primary implementation is the web edition; the original Swift files have not yet been committed as a separate archive.
+
+## Deployment
+
+GitHub Actions validates the web JavaScript and deploys the site to GitHub Pages when changes are pushed to `main`. Configure repository Settings → Pages → Build and deployment → Source: **GitHub Actions**.
