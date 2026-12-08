@@ -37,11 +37,11 @@ function tile(id,x,y){
 function ellipse(x,y,rx,ry,col){c.fillStyle=col;c.beginPath();c.ellipse(Math.round(x),Math.round(y),rx,ry,0,0,Math.PI*2);c.fill()}
 function poly(points,col){c.fillStyle=col;c.beginPath();c.moveTo(points[0][0],points[0][1]);for(let i=1;i<points.length;i++)c.lineTo(points[i][0],points[i][1]);c.closePath();c.fill()}
 function knot(x,y,face){
- const moving=!!hero.moving,step=moving?Math.sin(clock*17):0,bob=moving?Math.abs(step)*1.25:Math.sin(clock*2)*.35,tailSway=Math.sin(clock*3.2)*1.4,attackPose=slash>0;
+ const moving=!!hero.moving,step=moving?Math.sin(clock*20):0,walkFrame=moving?Math.floor(clock*10)%4:0,bob=moving?Math.round(Math.abs(step)*2):Math.round(Math.sin(clock*2)*.35),tailSway=moving?Math.sin(clock*9)*3.2:Math.sin(clock*2.8)*1.2,attackPose=slash>0;
  c.save();c.translate(0,Math.round(-bob));
  ellipse(x-9,y+1+tailSway,8,8,'#573723');ellipse(x-10,y+tailSway,7,7,'#a9663d');ellipse(x-12,y-2+tailSway,4,5,'#d8b68b');ellipse(x-8,y-1+tailSway,3,4,'#f0d7ac');
- const legA=moving?Math.round(step*2):0,legB=-legA;R(x-5,y+7+legA,4,5,'#8c5638');R(x+1,y+7+legB,4,5,'#8c5638');R(x-6,y+11+legA,5,2,'#49352b');R(x+1,y+11+legB,6,2,'#49352b');
- poly([[x-6,y-3],[x-10,y-1],[x-8,y+5],[x-5,y+4],[x-5,y+9],[x+5,y+9],[x+5,y+4],[x+8,y+5],[x+10,y-1],[x+6,y-3],[x+3,y-5],[x-3,y-5]],'#245c3c');R(x-4,y-4,8,10,'#3f9854');R(x-3,y-3,2,7,'#64b56a');R(x+3,y-2,2,6,'#2d7546');poly([[x-3,y-5],[x,y-2],[x+3,y-5]],'#e8d9a8');R(x-1,y-3,2,3,'#c9ad70');R(x-6,y+4,12,2,'#593c2b');R(x-1,y+4,3,2,'#edc66a');
+ const legA=moving?(walkFrame%2===0?-2:2):0,legB=-legA,footA=moving?(walkFrame%2===0?-2:2):0,footB=-footA;
+ poly([[x-6,y-3],[x-10,y-1],[x-8,y+5],[x-5,y+4],[x-5,y+9],[x+5,y+9],[x+5,y+4],[x+8,y+5],[x+10,y-1],[x+6,y-3],[x+3,y-5],[x-3,y-5]],'#245c3c');R(x-4,y-4,8,10,'#3f9854');R(x-3,y-3,2,7,'#64b56a');R(x+3,y-2,2,6,'#2d7546');poly([[x-3,y-5],[x,y-2],[x+3,y-5]],'#e8d9a8');R(x-1,y-3,2,3,'#c9ad70');R(x-6,y+4,12,2,'#593c2b');R(x-1,y+4,3,2,'#edc66a');\n // Legs and boots are deliberately drawn over the tunic hem so each step reads clearly.\n R(x-5+legA,y+7+Math.abs(legA),4,5,'#8c5638');R(x+1+legB,y+7+Math.abs(legB),4,5,'#8c5638');R(x-6+footA,y+11+Math.abs(legA),6,3,'#49352b');R(x+1+footB,y+11+Math.abs(legB),6,3,'#49352b');R(x-5+footA,y+11+Math.abs(legA),3,1,'#8b6848');R(x+2+footB,y+11+Math.abs(legB),3,1,'#8b6848');
  if(face==='up'){
   poly([[x-7,y-9],[x-10,y-18],[x-3,y-13]],'#74452f');poly([[x+3,y-12],[x+8,y-20],[x+9,y-9]],'#74452f');poly([[x-5,y-11],[x-7,y-17],[x-3,y-13]],'#e69a91');poly([[x+5,y-12],[x+8,y-18],[x+7,y-11]],'#e69a91');ellipse(x,y-8,7,8,'#70452f');ellipse(x,y-9,6,7,'#9b603c');poly([[x-8,y-13],[x-7,y-17],[x-3,y-19],[x+3,y-18],[x+7,y-14],[x+9,y-13]],'#245b39');poly([[x-5,y-17],[x-3,y-22],[x+3,y-21],[x+8,y-24],[x+6,y-16]],'#3d9252');
  }else{
@@ -49,7 +49,7 @@ function knot(x,y,face){
   if(side>=0){ellipse(x-3,y-9,1.8,2.4,'#fff4d9');ellipse(x+3,y-9,1.8,2.4,'#fff4d9');ellipse(x-2.7,y-8.8,.8,1.3,'#29221d');ellipse(x+3.2,y-8.8,.8,1.3,'#29221d')}else{ellipse(x-4,y-9,1.7,2.3,'#fff4d9');ellipse(x-3.7,y-8.8,.8,1.3,'#29221d')}
   ellipse(x+side*1.5,y-5.4,1.2,.8,'#513027');poly([[x-8,y-13],[x-7,y-17],[x-3,y-19],[x+3,y-18],[x+7,y-14],[x+9,y-13]],'#245b39');poly([[x-5,y-17],[x-3,y-22],[x+3,y-21],[x+8,y-24],[x+6,y-16]],'#3d9252');poly([[x-3,y-19],[x+2,y-20],[x+5,y-18],[x,y-17]],'#65ad63');R(x-7,y-13,15,2,'#b6a05e');R(x-1,y-13,3,2,'#e5d18a');
  }
- const armSwing=moving?Math.round(step*2):0;R(x-9,y-1-armSwing,3,6,'#a96d43');R(x+6,y-1+armSwing,3,6,'#a96d43');R(x-9,y+4-armSwing,3,2,'#ead0a1');R(x+6,y+4+armSwing,3,2,'#ead0a1');
+ const armSwing=moving?Math.round(step*3):0;R(x-9,y-1-armSwing,3,6,'#a96d43');R(x+6,y-1+armSwing,3,6,'#a96d43');R(x-9,y+4-armSwing,3,2,'#ead0a1');R(x+6,y+4+armSwing,3,2,'#ead0a1');
  if(face==='left'||face==='right'){const d=face==='right'?1:-1,raise=attackPose?4:0;R(x+d*8,y-1-raise,2,8,'#76502f');R(x+d*9,y-8-raise,2,9,'#d7c59a');R(x+d*9,y-8-raise,1,7,'#fff0c5');R(x+d*7,y-2-raise,6,2,'#d6a75a')}else{const up=face==='up';R(x+5,y-1+(up?-3:0),2,7,'#76502f');R(x+5,y-8+(up?-3:0),2,8,'#d7c59a');R(x+5,y-8+(up?-3:0),1,6,'#fff0c5');R(x+3,y-2+(up?-3:0),6,2,'#d6a75a')}
  c.restore();
 }
