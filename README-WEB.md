@@ -1,1 +1,27 @@
-# The Legend of Pikka — Web Edition\n\n**Story and characters:** You play as **Knot**, the woodland hero. **Princess Pikka** is the princess Knot's adventure is about.\n\nThe active prototype is transitioning to an original SNES-era-inspired 2D pixel-art action adventure, using low-resolution Canvas rendering and crisp nearest-neighbour scaling. Original artwork only.\n\n## Current vertical slice\n- Playable Whispering Meadow with tile-based woodland terrain.\n- Knot's canonical squirrel design: green Elvish tunic and cap, pointed ears, curled tail, belt, and wooden sword.\n- Friendly NPCs wear occupation-appropriate clothes: Bramble the beaver bridgewright wears a work apron and tool belt; Pip the sparrow courier wears a jacket and satchel.\n- Reptile and insect enemies, collectible nuts, health, sword combat, and touch controls.\n- Meadow chest unlocks the acorn returning-boomerang.\n- Bramble offers a two-step confirmed upgrade from the wooden sword to the Tempered Oakblade for eight forest nuts.\n- Pip gives Knot a three-parcel retrieval quest and rewards five forest nuts.\n\n## Next stages\nExpand the overworld, add dungeons and story progression, introduce more woodland allies and reptile/insect factions, and grow the equipment tree toward original legendary weaponry. Items should unlock abilities and exploration routes, not only larger damage values.\n\n## Controls\nMobile: virtual stick, A slash, B throw, X interact. Desktop: WASD/arrows move, Space slash, B throw, X/Enter interact, Escape pause.\n\n## Deploy\nGitHub Actions validates JavaScript and deploys GitHub Pages on pushes to main: https://kraroed.github.io/The-Legend-of-Pikka/\n\nMobile Safari and Android Chrome testing remains required.\n
+# The Legend of Pikka — Web Edition
+
+**Story and characters:** You play as **Knot**, the woodland hero. **Princess Pikka** is the princess Knot's adventure is about.
+
+The active prototype is an original SNES-era-inspired 2D pixel-art action adventure using low-resolution Canvas rendering and crisp nearest-neighbour scaling. All artwork and characters are original.
+
+## Current vertical slice
+- Playable Whispering Meadow with detailed tile textures and woodland scenery.
+- Knot's canonical squirrel design: green Elvish tunic and cap, pointed ears, curled tail, belt, and wooden sword.
+- Friendly NPCs wear occupation-appropriate clothes: Bramble the beaver bridgewright wears a work apron and tool belt; Pip the sparrow courier wears a jacket and satchel.
+- Reptile and insect enemies, collectible forest nuts, health, sword combat, and mobile touch controls.
+- Meadow chest unlocks the acorn returning-boomerang.
+- Pip offers a three-parcel retrieval quest and rewards five forest nuts.
+- Bramble offers a confirmed upgrade from the wooden sword to the Tempered Oakblade for eight forest nuts.
+
+## Controls
+Mobile: virtual stick, A slash, B throw, X interact.
+Desktop: WASD/arrows move, Space slash, B throw, X/Enter interact, Escape pause.
+
+## Next stages
+Expand the overworld, add dungeons and story progression, introduce more woodland allies and reptile/insect factions, and grow the equipment tree toward original legendary weaponry. Items should unlock abilities and exploration routes, not only larger damage values.
+
+## Deploy
+GitHub Actions validates the active pixel-game script and deploys GitHub Pages on pushes to main:
+https://kraroed.github.io/The-Legend-of-Pikka/
+
+Mobile Safari and Android Chrome testing remains required.
