@@ -1,5 +1,5 @@
-const CACHE = 'pikka-web-v2';
-const CORE = ['./', './index.html', './styles.css', './src/main.js', './manifest.webmanifest', './favicon.svg'];
+const CACHE = 'pikka-pixel-v3';
+const CORE = ['./', './index.html', './styles.css', './src/pixel-game.js', './manifest.webmanifest', './favicon.svg'];
 
 self.addEventListener('install', event => {
   event.waitUntil(
