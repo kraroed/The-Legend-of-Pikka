@@ -1,0 +1,75 @@
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js';
+
+const $=id=>document.getElementById(id);
+const rooms=[
+ ['Starting Meadow','forest','beetle'],['Forest Maze','forest','beetle'],['Ancient Ruins','ruins','crow'],
+ ['Beetle Clearing','forest','beetle'],['Crow Territory','forest','crow'],['Woodland Shrine','shrine','crow'],
+ ['Hidden Grove','grove','beetle'],['Mini-Boss Clearing','ruins','crow'],["Shannon's Nest",'boss','boss']
+];
+const sceneEl=$('scene');
+const scene=new THREE.Scene(); scene.background=new THREE.Color('#91b9b0'); scene.fog=new THREE.Fog('#91b9b0',24,48);
+const camera=new THREE.PerspectiveCamera(43,1,.1,100); camera.position.set(0,15,13); camera.lookAt(0,0,0);
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:false}); renderer.setPixelRatio(Math.min(devicePixelRatio,2)); renderer.shadowMap.enabled=true; renderer.shadowMap.type=THREE.PCFSoftShadowMap; renderer.outputColorSpace=THREE.SRGBColorSpace; sceneEl.appendChild(renderer.domElement);
+scene.add(new THREE.HemisphereLight(0xe5f4df,0x536447,2));
+const sun=new THREE.DirectionalLight(0xffedc7,2.2); sun.position.set(-7,13,8); sun.castShadow=true; sun.shadow.mapSize.set(1024,1024); scene.add(sun);
+const world=new THREE.Group();scene.add(world);
+const mat=(c,r=.9)=>new THREE.MeshStandardMaterial({color:c,roughness:r});
+const mats={grass:mat('#6d9b62'),darkGrass:mat('#527d50'),path:mat('#b8a071'),bark:mat('#75523b'),leaf:mat('#326b4b'),leaf2:mat('#548b52'),stone:mat('#858b7b'),gold:mat('#e8bd5c'),hero:mat('#e6c36d'),red:mat('#a94c3d'),blue:mat('#5b93a0'),enemy:mat('#b65d40'),crow:mat('#303c42'),boss:mat('#3d354c'),white:mat('#fff0cf')};
+function mesh(geo,material,x,y,z,group=world){const m=new THREE.Mesh(geo,material);m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;group.add(m);return m}
+const box=(w,h,d,material,x,y,z,g)=>mesh(new THREE.BoxGeometry(w,h,d),material,x,y,z,g);
+const sphere=(r,material,x,y,z,g)=>mesh(new THREE.SphereGeometry(r,12,10),material,x,y,z,g);
+let roomIndex=0,health=6,nuts=0,weapon=1,started=false,paused=false,ended=false,muted=false;
+let player, enemies=[], pickups=[], projectiles=[], slash=null, boss=null, bossHP=12, attackCooldown=0, throwCooldown=0, invuln=0, last=0, elapsed=0;
+let move={x:0,z:0},keys={},audioCtx=null;
+const roomLabel=()=>rooms[roomIndex][0];
+function toast(t){$('toast').textContent=t;$('toast').classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('toast').classList.remove('show'),1800)}
+function audio(freq=440,duration=.08,type='square'){if(muted)return;try{audioCtx??=new (window.AudioContext||window.webkitAudioContext)();const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type=type;o.frequency.value=freq;g.gain.setValueAtTime(.07,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+duration);o.connect(g).connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+duration)}catch{}}
+function updateHUD(){$('hearts').textContent='♥ '.repeat(health)+'♡ '.repeat(6-health);$('nuts').textContent='🌰 '+nuts;$('room').textContent=roomLabel();$('weapon-label').textContent=weapon===2?'ELVISH SWORD':'WOODEN SWORD'}
+function clearWorld(){while(world.children.length)world.remove(world.children[0]);enemies=[];pickups=[];projectiles=[];boss=null;slash=null}
+function makeTree(x,z,scale=1){box(.55*scale,1.5*scale,.55*scale,mats.bark,x,.75*scale,z);const crown=sphere(.95*scale,mats.leaf2,x,2*scale,z);crown.scale.set(1,1.1,1);sphere(.67*scale,mats.leaf,x-.45*scale,1.9*scale,z+.1*scale)}
+function makeRock(x,z,s=1){const r=mesh(new THREE.DodecahedronGeometry(.65*s,0),mats.stone,x,.45*s,z);r.rotation.set(.2,.4,.1)}
+function makePickup(type,x,z){const g=new THREE.Group();world.add(g);const m= type==='heart'?sphere(.25,mats.red,0,.45,0,g):sphere(.22,mats.gold,0,.35,0,g);if(type==='key')box(.12,.55,.12,mats.gold,.28,.42,0,g);pickups.push({type,x,z,node:g,baseY:.3})}
+function makeEnemy(type,x,z){const g=new THREE.Group();world.add(g);const material=type==='crow'?mats.crow:mats.enemy;const body=sphere(type==='crow'?.42:.38,material,0,.48,0,g);body.scale.set(1,.8,1.15);sphere(.16,mats.white,0,.75,.23,g);sphere(.055,mat('#20231f'),.07,.76,.35,g);const e={type,x,z,hp:type==='crow'?3:2,node:g,hit:0,phase:Math.random()*5};enemies.push(e)}
+function buildRoom(index){roomIndex=Math.max(0,Math.min(8,index));clearWorld();const type=rooms[roomIndex][1];const ground=box(20,.35,20,type==='ruins'?mats.stone:mats.grass,0,-.22,0);ground.receiveShadow=true;
+ // outer wall ring with clear doorways
+ for(let i=-10;i<=10;i+=2){if(Math.abs(i)>1.2){box(1.8,.65,.5,mats.darkGrass,i,.18,-10);box(1.8,.65,.5,mats.darkGrass,i,.18,10);box(.5,.65,1.8,mats.darkGrass,-10,.18,i);box(.5,.65,1.8,mats.darkGrass,10,.18,i)}}
+ // path and environmental dressing
+ box(2.5,.035,18,mats.path,0,-.025,0);box(18,.035,2.5,mats.path,0,-.02,0);
+ for(let i=0;i<17;i++){const x=(Math.random()-.5)*17,z=(Math.random()-.5)*17;if(Math.abs(x)<2&&Math.abs(z)<2)continue;if(type==='ruins'&&i%3===0)makeRock(x,z,.7+Math.random()*.6);else if(i%2===0)makeTree(x,z,.65+Math.random()*.45);else makeRock(x,z,.45+Math.random()*.5)}
+ if(type==='ruins'){for(let x of [-6,6])for(let z of [-6,6]){box(1.2,2.8,1.2,mats.stone,x,1.4,z);box(1.8,.3,1.8,mats.gold,x,2.9,z)}}
+ if(type==='shrine'||type==='grove'){for(let a=0;a<8;a++){const t=a*Math.PI/4;makeTree(Math.cos(t)*6,Math.sin(t)*6,1.25)};const shrine=box(2,1.3,1.2,mats.gold,0,.65,-5);shrine.material=mat('#d4b36c')}
+ player=makePlayer();player.position.set(0,0,0);
+ if(index===0){makeEnemy('beetle',4,-3);makeEnemy('beetle',-5,4);makePickup('heart',-3,-2);makePickup('nuts',3,5)}
+ else if(index===8){boss=makeBoss();bossHP=12}
+ else{const count=index===7?4:2;for(let i=0;i<count;i++)makeEnemy(rooms[index][2]==='crow'&&i%2===0?'crow':'beetle',(Math.random()-.5)*12,(Math.random()-.5)*12);if(index===5)makePickup('key',-4,-4);if(index===6)makePickup('heart',3,-3);if(index===7)makePickup('nuts',-4,3)}
+ updateHUD();toast(roomLabel());
+}
+function makePlayer(){const g=new THREE.Group();world.add(g);const tunic=mesh(new THREE.CapsuleGeometry(.34,.55,4,8),mats.hero,0,.65,0,g);tunic.rotation.z=0;const head=sphere(.27,mat('#eac69c'),0,1.35,.04,g);const hat=mesh(new THREE.ConeGeometry(.35,.65,4),mat('#477e4d'),0,1.78,0,g);hat.rotation.y=Math.PI/4;box(.22,.12,.5,mat('#d9dfbd'),0,.55,.25,g);return g}
+function makeBoss(){const g=new THREE.Group();world.add(g);sphere(.9,mats.boss,0,1,0,g);const wing1=box(1.4,.15,.55,mat('#645271'),-1,1.25,0,g),wing2=box(1.4,.15,.55,mat('#645271'),1,1.25,0,g);wing1.rotation.z=-.3;wing2.rotation.z=.3;sphere(.22,mats.gold,0,1.3,.72,g);g.position.set(0,0,-5);return {node:g,hp:12,timer:2,phase:0,hit:0}}
+function damagePlayer(){if(invuln>0||ended)return;health=Math.max(0,health-1);invuln=1.2;audio(130,.2,'sawtooth');updateHUD();if(health<=0)finish(false);else toast('Ouch! Watch your hearts.')}
+function slashAttack(){if(!started||paused||ended||attackCooldown>0)return;attackCooldown=.42;audio(210,.09);const ring=mesh(new THREE.TorusGeometry(1.05,.12,6,18),mats.gold,player.position.x,.6,player.position.z-.9);ring.rotation.x=Math.PI/2;slash={node:ring,time:.18};for(const e of enemies){if(Math.hypot(e.x-player.position.x,e.z-player.position.z)<2.1){e.hp-=weapon===2?2:1;e.hit=.18;if(e.hp<=0){world.remove(e.node);e.dead=true;nuts+=2;}}}if(boss&&Math.hypot(boss.node.position.x-player.position.x,boss.node.position.z-player.position.z)<2.6&&boss.hit<=0){boss.hp-=weapon===2?2:1;boss.hit=.4;bossHP=boss.hp;audio(90,.12,'triangle');if(boss.hp<=0){world.remove(boss.node);boss=null;finish(true)} }enemies=enemies.filter(e=>!e.dead);updateHUD()}
+function throwBoomerang(){if(!started||paused||ended||throwCooldown>0)return;throwCooldown=1.1;audio(620,.12,'triangle');const b=mesh(new THREE.TorusGeometry(.28,.07,5,10),mats.gold,player.position.x,.7,player.position.z-.5);b.rotation.x=Math.PI/2;projectiles.push({node:b,x:player.position.x,z:player.position.z-.5,vx:0,vz:-9,life:.65})}
+function moveRoom(dx,dz){let next=roomIndex;if(dx===1&&roomIndex%3<2)next++;if(dx===-1&&roomIndex%3>0)next--;if(dz===1&&roomIndex<6)next+=3;if(dz===-1&&roomIndex>=3)next-=3;if(next!==roomIndex){buildRoom(next);audio(520,.15,'sine')}}
+function tick(dt){if(!started||paused||ended)return;elapsed+=dt;attackCooldown=Math.max(0,attackCooldown-dt);throwCooldown=Math.max(0,throwCooldown-dt);invuln=Math.max(0,invuln-dt);if(player){let x=move.x+(keys.ArrowRight||keys.d?1:0)-(keys.ArrowLeft||keys.a?1:0),z=move.z+(keys.ArrowDown||keys.s?1:0)-(keys.ArrowUp||keys.w?1:0);const len=Math.hypot(x,z);if(len>1){x/=len;z/=len}player.position.x+=x*5*dt;player.position.z+=z*5*dt;player.position.x=THREE.MathUtils.clamp(player.position.x,-9.4,9.4);player.position.z=THREE.MathUtils.clamp(player.position.z,-9.4,9.4);
+ if(player.position.x>9.25)moveRoom(1,0);else if(player.position.x< -9.25)moveRoom(-1,0);else if(player.position.z>9.25)moveRoom(0,1);else if(player.position.z< -9.25)moveRoom(0,-1);
+ camera.position.x+=(player.position.x-camera.position.x)*Math.min(1,dt*3);camera.position.z+=(player.position.z+13-camera.position.z)*Math.min(1,dt*3);camera.lookAt(player.position.x,0,player.position.z);
+ }
+ for(const e of enemies){const dx=player.position.x-e.x,dz=player.position.z-e.z,d=Math.hypot(dx,dz)||1;if(d<8){e.x+=dx/d*(e.type==='crow'?2.6:1.8)*dt;e.z+=dz/d*(e.type==='crow'?2.6:1.8)*dt;e.node.position.set(e.x,Math.sin(elapsed*5+e.phase)*.08,e.z);e.node.lookAt(player.position.x,.4,player.position.z)}if(d<1.1&&Math.random()<dt*1.8)damagePlayer()}
+ if(boss){boss.timer-=dt;boss.hit=Math.max(0,boss.hit-dt);const b=boss.node;if(boss.timer<=0){boss.timer=2.1;boss.phase=(boss.phase+1)%3;if(boss.phase===0)toast('Shannon prepares a swoop!');else if(boss.phase===1)toast('Shannon gathers a feather volley!');else toast('Shannon is charging!')}const dx=player.position.x-b.position.x,dz=player.position.z-b.position.z,d=Math.hypot(dx,dz)||1;if(boss.phase===0){b.position.x+=dx/d*1.9*dt;b.position.z+=dz/d*1.9*dt}else if(boss.phase===2){b.position.x+=dx/d*4.8*dt;b.position.z+=dz/d*4.8*dt}b.position.y=.35+Math.sin(elapsed*3)*.35;b.rotation.y+=dt*.6;if(d<1.5&&Math.random()<dt*2)damagePlayer()}
+ for(const p of pickups){p.node.position.y=p.baseY+Math.sin(elapsed*3+p.x)*.12;p.node.rotation.y+=dt;if(Math.hypot(player.position.x-p.x,player.position.z-p.z)<1){if(p.type==='heart'){health=Math.min(6,health+1);toast('A heart restored!')}else if(p.type==='nuts'){nuts+=5;toast('Five nuts!')}else{weapon=2;toast('Elvish Sword found!')}world.remove(p.node);p.dead=true;updateHUD()}}pickups=pickups.filter(p=>!p.dead);
+ for(const p of projectiles){p.life-=dt;p.x+=p.vx*dt;p.z+=p.vz*dt;p.node.position.set(p.x,.7,p.z);for(const e of enemies){if(Math.hypot(p.x-e.x,p.z-e.z)<.8){e.hp-=1;e.hit=.2;p.life=0;if(e.hp<=0){world.remove(e.node);e.dead=true;nuts+=2}}}if(boss&&Math.hypot(p.x-boss.node.position.x,p.z-boss.node.position.z)<1.2&&boss.hit<=0){boss.hp--;bossHP=boss.hp;boss.hit=.35;p.life=0;if(boss.hp<=0){world.remove(boss.node);boss=null;finish(true)}}if(p.life<=0)world.remove(p.node)}projectiles=projectiles.filter(p=>p.life>0);enemies=enemies.filter(e=>!e.dead);
+ if(slash){slash.time-=dt;slash.node.position.set(player.position.x,.55,player.position.z-.9);slash.node.rotation.z+=dt*8;if(slash.time<=0){world.remove(slash.node);slash=null}}
+ if(Math.floor(elapsed*4)%4===0)updateHUD();
+}
+function finish(win){ended=true;$('end-screen').classList.remove('hidden');$('end-title').textContent=win?'VICTORY!':'GAME OVER';$('end-eyebrow').textContent=win?'THE WOODLAND IS SAFE':'THE FOREST GROWS QUIET';$('end-copy').textContent=win?'Shannon has fallen. Pikka is the hero of the forest.':'The forest still needs its hero. Try again!';audio(win?880:110,.35,'triangle');}
+function reset(){health=6;nuts=0;weapon=1;started=true;paused=false;ended=false;elapsed=0;$('start-screen').classList.add('hidden');$('pause-screen').classList.add('hidden');$('end-screen').classList.add('hidden');buildRoom(0);updateHUD()}
+function togglePause(){if(!started||ended)return;paused=!paused;$('pause-screen').classList.toggle('hidden',!paused)}
+$('start').onclick=reset;$('again').onclick=reset;$('pause').onclick=togglePause;$('resume').onclick=togglePause;$('restart').onclick=reset;$('sound').onclick=()=>{muted=!muted;$('sound').textContent=muted?'×':'♫';if(!muted)audio(660,.08)};
+$('sword').addEventListener('pointerdown',e=>{e.preventDefault();slashAttack()});$('boomerang').addEventListener('pointerdown',e=>{e.preventDefault();throwBoomerang()});
+const stick=$('stick'),knob=stick.querySelector('.stick-knob');let pointer=null;
+stick.addEventListener('pointerdown',e=>{pointer=e.pointerId;stick.setPointerCapture(pointer);setStick(e)});stick.addEventListener('pointermove',e=>{if(pointer===e.pointerId)setStick(e)});function setStick(e){const r=stick.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,dx=e.clientX-cx,dy=e.clientY-cy,max=32,l=Math.hypot(dx,dy)||1,k=Math.min(max,l);move.x=dx/l*k/max;move.z=dy/l*k/max;knob.style.transform=`translate(${dx/l*k}px,${dy/l*k}px)`}function release(){pointer=null;move={x:0,z:0};knob.style.transform='translate(0,0)'}stick.addEventListener('pointerup',release);stick.addEventListener('pointercancel',release);
+window.addEventListener('keydown',e=>{keys[e.key]=true;if(e.key===' '){e.preventDefault();slashAttack()}if(e.key.toLowerCase()==='b')throwBoomerang();if(e.key==='Escape')togglePause()});window.addEventListener('keyup',e=>keys[e.key]=false);
+function resize(){const w=sceneEl.clientWidth,h=sceneEl.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h)}window.addEventListener('resize',resize);resize();
+buildRoom(0);
+function frame(t){requestAnimationFrame(frame);const dt=Math.min(.04,(t-last)/1000||0);last=t;tick(dt);renderer.render(scene,camera)}requestAnimationFrame(frame);
+if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));
