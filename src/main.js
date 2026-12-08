@@ -51,7 +51,7 @@ function makePlayer(){
  const tail=mesh(new THREE.TorusGeometry(.52,.2,9,18),fur,-.34,.91,-.43,g);tail.rotation.y=.12;
  sphere(.22,furLight,-.77,1.25,-.43,g);
  // Compact body, green tunic and pale chest.
- const body=mesh(new THREE.CapsuleGeometry(.32,.48,4,8),tunicMat,0,.66,0,g);
+ const body=sphere(.39,tunicMat,0,.66,0,g);body.scale.set(.84,1.35,.78);
  sphere(.22,furLight,0,.72,.29,g).scale.set(.8,1.05,.45);
  // Head and squirrel muzzle.
  sphere(.32,fur,0,1.34,.06,g);
@@ -70,8 +70,8 @@ function makePlayer(){
  // Belt and gold buckle.
  box(.57,.1,.42,leather,0,.53,.01,g);box(.12,.13,.06,mats.gold,0,.53,.24,g);
  // Short arms, legs and simple wooden sword at Knot's right side.
- const armL=mesh(new THREE.CapsuleGeometry(.09,.27,3,6),fur,-.39,.72,.04,g);armL.rotation.z=-.55;
- const armR=mesh(new THREE.CapsuleGeometry(.09,.27,3,6),fur,.39,.72,.04,g);armR.rotation.z=.55;
+ const armL=sphere(.14,fur,-.39,.72,.04,g);armL.scale.set(.72,1.55,.78);armL.rotation.z=-.55;
+ const armR=sphere(.14,fur,.39,.72,.04,g);armR.scale.set(.72,1.55,.78);armR.rotation.z=.55;
  box(.17,.27,.2,leather,-.16,.19,.02,g);box(.17,.27,.2,leather,.16,.19,.02,g);
  box(.09,.34,.1,wood,.53,.76,.18,g);box(.13,.48,.1,mat('#c49a62'),.53,1.12,.18,g);
  box(.3,.07,.13,leather,.53,.91,.18,g);
