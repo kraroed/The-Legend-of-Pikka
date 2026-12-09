@@ -871,6 +871,15 @@ Knot finds physical evidence that at least some control-station safeguards were 
 
 Possible explanations remain open: an attempt to redirect water, an effort to respond to an urgent repair or crisis, or another purpose not yet understood. The evidence alone is not proof of malicious intent, sabotage, or responsibility for the region's suffering. Knot documents and compares the altered components but does not reverse them, reconnect them, or activate the station. The player discovers the evidence through Knot's exploration; specialists may assess the physical changes without supplying an unsupported conclusion about motive or authorship. Downstream effects and site stability remain concerns.
 
+
+## 2.26 What the bypassed safeguards reveal together — CANON DIRECTION
+
+Knot finds three connected signs of alteration at the old control station: a redirected water channel, a disabled component associated with limiting substantial distribution changes, and a bypassed component associated with shared community authorization. Together, they suggest that a significant water-distribution change may have been made possible without the station's normal combination of technical limits and shared approval.
+
+The evidence does not establish that the alterations occurred together, were made by the same person or group, or were intended to cause harm. A response to an urgent water crisis, an effort to favor a route or community, or another explanation remain possible. The clues do not yet identify who benefited or suffered, whether authorization was sought by another means, or whether the alterations caused or responded to the wider imbalance.
+
+Knot documents and compares the clues but does not reconnect the channel, re-engage the limiter, complete the authorization mechanism, or activate the station. The player investigates through Knot; no character supplies a definitive answer about authorship or motive. Sequence, date, purpose, beneficiaries, and consequences remain unresolved.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -955,3 +964,4 @@ Possible explanations remain open: an attempt to redirect water, an effort to re
 | 7.25 | 2026-12-09 | Recorded the approved combined interpretation of the station warning: physical instability, natural imbalance, and unequal consequences between communities are connected risks. The surviving wording suggests safeguards against local decisions endangering the wider network, while their exact operation, enforcement, and failure remain unresolved. |
 | 7.26 | 2026-12-09 | Recorded Knot's approved combined discovery of physical, community, and natural safeguards associated with the control station. The traces suggest a balance of technical limits, shared responsibility, and Heartroot health; exact operation, historical effectiveness, and later failure remain unresolved. |
 | 7.27 | 2026-12-09 | Recorded Knot's approved discovery of apparent deliberate bypassing or alteration of station safeguards. Human intervention is suggested, but author, timing, motive, and causal role remain unresolved; Knot documents the evidence without reversing or activating the station. |
+| 7.28 | 2026-12-09 | Recorded Knot's approved combined discovery of a redirected channel, disabled safety limiter, and bypassed community-authorization component. These suggest a substantial distribution change may have been enabled without normal safeguards; sequence, authorship, motive, beneficiaries, and causal consequences remain unresolved. |
