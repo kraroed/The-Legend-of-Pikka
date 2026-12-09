@@ -2091,3 +2091,12 @@ After the credits, return to the familiar main title-screen layout. Preserve its
 This is a quiet acknowledgment of the player's journey, not a replacement title screen or a new story scene. The exact environmental details, unlock conditions, persistence across saves, and implementation remain open for production.
 
 - **7.79:** Approved a post-completion title screen that preserves the familiar layout while showing subtle improvements to Greenwood, signaling renewal without implying complete or effortless recovery.
+
+
+## 3.30 Save-specific renewed title screen — APPROVED DIRECTION
+
+The subtly renewed Greenwood title-screen background is shown only when the player loads a save file marked as having completed the game. Save files that have not completed the game, including new games, continue to use the original title-screen presentation. This ties the visual acknowledgment to the player's own completed adventure without changing the experience of other playthroughs.
+
+The precise completion flag, behavior when switching save slots, and technical persistence implementation remain production details to define.
+
+- **7.80:** Approved making the renewed title-screen presentation specific to completed save files; incomplete and new saves retain the original title screen.
