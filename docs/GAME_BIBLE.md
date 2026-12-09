@@ -931,6 +931,21 @@ These outcomes left distinct and sometimes conflicting regional memories: displa
 
 Knot encounters these histories through exploration, local people, and preserved physical evidence. The game should portray regional variation rather than treating every forgotten community as interchangeable. Pikka's wider investigation may connect local experiences to lost agreements and protections, while Knot remains the central playable perspective. Specific community identities, locations, timelines, departure causes, and local technologies remain unresolved.
 
+
+## 2.32 How communities remember the old water arrangement — CANON DIRECTION
+
+The old water arrangement survives in different and sometimes conflicting regional memories. No single account represents its full history:
+
+- Some communities remember reliable water, productive land, exchange, and cooperation as a lost era of shared prosperity. Their traditions may idealize the arrangement or minimize the inequalities and sacrifices that accompanied it.
+- Other communities remember unfair distribution, neglect, displacement, and vulnerable regions bearing costs for better-served or more influential places. Their accounts emphasize exploitation and promises that were not honored.
+- Still others preserve conflicting traditions, records, and testimony. They recognize that the arrangement enabled genuine cooperation and real benefits while also acknowledging that its structure and later operation caused serious harm.
+
+These perspectives may coexist within one region or family. Local experience, incomplete records, inherited grievances, and later needs shape what is remembered. A community's account is meaningful evidence of what its people experienced and remember, but it is not automatically a complete explanation of the network, every historical decision, or the Great Withering.
+
+Knot encounters these perspectives through exploration, artifacts, local histories, and conversations. The player compares evidence, considers what each account explains or omits, and recognizes uncertainty. Pikka's investigation can connect regional memories with royal records, guardian knowledge, and lost shared agreements without treating any source as infallible. Knot remains the central playable perspective and investigator.
+
+Specific traditions, communities, surviving records, and the prevalence of each perspective remain unresolved. No community should be reduced to one opinion, and no group's memory should be treated as inherently truthful or false.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -1021,3 +1036,4 @@ Knot encounters these histories through exploration, local people, and preserved
 | 7.31 | 2026-12-09 | Recorded the approved outcome of the original intervention: initial temporary success in protecting the threatened community, uneven water distribution that appears to have harmed another region, later modifications attempting to manage or correct the consequences, and continued Heartroot deterioration. Specific communities, knowledge, motives, and causal details remain unresolved. |
 | 7.32 | 2026-12-09 | Recorded the approved generational response: repeated attempts to correct the original intervention, preserve essential supplies, and respond to competing community needs produced mixed local outcomes. Knowledge was lost, inequalities and grievances accumulated, trust deteriorated, and the network became harder to repair; specific generations, decisions, and responsibility remain unresolved. |
 | 7.33 | 2026-12-09 | Recorded the approved varied regional outcomes of declining water access: some settlements were abandoned, others survived through alternative local systems but became more isolated, and many communities lost shared infrastructure and protections. Distinct regional memories and priorities persist; specific places, timelines, and causes remain unresolved. |
+| 7.34 | 2026-12-09 | Recorded the approved diversity of regional memories of the old water arrangement: some communities romanticize shared prosperity, others condemn exploitation and unequal burdens, and others preserve conflicting accounts that recognize both benefits and harms. No single perspective or source provides the whole history. |
