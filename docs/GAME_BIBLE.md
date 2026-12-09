@@ -606,6 +606,7 @@ The interface is a prototype and should be restyled to match the final art direc
 24. The guardian's eyes are warm, compassionate, and expressive in ordinary moments; subtly luminous when connected to the First Tree; and intensely powerful when defending it. The exact eye design, color, light behavior, and animation remain open.
 25. The guardian's voice is warm and approachable in ordinary conversation, deep and resonant when sharing ancient history, and powerful and commanding when protecting the First Tree. The exact vocal qualities, cadence, and sound design remain open.
 26. The guardian moves gracefully and fluidly in ordinary moments, slowly and deliberately when conveying ancient wisdom, and with surprising agility when protecting the First Tree. Exact gait, posture, mechanics, and animation remain open.
+27. The guardian's bond with the First Tree is expressed through physical affection and tending, intuitive awareness of the tree's needs and changes, and meaningful ancient care rituals. These express companionship and stewardship, not ownership or control; exact gestures, perception, and rituals remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -681,6 +682,7 @@ These are deliberately unresolved. They are not assumptions:
 | 3.2 | 2026-12-08 | Recorded the guardian's approved eye-expression direction: warm and compassionate normally, subtly luminous through its connection to the First Tree, and intensely powerful when defending it. Exact eye design and effects remain open. |
 | 3.3 | 2026-12-08 | Recorded the guardian's approved voice direction: warm and approachable in ordinary conversation, deep and resonant when sharing ancient history, and powerful and commanding when protecting the First Tree. Exact vocal qualities and sound design remain open. |
 | 3.4 | 2026-12-08 | Recorded the guardian's approved movement direction: graceful and flowing normally, deliberate when conveying ancient wisdom, and surprisingly agile when protecting the First Tree. Exact body mechanics and animation remain open. |
+| 3.5 | 2026-12-08 | Recorded the guardian's approved relationship expression: physical affection and care, intuitive awareness, and ancient tending rituals, without ownership or control. Exact gestures and practices remain open. |
 
 ### How changes are approved
 
