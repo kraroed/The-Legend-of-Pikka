@@ -1567,3 +1567,14 @@ Set a save's status to **Complete** when the player has finished the main story 
 Continue tracking the approved statistic categories independently, so the save can clearly distinguish main-story completion from remaining restoration and exploration opportunities. The precise state transition, behavior if the credits are interrupted, and technical persistence remain implementation details to define.
 
 | 7.84 | 2026-12-09 | Approved main-story completion as the save's Complete trigger after the credits; optional restoration and exploration are not required. |
+
+
+## 2.83 Post-completion progress tracking — CANON DIRECTION
+
+A player may continue using a completed save after the main story and credits. Further restoration work, helping communities, discovering secrets, collecting items, and exploring optional areas continue to update that save's corresponding statistics.
+
+The save retains its **Complete** status because the main story has been finished. That status is independent of ongoing optional progress: it remains complete while the adventure statistics can continue to grow. This is continued play on the existing save, not a separately required post-game mode.
+
+The precise post-credits return point, which activities remain available, any world-state changes, and technical tracking behavior remain to be specified.
+
+| 7.85 | 2026-12-09 | Approved continued play after the credits, with restoration and exploration statistics continuing to update while the save remains Complete. |
