@@ -1471,3 +1471,12 @@ Following the final line's quiet appearance on black, fade the sentence away whi
 The transition should remain gentle and unhurried. Exact durations, fade curves, final leaf artwork, music timing, and credits layout are not yet specified and remain open for production.
 
 | 7.74 | 2026-12-09 | Approved the credits transition: fade the sentence first, leave the tiny leaf briefly on black, then fade the leaf before the credits appear. |
+
+
+## 2.73 Credits visual direction — CANON DIRECTION
+
+Use a minimalist credits design with simple, elegant, readable text against dark backgrounds. Occasional tiny leaf details may carry the nature-inspired visual identity of the ending into the credits, but should remain subtle. Keep names clearly legible and visually dominant. Avoid busy woodland imagery, large illustrations, and decorative elements that distract from the credits.
+
+This is an approved visual direction, not a finalized specification for typography, layout, credit order, background treatment, music, or timing. Those details remain open for production.
+
+| 7.75 | 2026-12-09 | Approved minimalist credits: elegant readable text on dark backgrounds with occasional subtle leaf details; avoid busy backgrounds and large illustrations. |
