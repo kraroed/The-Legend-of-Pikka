@@ -855,6 +855,18 @@ These are deliberately unresolved. They are not assumptions:
 | 7.13 | 2026-12-09 | Recorded the regional leader's physical evidence: abandoned homes, damaged farmland, and neglected water channels, confronting Pikka with visible consequences without establishing every historical cause or responsibility. |
 | 7.14 | 2026-12-09 | Recorded Pikka's response: acknowledge a possible family-history connection without assuming the full truth, listen to present community needs, and offer practical help without premature promises. |\n| 7.15 | 2026-12-09 | Recorded the community's approved request: restore immediate water access, investigate the wider network, and rebuild local protections in partnership with residents. |
 | 7.16 | 2026-12-09 | Recorded Pikka's coordinated response: organize residents, have waterway specialists assess the damaged channel, and begin a safe, limited repair while the wider investigation continues. |
+| 7.17 | 2026-12-09 | Recorded the approved combined complication: shifting ground exposes an unexplained obstruction, and a cautious release reveals a connection to another community's water supply; safety and downstream effects must be assessed before proceeding. |
+
+
+## 2.15 The complication during the channel repair — CANON DIRECTION
+
+The first limited repair uncovers a complication that links local work to the wider waterway system:
+
+- Shifting, weakened ground exposes an old obstruction in the channel. Its appearance suggests deliberate placement, but its age, purpose, and authorship are not established.
+- A cautious, limited release reveals that the branch remains connected to another community's water supply. Any change in flow may affect downstream residents.
+- The team does not proceed blindly. It must secure the unstable area and assess downstream consequences before making a change that could reduce another community's water access.
+
+This discovery does not prove that the obstruction caused the regional imbalance or identify who installed it. The next repair method and the obstruction's function remain open pending further story decisions.
 
 ### How changes are approved
 
