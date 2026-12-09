@@ -67,6 +67,10 @@ function knot(x,y,face){
 }
 function npc(n,x,y){
  if(n.type==='beaver'){
+  // Bramble's broad paddle tail sways behind his work clothes.
+  const tail=Math.sin(clock*2.4)*2;
+  ellipse(x+8,y+5,6,3,'#593a2b');poly([[x+5,y+5],[x+9,y+2+tail],[x+14,y+3+tail],[x+15,y+7+tail],[x+10,y+9],[x+6,y+8]],'#8b5a39');
+  R(x+9,y+4+tail,4,1,'#bd8b58');
   // Bramble: broad beaver muzzle, work shirt, leather apron and tool belt.
   ellipse(x,y-7,8,8,'#70442e');ellipse(x,y-6,7,7,'#a96d43');ellipse(x,y-3,6,4,'#d7ad7d');
   ellipse(x-3,y-9,1.5,2,'#fff0d2');ellipse(x+3,y-9,1.5,2,'#fff0d2');R(x-3,y-9,1,2,'#28211d');R(x+3,y-9,1,2,'#28211d');
@@ -77,6 +81,10 @@ function npc(n,x,y){
   R(x-2,y+8,4,2,'#e5c16b');R(x-9,y+10,6,3,'#553a2b');R(x+3,y+10,6,3,'#553a2b');
   R(x+7,y+1,3,5,'#d8b16b');R(x+8,y+2,1,3,'#74502f');
  }else{
+  // Pip's wings make a small, readable courier idle animation.
+  const flap=Math.sin(clock*7)*3;
+  poly([[x-5,y],[x-11,y-3-flap],[x-9,y+4],[x-5,y+5]],'#8a5735');
+  poly([[x+5,y],[x+11,y-3-flap],[x+9,y+4],[x+5,y+5]],'#8a5735');
   // Pip: sparrow courier with feather crest, blue jacket, scarf and satchel.
   ellipse(x,y-8,7,8,'#795035');ellipse(x,y-7,6,7,'#b47a47');ellipse(x,y-4,5,4,'#e8c995');
   poly([[x-4,y-14],[x-2,y-19],[x+1,y-14]],'#9b633b');poly([[x,y-14],[x+4,y-18],[x+4,y-13]],'#c18a4e');
@@ -106,7 +114,8 @@ function foe(e,x,y){
   ellipse(x,y,9,7,'#5e3328');ellipse(x,y-2,8,7,'#a94f32');ellipse(x-3,y-4,4,3,'#d17b48');ellipse(x+3,y-4,4,3,'#8e3e2d');
   R(x-1,y-8,2,7,'#5a3327');R(x-3,y-10,2,3,'#d39a54');R(x+1,y-10,2,3,'#d39a54');
   R(x-5,y-5,2,2,'#f7d777');R(x+3,y-5,2,2,'#f7d777');R(x-4,y-5,1,1,'#35231e');R(x+4,y-5,1,1,'#35231e');
-  R(x-11,y,4,2,'#5b3528');R(x+7,y,4,2,'#5b3528');R(x-8,y+4,4,2,'#5b3528');R(x+4,y+4,4,2,'#5b3528');
+  const crawl=Math.round(Math.sin(clock*8)*2);
+  R(x-11,y,4,2,'#5b3528');R(x+7,y,4,2,'#5b3528');R(x-8+ crawl,y+4,4,2,'#5b3528');R(x+4-crawl,y+4,4,2,'#5b3528');
   R(x-1,y-7,2,11,'#713c2c');R(x-6,y-3,3,1,'#e69a58');R(x+3,y-3,3,1,'#e69a58');
  }
 }
