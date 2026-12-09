@@ -1379,3 +1379,12 @@ The final written line should resonate on two levels: universal enough for the p
 The line's central meaning remains that small acts of care help the future take root. The child's protective gesture is the immediate image, while the community's ongoing care gives it generational meaning. The exact sentence and its visual treatment remain open.
 
 | 7.66 | 2026-12-09 | Recorded the approved audience for the final line: universal enough to resonate personally with the player, while rooted in Greenwood and its next generation; reflective rather than directly addressed or instructive. |
+
+
+## 2.65 Growth as the final line's metaphor — CANON DIRECTION
+
+The final line should use the seedling's growth as a simple, memorable metaphor for how care, kindness, and shared effort shape the future. Its natural image should connect to the child sheltering the young plant while carrying a meaning that extends beyond the seedling: what comes next is shaped by what people choose to nurture together.
+
+Keep the language clear, understated, and emotionally resonant—not ornate, preachy, or overly explanatory. It should not directly instruct the player or promise effortless recovery. The exact sentence and typography remain undecided.
+
+| 7.67 | 2026-12-09 | Recorded the approved metaphor for the final line: use the seedling's growth to express how care, kindness, and shared effort shape the future, in simple and memorable language. |
