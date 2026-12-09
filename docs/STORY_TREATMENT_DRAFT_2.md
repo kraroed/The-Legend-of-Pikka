@@ -1714,3 +1714,19 @@ This chain of trust complements the approved meaning of the tree: a native speci
 The exact moment of entrusting, the Guardian's words, how Pikka presents the seed, and the planting's staging remain **PROPOSED / NEEDS AGREEMENT**. This is an approved character and thematic direction, not finalized dialogue or scene implementation.
 
 - **7.50:** Recorded the approved passage of the First Tree's seed: the Guardian entrusts it to Pikka, Pikka brings it to the residents, and the community accepts and plants it together. Knot's discoveries and actions make the restoration possible without making the seed his prize or the tree a tribute to him.
+
+
+## 3.01 The Guardian's gift carries possibility, not a promise — APPROVED DIRECTION
+
+When the Guardian entrusts the First Tree's seed to Pikka, the moment combines quiet personal trust, a subtle response from the living tree, and an honest explanation of the responsibility being passed forward.
+
+- **A quiet handoff:** The Guardian places the seed in Pikka's hands without ceremony. The gesture is personal and deliberate; the Guardian's trust is conveyed through its presence, expression, and a few carefully chosen words rather than a formal royal or sacred ritual.
+- **The First Tree responds:** As the seed is offered, the First Tree gives a subtle response. A gentle pulse or ripple travels through its roots, briefly connecting the tree, Pikka, and the Heartroot. The response is meaningful but restrained; it is not a spectacle, a command, or proof that the seed will magically solve Greenwood's problems.
+- **The Guardian explains the responsibility:** The Guardian makes clear that the seed carries no guarantee of a better future and is not a solution by itself. What grows from it will depend on the choices, cooperation, and continued care of the community that receives it.
+- **Trust without certainty:** The Guardian is not promising that hardship will never return. It is entrusting the possibility of renewal to people who must choose how to care for one another and their land.
+
+The moment reinforces the established chain of trust: the Guardian entrusts the seed to Pikka, Pikka brings it to the residents, and the community chooses to plant and nurture it together. The seed's meaning comes from the relationship and responsibility surrounding it, not from guaranteed supernatural results.
+
+The exact words, visual expression of the root pulse, and staging remain **PROPOSED / NEEDS AGREEMENT**. This is an approved emotional and thematic direction, not finalized dialogue, effects, or scene implementation.
+
+- **7.51:** Recorded the approved seed-handoff moment: a quiet personal gesture from the Guardian, a subtle First Tree/Heartroot response, and an explanation that the seed offers possibility rather than a guaranteed solution; the community's choices and care determine its future.
