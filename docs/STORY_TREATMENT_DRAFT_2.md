@@ -1857,3 +1857,18 @@ The discovery remains grounded in an ordinary moment rather than becoming a stag
 The exact hazard, protective gesture, nearby residents, dialogue, and staging remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the response sequence and emotional meaning, not a finalized scene or implemented interaction.
 
 - **7.59:** Recorded the approved combined response: the child pauses to examine the new leaf, instinctively protects the fragile shoot, then excitedly shares the discovery with nearby residents.
+
+
+## 3.10 The child's discovery as the closing moment of the first game — APPROVED DIRECTION
+
+The child's discovery of the seedling's first growth is established as the emotional closing point of *The Legend of Pikka*. Rather than extending the moment into a larger community celebration or using it to launch another immediate sequence of plot revelations, the game can end on this small, hopeful encounter with the future.
+
+The closing image grows naturally from the approved child-resident sequence: during ordinary chores tending the recovering land, the child notices the fresh shoot and tiny unfolding leaf, gently examines it, instinctively protects it, and shares the discovery. The subtle Heartroot pulse remains a quiet sign of connection, not a promise that every wound in Greenwood has healed.
+
+This ending offers emotional closure through renewal beginning, while preserving wonder about what comes next. The child's presence represents the next generation and the hands that will continue caring for Greenwood. The future is open, hopeful, and still dependent on ongoing stewardship. The first game's central journey can therefore feel complete without claiming that every consequence of the past or every challenge ahead has been resolved.
+
+The final discovery also leaves a natural doorway for a possible sequel: a future story could explore how Greenwood and its people grow from this beginning. That possibility is a sequel hook, not a commitment to a specific sequel, plot, antagonist, or playable-character arrangement. Knot remains the main playable hero and central adventure perspective of this game; no sequel protagonist or structure is established here.
+
+The precise final shot, whether nearby residents arrive before the scene ends, music, transition to credits, and any post-credits material remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the intended ending point and emotional function, not finalized cinematic staging or a sequel plan.
+
+- **7.60:** Recorded the approved direction to close the first game on the child's discovery of the seedling's first growth, leaving a hopeful sense of wonder and a possible sequel hook without defining a sequel.
