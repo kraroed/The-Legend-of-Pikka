@@ -219,6 +219,20 @@ These modes complement one another. The guardian need not speak cryptically at a
 Exact mechanics, range, limitations, sensory presentation, who can perceive or understand these communications, and whether it can communicate with distant guardians remain open. This ability does not imply ownership or unilateral control of the Heartroot.
 
 
+### 3.1.9 The First Tree's guardian — visual direction — CANON DIRECTION
+
+The guardian's approved visual direction combines elegance, ancient organic character, and majesty:
+
+- **Graceful and elegant:** A fluid, memorable silhouette and natural dignity; not clumsy or monstrous.
+- **Ancient and organic:** Natural materials and details such as bark-like textures, moss, and root-like elements should feel like living parts of its body, not costume or random decoration.
+- **Majestic and quietly imposing:** Its presence communicates an extraordinary being with a profound place in Greenwood history. Its stature comes from design and bearing, not simply size or aggression.
+- **Visibly alive:** Despite its age and organic features, it feels vital and expressive, consistent with its gentle, patient personality and formidable protective nature.
+
+Its silhouette must be distinctive and recognizable at a glance. The design should support its established relationship with the First Tree as protector, caretaker, and living companion.
+
+Exact species-like identity, body plan, proportions, colors, face, materials, adornments, scale, and animation design remain open. This direction does not approve a final character model or artwork.
+
+
 ### 3.2 Princess Pikka — CANON ROLE
 
 Pikka is the princess character and the central rescue figure, analogous in broad narrative function to a classic fantasy princess. She is **not** the playable hero. Her detailed appearance, personality, abilities, history, and degree of agency in the story remain to be defined together. Do not assume she is passive or create final art before her design is agreed.
@@ -573,6 +587,7 @@ The interface is a prototype and should be restyled to match the final art direc
 18. The First Tree's guardian is a unique ancient being, neither ordinary animal nor tree, with a recognizable woodland identity. Its specific design and abilities remain open.
 19. The First Tree's guardian is gentle and patient in ordinary moments, mysterious and measured when speaking of the past, and formidable when protecting the tree. Detailed mannerisms and voice remain open.
 20. The guardian speaks aloud in ordinary interactions and can also communicate through the First Tree and, in deeper moments, the Heartroot. Exact mechanics and limitations remain open.
+21. The guardian's visual direction combines graceful elegance, ancient living organic details, quiet majesty, and vitality; its exact design and final artwork remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -642,6 +657,7 @@ These are deliberately unresolved. They are not assumptions:
 | 2.6 | 2026-12-08 | Defined the First Tree guardian's nature as a unique ancient being, neither ordinary animal nor tree, with a recognizable woodland identity. Specific design and abilities remain open. |
 | 2.7 | 2026-12-08 | Recorded the approved First Tree guardian personality: gentle and patient, mysterious when discussing the past, and formidable when protecting the tree. Specific voice and mannerisms remain open. |
 | 2.8 | 2026-12-08 | Recorded the guardian's approved communication approach: spoken conversation plus deeper communication through the First Tree and Heartroot. Exact mechanics and limitations remain open. |
+| 2.9 | 2026-12-08 | Recorded the guardian's approved visual direction: graceful, ancient and organic, majestic, and visibly alive, with a distinctive silhouette. Exact character design remains open. |
 
 ### How changes are approved
 
