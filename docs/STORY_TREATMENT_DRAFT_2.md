@@ -1357,3 +1357,20 @@ Knot documents and compares the altered components with the station's map, maint
 The precise nature, date, authorship, purpose, and consequences of the bypass remain **PROPOSED / NEEDS AGREEMENT**. Whether the alterations contributed to the later imbalance or were an attempted response to an earlier crisis remains unresolved.
 
 - **7.27:** Recorded the approved discovery of apparent deliberate bypassing or alteration of some station safeguards. The evidence indicates intervention beyond ordinary deterioration but does not identify who changed the system, when, why, or whether the changes caused or responded to wider problems. Knot documents the evidence without reversing or activating the station.
+
+
+## 2.78 What the bypassed safeguards reveal together — APPROVED DIRECTION
+
+Further examination gives Knot three connected clues about how the station may have been altered:
+
+- **A redirected water channel:** A connection appears to have been changed so that water could be directed along a different route or toward a different branch. The evidence does not yet establish which community gained or lost water, or whether the redirection was permanent.
+- **A disabled safety limiter:** A component associated with restricting the scale or speed of distribution changes appears to have been disengaged. This may have allowed a larger change than the station's normal physical safeguards permitted, but the exact capacity and effect are unknown.
+- **A bypassed authorization component:** A mechanism associated with shared community participation or approval appears to have been circumvented. Knot cannot determine from the surviving parts who would ordinarily have authorized a change, whether consent was sought elsewhere, or whether the mechanism was already unusable.
+
+Taken together, these traces suggest that the station may have been modified to permit a substantial change in water distribution without its normal combination of technical limits and shared authorization. They do not establish that all three alterations happened at the same time, that they were made by the same person or group, or that the changes were necessarily intended to cause harm. A desperate attempt to respond to a failing water system, an effort to favor one route or community, and other explanations remain possible.
+
+Knot records the position and condition of each clue and compares them with the distribution map, warning, maintenance marks, and evidence from the obstruction and forgotten branch. He does not reconnect the channel, re-engage the limiter, bypass or complete the authorization mechanism, or activate the station. Any intervention could change water access for connected communities or worsen the instability. The player continues to investigate through Knot's exploration; no supporting character supplies a definitive answer about authorship or motive.
+
+The sequence and date of the alterations, who made them, who benefited or suffered, whether authorization was attempted by another means, and whether these changes caused or responded to the wider imbalance remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.28:** Recorded the approved combined discovery of a redirected channel, disabled safety limiter, and bypassed community-authorization component. Together they suggest a substantial distribution change may have been enabled without normal safeguards, while sequence, authorship, motive, beneficiaries, and causal consequences remain unresolved.
