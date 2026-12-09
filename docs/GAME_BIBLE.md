@@ -1192,3 +1192,14 @@ Pikka listens rather than persuading them. She does not invoke royal authority o
 This makes the community an active decision-maker. Greenwood's renewal rests on informed cooperation and shared stewardship, not blind faith in ancient powers, royal authority, or a magical object. Exact dialogue, participants, concerns, and staging remain open.
 
 | 7.52 | 2026-12-09 | Recorded the approved community response to the seed: gratitude followed by open discussion of concerns about ancient powers; Pikka listens without persuasion; residents collectively choose to accept and care for it, understanding that renewal depends on their own stewardship. |
+
+
+## 2.51 Preparing, planting, and tending the renewal tree — CANON DIRECTION
+
+After collectively accepting the seed, the residents carry their decision forward through three connected responsibilities: they **prepare the renewed soil together**, **plant the seed as a community**, and **commit to tending the tree across generations**. The preparation reflects local knowledge and active care for the land; the planting is a shared act rather than the achievement of one person; and the continuing commitment ensures that stewardship extends beyond the ceremony and the current generation.
+
+The native tree, chosen by the residents and grown from a seed connected to the First Tree, is planted in soil renewed by the restored waterway. Its growth is not guaranteed by the seed or by the return of water alone. The community's continued cooperation and care give the planting its future meaning.
+
+This completes the approved chain of shared responsibility: the Guardian entrusts the seed to Pikka, Pikka brings it to the residents, the residents choose to accept it, and the community prepares, plants, and tends it together. Exact preparation methods, tending arrangements, participants, and staging remain open.
+
+| 7.53 | 2026-12-09 | Recorded the approved community planting progression: residents prepare the renewed soil together, plant the First Tree's seed as a community, and establish shared care across generations. The planting is a beginning whose success depends on continued stewardship. |
