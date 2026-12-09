@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 5.9
+# The Legend of Pikka — Story Treatment Draft 6.0
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -839,3 +839,17 @@ The discovery brings the missing resident back into the rescue story while givin
 The resident's exact condition, how Pikka reaches them, how the object is brought near the mechanism, the precise sound/light/physical response, the mechanism's design, and the subsequent gameplay sequence remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **5.9:** Recorded the approved discovery: Pikka finds the missing resident alive near a dormant ancient mechanism; the protected object prompts a subtle response that produces the signal, while the mechanism's purpose remains unknown.
+
+## 2.40 The mechanism's first response — APPROVED DIRECTION
+
+The user approved a combined, restrained response when the community's protected object is brought near the dormant mechanism:
+
+- **Light through ancient markings:** The mechanism's markings glow briefly. The light traces or reveals nearby roots, suggesting a relationship with the living system without explaining it.
+- **A small movement of water:** A limited amount of water begins moving through a channel that had been dry. This is a local response, not a restoration of the whole stream or a cure for the Great Withering.
+- **A fleeting impression for Pikka:** Pikka briefly senses an unfamiliar impression connected to the past. It is fragmentary and difficult to interpret, not a complete memory, historical record, or clear instruction.
+
+The three effects belong to one subtle response. They establish that the object and mechanism are meaningfully connected to the waterway and to something Pikka is beginning to sense, but they do not explain the mechanism's original purpose or fully activate it. Pikka gains no immediate control over the mechanism or Heartroot.
+
+The exact appearance and sequence of the markings, water movement, sensory form and content of Pikka's impression, reactions of the resident and other witnesses, duration, and gameplay consequences remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **6.0:** Recorded the approved combined first response: brief illumination of ancient markings and nearby roots, a small flow of water through a dry channel, and a fleeting unfamiliar impression sensed by Pikka. The response remains partial and unexplained.
