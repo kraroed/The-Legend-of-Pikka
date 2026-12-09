@@ -78,6 +78,16 @@ The user has approved the following foundational story decisions:
 
 These are approved story directions. Specific guardian names, factions, chronology, exact mechanics of each sacrifice, and detailed events remain subject to collaborative development and must not be silently promoted to canon.
 
+### 2.9 Partial activation of the altered waterway — CANON DIRECTION
+
+Pikka's cautious partial activation of the altered regulating mechanism produces three connected effects:
+
+- **Former route revealed:** Water briefly follows the old distribution pattern, showing how regional branches once connected. This is a temporary demonstration, not a lasting restoration.
+- **Historical fragment exposed:** The mechanism reveals a limited clue about its original purpose, but not the full agreement, all alteration history, or the identity of those responsible.
+- **Temporary instability:** Activation disturbs the weakened waterway and creates an immediate flow problem. Pikka works with local residents and waterway specialists to contain it safely.
+
+This event combines investigation, environmental consequence, and community cooperation. Pikka does not resolve the danger alone; one mechanism does not restore the wider network or reverse the Great Withering. The exact activation method, clue, instability, containment challenge, and gameplay implementation remain **PROPOSED / NEEDS AGREEMENT**.
+
 ### 2.8 The waterway regulator and regional gates — CANON DIRECTION
 
 The approved investigation reveals three connected features in the shared waterway network:
@@ -770,6 +780,7 @@ These are deliberately unresolved. They are not assumptions:
 | 7.6 | 2026-12-09 | Recorded the approved interconnected regional consequences of the forgotten arrangement: water deprivation, land deterioration, and abandonment of old protections. Exact historical mechanisms and local testimony remain unresolved. |
 | 7.7 | 2026-12-09 | Recorded the approved shared waterway discovery: a regional distribution network suffered gradual natural failure and apparent uneven redirection; chronology, intent, and responsibility remain unresolved. |
 | 7.8 | 2026-12-09 | Recorded the approved waterway mechanism and connected regional gates, plus evidence of later alterations; authorship, timing, and intent remain unresolved. |
+| 7.9 | 2026-12-09 | Recorded the approved partial waterway activation: former route briefly revealed, limited historical clue exposed, and temporary instability contained through community cooperation. |
 
 ### How changes are approved
 
