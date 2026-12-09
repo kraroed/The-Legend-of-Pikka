@@ -1234,3 +1234,15 @@ Knot remains the main playable hero and central adventure perspective. The evolv
 The exact growth stages, timing, environmental details, wildlife changes, community scenes, and implementation of later time progression remain open. This is an approved narrative and presentation direction, not a completed gameplay or world-state feature.
 
 | 7.55 | 2026-12-09 | Recorded the approved combined approach to showing the renewal tree over time: visible tree growth, gradual environmental recovery, and continuing community care passed across generations evolve together. |
+
+## 2.54 The first sign of growth follows community care — CANON DIRECTION
+
+Soon after planting, the community's first shared act of tending or protecting the seedling is followed by a modest but unmistakable sign of life. This gives residents early encouragement while connecting the tree's first visible development to their own care and cooperation.
+
+The sign should be appropriate to a young planting—such as a fresh shoot or newly unfurled leaf—rather than an instant transformation or dramatic burst of magic. The exact visual form remains open. The narrative priority is the sequence: residents act together to nurture or protect the seedling, and the first visible sign of growth follows.
+
+This moment expresses possibility, not certainty. It does not guarantee the tree's future or imply that the wider Greenwood has already healed. Continued growth still depends on ongoing stewardship, and the tree remains one part of the land's broader recovery.
+
+The precise tending activity, participants, timing, and visual staging remain open. This is an approved narrative direction, not a completed gameplay feature.
+
+| 7.56 | 2026-12-09 | Recorded the approved first-growth moment: a modest visible sign of life appears soon after planting, following an early shared act in which residents nurture or protect the seedling. |
