@@ -1075,3 +1075,15 @@ Pikka's royal identity does not automatically open doors, and a single conversat
 The leader's exact words, specific grievances, tests of Pikka's sincerity, practical cooperation, and pace of trust remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.5:** Recorded the approved response: the regional leader is initially guarded, speaks openly about community suffering, and gradually cooperates as Pikka demonstrates that she listens and takes the harm seriously.
+
+## 2.56 The regional community's suffering — APPROVED DIRECTION
+
+The regional leader explains that the community's hardship is not one isolated grievance. **Water deprivation, land deterioration, and the abandonment of old protections are interconnected consequences of the forgotten arrangement.**
+
+- **Water deprivation:** The community's access to sustaining water was weakened or made less reliable as the old system failed or favored other areas.
+- **Land deterioration:** With water and natural renewal disrupted, woodland and productive land in the region gradually declined.
+- **Abandoned protections:** The community's former relationship with guardians and the protections associated with the old agreement faded, leaving residents more exposed as the Great Withering's effects accumulated.
+
+These harms reinforce one another: weakened water systems contribute to declining land, while the loss of shared guardianship and regional support leaves the community with less ability to respond. The leader presents this as lived community experience, not a complete historical explanation. Pikka must compare it with other evidence and perspectives; the exact historical mechanisms, degree of intentional favoritism, local events, and testimony remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.6:** Recorded the approved interconnected consequences described by the regional leader: water deprivation, land deterioration, and abandonment of old protections under the forgotten arrangement.
