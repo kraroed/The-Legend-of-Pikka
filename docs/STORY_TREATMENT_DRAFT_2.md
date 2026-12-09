@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 5.8
+# The Legend of Pikka — Story Treatment Draft 5.9
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -824,3 +824,18 @@ The signal is a mystery and a lead for exploration, not established proof of a s
 The resident's identity, exact reason for protecting the channel, the signal's sound or appearance, its source, the passage layout, search hazards, and gameplay sequence remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **5.8:** Recorded the approved missing-resident direction: the resident went deeper to protect another section of the waterway, followed an unusual sound or light seemingly connected to the protected object, and has not returned. Pikka organizes a search while the signal's source remains unknown.
+
+## 2.39 The signal leads to a dormant mechanism — APPROVED DIRECTION
+
+The user approved a combined discovery for Pikka's search:
+
+- **The resident is found alive:** Pikka finds the missing resident deeper in the passage, near an ancient mechanism. The resident's exact condition and the circumstances that kept them there remain to be developed.
+- **The mechanism is dormant:** The structure is not actively operating when Pikka arrives. Its original purpose and relationship to the waterway remain unknown.
+- **The protected object prompts a response:** When the object the community safeguarded is brought near the mechanism, it produces a subtle response. That response is the source or immediate cause of the unusual signal noticed by the missing resident.
+- **The mystery deepens rather than resolves:** The response establishes a meaningful connection among the object, the old waterway, and the mechanism, but does not explain the mechanism, identify its makers, or grant Pikka the ability to control or fully activate it.
+
+The discovery brings the missing resident back into the rescue story while giving Pikka a concrete new clue to investigate. The resident's survival does not remove the need to stabilize the waterway or safely return the community.
+
+The resident's exact condition, how Pikka reaches them, how the object is brought near the mechanism, the precise sound/light/physical response, the mechanism's design, and the subsequent gameplay sequence remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **5.9:** Recorded the approved discovery: Pikka finds the missing resident alive near a dormant ancient mechanism; the protected object prompts a subtle response that produces the signal, while the mechanism's purpose remains unknown.
