@@ -696,6 +696,7 @@ These are deliberately unresolved. They are not assumptions:
 | 4.4 | 2026-12-08 | Recorded Pikka's approved first steps: she asks the guardian for help understanding the First Tree, is directed toward forgotten royal records, and responds to an urgent need among Greenwood communities before she can investigate fully. |
 | 4.5 | 2026-12-08 | Recorded the approved local emergency: a sustaining stream dries, weakened ground contributes to a passage collapse, and residents are trapped or isolated. The event demonstrates the Great Withering's gradual impact on ordinary communities. |
 | 4.6 | 2026-12-08 | Recorded Pikka's approved rescue approach: she organizes the community, works with builders and waterway keepers to assess the danger, and explores an alternate route when the direct passage is unsafe. |
+| 4.7 | 2026-12-08 | Recorded the approved alternate-route clues: an abandoned waterway structure, evidence of guardian involvement, and a forgotten royal symbol. Their combined significance is suggested but not explained. |
 
 ### How changes are approved
 
