@@ -78,6 +78,16 @@ The user has approved the following foundational story decisions:
 
 These are approved story directions. Specific guardian names, factions, chronology, exact mechanics of each sacrifice, and detailed events remain subject to collaborative development and must not be silently promoted to canon.
 
+### 2.7 The shared waterway network — CANON DIRECTION
+
+The approved discovery at the regional community's damaged waterway reveals that it was part of a **shared distribution network serving multiple communities**. Evidence indicates a combination of:
+
+- **Gradual natural failure:** Some channels and connected systems deteriorated as underground springs weakened and the wider natural balance faltered.
+- **Uneven redirection:** Other alterations appear to have redirected water, producing unequal distribution among regions.
+- **Unresolved responsibility:** The physical evidence does not establish who made the changes, when they occurred, whether each redirection was intentional, or the exact obligations in the original agreement.
+
+This connects the Great Withering's natural imbalance with historical decisions and unequal consequences. Neither a purely natural explanation nor a single deliberate cause is established. Pikka must compare the physical evidence with community testimony, surviving records, and guardian knowledge. The exact network layout, chronology, mechanisms, and responsible parties remain **PROPOSED / NEEDS AGREEMENT**.
+
 ### 2.6 The forgotten arrangement and regional consequences — CANON DIRECTION
 
 The approved story direction connects the regional communities' suffering to the forgotten arrangement among the royal family, ancient guardians, and Greenwood communities. A regional leader whose community suffered under that arrangement describes three interconnected consequences:
@@ -748,6 +758,7 @@ These are deliberately unresolved. They are not assumptions:
 | 7.4 | 2026-12-09 | Recorded Pikka's approved first outside contact: a regional leader from a community harmed by the old arrangement, whose perspective Pikka hears before seeking further historical explanations. Specific identity, community, and testimony remain unresolved. |
 | 7.5 | 2026-12-09 | Recorded the approved regional leader response: guarded distrust, candid testimony about community suffering, and gradual cooperation earned through Pikka's listening and actions. Exact grievances and trust-building events remain unresolved. |
 | 7.6 | 2026-12-09 | Recorded the approved interconnected regional consequences of the forgotten arrangement: water deprivation, land deterioration, and abandonment of old protections. Exact historical mechanisms and local testimony remain unresolved. |
+| 7.7 | 2026-12-09 | Recorded the approved shared waterway discovery: a regional distribution network suffered gradual natural failure and apparent uneven redirection; chronology, intent, and responsibility remain unresolved. |
 
 ### How changes are approved
 
