@@ -1746,3 +1746,20 @@ The decision reinforces that Greenwood's renewal must rest on informed cooperati
 The exact speakers, objections, discussion, and staging remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the emotional and ethical progression, not finalized dialogue or scene implementation.
 
 - **7.52:** Recorded the approved community response to the seed: gratitude followed by open discussion of concerns about ancient powers; Pikka listens without persuasion; residents collectively choose to accept and care for it, understanding that renewal depends on their own stewardship.
+
+
+## 3.03 The community prepares, plants, and tends its renewal tree — APPROVED DIRECTION
+
+After choosing to accept the seed, the residents turn that decision into a continuing communal commitment through three connected acts.
+
+1. **Prepare the renewed ground together:** Residents work collectively to prepare the soil beside the restored waterway. Their work reflects local knowledge and shared responsibility, helping ensure the young tree has a suitable place to grow. The ground's renewal is not treated as automatic merely because water has returned; the community actively cares for the land.
+2. **Plant the seed as a community:** The residents gather to plant the seed connected to the First Tree. The act belongs to the community as a whole rather than to one individual, family, royal figure, or hero.
+3. **Commit to care across generations:** The residents establish a shared understanding that tending the tree will continue beyond the planting day. Different households and generations will help care for it as it grows, making its future a responsibility carried forward over time.
+
+This sequence gives the renewal tree a living role in the community's future. The planting marks a beginning, not a completed restoration or a guarantee against future hardship. The tree's growth depends on continued care, cooperation, and attention to the land.
+
+The established symbolism remains intact: a native tree chosen by residents, grown from a seed connected to the First Tree, and planted in soil renewed by the restored waterway. The Guardian entrusts the seed to Pikka, Pikka brings it to the residents, and the community chooses, prepares, plants, and tends it together.
+
+The exact preparation methods, tending arrangements, participants, and staging remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the communal progression and intergenerational responsibility, not finalized scene details or a specific maintenance system.
+
+- **7.53:** Recorded the approved community planting progression: residents prepare the renewed soil together, plant the First Tree's seed as a community, and establish shared care across generations. The planting is a beginning whose success depends on continued stewardship.
