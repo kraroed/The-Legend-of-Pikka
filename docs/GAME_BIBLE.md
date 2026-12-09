@@ -1596,3 +1596,17 @@ The post-game hub is a restored central gathering place in Greenwood. Its atmosp
 It serves as the central starting point for continued post-credits play, including exploration, community assistance, restoration activities, and optional discoveries. The exact site, name, architectural style, residents, services, and links to other areas have not yet been determined.
 
 | 7.87 | 2026-12-09 | Approved a restored central Greenwood gathering place as the post-game hub, symbolizing renewed cooperation among communities. |
+
+
+## 2.86 Post-game hub visual identity — CANON DIRECTION
+
+The post-game hub blends:
+- The warmth and accessibility of a woodland village square.
+- Ancient Greenwood structures and features restored and integrated with the living landscape.
+- Distinct architectural contributions from multiple communities, brought together into a coherent shared place.
+
+The visual language should express both continuity with Greenwood's past and renewal through cooperation. Wooden buildings and practical communal spaces sit alongside greenery, ancient stonework, visible roots, and restored features. Regional influences should remain legible as contributions to a shared gathering place, not as disconnected or competing styles.
+
+The exact site plan, materials, motifs, and specific contributions from individual communities remain undecided.
+
+| 7.88 | 2026-12-09 | Approved a blended post-game hub aesthetic combining a woodland village square, restored ancient Greenwood features, and architecture contributed by multiple communities. |
