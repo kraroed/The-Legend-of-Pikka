@@ -9,7 +9,7 @@
 ## 1. Approved narrative direction
 
 - **Shannon:** A reformer whose underlying grievance is legitimate, but whose methods become dangerous.
-- **Princess Pikka:** Active, intelligent, determined, and consequential. She investigates, makes decisions, resists Shannon's plan, and contributes to the resolution.
+- **Knot:** The main playable hero and the player's central adventure perspective. The main gameplay journey is centered on Knot.\n- **Princess Pikka:** Active, intelligent, determined, and consequential. She investigates, makes decisions, resists Shannon's plan, and contributes to the resolution.
 - **Tone:** Balanced fantasy adventure: warmth, humor, charming woodland communities, mystery, danger, emotional stakes, and an epic conclusion.
 - **Core theme:** A kingdom can appear peaceful while its foundations are unjust. Saving it may require changing it.
 
@@ -1230,3 +1230,11 @@ Pikka and the community agree on a cautious response that protects the worksite 
 The decision establishes that a repair is not responsible if it resolves one community's immediate problem by creating an unseen hardship for another. The obstruction is preserved as evidence, not treated as an obstacle to remove at any cost. The exact examination findings, contact method, and downstream community's response remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.18:** Recorded the approved combined response: secure the unstable site, examine the obstruction without moving it, contact the connected downstream community, and defer substantial flow changes until the effects on both communities are better understood.
+
+## 2.69 Choosing the downstream contact team — APPROVED DIRECTION
+
+The downstream community is contacted by a trusted local representative who understands the waterways, accompanied by a waterway specialist. They can explain the local situation, ask informed questions, and learn how the connected community's supply is behaving. Pikka remains at the current site to coordinate the residents' response, continue the investigation of the obstruction, and ensure the local work remains safe.
+
+This choice also preserves the story's central gameplay perspective: **Knot is the main playable hero and the player's point of view through the adventure.** Pikka remains an important, active character with her own agency and consequential decisions, but her parallel work does not turn her into the primary playable protagonist or displace Knot's adventures. The downstream contact can become part of Knot's playable journey through meeting the returning team, helping prepare for or accompany a later visit, and discovering the consequences of the connection through exploration and interaction. The exact sequence of Knot's involvement remains **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.19:** Recorded the approved choice of a trusted local representative and waterway specialist to contact the downstream community while Pikka coordinates locally. Reaffirmed Knot as the main playable hero and the player's central adventure perspective; Pikka remains a major active supporting character, not a replacement protagonist.
