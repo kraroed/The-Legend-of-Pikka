@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 6.0
+# The Legend of Pikka — Story Treatment Draft 6.1
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -853,3 +853,17 @@ The three effects belong to one subtle response. They establish that the object 
 The exact appearance and sequence of the markings, water movement, sensory form and content of Pikka's impression, reactions of the resident and other witnesses, duration, and gameplay consequences remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **6.0:** Recorded the approved combined first response: brief illumination of ancient markings and nearby roots, a small flow of water through a dry channel, and a fleeting unfamiliar impression sensed by Pikka. The response remains partial and unexplained.
+
+## 2.41 The fragments within Pikka's first impression — APPROVED DIRECTION
+
+The user approved a combination of three overlapping fragments in Pikka's fleeting impression when the dormant mechanism responds:
+
+- **The First Tree:** Pikka glimpses the ancient tree as it appeared long ago. The image is incomplete and does not provide a reliable view of every detail or establish exactly when the moment occurred.
+- **The gathered guardians:** Several guardians appear around the First Tree. Their expressions, gestures, or the emotional atmosphere suggest distress and disagreement, but Pikka does not learn the subject of their dispute or the decision they faced.
+- **The indistinct royal figure:** An unclear figure stands beside the ancient mechanism. The figure bears or is associated with a symbol Pikka recognizes from the forgotten royal markings. Pikka cannot identify the person or understand their role.
+
+The fragments overlap and fade quickly rather than playing as a clear chronological recording. Pikka senses grief and urgency, but receives no explanation of the Great Withering, the guardians' choices, the royal figure's identity, or the mechanism's purpose. The impression creates questions and connections for her to investigate; it is not a complete historical account or an infallible record.
+
+The exact imagery, sequence, visual treatment, emotional sensations, and later interpretation remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **6.1:** Recorded the approved combined impression: the ancient First Tree, guardians gathered in apparent distress or disagreement, and an indistinct royal figure bearing a recognizable symbol. Pikka senses grief and urgency but gains no definitive answers.
