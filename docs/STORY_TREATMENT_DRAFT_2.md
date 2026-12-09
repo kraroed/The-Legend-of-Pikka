@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 3.5
+# The Legend of Pikka — Story Treatment Draft 3.6
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -475,3 +475,18 @@ These qualities should coexist rather than become separate personalities. The gu
 The exact voice, mannerisms, humor, emotional vulnerabilities, boundaries, and behavior in specific scenes remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **3.5:** Recorded the approved combined personality direction for the First Tree's guardian: gentle and patient, mysterious about ancient history, and formidable when protecting the tree.
+
+
+## 2.16 The First Tree's guardian — communication — APPROVED DIRECTION
+
+The user approved a combination of ordinary spoken communication and a deeper connection through the First Tree and Heartroot:
+
+- **Spoken voice:** The guardian can speak aloud when interacting with visitors and other characters. This gives it a recognizable voice and allows natural conversation.
+- **Tree-borne communication:** Through its bond with the First Tree, the guardian can also communicate in ways carried through the living tree and its surroundings.
+- **Deeper Heartroot connection:** In more intimate or significant moments, communication may extend through the Heartroot, conveying impressions, memories, or feelings beyond ordinary speech.
+
+The two modes should complement one another. The guardian does not need to speak cryptically at all times, and its deeper communication should feel distinct from ordinary conversation.
+
+The exact mechanics, range, limitations, sensory presentation, whether others can perceive or understand these communications, and whether the guardian can communicate with distant guardians remain **PROPOSED / NEEDS AGREEMENT**. This ability does not imply ownership or unilateral control of the Heartroot.
+ 
+- **3.6:** Recorded the approved combination of spoken communication and deeper communication through the First Tree and Heartroot.
