@@ -96,7 +96,17 @@ The regional leader challenges Pikka's initial hope of restoring the old agreeme
 
 The leader lets the visible condition of the region speak for itself rather than relying on accusations or a dramatic confrontation. Pikka must confront the consequences of the old arrangement through what she can see. The evidence demonstrates real harm but does not by itself establish every historical cause, decision, or person's responsibility. Exact locations, visual details, and scene sequence remain **PROPOSED / NEEDS AGREEMENT**.
 
-### 2.12 Disagreement over restoring the old agreement — CANON DIRECTION
+#### 2.13 The community's request for Pikka's help — CANON DIRECTION
+
+The regional community asks Pikka to help with three connected priorities:
+
+- **Immediate water access:** Help repair a damaged channel so residents can use the water again. This is a local response, not a restoration of the entire regional network.
+- **Wider investigation:** Continue investigating why water was redirected and whether other communities remain affected. The causes, chronology, and responsibility remain unresolved.
+- **Community-led protections:** Involve residents in rebuilding neglected structures and practices that helped protect the community and its water. Local knowledge and participation shape the work; the community is not a passive recipient of royal help.
+
+Pikka responds through practical service while continuing to investigate the old arrangement. The immediate repair, wider inquiry, and local rebuilding are connected but distinct responsibilities. No single repair resolves the historical injustice or restores the whole network. Specific locations, methods, resident roles, and event sequence remain **PROPOSED / NEEDS AGREEMENT**.
+
+## 2.12 Disagreement over restoring the old agreement — CANON DIRECTION
 
 The characters disagree about what the historical clues mean for the Greenwood's future:
 
@@ -833,7 +843,7 @@ These are deliberately unresolved. They are not assumptions:
 | 7.11 | 2026-12-09 | Recorded the shared interpretation of the clues: Pikka recognizes royal responsibility, the regional leader identifies lived community consequences and questions fairness, and the guardian recognizes the ancient agreement without explaining it fully. |
 | 7.12 | 2026-12-09 | Recorded the approved disagreement over the old agreement: preserve shared-stewardship ideals, reject an uncritical return to an unjust system, and acknowledge the original design was contested. |
 | 7.13 | 2026-12-09 | Recorded the regional leader's physical evidence: abandoned homes, damaged farmland, and neglected water channels, confronting Pikka with visible consequences without establishing every historical cause or responsibility. |
-| 7.14 | 2026-12-09 | Recorded Pikka's response: acknowledge a possible family-history connection without assuming the full truth, listen to present community needs, and offer practical help without premature promises. |
+| 7.14 | 2026-12-09 | Recorded Pikka's response: acknowledge a possible family-history connection without assuming the full truth, listen to present community needs, and offer practical help without premature promises. |\n| 7.15 | 2026-12-09 | Recorded the community's approved request: restore immediate water access, investigate the wider network, and rebuild local protections in partnership with residents. |
 
 ### How changes are approved
 
