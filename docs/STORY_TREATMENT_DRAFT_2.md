@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 5.0
+# The Legend of Pikka — Story Treatment Draft 5.1
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -702,3 +702,18 @@ The guardian may recognize the significance of the event, but it deliberately wi
 The exact dialogue, wording, delivery, and reason for the guardian's restraint remain **PROPOSED / NEEDS AGREEMENT**. The approved direction does not establish that the guardian knows every detail of Pikka's lineage or the complete history of Heartroot.
 
 - **5.0:** Recorded the guardian's approved response after Pikka's first connection: reassurance followed by a cryptic acknowledgment of the First Tree's forgotten memories, without revealing why it recognized her.
+
+
+## 2.31 Pikka's reaction and decision to seek the truth — APPROVED DIRECTION
+
+The user approved a progression from overwhelm to curiosity to determination in Pikka's response to the guardian:
+
+- **Overwhelmed at first:** After the memory and the First Tree's response, Pikka needs a moment to steady herself and process what she experienced. She is not immediately composed or ready with all the right questions.
+- **Curious once grounded:** She then asks the guardian what happened and why the First Tree responded to her. Her questions arise from her own experience and concern, not from an assumption that she already understands her heritage.
+- **Determined when answers remain incomplete:** The guardian does not provide a full explanation. Pikka chooses to uncover the truth herself rather than simply accept the mystery or wait passively for someone else to explain it.
+
+This beat gives Pikka an active personal motivation to investigate the First Tree, her royal lineage, and the forgotten history connected to Heartroot. Her determination grows out of uncertainty and a desire to understand; it is not an instant mastery of her connection or proof that she alone can solve the Greenwood's crisis.
+
+The exact dialogue, emotional staging, and next practical step in her investigation remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **5.1:** Recorded Pikka's approved emotional progression after the guardian's cryptic response: she is initially overwhelmed, asks questions once grounded, and becomes determined to discover the truth when complete answers are withheld.
