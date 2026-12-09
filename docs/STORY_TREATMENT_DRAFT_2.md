@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 6.8
+# The Legend of Pikka — Story Treatment Draft 6.9
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -974,3 +974,18 @@ These reactions reinforce one another: Pikka's personal questions lead her outwa
 The exact dialogue, first destination, order of investigation, and evidence Pikka finds in the forgotten regions remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **6.8:** Recorded Pikka's approved combined response: personal determination to uncover her family's history, an intention to investigate forgotten regions where the symbol appears, and growing concern that the agreement may explain the Greenwood's wider suffering.
+
+
+## 2.49 Pikka's first investigative path — APPROVED DIRECTION
+
+The user approved a combined approach to Pikka's investigation. Rather than choosing only one source of evidence, she will pursue three connected paths throughout the adventure:
+
+- **Surviving royal records:** She begins by searching available royal archives, records, and traditions for early references to the symbol and the agreement. These sources may be incomplete, altered, or written from the royal center's perspective; they are evidence to examine, not unquestionable truth.
+- **Evidence in a forgotten region:** She intends to compare the records with what survives in a community beyond Briarhaven where the symbol is still present. Local traditions, objects, structures, and residents' memories can reveal perspectives missing from the capital's history.
+- **Continued learning from the First Tree:** Alongside historical research and travel, Pikka continues learning to recognize the First Tree's responses. This relationship develops gradually and may offer impressions or context that neither archives nor community accounts preserve.
+
+The three paths should inform one another. Pikka compares sources, notices contradictions, and gradually builds a fuller understanding rather than receiving a complete explanation from a single authority. This also gives communities outside the capital a meaningful voice in their own history and keeps Pikka's investigation active across the journey.
+
+This direction does not yet select the first archive, the first forgotten region, the particular records or local traditions encountered, or the exact order and timing of discoveries. Those details remain **PROPOSED / NEEDS AGREEMENT**. The agreement's terms, the royal family's deeper relationship with Heartroot, and the guardians' historical disagreement remain unresolved.
+
+- **6.9:** Recorded Pikka's approved combined investigative path: surviving royal records, comparison with evidence and living memory in a forgotten region, and continued learning from the First Tree.
