@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 5.3
+# The Legend of Pikka — Story Treatment Draft 5.4
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -747,3 +747,18 @@ The crisis should communicate the Great Withering through consequences people ca
 The settlement's name and species makeup, the stream and passage layout, the exact cause and mechanics of the ground failure, the number and identities of residents, the rescue sequence, and any gameplay objectives remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **5.3:** Recorded the approved combined emergency: a sustaining stream dries, weakened ground contributes to a passage collapse, and residents are trapped or isolated. The crisis makes the Great Withering's gradual impact immediate and personal.
+
+
+## 2.34 Pikka's response to the trapped residents — APPROVED DIRECTION
+
+The user approved a coordinated rescue approach combining leadership, local expertise, and personal exploration:
+
+- **Organize the community:** Pikka brings nearby residents together, helps establish who is missing or isolated, and coordinates a response. She leads by listening and assigning useful roles rather than assuming she can do everything herself.
+- **Work with local specialists:** Builders and waterway keepers assess the damaged passage, unstable ground, and risk of further collapse. Their practical knowledge informs the rescue plan; Pikka respects their expertise and works alongside them.
+- **Explore an alternate route:** When the direct passage is judged unsafe, Pikka personally explores the surrounding woodland to find a safer way to reach the isolated residents. Her courage complements the community's coordinated effort rather than replacing it.
+
+This response presents Pikka as an active leader who combines judgment, cooperation, and initiative. It also creates natural opportunities for NPC relationships, environmental exploration, and gameplay that serves the story.
+
+The specific specialists and their identities, rescue roles, alternate route, hazards, tools, rescue sequence, and gameplay mechanics remain **PROPOSED / NEEDS AGREEMENT**. The scene should preserve meaningful contributions from the community and avoid portraying Pikka as solely responsible for every successful action.
+
+- **5.4:** Recorded Pikka's approved rescue approach: organize the community, consult builders and waterway keepers, and personally explore an alternate route when the collapsed passage is unsafe.
