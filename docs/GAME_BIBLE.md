@@ -815,6 +815,13 @@ A trusted local representative with practical knowledge of the waterways travels
 
 **Knot is the main playable hero and the player's central adventure perspective.** Story events, exploration, and the primary gameplay journey must remain centered on Knot. Pikka is a major, active story character with independent agency and consequential actions, but her parallel investigations and decisions must not displace Knot as the primary playable protagonist. Pikka's off-screen or parallel actions may shape the world and story, while the player experiences the main adventure through Knot. The exact playable sequence through which Knot encounters or participates in the downstream-community thread remains open for future design.
 
+
+## 2.18 Knot's work during the downstream contact — CANON DIRECTION
+
+While the trusted local representative and waterway specialist contact the downstream community, Knot helps residents restore neglected local protections and explores accessible sections of the damaged waterway. These complementary activities reveal how the community once managed its water and expose environmental hazards, forgotten infrastructure, and clues that may help explain the obstruction.
+
+This sequence is part of Knot's playable adventure and is experienced through his exploration and interactions. Restoring local protections provides practical knowledge of the community's former water-management practices; waterway exploration provides physical evidence and context. The obstruction remains undisturbed, and its age, function, authorship, and purpose remain unresolved until supported by further evidence. Pikka stays to coordinate residents and the local response. The exact route, repairs, hazards, discoveries, and downstream contact findings remain open for future design.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -891,3 +898,4 @@ A trusted local representative with practical knowledge of the waterways travels
 | 7.17 | 2026-12-09 | Recorded the approved combined complication: shifting ground exposes an unexplained obstruction, and a cautious release reveals a connection to another community's water supply; safety and downstream effects must be assessed before proceeding. |
 | 7.18 | 2026-12-09 | Recorded the approved cautious response: secure the site, inspect the obstruction without moving it, contact the downstream community, and delay substantial flow changes until consequences for both communities are understood. |
 | 7.19 | 2026-12-09 | Recorded the trusted local representative and waterway specialist as the downstream contact team while Pikka coordinates locally; reaffirmed Knot as the main playable hero and central adventure perspective. |
+| 7.20 | 2026-12-09 | Recorded Knot's approved combined activity during the downstream contact: restore local protections and explore the damaged waterway, uncovering community water-management practices, hazards, forgotten infrastructure, and clues while keeping the main playable journey centered on Knot. Pikka continues coordinating locally. |
