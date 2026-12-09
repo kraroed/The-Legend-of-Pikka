@@ -2024,3 +2024,16 @@ The user has approved the exact final line to appear after the ending image fade
 This is the **FINAL APPROVED WORDING** for the closing line. Preserve it exactly, including its wording and punctuation, in future story, script, localization-source, and presentation work unless the user explicitly revises it. The line connects the child's seedling to the care shared by Greenwood's residents, expressing tenderness and hope without spelling out a moral or promising effortless recovery.
 
 - **7.72:** Finalized the exact closing line: “Every new beginning grows from something we care for.”
+
+
+## 3.23 Final closing-line presentation — APPROVED DIRECTION
+
+After the brief musical pause on black, the final approved sentence appears gently at the center of the screen:
+
+> Every new beginning grows from something we care for.
+
+Use a soft, elegant, timeless typeface and a tiny leaf motif to accompany the sentence. The leaf should provide a quiet visual connection to the seedling and Greenwood without competing with the words. The overall presentation is restrained and uncluttered: no dramatic glow, elaborate animation, or distracting decoration. Allow the sentence, the music, and the preceding image to have room to breathe.
+
+This approves the composition and visual tone, not a specific font family, exact leaf artwork, color values, fade timing, display duration, or credits implementation. Those production details remain open.
+
+- **7.73:** Approved a combination of a centered, gently appearing sentence in a soft elegant typeface and a tiny nature-inspired leaf motif; keep the black-screen presentation timeless and understated.
