@@ -1638,3 +1638,17 @@ When Pikka finally shares what she has come to understand, Knot's reaction combi
 The exact joke, dialogue, gestures, and staging remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the emotional shape of Knot's response, not finalized scene dialogue or ending implementation.
 
 - **7.45:** Recorded the approved emotional response for Knot's name revelation: gentle humor gives way to sincere, understated recognition of resilience and growth, without boastfulness or a sudden grandiose identity.
+
+
+## 2.96 Private realization and shared legacy of Knot's name — APPROVED DIRECTION
+
+The final recognition of Knot's name symbolism should have an intimate beginning and a wider legacy.
+
+- **The private moment:** Knot's realization begins privately between Knot and Pikka. Their conversation allows the humor, affection, trust, and emotional significance established in the preceding decisions to unfold without an audience or public expectation.
+- **The Guardian as witness:** The Guardian of the First Tree is nearby as a quiet witness. Its presence connects the moment to the First Tree and the older meaning of tree knots, but the Guardian does not take over the conversation or explain Knot's identity to him. Knot makes the connection himself.
+- **The community learns afterward:** The wider community does not crowd or interrupt the personal revelation. They learn the meaning later, through the way Knot and Pikka carry its significance forward and share it. The symbolism can then become part of the Greenwood's collective understanding of resilience, survival, and renewal.
+- **Personal meaning before public symbol:** The community's later embrace must not turn Knot into a public monument, chosen one, or figure whose worth depends on admiration. The meaning belongs first to Knot's own life and choices; its wider significance grows from the example and values the communities recognize in it.
+
+The exact location, timing, method by which the community learns, and final staging remain **PROPOSED / NEEDS AGREEMENT**. This is an approved emotional and thematic direction, not a finalized ending scene or implementation.
+
+- **7.46:** Recorded the approved intimate-to-communal structure for Knot's name revelation: Knot and Pikka share the realization privately with the Guardian nearby; the Greenwood's wider community learns the symbolism afterward and carries it forward as a shared symbol of resilience and renewal.
