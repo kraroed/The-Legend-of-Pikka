@@ -134,6 +134,20 @@ Pikka is the princess character and the central rescue figure, analogous in broa
 - They are separated before they can fully understand the encounter. The later identity revelation complicates their relationship rather than instantly establishing trust.
 - Their eventual bond and the precise staging, dialogue, and separation remain to be developed.
 
+
+### 3.2.2 First encounter separation — CANON DIRECTION
+
+The user has approved a combined story beat for the end of Knot and Pikka's first encounter:
+
+- Pikka stays behind during the Briarhaven attack to help residents trapped behind a damaged passage escape.
+- Knot sees another group of villagers in immediate danger and chooses to rescue them rather than pursue or reach Pikka.
+- The attack damages or collapses the passage between them, preventing Knot from returning to her.
+- In the confusion, Shannon's forces capture Pikka.
+- Knot does not know whether Pikka escaped, was captured, or survived; he only knows that he could not reach her after choosing to save the villagers.
+- Pikka has seen Knot choose to protect others. Neither character's compassion or agency is undermined by the separation.
+
+The exact staging, hazards, passage failure, capture mechanics, and what either character sees or hears as they are separated remain open for development.
+
 ### 3.3 Friendly and allied species — CANON
 
 Hero-leaning characters may be woodland mammals and birds, including:
@@ -429,6 +443,7 @@ The interface is a prototype and should be restyled to match the final art direc
 8. The repository's rendered imagery must be preserved under `assets/rendered/` and linked to the characters and game systems it represents.
 9. Knot's signature tunic and pointed cap use a reddish copper palette, not green, to establish a more original visual identity.
 10. Knot and Princess Pikka begin as strangers and first meet during Shannon's attack on Briarhaven without initially knowing each other's identities. Their cooperation begins through their actions; Pikka is an active participant, not a passive rescue objective.
+11. Their first encounter ends with Pikka staying to help trapped residents while Knot chooses to rescue another endangered group. The passage collapses between them and Shannon's forces capture Pikka; the exact staging remains open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -486,6 +501,7 @@ These are deliberately unresolved. They are not assumptions:
 | 1.4 | 2026-12-08 | Added approved Great Withering, Ancient Order, guardian fate/nature/sacrifice, and Shannon-background story directions; unapproved specifics remain proposed. |
 | 1.5 | 2026-12-08 | Recorded the approved combined Heartroot resolution: ecological restoration, a shared regional agreement, and transformation of the network to prevent recurrence of the old injustice. Specific mechanisms and ending details remain open. |
 | 1.6 | 2026-12-08 | Recorded Knot and Pikka's approved relationship premise: strangers who first meet during the Briarhaven attack without initially knowing each other's identities; both actively contribute to the encounter. |
+| 1.7 | 2026-12-08 | Recorded the approved combined separation beat: Pikka stays to help trapped residents, Knot chooses to save other villagers, and the collapsing passage separates them before Shannon's forces capture Pikka. |
 
 ### How changes are approved
 
