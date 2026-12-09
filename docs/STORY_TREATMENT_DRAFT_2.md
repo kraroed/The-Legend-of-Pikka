@@ -9,7 +9,8 @@
 ## 1. Approved narrative direction
 
 - **Shannon:** A reformer whose underlying grievance is legitimate, but whose methods become dangerous.
-- **Knot:** The main playable hero and the player's central adventure perspective. The main gameplay journey is centered on Knot.\n- **Princess Pikka:** Active, intelligent, determined, and consequential. She investigates, makes decisions, resists Shannon's plan, and contributes to the resolution.
+- **Knot:** The main playable hero and the player's central adventure perspective. The main gameplay journey is centered on Knot.
+- **Princess Pikka:** Active, intelligent, determined, and consequential. She investigates, makes decisions, resists Shannon's plan, and contributes to the resolution.
 - **Tone:** Balanced fantasy adventure: warmth, humor, charming woodland communities, mystery, danger, emotional stakes, and an epic conclusion.
 - **Core theme:** A kingdom can appear peaceful while its foundations are unjust. Saving it may require changing it.
 
