@@ -2073,3 +2073,12 @@ At the end of the minimalist credits, the fuller, uplifting arrangement of the m
 The exact note, harmony, instrumentation, sustain length, fade curve, and synchronization with the final credit remain open for composition and production.
 
 - **7.77:** Approved a combined credits ending: the main theme resolves warmly, followed by one soft lingering note that fades into silence.
+
+
+## 3.28 Return after the credits — APPROVED DIRECTION
+
+After the credits have finished and the final sustained note has faded completely into silence, return directly to the main title screen. Do not add a post-credits scene, extra story reveal, or additional narrative beat. The child's discovery, the approved closing line, and the credits form the complete emotional conclusion of *The Legend of Pikka*.
+
+The exact title-screen transition, menu state, and whether the main theme resumes on the title screen remain production details to be specified separately.
+
+- **7.78:** Approved a direct return to the main title screen after the credits and final note fade; no post-credits scene or additional story reveal.
