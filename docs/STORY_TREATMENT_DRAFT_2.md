@@ -1123,3 +1123,15 @@ Pikka cautiously activates part of the altered regulating mechanism. The partial
 The event combines investigation, environmental consequence, and community cooperation. Pikka does not solve the problem alone, and activating one mechanism does not repair the wider network or the Great Withering. The exact activation method, historical fragment, instability, containment task, and gameplay sequence remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.9:** Recorded the approved partial activation: a brief display of the former water route, a limited historical clue, and temporary instability requiring community cooperation.
+
+## 2.60 Historical clues revealed by the mechanism — APPROVED DIRECTION
+
+The mechanism's partial response reveals three connected fragments:
+
+- **A partial distribution map:** It shows how water was intended to reach communities across the Greenwood through the regional network. The map is incomplete and does not establish how every branch operated in practice.
+- **An inscription about shared responsibility:** It indicates that regional communities, the ancient guardians, and the royal family each held responsibilities for maintaining the water network. It does not provide the full agreement or define every party's precise duties.
+- **A warning about imbalance:** It cautions that changing the network's balance could endanger regions beyond the place where a change was made. The warning does not identify who altered the system or explain the motives behind those changes.
+
+Taken together, the fragments suggest the waterway was part of a wider agreement linking the Greenwood's regions and its people. They are partial historical evidence, not a complete or infallible account. The exact map, inscription wording, warning, agreement terms, and later interpretation remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.10:** Recorded the approved combination of a partial regional distribution map, shared-responsibility inscription, and warning about consequences of disturbing the network's balance.
