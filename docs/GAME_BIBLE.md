@@ -171,6 +171,19 @@ The tree balances grandeur, vitality, and visible hardship. Its appearance commu
 This visual direction is approved. Exact silhouette, scale, bark pattern, branch structure, foliage, lighting, and knot design remain open. The knot should look like a believable feature of living wood, not a carved symbol or face-like marking.
 
 
+### 3.1.5 The First Tree's guardian — CANON RELATIONSHIP DIRECTION
+
+The user approved a combined relationship between the ancient guardian and the First Tree. The guardian is:
+
+- **Protector:** The guardian has watched over the First Tree and helped safeguard it through generations.
+- **Caretaker:** The guardian tends to the tree and understands its living history, needs, and changes.
+- **Living companion:** The guardian shares a deep bond with the tree and has personally experienced its survival and suffering.
+
+The guardian is not merely a keeper of historical records. Its knowledge comes from a relationship lived over a very long time, giving its explanation of the tree's history personal weight. The relationship reaches back before the Great Withering.
+
+The exact guardian identity, species or form, name, personality, abilities, and precise nature of the bond remain open. The bond does not imply ownership of the tree or unilateral control over Heartroot.
+
+
 ### 3.2 Princess Pikka — CANON ROLE
 
 Pikka is the princess character and the central rescue figure, analogous in broad narrative function to a classic fantasy princess. She is **not** the playable hero. Her detailed appearance, personality, abilities, history, and degree of agency in the story remain to be defined together. Do not assume she is passive or create final art before her design is agreed.
@@ -521,6 +534,7 @@ The interface is a prototype and should be restyled to match the final art direc
 14. Knot's hidden name symbolism is revealed only at the conclusion: an ancient guardian explains the tree, Pikka recognizes the connection to Knot, and the Greenwood's communities carry the meaning forward. The exact scene details remain open.
 15. The tree in Knot's final name revelation is the Greenwood's oldest living tree, directly connected to Heartroot and a survivor of the Great Withering. Its exact name, appearance, location, and detailed history remain open.
 16. The First Tree is magnificent and alive, visibly weathered by its long history, and bears a distinctive knot of twisted growth around an ancient wound. Exact visual details remain open.
+17. The First Tree's guardian is its protector, caretaker, and deeply bonded living companion; their relationship predates the Great Withering. The guardian's identity and the exact nature of the bond remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -586,6 +600,7 @@ These are deliberately unresolved. They are not assumptions:
 | 2.2 | 2026-12-08 | Recorded the approved combined reveal: an ancient guardian explains the tree's significance, Pikka recognizes its connection to Knot, and the Greenwood's communities carry the symbolism forward. Final scene details remain open. |
 | 2.3 | 2026-12-08 | Defined the ancient tree in Knot's final revelation as the Greenwood's oldest living tree, directly connected to Heartroot and a survivor of the Great Withering. Exact name and scene details remain open. |
 | 2.4 | 2026-12-08 | Recorded the approved First Tree visual direction: magnificent and alive, weathered by history, with a distinctive knot formed by twisted growth around an ancient wound. Detailed visual design remains open. |
+| 2.5 | 2026-12-08 | Recorded the approved First Tree guardian relationship: protector, caretaker, and living companion whose bond predates the Great Withering. The guardian's identity and precise bond remain open. |
 
 ### How changes are approved
 
