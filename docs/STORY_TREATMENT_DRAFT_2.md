@@ -284,3 +284,18 @@ The faction labels, detailed chronology, named guardian characters, the exact vo
 
 
 - **2.2:** Added the user's approved directions for guardian fates, their animal-and-Heartroot nature, the larger Ancient Order and smaller ruling council, varied sacrifices, and Shannon's combined personal/family/community connection. Interpretive details and faction terminology remain proposed.
+
+## 2.3 The future of Heartroot — approved direction
+
+The user has approved a combined restoration:
+
+1. **Restore the natural systems:** repair the Deep Springs, reopen ancient waterways, and restore the natural cycle of growth and renewal.
+2. **Create a new agreement:** the regions and their communities share responsibility for Heartroot and have a meaningful voice in decisions affecting the whole Greenwood.
+3. **Transform Heartroot:** change the network so it can adapt to regional needs and cannot be permanently controlled in a way that sacrifices distant regions for a central core.
+
+The resolution is not a simple return to the pre-Withering arrangement. The Greenwood heals and changes. Shannon's demand for justice becomes an essential part of the solution, while the dangerous methods used to force change remain subject to accountability and consequences.
+
+The exact mechanism of Heartroot's transformation, the form of the new agreement, and Shannon's personal fate remain **PROPOSED / NEEDS AGREEMENT**.
+
+
+- **2.3:** Recorded the user's approved combined resolution for Heartroot: restore natural systems, establish a shared regional agreement, and transform the network to prevent the old injustice from recurring. Specific implementation and ending details remain proposed.
