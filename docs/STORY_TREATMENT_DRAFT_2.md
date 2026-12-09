@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 5.7
+# The Legend of Pikka — Story Treatment Draft 5.8
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -809,3 +809,18 @@ The object should deepen the mystery surrounding the old waterway and its relati
 The object's exact form, material, function, age, who entrusted it to the residents, the missing resident's identity and reason for being absent, the search party, hazards, rescue order, and gameplay objectives remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **5.7:** Recorded the approved combined outcome: Pikka reaches the residents, learns they have protected an object connected to the old waterway, and discovers one resident is still missing. She coordinates their safe return while arranging a search.
+
+## 2.38 The missing resident and the unexplained signal — APPROVED DIRECTION
+
+The user approved a combined explanation for the missing resident:
+
+- **They went deeper into the passage:** The resident ventured farther into the old waterway passage to protect another section of the channel. Their action is motivated by concern for the community and the fragile water system, not by recklessness or curiosity alone.
+- **They noticed an unusual signal:** While deeper in the passage, they encountered an unexplained sound or light that seemed connected to the old object the community has been protecting.
+- **Their safety is unknown:** The resident has not returned. The community does not know whether they are injured, trapped, or still investigating the signal.
+- **Pikka leads the search:** This gives Pikka a clear reason to organize a search while keeping the residents' evacuation and safety in view.
+
+The signal is a mystery and a lead for exploration, not established proof of a supernatural presence, an active threat, or a complete explanation of the ancient mechanism. Its relationship to the protected object and waterway remains to be discovered.
+
+The resident's identity, exact reason for protecting the channel, the signal's sound or appearance, its source, the passage layout, search hazards, and gameplay sequence remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **5.8:** Recorded the approved missing-resident direction: the resident went deeper to protect another section of the waterway, followed an unusual sound or light seemingly connected to the protected object, and has not returned. Pikka organizes a search while the signal's source remains unknown.
