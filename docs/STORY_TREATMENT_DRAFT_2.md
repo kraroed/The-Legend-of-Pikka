@@ -1408,3 +1408,20 @@ Knot compares the physical clues with the distribution map, station safeguards, 
 The identity of the threatened community, cause and severity of the spring failure, nature of the Heartroot deterioration, original decision-makers, effectiveness and fairness of the intervention, and its eventual consequences remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.30:** Recorded the approved interconnected original emergency: a failing spring, a community facing water deprivation, and a deteriorating Heartroot connection may have prompted the first intervention. Its authorship, authorization, effectiveness, fairness, and consequences remain unresolved.
+
+
+## 2.81 What happened after the original emergency intervention — APPROVED DIRECTION
+
+The evidence Knot assembles suggests that the original intervention initially succeeded in its immediate purpose: enough water reached the threatened community to prevent its crisis from becoming catastrophic. The available clues do not establish whether the failing spring itself recovered or whether the community was protected by a temporary redirection from elsewhere in the network.
+
+That success came with an uneven cost. The changed distribution appears to have reduced the water reaching at least one other region that depended on the connected system. The surviving evidence does not yet identify that region, quantify the loss, or show whether the people who made the original intervention understood the full consequences at the time.
+
+Later modifications appear to have been attempts to manage, preserve, or correct the consequences of the first change, though their individual purposes remain unknown. Some may have sought to stabilize the new arrangement; others may have tried to restore an earlier route or respond to worsening shortages. These efforts did not resolve the underlying natural imbalance. The Heartroot continued to deteriorate, and the temporary solution became increasingly entangled with the wider failure.
+
+This history does not make the first intervention simply heroic or villainous. It may have prevented immediate suffering while creating or worsening hardship elsewhere. Later actions must be understood on their own evidence and remain subject to accountability for their consequences. The chain of events is a contributing part of the larger crisis, not a complete explanation for the Great Withering or every regional harm.
+
+Knot compares signs of the initial redirection and later modifications with the distribution map, the damaged safeguards, local testimony, and the deteriorating Heartroot connection. He does not attempt to restore the old routing or repeat the intervention. The player reconstructs the layered consequences through Knot's exploration; no character has a complete, authoritative account.
+
+The identity of the region that lost water, the scale and duration of the shortages, whether the initial decision-makers understood the trade-off, the purpose of each later modification, and the precise relationship to the Great Withering remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.31:** Recorded the approved outcome of the original intervention: initial temporary success in protecting the threatened community, uneven water distribution that appears to have harmed another region, later modifications attempting to manage or correct the consequences, and continued Heartroot deterioration. Specific communities, knowledge, motives, and causal details remain unresolved.
