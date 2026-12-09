@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 3.9
+# The Legend of Pikka — Story Treatment Draft 4.0
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -537,3 +537,18 @@ The user approved an **original fusion** for the guardian's natural identity and
 This decision establishes the broad design language only. The specific animal influences, anatomy, proportions, face, limbs, surface materials, colors, adornments, movement, and final visual design remain **PROPOSED / NEEDS AGREEMENT**. No artwork or final model is approved by this decision alone.
 
 - **3.9:** Recorded the approved original-fusion direction for the guardian's natural identity: a coherent, distinctive combination of animal, plant, and ancient natural influences rather than a recognizable ordinary species or conventional humanoid tree.
+
+
+## 2.20 The First Tree's guardian — eyes and emotional expression — APPROVED DIRECTION
+
+The user approved a combined approach to the guardian's eyes, allowing its emotional nature and relationship with the First Tree to be communicated visually without reducing it to a single mood:
+
+- **Ordinary moments:** The eyes are warm, compassionate, and expressive, reinforcing the guardian's patience, gentleness, and approachability.
+- **Connection to the First Tree:** A subtle, ancient luminosity may appear in the eyes, suggesting its deep bond with the tree and awareness carried through that relationship. This should be restrained rather than a constant glowing effect.
+- **Protective moments:** When the First Tree is genuinely threatened, the eyes become intensely powerful, communicating resolve and formidable protective strength without making the guardian cruel, hateful, or needlessly aggressive.
+
+These expressions are facets of one consistent personality: compassionate by nature, deeply connected to the First Tree, and formidable when protection is necessary. The visual shift should support the previously approved personality and communication directions.
+
+The exact eye shape, color, light behavior, animation, intensity, and visual effects remain **PROPOSED / NEEDS AGREEMENT**. This approval does not establish a specific species influence, final face design, or supernatural power.
+
+- **4.0:** Recorded the approved combined eye-expression direction: warm and compassionate normally, subtly luminous through the First Tree connection, and intensely powerful when defending it.
