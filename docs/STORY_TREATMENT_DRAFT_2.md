@@ -1181,3 +1181,15 @@ Rather than defend the royal family, demand forgiveness, or promise a solution s
 This response does not settle the community's view of the royal family or guarantee trust. The leader and residents retain their own perspectives, and Pikka must demonstrate through subsequent actions that her concern is genuine. Exact dialogue, immediate needs, and the practical task Pikka undertakes remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.14:** Recorded Pikka's approved response to the region's visible suffering: she is affected, acknowledges a possible connection to her family's history without assuming the full truth, and asks what the community needs now before making promises.
+
+## 2.65 The community's request for Pikka's help — APPROVED DIRECTION
+
+The regional community asks Pikka to take on three connected responsibilities:
+
+- **Restore immediate water access:** Help repair a damaged channel so residents can use the water again. The work addresses an urgent local need, not the entire regional network.
+- **Investigate the wider network:** Continue examining why water was redirected and whether other communities remain affected. The causes, chronology, and responsibility are not yet fully understood.
+- **Rebuild local protections with residents:** Involve community members in restoring neglected structures and practices that helped protect the area and its water. Residents contribute their knowledge and remain active partners in deciding what should be rebuilt.
+
+Pikka's response turns her concern into practical service while connecting the immediate task to the wider investigation. The community is not waiting for a princess to solve its problems; its members participate in the work and shape the local response. The request does not imply that one repair will restore the whole network or settle the historical injustice. The specific channel, repair method, local protections, resident roles, and sequence of events remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.15:** Recorded the community's approved combined request: restore immediate water access, investigate the wider distribution network, and rebuild local protections in partnership with residents.
