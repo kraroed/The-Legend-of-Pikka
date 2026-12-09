@@ -2153,3 +2153,12 @@ The save's **Complete** status continues to mean that Knot's main story and cred
 The exact post-credits return point, available activities, world-state behavior, and technical tracking implementation remain open for later design.
 
 - **7.85:** Approved continued post-completion play and updating restoration and exploration statistics on the completed save.
+
+
+## 3.36 Post-credits return point — APPROVED DIRECTION
+
+After the credits, a completed save returns the player to a designated post-game hub in Greenwood. This hub is the clear starting point for continued play on that save, allowing the player to pursue remaining exploration, help communities, complete restoration efforts, and discover optional content. Progress made there continues updating the completed save's adventure statistics, while its **Complete** story status remains intact.
+
+The hub is a post-game continuation point, not a separate required game mode and not a new story ending. Its exact location, presentation, available characters and activities, and route back into the wider world remain open for later design.
+
+- **7.86:** Approved returning to a designated central Greenwood hub after the credits for continued post-game activities.
