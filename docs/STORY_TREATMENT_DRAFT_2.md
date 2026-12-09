@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 5.5
+# The Legend of Pikka — Story Treatment Draft 5.6
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -779,3 +779,18 @@ The clues are discoveries, not answers. Their exact visual form, placement, age,
 Pikka's exploration still serves the rescue: the route must lead toward a practical way to reach the isolated residents, rather than turning the emergency into a detached lore excursion. The precise route, rescue use of the structure, and gameplay sequence remain open.
 
 - **5.5:** Recorded the approved combination of alternate-route discoveries: an abandoned waterway structure, evidence of guardian involvement, and a forgotten royal symbol. Together they suggest a shared history without resolving its mysteries.
+
+## 2.36 Using the discoveries to reach the isolated residents — APPROVED DIRECTION
+
+The user approved a combined solution that turns Pikka's discoveries into a practical rescue route while preserving the mystery of the ancient mechanism:
+
+- **The structure reveals a natural passage:** Pikka and the local specialists use what they learn from the abandoned waterway structure to identify a natural passage through the roots that bypasses the collapsed route. The structure reveals or marks the way; it does not simply open a fully understood magical door.
+- **The specialists make the route safe:** Builders and waterway keepers restore enough water flow through the old channel to stabilize the passage and reduce the immediate danger. Their knowledge and work are essential; Pikka does not solve the water problem alone.
+- **The royal symbol marks part of the mechanism:** Pikka discovers that the forgotten royal emblem identifies or corresponds to one part of the ancient system. She recognizes its importance but cannot fully activate or understand the mechanism yet. The symbol is a clue to a relationship and responsibility, not proof that the royal family owns or controls Heartroot.
+- **The rescue succeeds through cooperation:** With the passage identified and made sufficiently safe by the specialists' work, Pikka and the community can reach the isolated residents.
+
+This sequence connects exploration, environmental problem-solving, local expertise, and Pikka's developing royal mystery. It gives each discovery a practical role without resolving the mechanism's full purpose, the guardians' historical responsibilities, or the deeper nature of Pikka's lineage. The immediate restoration of flow is a local, limited intervention; it does not cure the Great Withering or imply that the wider Heartroot network can be repaired by one structure.
+
+The exact structure layout, route geometry, water-control method, specialist identities and tasks, visual form of the royal marker, reason Pikka cannot fully activate the mechanism, rescue staging, and gameplay mechanics remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **5.6:** Recorded the approved combined rescue solution: the old structure reveals a natural passage, waterway specialists restore enough flow to make it safe, and Pikka discovers that the royal symbol marks part of the mechanism but cannot fully activate it.
