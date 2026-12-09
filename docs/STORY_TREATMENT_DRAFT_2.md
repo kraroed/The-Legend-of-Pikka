@@ -1159,3 +1159,15 @@ The three characters disagree about what the historical clues mean for the Green
 Through this exchange, the characters begin to distinguish the agreement's worthwhile ideals from the flawed and unequal system that developed around them. The Greenwood needs a better future, not a return to an idealized past. The exact dialogue, examples, emotional turns, and evidence that changes each character's understanding remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.12:** Recorded the approved disagreement: Pikka values the agreement's shared-stewardship purpose, the regional leader rejects an uncritical return to a system that failed their community, and the guardian confirms the original design was contested. The future must preserve worthwhile ideals without recreating past failures.
+
+## 2.63 The regional leader's physical evidence — APPROVED DIRECTION
+
+The regional leader challenges Pikka's initial hope of restoring the old agreement by showing her the physical condition of the community's surroundings:
+
+- **Abandoned homes:** Places where families and residents could no longer sustain their lives in the region.
+- **Damaged farmland:** Land weakened by unreliable water and the gradual deterioration of the local environment.
+- **Neglected water channels:** Sections of the old network that once connected the region to the wider distribution system but are now damaged or no longer maintained.
+
+The leader lets the visible condition of the region speak for itself rather than relying on accusations or a dramatic confrontation. Pikka must confront the consequences of the old arrangement through what she can see. The evidence demonstrates real harm, but does not by itself establish every historical cause, decision, or person's responsibility. Exact locations, visual details, and the scene's sequence remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.13:** Recorded the approved physical evidence shown by the regional leader: abandoned homes, damaged farmland, and neglected water channels. Pikka confronts the old arrangement's consequences through visible conditions rather than a verbal accusation.
