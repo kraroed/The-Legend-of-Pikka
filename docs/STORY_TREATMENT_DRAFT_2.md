@@ -1295,3 +1295,18 @@ Taken together, the evidence may support the conclusion that the station belonge
 The station's exact controls, the content and reliability of individual recollections, and the final interpretation of the comparison remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.23:** Recorded the approved combined investigation of the old control station: careful examination without activation, consultation with local residents about inherited knowledge, and comparison with the obstruction and maintenance infrastructure. The evidence may identify a shared water-management arrangement, while its operation, history, and responsibility remain unresolved.
+
+
+## 2.74 What the control station's markings reveal — APPROVED DIRECTION
+
+The markings on the old control station reveal three connected kinds of information:
+
+- **A partial distribution map:** Symbols identify several communities and branches of the waterway network. The surviving map makes clear that the station belonged to a system serving multiple settlements, but damaged and missing sections prevent Knot from reconstructing the complete network.
+- **Maintenance symbols:** Repeated marks suggest that different communities or groups were responsible for maintaining particular sections. The markings point toward shared duties rather than proving exactly how those duties were assigned, enforced, or experienced.
+- **A warning:** A surviving warning cautions that changing the flow or isolating one branch could endanger other parts of the network. Its incomplete wording leaves the precise hazards and intended safeguards uncertain.
+
+Together, these clues suggest that the waterway system depended on cooperation and shared responsibility. They do not prove that the original arrangement was fair in practice, that every community had an equal voice, or that the recorded responsibilities were consistently honored. Knot pieces together the meaning through direct examination and comparison with the other evidence he has found. The player remains the central investigator; residents and specialists can help interpret details without supplying a complete answer.
+
+The full map, exact maintenance obligations, the complete wording and scope of the warning, and the fairness or enforcement of the historical arrangement remain **PROPOSED / NEEDS AGREEMENT**. The markings do not authorize Knot to operate the station or alter water flow before downstream consequences are understood.
+
+- **7.24:** Recorded the approved combined reading of the station's markings: a partial multi-community distribution map, symbols suggesting shared maintenance responsibilities, and a warning about changing or isolating waterway branches. Missing and damaged information leaves the system's exact operation and fairness unresolved.
