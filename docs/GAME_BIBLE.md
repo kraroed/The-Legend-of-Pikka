@@ -857,6 +857,13 @@ The station's surviving warning connects three consequences of disrupting the wa
 
 The warning does not explain exactly how those safeguards operated, who enforced them, how communities participated, or why the protections failed. It is evidence that the wider risks were recognized, not proof that the old arrangement was fair or consistently effective. Knot compares the warning with the partial map, maintenance symbols, obstruction, and physical evidence along the branch. No unfamiliar control should be operated and no substantial water-flow change should be made before downstream effects are understood.
 
+
+## 2.24 What Knot discovers about the station's safeguards — CANON DIRECTION
+
+Knot finds traces of three complementary safeguards associated with the old control station. Physical components suggest limits or interlocks against sudden or excessive changes to water distribution. Symbols and paired controls suggest that consequential changes may once have required participation or authorization from representatives of multiple communities. Living Heartroot indicators appear to have provided natural feedback about instability in the wider network.
+
+Together, these clues suggest that the system balanced technical limits, shared responsibility, and the health of a living network. They do not establish how any safeguard worked in detail, whether every community had a meaningful voice, whether the safeguards were effective in practice, or how they became damaged or ineffective. Knot discovers and compares the traces through player-centered exploration. He does not activate unfamiliar controls or bypass incomplete safeguards while the passage and downstream waterways may remain unstable.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -939,3 +946,4 @@ The warning does not explain exactly how those safeguards operated, who enforced
 | 7.23 | 2026-12-09 | Recorded Knot's approved combined investigation of the old control station: careful examination without activation, consultation with local residents, and comparison with the obstruction and maintenance infrastructure. A shared water-management arrangement is suggested, while its operation and history remain unresolved. |
 | 7.24 | 2026-12-09 | Recorded the approved combined interpretation of the control station's markings: a partial multi-community distribution map, shared maintenance symbols, and a warning about changes to water flow or isolated branches. Missing information leaves operation and fairness unresolved. |
 | 7.25 | 2026-12-09 | Recorded the approved combined interpretation of the station warning: physical instability, natural imbalance, and unequal consequences between communities are connected risks. The surviving wording suggests safeguards against local decisions endangering the wider network, while their exact operation, enforcement, and failure remain unresolved. |
+| 7.26 | 2026-12-09 | Recorded Knot's approved combined discovery of physical, community, and natural safeguards associated with the control station. The traces suggest a balance of technical limits, shared responsibility, and Heartroot health; exact operation, historical effectiveness, and later failure remain unresolved. |
