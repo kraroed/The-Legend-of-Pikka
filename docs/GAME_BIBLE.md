@@ -1498,3 +1498,12 @@ The credits music should conclude with the fuller main-theme arrangement reachin
 The exact note, harmony, instrumentation, sustain duration, fade curve, and synchronization with the final credit remain open for composition and production.
 
 | 7.77 | 2026-12-09 | Approved credits music to resolve warmly on the main theme, then leave one soft lingering note before fading into silence. |
+
+
+## 2.76 Return after the credits — CANON DIRECTION
+
+When the credits have ended and the final sustained musical note has faded into silence, return directly to the main title screen. There is no post-credits scene or additional story reveal. The child's discovery, the final approved sentence, and the credits together provide the complete emotional conclusion of *The Legend of Pikka*.
+
+The exact transition, title-screen menu state, and any music behavior after returning to the title screen remain separate production details and are not established here.
+
+| 7.78 | 2026-12-09 | Approved a direct return to the main title screen after the credits and final note fade, with no post-credits scene or additional story reveal. |
