@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 6.2
+# The Legend of Pikka — Story Treatment Draft 6.3
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -883,3 +883,19 @@ This reaction preserves the guardian's patient and compassionate nature while si
 The guardian's exact dialogue, visible expressions, physical behavior, what specifically triggers concern, and whether the guardian recognizes the royal symbol remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **6.2:** Recorded the approved combined guardian reaction: recognition of the memory's significance, quiet concern, gentle questions about Pikka's experience, and deliberate restraint from revealing the full truth.
+
+
+## 2.43 Pikka describes the impression — APPROVED DIRECTION
+
+The user approved a combined response when the First Tree's guardian gently asks Pikka what she experienced:
+
+- **Pikka describes all three fragments:** She recounts the ancient First Tree, the guardians gathered around it in apparent distress or disagreement, and the indistinct royal figure beside the mechanism.
+- **Hesitation around the royal figure:** Pikka is able to describe the first two fragments more readily. When she reaches the royal figure, she pauses and becomes less certain.
+- **Unexplained familiarity:** Pikka admits that the symbol associated with the figure feels strangely familiar, but she cannot explain why or identify its meaning.
+- **The guardian listens without confirmation:** The guardian does not confirm or deny Pikka's suspicion, identify the figure, or explain the symbol. The moment remains an opening for Pikka's own investigation rather than a revelation supplied by the guardian.
+
+This keeps Pikka honest and curious while allowing her connection to her royal heritage to emerge through personal recognition. The guardian's restraint preserves the mystery and respects Pikka's agency.
+
+Pikka's exact words, the intensity and visible form of her hesitation, the guardian's expressions and response, and whether the guardian privately recognizes the symbol remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **6.3:** Recorded Pikka's approved combined disclosure: she describes all three fragments, hesitates over the royal figure, admits the symbol feels familiar, and receives no confirmation or denial from the guardian.
