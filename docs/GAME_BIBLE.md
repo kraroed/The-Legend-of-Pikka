@@ -119,6 +119,17 @@ Approved defining traits:
 
 Knot must remain recognizably the same character from every direction and in every animation. Clothing, facial proportions, tail shape, and palette must not drift between sprite sheets, portraits, cutscenes, or rendered references without agreement.
 
+### 3.1.1 Knot's name — hidden symbolism — CANON THEMATIC DIRECTION
+
+Knot's name carries a deeper meaning that remains unknown to the characters, including Knot, until the conclusion of the game. At the beginning it should sound ordinary, unimpressive, or irrelevant. It is not a prophecy, a title, or a sign that he was secretly chosen for greatness.
+
+The symbolism is a knot in a tree trunk:
+- What can look like a defect, scar, or irregularity is also evidence of growth and survival. The tree has grown around a branch or endured damage; the grain bends around that place, making it a distinctive part of the trunk.
+- Knot likewise becomes resilient through experience, adaptation, perseverance, and the choices he makes to protect others. His greatness is earned, not predetermined.
+- At the story's conclusion, his name is understood as a symbol of the strength and remarkable growth within the tree nourished by Heartroot. What might have been dismissed as a flaw becomes part of the tree's enduring character.
+
+The audience should recognize this as a meaning that was present all along, not as an early prophecy or repeated explanation. The name remains simply **Knot**; its significance is revealed rather than turned into an honorific. The exact reveal scene, speaker, wording, visual staging, and the origin of who named him remain open for future development.
+
 ### 3.2 Princess Pikka — CANON ROLE
 
 Pikka is the princess character and the central rescue figure, analogous in broad narrative function to a classic fantasy princess. She is **not** the playable hero. Her detailed appearance, personality, abilities, history, and degree of agency in the story remain to be defined together. Do not assume she is passive or create final art before her design is agreed.
@@ -527,6 +538,7 @@ These are deliberately unresolved. They are not assumptions:
 | 1.8 | 2026-12-08 | Recorded the approved concealed-name decision: Knot shares his real first name; Pikka uses an alias and conceals her royal identity. |
 | 1.9 | 2026-12-08 | Recorded Fern as Pikka's chosen alias and the approved stewardship theme: her royal responsibility is to protect the kingdom's residents and the Greenwood's living natural systems. |
 | 2.0 | 2026-12-08 | Recorded the approved combination of known royal stewardship and a deeper, initially unknown royal connection to Heartroot. Pikka's gradual discovery is one key to the final harmony, alongside Knot, Shannon, the guardians, and regional communities. Specific lore and abilities remain open. |
+| 2.1 | 2026-12-08 | Recorded the approved hidden symbolism of Knot's name: a tree knot represents growth, survival, and resilience despite appearing like a flaw or scar. Its deeper meaning is revealed only at the conclusion and connects Knot's earned strength to the tree nourished by Heartroot. |
 
 ### How changes are approved
 
