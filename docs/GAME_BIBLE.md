@@ -613,6 +613,7 @@ The interface is a prototype and should be restyled to match the final art direc
 31. When Pikka reaches the isolated residents, she discovers they have protected an object connected to the old waterway and that one resident is still missing. She coordinates the residents' safe return while arranging a search. The object adds a clue, not a complete explanation; its identity and the missing resident's circumstances remain open.
 32. The missing resident went deeper into the passage to protect another section of the waterway, noticed an unexplained sound or light seemingly connected to the protected object, and has not returned. Their safety is unknown. Pikka organizes a search while the signal's source and meaning remain unresolved.
 33. Pikka finds the missing resident alive near a dormant ancient mechanism. When the community's protected object is brought near it, the mechanism responds subtly, producing the signal. This establishes a connection among the object, waterway, and mechanism but does not reveal the mechanism's purpose or give Pikka control over it.
+34. The mechanism's first response combines three restrained effects: its ancient markings briefly glow and illuminate nearby roots; a small amount of water moves through a previously dry channel; and Pikka senses a fleeting, unfamiliar impression from the past. The effects are partial clues, not a complete memory, restoration, or grant of control over Heartroot.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -705,6 +706,7 @@ These are deliberately unresolved. They are not assumptions:
 | 4.9 | 2026-12-09 | Recorded the approved next rescue beat: Pikka reaches the residents, discovers their protected waterway-related object and a missing community member, and coordinates evacuation alongside a search. The object remains a clue, not an explanation. |
 | 5.0 | 2026-12-09 | Recorded the approved missing-resident mystery: the resident went deeper to protect another waterway section, encountered an unexplained sound or light seemingly connected to the protected object, and has not returned. Pikka organizes a search; the signal remains unexplained. |
 | 5.1 | 2026-12-09 | Recorded the approved discovery: Pikka finds the missing resident alive near a dormant ancient mechanism; the protected object prompts a subtle response that produces the signal, while the mechanism's purpose remains unknown. |
+| 5.2 | 2026-12-09 | Recorded the approved combined first response of the dormant mechanism: brief illumination of ancient markings and nearby roots, a small water movement through a dry channel, and a fleeting impression sensed by Pikka. The effects remain subtle and unexplained. |
 
 ### How changes are approved
 
