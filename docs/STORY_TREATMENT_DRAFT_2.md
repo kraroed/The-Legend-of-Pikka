@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 2.1
+# The Legend of Pikka — Story Treatment Draft 2.4
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -247,7 +247,25 @@ Whether Shannon survives, reconciles, faces justice, or remains an unresolved fi
 4. What precise natural process caused the Heartroot imbalance, and what limits govern a safe restoration? The foundational cause is now established as a natural imbalance that forced the guardians into an extremely difficult choice.
 5. Should Shannon be redeemed, held accountable, or left with an ambiguous outcome?
 6. Which regional dungeons and bosses are essential to the main story, and which are optional?
-7. What is Knot's personal connection to Pikka before the opening attack?
+7. Knot and Pikka's relationship begins with their first meeting during the attack; further development of their trust and partnership remains open.
+
+
+## 2.4 Knot and Pikka — first meeting and relationship direction
+
+The user has approved the following relationship premise:
+
+- **They begin as strangers.** Knot and Princess Pikka have no established friendship or prior personal relationship when the story opens.
+- **They first meet during Shannon's attack on Briarhaven**, amid the Lanternwake chaos.
+- **Neither initially knows the other's identity.** They cooperate before learning that she is the princess and he is the woodland hero who helped her.
+- **Their first bond is earned through action.** Knot is helping residents escape and protecting others; Pikka is actively helping people and refusing to abandon them. Each judges the other by what they do rather than by title or reputation.
+- **They contribute equally to the immediate danger.** Knot does not single-handedly rescue Pikka. Both make meaningful decisions and help one another, while their different instincts may create friction.
+- **They are separated before they can properly understand the encounter.** Their later reunion and identity revelation complicate the relationship rather than instantly creating trust.
+
+Pikka must remain resourceful and consequential during the attack. She is not a passive rescue objective. The longer-term form of their bond—friendship, close partnership, or something else—remains open and should develop naturally through shared experiences.
+
+The precise staging, dialogue, immediate danger, reason for separation, and timing of the identity reveal remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **2.4:** Recorded the approved stranger-to-allies relationship premise and concealed-identity first meeting during Shannon's attack on Briarhaven. Detailed staging and later relationship development remain open.
 
 ## 13. Continuity and approval rules
 
