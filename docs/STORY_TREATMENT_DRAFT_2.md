@@ -1491,3 +1491,18 @@ This approach makes historical investigation an active part of gameplay. Explora
 Specific documents, speakers, locations, evidence puzzles, and the order in which the three evidence types are encountered remain **PROPOSED / NEEDS AGREEMENT**. No single source should be made infallible, and the investigation should preserve uncertainty where the available evidence does not justify a definitive conclusion.
 
 - **7.35:** Recorded Knot's approved three-source investigation: compare written records, living memories, and physical discoveries; allow sources to reinforce or contradict one another; and treat contradictions as reasons to investigate rather than automatic proof of deception. Historical discovery remains integrated with Knot's central gameplay journey.
+
+
+## 2.86 How Knot uses evidence during investigation — APPROVED DIRECTION
+
+Knot's investigation uses a combination of an organized journal, player-led environmental deduction, and evidence-driven progression:
+
+- **Journal and collection:** Knot maintains a journal that organizes discovered records, important conversations, physical clues, and unresolved questions. It helps players revisit information and notice relationships without deciding every interpretation for them.
+- **Environmental deduction:** Players compare clues, inspect the world, and recognize patterns themselves. The game rewards careful observation and reasoning rather than automatically announcing the solution to every mystery.
+- **Quest-driven investigation:** Evidence can create practical leads and unlock new locations, conversations, objectives, or opportunities to investigate. Discoveries should move the adventure forward and give the player meaningful reasons to follow a clue.
+
+Together, these elements make investigation useful and accessible without removing the player's role in making connections. Guidance may help players understand what remains worth pursuing, but it should not silently solve the central deduction or present uncertain interpretations as established facts. Knot remains the main playable hero and the player's central adventure perspective.
+
+The exact journal interface, clue-linking rules, hint structure, quest triggers, and degree of player-directed deduction remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the combined design direction, not a completed implementation or finalized user interface.
+
+- **7.36:** Recorded the approved combined evidence gameplay: a journal organizes discoveries, environmental deduction rewards player observation, and evidence unlocks further locations, conversations, and objectives. Guidance should support without automatically solving mysteries; exact interface and mechanics remain open.
