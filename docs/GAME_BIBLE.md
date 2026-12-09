@@ -1558,3 +1558,12 @@ These categories acknowledge the player's narrative progress, meaningful contrib
 The exact counters, labels, limits, handling of partially completed activities, and visual layout remain undecided pending further design.
 
 | 7.83 | 2026-12-09 | Approved balanced completed-save statistics for story progress, helping Greenwood, and exploration; exact counters and presentation remain open. |
+
+
+## 2.82 Completed-save status trigger — CANON DIRECTION
+
+Set a save's status to **Complete** when the player has finished the main story and reached the end of the credits. Completion is based on finishing Knot's central adventure, not on exhausting optional content. Restoration side objectives, optional areas, secrets, and collectibles may remain unfinished without preventing the save from being marked Complete.
+
+Continue tracking the approved statistic categories independently, so the save can clearly distinguish main-story completion from remaining restoration and exploration opportunities. The precise state transition, behavior if the credits are interrupted, and technical persistence remain implementation details to define.
+
+| 7.84 | 2026-12-09 | Approved main-story completion as the save's Complete trigger after the credits; optional restoration and exploration are not required. |
