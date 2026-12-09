@@ -1095,4 +1095,10 @@ Players maintain one primary, evolving working theory as Knot investigates the c
 The exact editing interaction, display of revisions, and detail of any version history remain open. This is an approved design direction, not a completed implementation.
 
 | 7.39 | 2026-12-09 | Recorded the approved revisitable case-history approach: preserve evidence, player-created connections, conclusions, and unresolved questions; allow players to reconsider earlier interpretations when new discoveries emerge. Exact presentation and implementation remain open. |
+
+## 2.39 Definitive central revelation — CANON DIRECTION
+
+The central mystery ultimately resolves to one definitive, understandable truth. The player's investigation builds toward a clear revelation that establishes what truly happened, rather than leaving the fundamental explanation open to interpretation or presenting mutually exclusive answers as equally valid. The revelation should coherently explain the accumulated clues and their relationship to the ancient water arrangement, Heartroot's deterioration, and the Great Withering. The exact final facts, sequence, and ending presentation remain to be developed. Individual motives, incomplete memories, disputed testimony, and secondary historical details may retain uncertainty, but that uncertainty must not undermine the clarity of the central truth.
+
 | 7.40 | 2026-12-09 | Recorded the approved single evolving working theory: players develop and revise one primary explanation as evidence changes, while the journal distinguishes observations, source claims, interpretations, and unanswered questions. Earlier case histories preserve investigative progress; exact interface remains open. |
+| 7.41 | 2026-12-09 | Recorded the approved definitive central revelation: the main mystery resolves to one clear, established truth, supported by the investigation and connected to the ancient water arrangement, Heartroot's deterioration, and the Great Withering. Secondary motives and details may remain uncertain; the exact revelation remains to be developed. |
