@@ -909,6 +909,15 @@ The original intervention may have prevented immediate suffering while creating 
 
 Knot reconstructs the layered consequences through comparison and exploration but does not restore the old routing or repeat the intervention. The affected region, scale and duration of shortages, decision-makers' knowledge, purposes of later changes, and precise causal relationship to the Great Withering remain unresolved.
 
+
+## 2.30 How later generations responded to the growing problem — CANON DIRECTION
+
+Later generations made repeated, varied attempts to manage the increasingly difficult water system. Some tried to correct the original intervention and restore earlier routes, but incomplete knowledge, damaged infrastructure, and poorly understood safeguards limited their efforts. Others preserved parts of the altered arrangement because abruptly reversing it could deprive communities that had come to depend on the redirected supply. Leaders and communities also made local changes in response to competing urgent needs; some relieved shortages locally while shifting pressure or deprivation elsewhere.
+
+Over time, practical knowledge of the original network, its safeguards, and shared responsibilities was lost or fragmented. Disagreement over water distribution and maintenance costs deepened, unresolved grievances weakened trust, and repeated modifications made the system harder to understand, coordinate, and repair. This was not one continuous plan or proof that every decision was equally harmful. Some actions may have protected lives under difficult conditions; others may have deepened unfairness or concealed the problem. Each remains subject to examination in context and by its consequences. The accumulated history contributes to the crisis but does not replace the natural imbalance behind the Great Withering.
+
+Knot reconstructs this generational history through physical evidence, partial records, and potentially conflicting community accounts. He remains the central investigator and does not activate the station or attempt an improvised restoration. Specific generations, decisions, distribution changes, and degrees of knowledge or responsibility remain unresolved.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -997,3 +1006,4 @@ Knot reconstructs the layered consequences through comparison and exploration bu
 | 7.29 | 2026-12-09 | Recorded the approved layered chronology: an apparent early emergency intervention followed by later alterations that may have expanded, adapted, corrected, or complicated it. The emergency, people, sequence, motives, and consequences remain unresolved. |
 | 7.30 | 2026-12-09 | Recorded the approved interconnected original emergency: a failing spring, a community facing water deprivation, and a deteriorating Heartroot connection may have prompted the first intervention. Its authorship, authorization, effectiveness, fairness, and consequences remain unresolved. |
 | 7.31 | 2026-12-09 | Recorded the approved outcome of the original intervention: initial temporary success in protecting the threatened community, uneven water distribution that appears to have harmed another region, later modifications attempting to manage or correct the consequences, and continued Heartroot deterioration. Specific communities, knowledge, motives, and causal details remain unresolved. |
+| 7.32 | 2026-12-09 | Recorded the approved generational response: repeated attempts to correct the original intervention, preserve essential supplies, and respond to competing community needs produced mixed local outcomes. Knowledge was lost, inequalities and grievances accumulated, trust deteriorated, and the network became harder to repair; specific generations, decisions, and responsibility remain unresolved. |
