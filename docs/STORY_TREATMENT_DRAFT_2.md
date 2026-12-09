@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 4.4
+# The Legend of Pikka — Story Treatment Draft 4.5
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -612,3 +612,19 @@ The First Tree remains unmistakably a living tree, not a human-like character. T
 The exact visual language, intensity, frequency, triggers, sound design, and limits of these responses remain **PROPOSED / NEEDS AGREEMENT**. No specific dialogue or independent sentience mechanics are established by this decision.
 
 - **4.4:** Recorded the approved combined response language of the First Tree: subtle natural movement, visible recognition in meaningful interactions, and restrained Heartroot resonance during ancient or emotional moments.
+
+
+## 2.25 Who can perceive and understand the First Tree's responses — APPROVED DIRECTION
+
+The user approved a layered understanding of the First Tree's responses:
+
+- **Everyone can notice ordinary responses.** Natural movements such as rustling leaves, swaying branches, and subtle root shifts are visible to anyone present. People may recognize that the tree is alive and responsive without understanding the deeper meaning.
+- **The guardian understands intuitively.** Through its ancient, lived bond with the First Tree, the guardian can understand its needs, distress, and responses in a way others cannot simply learn by watching.
+- **Pikka gradually develops deeper understanding.** As her forgotten connection to Heartroot becomes clearer through the adventure, she learns to recognize and interpret more of the First Tree's meaningful responses and deeper resonance.
+- **Others may witness deeper resonance without understanding it.** The phenomenon is not necessarily invisible to everyone else; its meaning and context are what remain difficult to grasp.
+
+Pikka's growing understanding is a discovery and development within her story, not an instant ability, a replacement for the guardian's unique bond, or evidence that she controls the First Tree or Heartroot. Her connection is one part of the wider restoration alongside Knot, Shannon, the guardians, and the Greenwood's communities.
+
+The precise stages of Pikka's understanding, what she can perceive at each stage, how this is conveyed to the player, and whether other individuals can develop partial understanding remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **4.5:** Recorded the approved layered understanding of the First Tree's responses: generally visible natural signs, the guardian's intuitive comprehension, and Pikka's gradual deeper understanding through her Heartroot connection.
