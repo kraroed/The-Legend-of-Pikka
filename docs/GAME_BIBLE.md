@@ -1305,3 +1305,18 @@ This provides closure to the first game's emotional journey while leaving the fu
 The precise final shot, timing of nearby residents' arrival, music, credits transition, and any post-credits scene remain open. This is an approved narrative ending direction, not a finalized cinematic or a commitment to a sequel.
 
 | 7.60 | 2026-12-09 | Recorded the approved direction to close the first game on the child's discovery of the seedling's first growth, leaving a hopeful sense of wonder and a possible sequel hook without defining a sequel. |
+
+
+## 2.59 The emotional destination of the ending — CANON DIRECTION
+
+The final moments of the first game should balance three feelings:
+
+1. **Peace:** Knot and Pikka's central journey reaches a meaningful resting point. The player should feel that an important part of the story has been completed, even though Greenwood's recovery remains ongoing.
+2. **Wonder:** The subtle Heartroot pulse suggests that the living network and Greenwood still hold mysteries. This should create curiosity without introducing a sudden danger or cancelling the ending's emotional closure.
+3. **Hope:** The child's care for the new shoot represents the next generation beginning to nurture Greenwood's future through ordinary, continued stewardship.
+
+The combined emotional effect is completion with possibility: something important has been accomplished, and something beautiful has only begun. The ending's sequel potential should arise from this open future and lingering wonder, not from an abrupt threat or an unresolved immediate crisis.
+
+The precise final image, camera movement, music, dialogue, and credits transition remain open. This is an approved emotional direction, not a finalized cinematic sequence or implemented ending.
+
+| 7.61 | 2026-12-09 | Recorded the approved combined emotional goal for the ending: peace from the journey's conclusion, wonder from the Heartroot's subtle response, and hope through the child representing the future. |
