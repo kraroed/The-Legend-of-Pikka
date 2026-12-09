@@ -2162,3 +2162,12 @@ After the credits, a completed save returns the player to a designated post-game
 The hub is a post-game continuation point, not a separate required game mode and not a new story ending. Its exact location, presentation, available characters and activities, and route back into the wider world remain open for later design.
 
 - **7.86:** Approved returning to a designated central Greenwood hub after the credits for continued post-game activities.
+
+
+## 3.37 Post-game hub identity — APPROVED DIRECTION
+
+The post-game hub is a restored central gathering place in Greenwood: a welcoming shared space that represents the communities' renewed cooperation. It should feel shaped, rebuilt, and cared for by the people who live in the region, rather than defined by royal authority or presented as a monument to Knot.
+
+The hub serves as the player's starting point for continued post-credits exploration, helping communities, completing restoration work, and pursuing optional activities. Its exact location, name, architecture, inhabitants, services, and connections to other regions remain open for later design.
+
+- **7.87:** Approved a restored central gathering place as the post-game hub, representing Greenwood's renewed cooperation.
