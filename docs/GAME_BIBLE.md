@@ -1350,3 +1350,14 @@ The sequence should feel intimate and unhurried. The child does not control the 
 Exact framing, duration, animation, sound, music, and credits transition remain open. This is an approved final-image direction, not a completed cinematic or implemented ending.
 
 | 7.63 | 2026-12-09 | Recorded the approved final image: sunlight catches the unfolding leaf, the Heartroot gives one final gentle pulse, and the child shelters the seedling before the screen fades. |
+
+
+## 2.62 Post-fade pause and credits transition — CANON DIRECTION
+
+Following the final image and fade in section 2.61, gentle music continues over black for a brief pause. The pause allows the ending's final image to settle rather than cutting immediately to credits.
+
+One short meaningful line then appears on the black screen before the credits begin. Its approved purpose is to echo the themes of renewal, shared care, and hope for the future. The exact sentence is not yet chosen and must not be treated as finalized dialogue or copy.
+
+The wording, typography, display duration, fade behavior, music, and precise credits timing remain open. This is an approved narrative sequence, not a completed audiovisual sequence or implementation.
+
+| 7.64 | 2026-12-09 | Recorded the approved post-fade sequence: a brief musical pause over black, one short thematic line, then the credits. |
