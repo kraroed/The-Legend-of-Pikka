@@ -1344,3 +1344,16 @@ Knot discovers the traces through careful exploration and comparison with the ma
 The exact design and operation of each safeguard, the historical process for community authorization, the behavior of the Heartroot indicators, and the reasons the safeguards became damaged or ineffective remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.26:** Recorded the approved combined discovery of physical, community, and natural safeguards associated with the old control station. Their traces suggest a system balancing technical limits, shared responsibility, and Heartroot health, while their exact operation, historical effectiveness, and later failure remain unresolved.
+
+
+## 2.77 Evidence that safeguards were deliberately bypassed — APPROVED DIRECTION
+
+While examining the damaged safeguards, Knot finds physical evidence that at least some components were deliberately bypassed or altered. The traces appear distinct from ordinary wear or gradual environmental deterioration: a connection has been redirected, a limiting component appears to have been disengaged, or a protective assembly shows signs of intentional modification. The exact visual form of the evidence remains **PROPOSED / NEEDS AGREEMENT**.
+
+This discovery establishes that the station's present condition may reflect human intervention as well as age, neglect, and natural change. It does not identify who made the alterations, when they occurred, or why. Several explanations remain possible: someone may have sought to redirect water; someone may have believed the safeguards prevented an urgent repair or necessary response; or the changes may have served another purpose not yet understood. Knot does not treat the physical evidence alone as proof of malicious intent, sabotage, or responsibility for the wider regional suffering.
+
+Knot documents and compares the altered components with the station's map, maintenance symbols, warning, and other infrastructure clues. He does not reverse the changes, reconnect components, or activate the station. The player discovers the evidence through Knot's careful exploration, while residents and specialists may help assess what the modifications physically indicate without claiming to know their author or motive. The unstable passage and downstream communities remain at risk if the station is disturbed.
+
+The precise nature, date, authorship, purpose, and consequences of the bypass remain **PROPOSED / NEEDS AGREEMENT**. Whether the alterations contributed to the later imbalance or were an attempted response to an earlier crisis remains unresolved.
+
+- **7.27:** Recorded the approved discovery of apparent deliberate bypassing or alteration of some station safeguards. The evidence indicates intervention beyond ordinary deterioration but does not identify who changed the system, when, why, or whether the changes caused or responded to wider problems. Knot documents the evidence without reversing or activating the station.
