@@ -1972,3 +1972,18 @@ The sentence should be brief enough to sit quietly on the black screen and leave
 The exact sentence remains **PROPOSED / NEEDS AGREEMENT**. This decision sets the preferred length and reading rhythm, not final copy or typography.
 
 - **7.68:** Recorded the approved length direction for the final line: approximately 8–12 words, with natural rhythm and emotional meaning taking priority over a strict count.
+
+
+## 3.19 The emotional note of the final line — APPROVED DIRECTION
+
+The final line should leave tenderness, hope, and wonder together:
+
+- **Tenderness:** It should honor the meaning of caring for something small and vulnerable.
+- **Hope:** It should suggest that shared effort can help make the future brighter.
+- **Wonder:** It should leave room for the possibility that a small beginning may grow into something no one can fully imagine.
+
+These feelings should remain gentle and understated. The line should not become grandiose, preachy, or a neatly explained moral. It should leave the player with warmth and possibility, allowing the seedling, the child's protective hands, and the music to carry the rest of the emotion.
+
+The established constraints remain: one concise sentence of roughly 8–12 words, poetic but understandable, using growth as a metaphor for care and shared effort. The exact wording remains **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.69:** Recorded the approved emotional destination for the final line: tenderness toward small acts of care, hope through shared effort, and wonder at what a small beginning may become.
