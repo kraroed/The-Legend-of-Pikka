@@ -168,6 +168,17 @@ $('start').onclick=async()=>{const loaded=await knotSheetPromise;if(!loaded){say
 $('pause').onclick=()=>{if(!started||ended)return;paused=!paused;$('pause-screen').classList.toggle('hidden',!paused)};$('resume').onclick=()=>{paused=false;$('pause-screen').classList.add('hidden')};
 $('sound').onclick=()=>{$('sound').textContent=$('sound').textContent==='♫'?'♪̸':'♫'};$('sword').onclick=attack;$('boomerang').onclick=throwBoomerang;$('interact').onclick=interact;
 window.addEventListener('keydown',e=>{keys[e.key]=true;if(e.key===' '){e.preventDefault();attack()}if(e.key.toLowerCase()==='b')throwBoomerang();if(e.key.toLowerCase()==='x'||e.key==='Enter')interact();if(e.key==='Escape')$('pause').click()});window.addEventListener('keyup',e=>keys[e.key]=false);
-const stick=$('stick'),knob=stick.querySelector('.stick-knob');function stickMove(e){let r=stick.getBoundingClientRect(),dx=(e.clientX-r.left-r.width/2)/(r.width*.36),dy=(e.clientY-r.top-r.height/2)/(r.height*.36),l=Math.hypot(dx,dy);if(l>1){dx/=l;dy/=l}move={x:dx,y:dy};knob.style.transform='translate('+dx*27+'px,'+dy*27+'px)'}
-stick.addEventListener('pointerdown',e=>{e.preventDefault();stickPointer=e.pointerId;stick.setPointerCapture(stickPointer);stickMove(e)});stick.addEventListener('pointermove',e=>{if(e.pointerId===stickPointer){e.preventDefault();stickMove(e)}});function release(e){if(e&&stickPointer!==null&&e.pointerId!==stickPointer)return;stickPointer=null;move={x:0,y:0};knob.style.transform=''}stick.addEventListener('pointerup',release);stick.addEventListener('pointercancel',release);stick.addEventListener('lostpointercapture',release);
+const stick=$('stick'),knob=stick.querySelector('.stick-knob');let activeTouch=null;
+function applyStickPoint(clientX,clientY){const r=stick.getBoundingClientRect();let dx=(clientX-r.left-r.width/2)/(r.width*.36),dy=(clientY-r.top-r.height/2)/(r.height*.36),l=Math.hypot(dx,dy);if(l>1){dx/=l;dy/=l}move={x:dx,y:dy};knob.style.transform='translate('+dx*27+'px,'+dy*27+'px)'}
+function resetStick(){stickPointer=null;activeTouch=null;move={x:0,y:0};knob.style.transform=''}
+stick.addEventListener('pointerdown',e=>{e.preventDefault();stickPointer=e.pointerId;try{stick.setPointerCapture(e.pointerId)}catch(_){}applyStickPoint(e.clientX,e.clientY)});
+stick.addEventListener('pointermove',e=>{if(e.pointerId===stickPointer){e.preventDefault();applyStickPoint(e.clientX,e.clientY)}});
+stick.addEventListener('pointerup',e=>{if(e.pointerId===stickPointer)resetStick()});
+stick.addEventListener('pointercancel',e=>{if(e.pointerId===stickPointer)resetStick()});
+stick.addEventListener('lostpointercapture',()=>{if(stickPointer!==null)resetStick()});
+// Explicit iOS touch fallback: do not depend on Safari's Pointer Events translation.
+stick.addEventListener('touchstart',e=>{e.preventDefault();if(activeTouch===null&&e.changedTouches.length){activeTouch=e.changedTouches[0].identifier;const t=e.changedTouches[0];applyStickPoint(t.clientX,t.clientY)}},{passive:false});
+stick.addEventListener('touchmove',e=>{e.preventDefault();for(const t of e.changedTouches)if(t.identifier===activeTouch){applyStickPoint(t.clientX,t.clientY);break}},{passive:false});
+function endTouch(e){for(const t of e.changedTouches)if(t.identifier===activeTouch){resetStick();break}e.preventDefault()}
+stick.addEventListener('touchend',endTouch,{passive:false});stick.addEventListener('touchcancel',endTouch,{passive:false});
 function resize(){let s=Math.min(innerWidth/W,innerHeight/H);canvas.style.width=Math.floor(W*s)+'px';canvas.style.height=Math.floor(H*s)+'px';canvas.style.position='absolute';canvas.style.left='50%';canvas.style.top='50%';canvas.style.transform='translate(-50%,-50%)'}window.addEventListener('resize',resize);resize();requestAnimationFrame(frame);
