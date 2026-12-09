@@ -960,6 +960,18 @@ Historical investigation is an active gameplay activity: exploration uncovers ma
 
 Specific documents, speakers, locations, evidence puzzles, and discovery order remain open. No source is infallible, and the story preserves uncertainty where evidence does not justify a definitive conclusion.
 
+## 2.34 How Knot uses evidence during investigation — CANON DIRECTION
+
+Knot's investigation combines three complementary gameplay functions:
+
+- **Journal and collection:** Knot maintains a journal organizing discovered records, important conversations, physical clues, and unresolved questions. Players can revisit information and notice relationships without the journal deciding every interpretation for them.
+- **Environmental deduction:** Players compare clues, inspect the world, and recognize patterns themselves. Careful observation and reasoning are rewarded; the game does not automatically announce the solution to every mystery.
+- **Quest-driven investigation:** Evidence creates practical leads and can unlock new locations, conversations, objectives, or opportunities to investigate. Discoveries move the adventure forward and give players meaningful reasons to follow clues.
+
+Together, these functions make investigation useful and accessible while preserving the player's role in making connections. Guidance may clarify what remains worth pursuing, but should not silently solve the central deduction or present uncertain interpretations as established facts. Knot remains the main playable hero and the player's central adventure perspective.
+
+The exact journal interface, clue-linking rules, hint structure, quest triggers, and degree of player-directed deduction remain open. This decision establishes the combined design direction, not a completed implementation or finalized interface.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -1052,3 +1064,4 @@ Specific documents, speakers, locations, evidence puzzles, and discovery order r
 | 7.33 | 2026-12-09 | Recorded the approved varied regional outcomes of declining water access: some settlements were abandoned, others survived through alternative local systems but became more isolated, and many communities lost shared infrastructure and protections. Distinct regional memories and priorities persist; specific places, timelines, and causes remain unresolved. |
 | 7.34 | 2026-12-09 | Recorded the approved diversity of regional memories of the old water arrangement: some communities romanticize shared prosperity, others condemn exploitation and unequal burdens, and others preserve conflicting accounts that recognize both benefits and harms. No single perspective or source provides the whole history. |
 | 7.35 | 2026-12-09 | Recorded Knot's approved three-source investigation: compare written records, living memories, and physical discoveries; allow sources to reinforce or contradict one another; and treat contradictions as reasons to investigate rather than automatic proof of deception. Historical discovery remains integrated with Knot's central gameplay journey. |
+| 7.36 | 2026-12-09 | Recorded the approved combined evidence gameplay: a journal organizes discoveries, environmental deduction rewards player observation, and evidence unlocks further locations, conversations, and objectives. Guidance should support without automatically solving mysteries; exact interface and mechanics remain open. |
