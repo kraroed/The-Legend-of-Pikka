@@ -1425,3 +1425,16 @@ The established constraints remain: one concise sentence aiming for roughly 8–
 The exact sentence remains undecided. This is an approved language direction, not finalized copy or an implemented ending.
 
 | 7.70 | 2026-12-09 | Recorded the approved direction that the final line may imply what comes next through a natural image such as tomorrow or new beginnings, rather than naming the future directly. |
+
+
+## 2.69 Preferred candidate for the final line — WORKING DRAFT
+
+The user's preferred candidate from the initial wording exploration is:
+
+> Every new beginning grows from something we care for.
+
+This nine-word sentence is the leading working draft. It connects the seedling's growth with care in a warm, simple way, without directly naming the future or explaining the theme. It fits the established length target and leaves the final image and music room to resonate.
+
+**Status: PREFERRED / PROPOSED — NOT FINAL.** The sentence may still be refined. It is not locked final copy or an implemented ending until the user explicitly approves the exact wording.
+
+| 7.71 | 2026-12-09 | Recorded candidate 7 as the preferred working draft for the final line; exact wording remains open for refinement and approval. |
