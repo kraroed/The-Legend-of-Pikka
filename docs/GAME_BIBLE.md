@@ -78,6 +78,18 @@ The user has approved the following foundational story decisions:
 
 These are approved story directions. Specific guardian names, factions, chronology, exact mechanics of each sacrifice, and detailed events remain subject to collaborative development and must not be silently promoted to canon.
 
+### 2.5 The future of Heartroot — CANON DIRECTION
+
+The user has approved a combined direction for the ultimate restoration:
+
+- Restore the natural systems damaged by the Great Withering, including the Deep Springs, ancient waterways, and the cycle of growth and renewal.
+- Establish a new agreement in which the regions and their communities share responsibility for Heartroot and have a meaningful voice in decisions affecting the Greenwood.
+- Transform Heartroot so its network can adapt to regional needs and cannot be permanently controlled in a way that sacrifices distant regions for a central core.
+
+The ending is not a simple return to the old system. The Greenwood heals and changes. Shannon's demand for justice becomes part of the solution, while the dangerous methods used to force change remain subject to accountability and consequences.
+
+The exact mechanism of transformation, governance structure, and Shannon's final fate remain to be developed collaboratively.
+
 ### 2.3 World-building principles — CANON
 
 - The world is a woodland fantasy setting populated by anthropomorphic mammals, birds, reptiles, and insects.
@@ -459,7 +471,7 @@ These are deliberately unresolved. They are not assumptions:
 | 1.1 | 2026-12-08 | Agreed Knot's signature tunic and pointed cap change from green to reddish copper; preserved the former green sprite sheet as a superseded archive version and updated the current prototype sheet and character canon. |
 | 1.2 | 2026-12-08 | Replaced the SNES/16-bit visual target with a polished, high-detail sprite-art direction based on the clean, clear Knot reference render. This is the quality standard for all characters, environments, items, effects, and UI. |
 | 1.3 | 2026-12-08 | Recorded the expanded Knot animation concept sheet as ART-KNOT-003, including its intended animation groups and requirement to preserve source art before deriving engine assets. Archived the original PNG in the user's ChatGPT Library; repository binary upload is still outstanding. |
-| 1.4 | 2026-12-08 | Added approved Great Withering, Ancient Order, guardian fate/nature/sacrifice, and Shannon-background story directions; unapproved specifics remain proposed. |
+| 1.4 | 2026-12-08 | Added approved Great Withering, Ancient Order, guardian fate/nature/sacrifice, and Shannon-background story directions; unapproved specifics remain proposed. |\n| 1.5 | 2026-12-08 | Recorded the approved combined Heartroot resolution: ecological restoration, a shared regional agreement, and transformation of the network to prevent recurrence of the old injustice. Specific mechanisms and ending details remain open. |
 
 ### How changes are approved
 
