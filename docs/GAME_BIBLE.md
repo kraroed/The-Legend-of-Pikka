@@ -354,6 +354,9 @@ This flexibility should express the guardian's extraordinary nature, not functio
 Exact size, range of variation, physical mechanism, whether the change is literal growth or an altered manifestation, costs or limitations, and staging remain open.
 
 
+
+**Main playable-character rule:** Knot remains the main playable hero and the player's central adventure perspective. The primary gameplay journey, exploration, and player-facing progression are centered on Knot. Pikka remains a major, active supporting character with her own agency and consequential story actions, but parallel Pikka scenes or investigations must not displace Knot as the primary playable protagonist.
+
 ### 3.2 Princess Pikka — CANON ROLE
 
 Pikka is the princess character and the central rescue figure, analogous in broad narrative function to a classic fantasy princess. She is **not** the playable hero. Her detailed appearance, personality, abilities, history, and degree of agency in the story remain to be defined together. Do not assume she is passive or create final art before her design is agreed.
@@ -805,6 +808,13 @@ The team adopts a cautious response to the obstruction and the newly recognized 
 
 Pikka supports the pause: a local repair must not quietly transfer the hardship to another community. The obstruction remains evidence to investigate, not something to remove without understanding its role. Specific findings, contact arrangements, and the downstream community's response remain open.
 
+
+## 2.17 Choosing the downstream contact team — CANON DIRECTION
+
+A trusted local representative with practical knowledge of the waterways travels with a waterway specialist to contact the connected downstream community. Pikka remains at the current site to coordinate residents, oversee the local response, and continue the investigation of the obstruction.
+
+**Knot is the main playable hero and the player's central adventure perspective.** Story events, exploration, and the primary gameplay journey must remain centered on Knot. Pikka is a major, active story character with independent agency and consequential actions, but her parallel investigations and decisions must not displace Knot as the primary playable protagonist. Pikka's off-screen or parallel actions may shape the world and story, while the player experiences the main adventure through Knot. The exact playable sequence through which Knot encounters or participates in the downstream-community thread remains open for future design.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -880,3 +890,4 @@ Pikka supports the pause: a local repair must not quietly transfer the hardship 
 | 7.16 | 2026-12-09 | Recorded Pikka's coordinated response: organize residents, have waterway specialists assess the damaged channel, and begin a safe, limited repair while the wider investigation continues. |
 | 7.17 | 2026-12-09 | Recorded the approved combined complication: shifting ground exposes an unexplained obstruction, and a cautious release reveals a connection to another community's water supply; safety and downstream effects must be assessed before proceeding. |
 | 7.18 | 2026-12-09 | Recorded the approved cautious response: secure the site, inspect the obstruction without moving it, contact the downstream community, and delay substantial flow changes until consequences for both communities are understood. |
+| 7.19 | 2026-12-09 | Recorded the trusted local representative and waterway specialist as the downstream contact team while Pikka coordinates locally; reaffirmed Knot as the main playable hero and central adventure perspective. |
