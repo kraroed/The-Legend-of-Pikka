@@ -1521,3 +1521,20 @@ This combination supports players who want help keeping track of a complex myste
 The exact presentation of summaries, evidence-linking interaction, and how connections are recorded remain **PROPOSED / NEEDS AGREEMENT**. This is an approved design direction, not a claim that the journal interface or mechanics have been implemented.
 
 - **7.37:** Recorded the approved journal approach: automatic organization and concise summaries paired with player-created connections among clues, records, and conversations. The journal preserves uncertainty and does not present unproven theories as facts; exact interface and mechanics remain open.
+
+
+## 2.88 Progressive, multi-source hints for evidence investigation — APPROVED DIRECTION
+
+When players struggle to connect evidence, the game can offer optional, progressively clearer hints through three complementary channels:
+
+- **Environmental hints:** Visual details, sounds, and character reactions can gently draw attention to overlooked clues or relevant features of the world without spelling out the deduction.
+- **Journal guidance:** Knot's journal can identify unresolved questions, summarize what is still uncertain, or suggest evidence that may be worth reviewing. It should guide attention rather than automatically connect the clues for the player.
+- **Character assistance:** Companions and knowledgeable characters can offer optional hints through conversations. Their advice should reflect what they plausibly know and may provide a different perspective, not unexplained certainty.
+
+These channels work together as a graduated support system. Hints may become clearer when a player continues to struggle or chooses to seek more help, while the default experience preserves room for observation, experimentation, and independent reasoning. The strongest hint should help the player understand the next useful step without simply announcing the complete solution to a central mystery.
+
+Knot remains the main playable hero and central investigator. Pikka and other characters may contribute knowledge and perspective, but hint delivery does not displace Knot's adventure or make another character solve the investigation for him.
+
+The exact hint tiers, triggers, timing, accessibility options, and degree of explicitness remain **PROPOSED / NEEDS AGREEMENT**. This establishes the approved direction, not a completed hint system or implementation.
+
+- **7.38:** Recorded the approved combined hint approach: environmental cues, journal guidance, and optional character conversations provide progressively clearer support while preserving player-led deduction. Exact tiers, triggers, and implementation remain open.
