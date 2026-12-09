@@ -1763,3 +1763,20 @@ The established symbolism remains intact: a native tree chosen by residents, gro
 The exact preparation methods, tending arrangements, participants, and staging remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the communal progression and intergenerational responsibility, not finalized scene details or a specific maintenance system.
 
 - **7.53:** Recorded the approved community planting progression: residents prepare the renewed soil together, plant the First Tree's seed as a community, and establish shared care across generations. The planting is a beginning whose success depends on continued stewardship.
+
+
+## 3.04 The renewal tree's meaning to Greenwood — APPROVED DIRECTION
+
+As the community plants and tends the seed connected to the First Tree, the growing tree comes to hold three connected meanings.
+
+- **Hope after hardship:** Its growth is a visible reminder that life can begin again after loss and damage. It represents possibility and renewal, not a promise that hardship can never return.
+- **Shared responsibility:** The tree reminds residents that Greenwood's future depends on cooperation and continued care. Its survival is not entrusted to one hero, ruler, guardian, or household; the community has chosen to protect it together.
+- **Connection across time:** The tree forms a living link between the First Tree, the ancient guardians, the people living in Greenwood now, and generations yet to come. It carries a connection to the land's history without requiring the community to repeat the past uncritically.
+
+These meanings reinforce one another. Hope gives the community a reason to look forward; shared stewardship turns that hope into action; and the tree's connection across generations gives the responsibility continuity. As it grows, its meaning can deepen through the care people give it and the stories they pass on.
+
+The tree remains a native species chosen by the residents, grown from a seed connected to the First Tree, and planted in soil renewed by the restored waterway. It is a living part of the community's future, not a monument to Knot, a royal emblem, or a replacement for the First Tree.
+
+The exact ways residents express and pass on these meanings remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the symbolic direction, not finalized dialogue, rituals, or visual staging.
+
+- **7.54:** Recorded the approved combined meaning of the renewal tree: hope after hardship, shared responsibility for Greenwood, and a living connection between the First Tree, guardians, present residents, and future generations.
