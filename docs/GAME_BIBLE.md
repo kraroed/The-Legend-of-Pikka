@@ -898,6 +898,17 @@ The first intervention may have been an attempt to prevent a local water crisis 
 
 Knot compares and records the partial evidence without activating the station or recreating the intervention. The player investigates through Knot's exploration, assembling a history from incomplete clues. The community's identity, original decision-makers, causes, effectiveness, fairness, and consequences remain unresolved.
 
+
+## 2.29 What happened after the original emergency intervention — CANON DIRECTION
+
+The original intervention appears to have initially succeeded in preventing the threatened community's water crisis from becoming catastrophic. It is not yet known whether the failing spring recovered or the community was protected through temporary redirection from elsewhere in the network.
+
+The changed distribution appears to have reduced water reaching at least one other region. The evidence does not yet identify that region, quantify the loss, or establish whether the original decision-makers understood the trade-off. Later modifications appear to have attempted to manage, preserve, or correct the consequences of the first change, but their individual purposes remain unknown. These efforts did not resolve the underlying natural imbalance: the Heartroot continued to deteriorate, and the temporary solution became entangled with the wider failure.
+
+The original intervention may have prevented immediate suffering while creating or worsening hardship elsewhere. This is neither a simple heroic nor villainous account, and later actions remain accountable for their consequences. The sequence contributes to the larger crisis but does not by itself explain the Great Withering or every regional harm.
+
+Knot reconstructs the layered consequences through comparison and exploration but does not restore the old routing or repeat the intervention. The affected region, scale and duration of shortages, decision-makers' knowledge, purposes of later changes, and precise causal relationship to the Great Withering remain unresolved.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -985,3 +996,4 @@ Knot compares and records the partial evidence without activating the station or
 | 7.28 | 2026-12-09 | Recorded Knot's approved combined discovery of a redirected channel, disabled safety limiter, and bypassed community-authorization component. These suggest a substantial distribution change may have been enabled without normal safeguards; sequence, authorship, motive, beneficiaries, and causal consequences remain unresolved. |
 | 7.29 | 2026-12-09 | Recorded the approved layered chronology: an apparent early emergency intervention followed by later alterations that may have expanded, adapted, corrected, or complicated it. The emergency, people, sequence, motives, and consequences remain unresolved. |
 | 7.30 | 2026-12-09 | Recorded the approved interconnected original emergency: a failing spring, a community facing water deprivation, and a deteriorating Heartroot connection may have prompted the first intervention. Its authorship, authorization, effectiveness, fairness, and consequences remain unresolved. |
+| 7.31 | 2026-12-09 | Recorded the approved outcome of the original intervention: initial temporary success in protecting the threatened community, uneven water distribution that appears to have harmed another region, later modifications attempting to manage or correct the consequences, and continued Heartroot deterioration. Specific communities, knowledge, motives, and causal details remain unresolved. |
