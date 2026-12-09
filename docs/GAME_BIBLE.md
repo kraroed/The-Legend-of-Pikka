@@ -78,6 +78,16 @@ The user has approved the following foundational story decisions:
 
 These are approved story directions. Specific guardian names, factions, chronology, exact mechanics of each sacrifice, and detailed events remain subject to collaborative development and must not be silently promoted to canon.
 
+### 2.10 Historical clues revealed by the mechanism — CANON DIRECTION
+
+The mechanism's partial response reveals three connected fragments:
+
+- **Partial distribution map:** It shows how water was intended to reach communities across the Greenwood through the regional network. It is incomplete and does not establish every branch's practical operation.
+- **Shared-responsibility inscription:** It indicates that regional communities, ancient guardians, and the royal family each held responsibilities for maintaining the water network. The full agreement and precise duties remain unknown.
+- **Warning about imbalance:** It cautions that changing the network's balance could endanger regions beyond the immediate site. It does not identify who altered the system or explain their motives.
+
+Together, these fragments suggest the waterway was part of a wider agreement connecting the Greenwood's regions and people. They are partial historical evidence, not a complete or infallible account. Exact map details, wording, agreement terms, and later interpretation remain **PROPOSED / NEEDS AGREEMENT**.
+
 ### 2.9 Partial activation of the altered waterway — CANON DIRECTION
 
 Pikka's cautious partial activation of the altered regulating mechanism produces three connected effects:
@@ -781,6 +791,7 @@ These are deliberately unresolved. They are not assumptions:
 | 7.7 | 2026-12-09 | Recorded the approved shared waterway discovery: a regional distribution network suffered gradual natural failure and apparent uneven redirection; chronology, intent, and responsibility remain unresolved. |
 | 7.8 | 2026-12-09 | Recorded the approved waterway mechanism and connected regional gates, plus evidence of later alterations; authorship, timing, and intent remain unresolved. |
 | 7.9 | 2026-12-09 | Recorded the approved partial waterway activation: former route briefly revealed, limited historical clue exposed, and temporary instability contained through community cooperation. |
+| 7.10 | 2026-12-09 | Recorded the approved partial map, shared-responsibility inscription, and warning about wider consequences of disturbing the water network. |
 
 ### How changes are approved
 
