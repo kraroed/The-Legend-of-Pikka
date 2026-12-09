@@ -1147,3 +1147,15 @@ The partial map, shared-responsibility inscription, and warning about imbalance 
 No one character possesses the whole answer. The group must compare, question, and reconcile their different perspectives. The exact conversation, points of disagreement, further evidence, and eventual interpretation remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.11:** Recorded the approved shared interpretation: Pikka recognizes royal responsibility, the regional leader identifies lived community consequences and questions fairness, and the guardian recognizes the ancient agreement while withholding a complete explanation.
+
+## 2.62 The disagreement over restoring the old agreement — APPROVED DIRECTION
+
+The three characters disagree about what the historical clues mean for the Greenwood's future:
+
+- **Pikka initially sees value in restoring the agreement's purpose:** Its ideal of shared stewardship among the royal family, guardians, and regional communities seems worth recovering. She does not yet fully understand how the arrangement worked in practice or why it failed.
+- **The regional leader challenges that hope:** The old arrangement did not adequately protect their community. Its stated promises cannot erase the unequal consequences people experienced, and simply restoring it could reproduce the same injustice.
+- **The guardian warns against repeating the past:** The original system was itself contested. Even the ancient guardians disagreed about its design and about the decision made during the Great Withering. The guardian does not yet disclose the full nature of that disagreement.
+
+Through this exchange, the characters begin to distinguish the agreement's worthwhile ideals from the flawed and unequal system that developed around them. The Greenwood needs a better future, not a return to an idealized past. The exact dialogue, examples, emotional turns, and evidence that changes each character's understanding remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.12:** Recorded the approved disagreement: Pikka values the agreement's shared-stewardship purpose, the regional leader rejects an uncritical return to a system that failed their community, and the guardian confirms the original design was contested. The future must preserve worthwhile ideals without recreating past failures.
