@@ -1388,3 +1388,12 @@ The final line should use the seedling's growth as a simple, memorable metaphor 
 Keep the language clear, understated, and emotionally resonant—not ornate, preachy, or overly explanatory. It should not directly instruct the player or promise effortless recovery. The exact sentence and typography remain undecided.
 
 | 7.67 | 2026-12-09 | Recorded the approved metaphor for the final line: use the seedling's growth to express how care, kindness, and shared effort shape the future, in simple and memorable language. |
+
+
+## 2.66 Length and rhythm of the final line — CANON DIRECTION
+
+The final written line should be one concise sentence, aiming for roughly 8–12 words. This is a flexible target, not a strict limit; natural rhythm, clarity, and emotional resonance take priority over an exact word count.
+
+It should be brief enough to leave room for the music and final image to linger, while still expressing a complete thought. The line should retain its seedling-growth metaphor for how care, kindness, and shared effort shape the future. Avoid padding, ornate phrasing, or a slogan-like construction. The exact sentence remains undecided.
+
+| 7.68 | 2026-12-09 | Recorded the approved length direction for the final line: approximately 8–12 words, with natural rhythm and emotional meaning taking priority over a strict count. |
