@@ -1111,8 +1111,14 @@ The exact scene, wording, and staging remain open. This is an approved thematic 
 | 7.41 | 2026-12-09 | Recorded the approved definitive central revelation: the main mystery resolves to one clear, established truth, supported by the investigation and connected to the ancient water arrangement, Heartroot's deterioration, and the Great Withering. Secondary motives and details may remain uncertain; the exact revelation remains to be developed. |
 | 7.42 | 2026-12-09 | Recorded the approved convergence of the final revelation with Knot's identity, relationship with Pikka, and place in the Greenwood's future. Knot's name becomes a concluding symbol of resilience and growth, recognized only at the end; this is earned meaning, not prophecy or chosen-one destiny. |
 
+
+## 2.42 Pikka's reasons for waiting to share her recognition — CANON DIRECTION
+
+Pikka waits for three connected reasons. She respects Knot's independence and wants him to discover the meaning of his own worth rather than have it assigned to him. She worries that telling him too soon could turn the symbolism into an expectation or burden. The realization also affects her personally, and she needs time to understand what it means to her and to their relationship before speaking. Her silence is care and respect, not a test or contrived secret. When she finally shares her understanding, the moment should express trust and emotional honesty; Knot still makes the connection himself. Exact dialogue and staging remain open.
+
 ## 2.41 Staged recognition of Knot's name symbolism — CANON DIRECTION
 
 The name symbolism is recognized in three stages. First, the Guardian of the First Tree explains that a tree knot can mark injury or scarring while also representing endurance and continued growth, without connecting the lesson to Knot. Later, Pikka privately recognizes the parallel with Knot's journey but does not reveal it prematurely. During the final revelation, Pikka shares her understanding and Knot makes the personal connection himself. The realization belongs to Knot; neither the Guardian nor Pikka assigns him an identity or destiny. The teaching should feel like natural knowledge about the First Tree rather than an obvious riddle. Exact dialogue, placement, and staging remain open.
 
 | 7.43 | 2026-12-09 | Recorded the approved staged recognition of Knot's name symbolism: the Guardian teaches the meaning of tree knots without identifying Knot; Pikka privately recognizes the parallel and waits; Knot understands the personal meaning himself during the final revelation. |
+| 7.44 | 2026-12-09 | Recorded the approved emotional reasons for Pikka's silence: respect for Knot's independence, concern about imposing expectations, and her need to understand the personal meaning before sharing it. |
