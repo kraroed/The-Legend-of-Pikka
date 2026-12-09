@@ -1872,3 +1872,18 @@ The final discovery also leaves a natural doorway for a possible sequel: a futur
 The precise final shot, whether nearby residents arrive before the scene ends, music, transition to credits, and any post-credits material remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the intended ending point and emotional function, not finalized cinematic staging or a sequel plan.
 
 - **7.60:** Recorded the approved direction to close the first game on the child's discovery of the seedling's first growth, leaving a hopeful sense of wonder and a possible sequel hook without defining a sequel.
+
+
+## 3.11 The emotional feeling of the final moments — APPROVED DIRECTION
+
+The final seconds of *The Legend of Pikka* should bring together peace, wonder, and hope:
+
+- **Peace:** The central journey reaches a meaningful resting point. The audience can feel that Knot and Pikka have come through a difficult adventure and that something important has been set right, even though the work of recovery continues.
+- **Wonder:** The subtle pulse through the Heartroot roots leaves a quiet reminder that Greenwood is alive and still holds mysteries beyond what the characters have discovered. It should invite curiosity, not introduce a sudden threat or undermine the emotional closure.
+- **Hope:** The child's gentle attention to the new shoot shows the next generation beginning to care for the future. The image suggests that renewal can continue through ordinary acts of stewardship.
+
+Together, these feelings should leave the player with a sense of completion and possibility: something important has been accomplished, while something beautiful is only beginning. The final emotional note is not a cliffhanger based on danger, but an open horizon grounded in peace, living mystery, and the promise of future care.
+
+The exact final image, camera movement, music, dialogue, and credits transition remain **PROPOSED / NEEDS AGREEMENT**. This decision defines the emotional destination of the ending, not its finalized cinematic execution.
+
+- **7.61:** Recorded the approved combined emotional goal for the ending: peace from the journey's conclusion, wonder from the Heartroot's subtle response, and hope through the child representing the future.
