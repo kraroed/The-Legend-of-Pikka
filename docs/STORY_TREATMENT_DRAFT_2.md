@@ -1611,3 +1611,16 @@ The meaning of Knot's name is foreshadowed through a sequence of discoveries, bu
 This structure allows the symbolism to be present and meaningful in retrospect while preserving the surprise. The Guardian's teaching should feel natural to its relationship with the First Tree, not like an obvious riddle about Knot. Pikka's recognition should emerge from observing Knot's choices and resilience. The exact dialogue, placement, and staging remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.43:** Recorded the approved staged recognition of Knot's name symbolism: the Guardian teaches the meaning of tree knots without identifying Knot; Pikka privately recognizes the parallel and waits; Knot understands the personal meaning himself during the final revelation.
+
+
+## 2.94 Pikka's reasons for waiting to share her recognition — APPROVED DIRECTION
+
+Pikka's decision not to tell Knot immediately about the parallel between his name and the First Tree's story has several connected emotional reasons:
+
+- **Respect for Knot's independence:** She wants Knot to discover and define the meaning of his own worth. She does not want to place an interpretation on him, even one she finds beautiful or affirming.
+- **Care about the burden of expectations:** She worries that revealing the symbolism too early could make Knot feel that he must live up to a role, ideal, or expectation attached to his name. His value must remain grounded in who he is and the choices he makes, not in a symbolic label.
+- **Her own emotional understanding:** The realization affects Pikka personally. She needs time to understand what it means to her, to Knot, and to their relationship before she can express it honestly.
+
+Her silence is an act of care and respect, not a contrived secret or a test. When she eventually shares her understanding during the final revelation, it should feel like an expression of trust and emotional honesty. Knot still makes the connection himself; Pikka does not define his identity or destiny for him. Exact dialogue and staging remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.44:** Recorded the approved emotional reasons for Pikka's silence: respect for Knot's independence, concern about imposing expectations, and her need to understand the personal meaning before sharing it.
