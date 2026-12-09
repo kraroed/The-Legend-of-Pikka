@@ -617,6 +617,7 @@ The interface is a prototype and should be restyled to match the final art direc
 35. Pikka's fleeting impression contains overlapping fragments of the ancient First Tree, several guardians gathered around it in apparent distress or disagreement, and an indistinct royal figure beside the mechanism bearing a symbol she recognizes. She senses grief and urgency but cannot identify the figure, understand the guardians' dispute, or reconstruct the past. The impression is fragmentary, not a complete or infallible historical record.
 36. After Pikka's impression, the First Tree's guardian recognizes that the experience is significant, shows quiet concern, and gently asks what Pikka saw and understood. The guardian deliberately withholds the full explanation, preserving Pikka's agency and the unresolved mystery. Exact dialogue and behavior remain open.
 37. When asked, Pikka describes all three fragments but hesitates when recounting the indistinct royal figure. She admits its symbol feels strangely familiar without knowing why. The guardian listens but neither confirms nor denies her suspicion or explains the symbol. Exact dialogue and reactions remain open.
+38. When Pikka mentions the familiar symbol, the guardian briefly stills, gently asks whether she has seen it elsewhere, and becomes quietly thoughtful. The guardian does not explain the symbol or reveal what the reaction means. The precise gesture, dialogue, and underlying memory remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
