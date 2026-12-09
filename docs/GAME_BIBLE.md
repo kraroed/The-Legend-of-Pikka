@@ -918,6 +918,19 @@ Over time, practical knowledge of the original network, its safeguards, and shar
 
 Knot reconstructs this generational history through physical evidence, partial records, and potentially conflicting community accounts. He remains the central investigator and does not activate the station or attempt an improvised restoration. Specific generations, decisions, distribution changes, and degrees of knowledge or responsibility remain unresolved.
 
+
+## 2.31 Different regional outcomes as water access declined — CANON DIRECTION
+
+The decline in water access affected communities differently according to local conditions, remaining infrastructure, knowledge, and capacity to adapt:
+
+- Some settlements were eventually abandoned when dependable water became unavailable or remaining became too difficult or dangerous. Their traces may include empty homes, overgrown fields, and neglected infrastructure; individual histories need not share one cause or timeline.
+- Other communities survived by developing or expanding alternatives such as local wells, reservoirs, and smaller independent systems. These provided some resilience but could require difficult maintenance, offer limited capacity, and increase isolation from the shared network.
+- Many communities lost shared channels, maintenance arrangements, and agreements that had helped protect their land and distribute responsibility. The loss of these protections could compound water shortages and land deterioration even where some local supply remained.
+
+These outcomes left distinct and sometimes conflicting regional memories: displacement and loss, ingenuity and self-reliance, or the failure of shared stewardship and the unequal consequences of its disappearance. Those memories shape present-day mistrust and differing priorities about whether and how the old network should be rebuilt. No single account represents every region.
+
+Knot encounters these histories through exploration, local people, and preserved physical evidence. The game should portray regional variation rather than treating every forgotten community as interchangeable. Pikka's wider investigation may connect local experiences to lost agreements and protections, while Knot remains the central playable perspective. Specific community identities, locations, timelines, departure causes, and local technologies remain unresolved.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -1007,3 +1020,4 @@ Knot reconstructs this generational history through physical evidence, partial r
 | 7.30 | 2026-12-09 | Recorded the approved interconnected original emergency: a failing spring, a community facing water deprivation, and a deteriorating Heartroot connection may have prompted the first intervention. Its authorship, authorization, effectiveness, fairness, and consequences remain unresolved. |
 | 7.31 | 2026-12-09 | Recorded the approved outcome of the original intervention: initial temporary success in protecting the threatened community, uneven water distribution that appears to have harmed another region, later modifications attempting to manage or correct the consequences, and continued Heartroot deterioration. Specific communities, knowledge, motives, and causal details remain unresolved. |
 | 7.32 | 2026-12-09 | Recorded the approved generational response: repeated attempts to correct the original intervention, preserve essential supplies, and respond to competing community needs produced mixed local outcomes. Knowledge was lost, inequalities and grievances accumulated, trust deteriorated, and the network became harder to repair; specific generations, decisions, and responsibility remain unresolved. |
+| 7.33 | 2026-12-09 | Recorded the approved varied regional outcomes of declining water access: some settlements were abandoned, others survived through alternative local systems but became more isolated, and many communities lost shared infrastructure and protections. Distinct regional memories and priorities persist; specific places, timelines, and causes remain unresolved. |
