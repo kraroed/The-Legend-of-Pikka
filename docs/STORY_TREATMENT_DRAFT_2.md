@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 5.1
+# The Legend of Pikka — Story Treatment Draft 5.2
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -717,3 +717,18 @@ This beat gives Pikka an active personal motivation to investigate the First Tre
 The exact dialogue, emotional staging, and next practical step in her investigation remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **5.1:** Recorded Pikka's approved emotional progression after the guardian's cryptic response: she is initially overwhelmed, asks questions once grounded, and becomes determined to discover the truth when complete answers are withheld.
+
+
+## 2.32 Pikka's first steps toward the truth — APPROVED DIRECTION
+
+The user approved a combined direction for what Pikka does after deciding to investigate her connection to the First Tree:
+
+- **She asks the guardian for guidance:** Pikka wants to understand the First Tree and learn how to interpret its responses. This is a request for help and understanding, not a demand for power or control.
+- **The guardian points toward forgotten royal history:** Rather than disclose the answers itself, the guardian suggests that old royal records and forgotten traditions may contain clues about the relationship between Pikka's lineage and the First Tree. The guardian's guidance opens a path for investigation without confirming the full truth.
+- **An immediate need interrupts the investigation:** Before Pikka can pursue the records fully, a pressing problem affecting the Greenwood's people requires her attention. She chooses to respond rather than place her personal mystery above the needs of others.
+
+This establishes three intertwined strands in Pikka's journey: learning to understand her experience, investigating the forgotten past, and acting on her responsibility to the people and the Greenwood. Her royal duty and personal discovery should deepen one another rather than compete as separate storylines.
+
+The exact emergency, location and affected community, the guardian's specific direction, the records' location, and the order and staging of later investigation remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **5.2:** Recorded Pikka's approved first steps: she asks the guardian for help understanding the First Tree, is directed toward forgotten royal records, and is interrupted by an urgent need among Greenwood communities.
