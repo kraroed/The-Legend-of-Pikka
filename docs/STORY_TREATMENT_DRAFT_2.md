@@ -1666,3 +1666,18 @@ After Knot's private realization with Pikka and the Guardian nearby, Pikka later
 The exact gathering, audience, wording, and community response remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes who shares the meaning and the emotional purpose of doing so, not finalized dialogue or ending staging.
 
 - **7.47:** Recorded the approved community revelation: Pikka shares a personal account of what Knot's journey taught her at a later gathering, helping the Greenwood understand tree-knot symbolism as resilience and renewal without making Knot perform or accept a public heroic role.
+
+
+## 2.98 The Greenwood responds through shared stories and renewal — APPROVED DIRECTION
+
+After Pikka shares what Knot's journey has taught her, the community's response unfolds as a collective progression rather than a ceremonial celebration of one individual.
+
+1. **Quiet reflection:** The gathering first falls into thoughtful silence. Residents take in Pikka's story and the meaning of resilience, survival, and continued growth.
+2. **Personal stories:** The silence gradually gives way to residents sharing their own experiences of hardship, loss, adaptation, and perseverance. Their stories show that the lesson belongs to the whole Greenwood; Knot's journey gives them a point of connection without overshadowing their own lives.
+3. **A shared act of renewal:** The gathering concludes with residents planting a tree together or nurturing a young tree already chosen for that purpose. The act expresses a collective commitment to healing, growth, and the Greenwood's future.
+
+The tree is not a monument to Knot and the gathering is not a public coronation. The gesture belongs to the community and reflects its shared responsibility for renewal. Knot is not required to speak or accept public recognition for the act to have meaning.
+
+The exact location, tree species, participants, and staging remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the emotional progression and symbolic purpose, not a finalized ending scene.
+
+- **7.48:** Recorded the approved community response to Pikka's story: quiet reflection grows into residents' personal accounts of perseverance and concludes with a shared act of planting or nurturing a tree as a commitment to collective renewal, not a monument to Knot.
