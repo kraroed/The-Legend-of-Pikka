@@ -1438,3 +1438,14 @@ This nine-word sentence is the leading working draft. It connects the seedling's
 **Status: PREFERRED / PROPOSED — NOT FINAL.** The sentence may still be refined. It is not locked final copy or an implemented ending until the user explicitly approves the exact wording.
 
 | 7.71 | 2026-12-09 | Recorded candidate 7 as the preferred working draft for the final line; exact wording remains open for refinement and approval. |
+
+
+## 2.70 Final ending line — APPROVED WORDING
+
+The exact closing line appearing after the ending image fades to black and a brief musical pause is:
+
+> Every new beginning grows from something we care for.
+
+**Status: FINAL APPROVED WORDING.** Preserve this sentence exactly, including punctuation, in future story, script, localization-source, and presentation work unless the user explicitly changes it. It links the child's seedling with the care shared by Greenwood's residents, leaving a tender, hopeful thought without stating a moral or promising effortless recovery.
+
+| 7.72 | 2026-12-09 | Approved the exact final closing line: “Every new beginning grows from something we care for.” |
