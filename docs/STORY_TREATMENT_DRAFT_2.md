@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 7.0
+# The Legend of Pikka — Story Treatment Draft 7.1
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -1004,3 +1004,18 @@ Together, these discoveries make the archive useful but unreliable as a complete
 The missing pages must not be treated as proof of a specific culprit or motive until further evidence emerges. The contradiction does not yet establish the exact terms of the agreement or settle the guardians' disagreement. The ancestor's identity, title, precise responsibility, the records' physical form, and the circumstances of the missing material remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.0:** Recorded the approved combined archive discovery: missing portions of the original agreement, tension between the official fair-and-voluntary account and older evidence of disagreement and unequal consequences, and an ancestor connected to a forgotten royal responsibility.
+
+
+## 2.51 The ancestor's forgotten responsibility — APPROVED DIRECTION
+
+The user approved a combined understanding of the royal ancestor's lost responsibility. It was neither merely ceremonial nor simply a political office. It joined **stewardship and diplomacy**:
+
+- **Stewardship of the shared living system:** The ancestor had a responsibility to help ensure that the Heartroot's benefits, resources, and burdens were considered across the Greenwood's communities. This was a duty of care and fair balance, not ownership of the Heartroot or authority to command it.
+- **Diplomatic relationship with guardians and communities:** The ancestor helped maintain agreements and trust among the royal family, the ancient guardians, and regional communities. The role required listening, negotiation, and keeping commitments across regions rather than issuing orders from Briarhaven.
+- **A tradition that outlived its purpose:** The responsibility may once have been represented by an ancient title, office, or ceremony. Over generations, its visible form or prestige may have survived while its practical obligations and meaning faded from royal tradition.
+
+This gives Pikka a meaningful family connection to the original agreement while making clear that the role was service, not dominion. Her discovery should prompt questions about how the responsibility was carried out, why it disappeared, and whether the old relationship can be renewed in a fairer form.
+
+The ancestor's identity, exact title, ceremony, authority and limits, concrete duties, and the circumstances by which the responsibility vanished remain **PROPOSED / NEEDS AGREEMENT**. This decision does not establish that the ancestor alone could control the Heartroot, prevent the Great Withering, or determine the guardians' choices.
+
+- **7.1:** Recorded the approved combined nature of the ancestor's forgotten responsibility: stewardship of the shared Heartroot system and diplomatic care for the relationship among the royal family, guardians, and regional communities, potentially expressed through an ancient title or ceremony.
