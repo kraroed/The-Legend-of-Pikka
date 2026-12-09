@@ -119,9 +119,49 @@ function foe(e,x,y){
   R(x-1,y-7,2,11,'#713c2c');R(x-6,y-3,3,1,'#e69a58');R(x+3,y-3,3,1,'#e69a58');
  }
 }
+
+const scenery=[
+ {kind:'tree',x:34,y:38},{kind:'tree',x:116,y:34},{kind:'tree',x:218,y:34},{kind:'tree',x:330,y:40},{kind:'tree',x:470,y:38},
+ {kind:'tree',x:30,y:190},{kind:'tree',x:92,y:302},{kind:'tree',x:224,y:306},{kind:'tree',x:340,y:304},{kind:'tree',x:478,y:196},
+ {kind:'bush',x:80,y:44},{kind:'bush',x:270,y:48},{kind:'bush',x:400,y:84},{kind:'bush',x:58,y:286},{kind:'bush',x:286,y:276},{kind:'bush',x:448,y:282},
+ {kind:'rock',x:74,y:82},{kind:'rock',x:248,y:52},{kind:'rock',x:388,y:142},{kind:'rock',x:114,y:250},{kind:'rock',x:430,y:238},
+ {kind:'stump',x:196,y:72},{kind:'stump',x:350,y:258},{kind:'sign',x:164,y:190},
+ {kind:'flower',x:42,y:116},{kind:'flower',x:90,y:112},{kind:'flower',x:278,y:92},{kind:'flower',x:322,y:180},{kind:'flower',x:188,y:284},{kind:'flower',x:460,y:110},{kind:'flower',x:390,y:290}
+];
+function drawScenery(camX,camY){
+ for(const p of scenery){
+  const x=Math.round(p.x-camX),y=Math.round(p.y-camY);
+  if(x<-30||x>W+30||y<-34||y>H+30)continue;
+  if(p.kind==='tree'){
+   ellipse(x,y+8,15,5,'#31563a');
+   R(x-3,y-2,6,13,'#70452d');R(x-2,y,2,10,'#a16a3e');
+   ellipse(x,y-8,13,11,'#285b3c');ellipse(x-7,y-6,8,8,'#367447');ellipse(x+7,y-5,8,8,'#397c49');
+   ellipse(x-2,y-13,8,6,'#4d8d50');ellipse(x+6,y-10,5,5,'#4b8950');
+   R(x-8,y-9,4,2,'#6ba35b');R(x+2,y-15,4,2,'#6ba35b');R(x+8,y-4,3,2,'#2c663f');
+   R(x-3,y+4,2,3,'#bd8a55');
+  }else if(p.kind==='bush'){
+   ellipse(x,y+3,11,4,'#315b3a');ellipse(x-5,y-2,7,6,'#39794a');ellipse(x+3,y-4,8,7,'#46894d');ellipse(x+8,y,6,5,'#2f6b42');
+   R(x-5,y-5,3,2,'#79ad62');R(x+2,y-8,3,2,'#75a95c');
+   R(x-1,y-1,2,2,'#d6c36c');
+  }else if(p.kind==='rock'){
+   ellipse(x,y+3,8,3,'#4b714b');poly([[x-8,y+2],[x-6,y-5],[x-2,y-9],[x+5,y-7],[x+9,y],[x+6,y+3]],'#777f73');
+   poly([[x-5,y-4],[x-2,y-8],[x+3,y-6],[x+1,y-3]],'#b3b5a0');R(x+3,y-2,3,2,'#626e64');
+  }else if(p.kind==='stump'){
+   ellipse(x,y+3,7,3,'#4c7545');R(x-5,y-5,10,8,'#71462d');R(x-4,y-7,8,3,'#c18a52');R(x-2,y-6,4,1,'#e1b77b');R(x-4,y+1,8,2,'#573a2a');
+   R(x+4,y-3,2,4,'#a56b3e');
+  }else if(p.kind==='sign'){
+   R(x-2,y-1,4,13,'#70462e');R(x-9,y-11,18,10,'#87572f');R(x-8,y-10,16,7,'#c28b4d');R(x-5,y-8,9,1,'#6d492e');R(x-5,y-5,7,1,'#6d492e');R(x-1,y-9,2,2,'#f0d08a');
+  }else if(p.kind==='flower'){
+   R(x,y+1,1,5,'#36784a');R(x-2,y+3,2,2,'#4e9851');R(x+1,y+2,2,2,'#4e9851');
+   R(x-2,y-2,2,2,'#f3d77f');R(x,y-4,2,2,'#f7e7a6');R(x+2,y-2,2,2,'#e7bd69');R(x,y-1,2,2,'#e5a94f');
+  }
+ }
+}
+
 function render(){
  const camX=Math.max(0,Math.min(MW*T-W,hero.x-W/2)),camY=Math.max(0,Math.min(MH*T-H,hero.y-H/2));R(0,0,W,H,'#4f8a54');
  for(let y=Math.floor(camY/T);y<=Math.ceil((camY+H)/T);y++)for(let x=Math.floor(camX/T);x<=Math.ceil((camX+W)/T);x++)tile(tiles[y]?.[x]??2,x,y);
+ drawScenery(camX,camY);
  [{x:58,y:54},{x:292,y:120},{x:300,y:260},{x:38,y:260}].forEach(p=>{let x=p.x-camX,y=p.y-camY;R(x,y,8,5,'#347447');R(x+2,y-3,4,4,'#e7c77b')});
  let cx=chest.x-camX,cy=chest.y-camY;R(cx-7,cy-5,14,10,chest.open?'#6b5137':'#9a5b2e');R(cx-8,cy-7,16,4,chest.open?'#8b704a':'#d29a4b');R(cx-1,cy-3,3,4,'#f4d36f');
  npcs.forEach(n=>{let x=n.x-camX,y=n.y-camY;npc(n,x,y);R(x-14,y-19,n.name.length*4+8,8,'#263b32');c.fillStyle='#f5e8bf';c.font='5px monospace';c.fillText(n.name,x-10,y-13)});
@@ -181,4 +221,6 @@ stick.addEventListener('touchstart',e=>{e.preventDefault();if(activeTouch===null
 stick.addEventListener('touchmove',e=>{e.preventDefault();for(const t of e.changedTouches)if(t.identifier===activeTouch){applyStickPoint(t.clientX,t.clientY);break}},{passive:false});
 function endTouch(e){for(const t of e.changedTouches)if(t.identifier===activeTouch){resetStick();break}e.preventDefault()}
 stick.addEventListener('touchend',endTouch,{passive:false});stick.addEventListener('touchcancel',endTouch,{passive:false});
-function resize(){let s=Math.min(innerWidth/W,innerHeight/H);canvas.style.width=Math.floor(W*s)+'px';canvas.style.height=Math.floor(H*s)+'px';canvas.style.position='absolute';canvas.style.left='50%';canvas.style.top='50%';canvas.style.transform='translate(-50%,-50%)'}window.addEventListener('resize',resize);resize();requestAnimationFrame(frame);
+function resize(){let s=Math.min(innerWidth/W,innerHeight/H);canvas.style.width=Math.floor(W*s)+'px';canvas.style.height=Math.floor(H*s)+'px';canvas.style.position='absolute';canvas.style.left='50%';canvas.style.top='50%';canvas.style.transform='translate(-50%,-50%)'}window.addEventListener('resize',resize);resize();
+if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(err=>console.warn('Service worker registration failed:',err)));
+requestAnimationFrame(frame);
