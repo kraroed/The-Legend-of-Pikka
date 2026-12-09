@@ -1320,3 +1320,16 @@ The combined emotional effect is completion with possibility: something importan
 The precise final image, camera movement, music, dialogue, and credits transition remain open. This is an approved emotional direction, not a finalized cinematic sequence or implemented ending.
 
 | 7.61 | 2026-12-09 | Recorded the approved combined emotional goal for the ending: peace from the journey's conclusion, wonder from the Heartroot's subtle response, and hope through the child representing the future. |
+
+
+## 2.60 The final scene focuses on the child, not the heroes — CANON DIRECTION
+
+The final scene of *The Legend of Pikka* belongs entirely to the child resident and the newly growing seedling. Knot and Pikka do not appear in this closing moment, whether as observers or participants.
+
+The child discovers the fresh shoot and unfolding leaf while doing ordinary chores that help tend the recovering land. They gently examine the growth, instinctively protect it, and share the discovery. The subtle Heartroot pulse remains a quiet sign of the seedling's connection to the living network. The child is the sole character focus of the final scene.
+
+This shift in perspective lets the heroes' central journey reach a resting point while placing the final image in the hands of the next generation. Knot and Pikka have helped make renewal possible, but the future they helped protect belongs to those who will continue caring for Greenwood. The ending's established peace, wonder, and hope are expressed through the child's ordinary act of stewardship rather than through a final appearance or recognition of the heroes.
+
+This does not change Knot's status as the main playable hero or Pikka's importance throughout the adventure. It defines only the final scene's focus. The transition into the scene, child's identity, exact composition, and credits treatment remain open. This is an approved narrative direction, not a finalized cinematic or implemented ending.
+
+| 7.62 | 2026-12-09 | Recorded the approved choice to end with the child and seedling alone, without Knot or Pikka appearing in the final scene. |
