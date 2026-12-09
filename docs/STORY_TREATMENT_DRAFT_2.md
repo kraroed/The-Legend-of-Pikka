@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 6.7
+# The Legend of Pikka — Story Treatment Draft 6.8
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -959,3 +959,18 @@ The guardian deliberately stops short of explaining what the agreement required,
 This connects royal history, the ancient guardians, and the wider Greenwood without prematurely resolving the Great Withering or the deeper Heartroot mystery. The symbol's exact design, the agreement's wording and purpose, its historical distribution, and the reasons its meaning was lost remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **6.7:** Recorded the approved combined historical clue: the symbol predates Briarhaven, marked an agreement with the ancient guardians, and appears in forgotten regions beyond the capital; the agreement's terms and later history remain unresolved.
+
+
+## 2.48 Pikka responds to the historical clue — APPROVED DIRECTION
+
+After learning that the royal symbol predates Briarhaven, marked an agreement between royal ancestors and the ancient guardians, and appears in forgotten regions beyond the capital, Pikka responds on three connected levels:
+
+- **Personal determination:** Pikka recognizes that her family's history may contain truths that were concealed, misunderstood, or lost. She resolves to investigate rather than accept the surviving official account as complete.
+- **A wider investigation:** She wants to visit or otherwise investigate the forgotten regions where the symbol remains. The symbol's presence beyond Briarhaven suggests that important evidence and living memories may survive outside the royal center.
+- **Responsibility to the Greenwood:** Pikka begins to see that the old agreement may be connected to the present suffering of distant communities. Discovering the truth is not only about her identity or family; it may help explain an injustice affecting the wider Greenwood.
+
+These reactions reinforce one another: Pikka's personal questions lead her outward, and her responsibility to the people gives the investigation a purpose beyond curiosity. She remains an active investigator and future participant in shaping a fairer relationship among the communities. She does not yet know the agreement's terms, the full cause of the Great Withering, or how the Heartroot can be restored.
+
+The exact dialogue, first destination, order of investigation, and evidence Pikka finds in the forgotten regions remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **6.8:** Recorded Pikka's approved combined response: personal determination to uncover her family's history, an intention to investigate forgotten regions where the symbol appears, and growing concern that the agreement may explain the Greenwood's wider suffering.
