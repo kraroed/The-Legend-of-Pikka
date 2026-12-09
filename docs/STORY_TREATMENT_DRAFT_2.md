@@ -1111,3 +1111,15 @@ Pikka's closer examination reveals a combination of three connected features:
 Together, these clues suggest that the original system embodied shared distribution, while its later operation became different from that design. The discovery does not establish the original agreement's exact rules, the mechanism's complete capabilities, or the motives and identities of those responsible. Those questions remain **PROPOSED / NEEDS AGREEMENT** and must be investigated through further evidence.
 
 - **7.8:** Recorded the approved waterway structure discovery: an ancient regulating mechanism, connected gates serving regional branches, and evidence of later alterations; timing, authorship, and intent remain unresolved.
+
+## 2.59 Partial activation of the altered waterway — APPROVED DIRECTION
+
+Pikka cautiously activates part of the altered regulating mechanism. The partial response creates three linked developments:
+
+- **The former water route becomes visible:** For a brief period, water moves through the old distribution pattern, revealing how the regional branches once connected and operated. This is a limited demonstration, not a permanent restoration.
+- **A fragment of historical information appears:** The mechanism reveals a small clue about its original purpose. It does not provide the complete agreement, explain every alteration, or identify who changed the system.
+- **The weakened system becomes unstable:** The partial activation disturbs the already fragile waterway and creates an immediate flow problem. Pikka must work with local residents and waterway specialists to contain it safely.
+
+The event combines investigation, environmental consequence, and community cooperation. Pikka does not solve the problem alone, and activating one mechanism does not repair the wider network or the Great Withering. The exact activation method, historical fragment, instability, containment task, and gameplay sequence remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.9:** Recorded the approved partial activation: a brief display of the former water route, a limited historical clue, and temporary instability requiring community cooperation.
