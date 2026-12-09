@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 3.2
+# The Legend of Pikka — Story Treatment Draft 3.3
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -434,3 +434,18 @@ The tree should balance grandeur, vitality, and visible hardship. Its appearance
 This visual direction is approved. Exact silhouette, scale, bark pattern, branch structure, foliage, lighting, and the design of the knot itself remain **PROPOSED / NEEDS AGREEMENT**. The knot should feel like a believable feature of living wood, not a carved symbol or a face-like marking.
 
 - **3.2:** Recorded the approved visual direction for the First Tree: magnificent and alive, visibly weathered by history, with a distinctive area of twisted growth around an ancient wound.
+
+
+## 2.13 The First Tree's guardian — APPROVED RELATIONSHIP DIRECTION
+
+The user approved a combined relationship between the ancient guardian and the First Tree. The guardian is:
+
+- **Protector:** The guardian has watched over the First Tree and helped safeguard it through generations.
+- **Caretaker:** The guardian tends to the tree and understands its living history, needs, and changes.
+- **Living companion:** The guardian shares a deep bond with the tree and has personally experienced its survival and suffering.
+
+This is not merely a keeper of historical records. The guardian's knowledge comes from a relationship lived over a very long time, giving the explanation of the tree's history personal weight. The relationship reaches back before the Great Withering.
+
+The exact guardian identity, species or form, name, personality, abilities, and the precise nature of the bond remain **PROPOSED / NEEDS AGREEMENT**. The guardian's bond should not imply ownership of the tree or unilateral control over Heartroot.
+
+- **3.3:** Recorded the approved combined relationship: the First Tree's guardian is its protector, caretaker, and deeply bonded living companion, with a relationship predating the Great Withering. Specific identity and bond mechanics remain open.
