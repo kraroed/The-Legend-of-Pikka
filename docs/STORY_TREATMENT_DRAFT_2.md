@@ -1087,3 +1087,15 @@ The regional leader explains that the community's hardship is not one isolated g
 These harms reinforce one another: weakened water systems contribute to declining land, while the loss of shared guardianship and regional support leaves the community with less ability to respond. The leader presents this as lived community experience, not a complete historical explanation. Pikka must compare it with other evidence and perspectives; the exact historical mechanisms, degree of intentional favoritism, local events, and testimony remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.6:** Recorded the approved interconnected consequences described by the regional leader: water deprivation, land deterioration, and abandonment of old protections under the forgotten arrangement.
+
+## 2.57 What the damaged waterway reveals — APPROVED DIRECTION
+
+Pikka's examination of the regional leader's damaged waterway reveals a **shared regional distribution network**. It once carried and distributed water among multiple communities rather than serving only one settlement. The evidence points to a combination of causes:
+
+- **Gradual natural failure:** Some channels and connected systems deteriorated as springs weakened and the wider natural balance faltered.
+- **Uneven redirection:** Other alterations appear to have redirected water so that its distribution became unequal between regions.
+- **Unresolved responsibility:** The physical evidence does not yet establish who made those changes, when each occurred, whether every redirection was intentional, or how the original agreement governed them.
+
+This discovery links the Great Withering's natural imbalance to historical choices and unequal consequences without reducing the crisis to either purely natural failure or a single deliberate act. Pikka must investigate further and compare physical evidence with records, guardian knowledge, and community testimony. The exact structure, route, evidence, chronology, and responsible parties remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.7:** Recorded the approved waterway discovery: a shared regional distribution network experienced gradual natural failure alongside apparent uneven redirection; timing, intent, and responsibility remain unresolved.
