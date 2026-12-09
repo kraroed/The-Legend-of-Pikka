@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 7.2
+# The Legend of Pikka — Story Treatment Draft 7.3
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -1034,3 +1034,18 @@ Her reaction should deepen her personal investment without making her reject her
 The precise scene, dialogue, evidence that sharpens her suspicions, and how she later acts on this determination remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.2:** Recorded Pikka's approved combined emotional response to the forgotten ancestral responsibility: sadness at the loss, suspicion and questions about why it disappeared, and determination to restore its purpose in a fairer new relationship rather than recreate the old system.
+
+
+## 2.53 Pikka's response to her suspicions — APPROVED DIRECTION
+
+Pikka follows a deliberate path before challenging the royal court:
+
+1. **Investigate discreetly:** She continues examining surviving records and clues without making a premature public accusation. She understands that the archive is incomplete and that suspicion is not proof.
+2. **Seek perspectives beyond the capital:** She consults ancient guardians and communities in forgotten regions. Their living memories, local evidence, and experiences may preserve parts of the history missing from royal records. These perspectives are not automatically identical or infallible; Pikka compares them with one another and with the archive.
+3. **Confront the court when evidence is stronger:** After gathering and comparing enough evidence, she brings her findings before the royal court and challenges the accepted account. The confrontation is based on evidence and the voices of affected communities, not an assumption that every member of her family or the court shares the same guilt.
+
+This makes Pikka an active investigator and gives communities beyond Briarhaven an essential voice in the history of the Greenwood. It also creates room for disagreement within the court and avoids treating the royal archive, guardians, or any one community as a single unquestionable authority.
+
+The first outside community, specific guardians consulted, evidence gathered, court participants, timing, and exact confrontation remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.3:** Recorded Pikka's approved investigative approach: discreet research, comparison with guardian and forgotten-region perspectives, then an evidence-based challenge to the royal court.
