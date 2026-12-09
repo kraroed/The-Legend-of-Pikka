@@ -1543,3 +1543,18 @@ A completed save slot displays a clear completion status and a small number of m
 The precise statistics, terminology, visual layout, and any additional detail revealed after selecting a save remain undecided and require later design approval.
 
 | 7.82 | 2026-12-09 | Approved completed save slots displaying completion status and a few meaningful statistics; exact metrics and presentation remain open. |
+
+
+## 2.81 Completed-save statistic categories — CANON DIRECTION
+
+Completed save slots should summarize the adventure using a concise balance of three statistic categories:
+
+- **Story progress:** major milestones and regions explored.
+- **Helping Greenwood:** communities helped and restoration efforts completed.
+- **Exploration:** secrets discovered, collectibles found, and optional areas explored.
+
+These categories acknowledge the player's narrative progress, meaningful contributions to Greenwood, and discoveries made beyond the critical path. They should communicate accomplishments without turning the save slot into an exhaustive checklist, score, speed ranking, or demand for complete optional collection. Completion status remains distinct from optional completion percentage.
+
+The exact counters, labels, limits, handling of partially completed activities, and visual layout remain undecided pending further design.
+
+| 7.83 | 2026-12-09 | Approved balanced completed-save statistics for story progress, helping Greenwood, and exploration; exact counters and presentation remain open. |
