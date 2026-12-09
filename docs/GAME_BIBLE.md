@@ -157,6 +157,20 @@ The user approved a combined identity for the ancient tree at the center of Knot
 This foundational identity is approved. Its exact name, appearance, location, the history of the knot, whether it visibly changes during restoration, and the precise nature of its Heartroot connection remain open. The tree did not choose Knot or cause his name.
 
 
+
+### 3.1.4 The First Tree — visual character — CANON DIRECTION
+
+The user approved a combination of three visual qualities for the First Tree:
+
+- **Magnificent and alive:** It feels like a thriving, extraordinary ancient tree, not a dead monument or ruined stump. Its life and presence are unmistakable.
+- **Weathered by history:** Bark, trunk, and branches show age and survival. Scars, weathering, and twisted growth suggest that it endured the Great Withering and many seasons before and after it.
+- **A distinctive knot around an ancient wound:** One remarkable area of the trunk shows how the tree grew around an old wound or lost branch. The grain twists around this feature, making it a natural part of the tree's strength and identity.
+
+The tree balances grandeur, vitality, and visible hardship. Its appearance communicates that survival did not mean remaining untouched; it continued to grow and became distinctive through what it endured.
+
+This visual direction is approved. Exact silhouette, scale, bark pattern, branch structure, foliage, lighting, and knot design remain open. The knot should look like a believable feature of living wood, not a carved symbol or face-like marking.
+
+
 ### 3.2 Princess Pikka — CANON ROLE
 
 Pikka is the princess character and the central rescue figure, analogous in broad narrative function to a classic fantasy princess. She is **not** the playable hero. Her detailed appearance, personality, abilities, history, and degree of agency in the story remain to be defined together. Do not assume she is passive or create final art before her design is agreed.
@@ -506,6 +520,7 @@ The interface is a prototype and should be restyled to match the final art direc
 13. Pikka's royal role is grounded in caretaking and protection of the kingdom's residents and the Greenwood's living natural systems. She knows her duty to Heartroot, but the deeper nature of her lineage's connection is a forgotten mystery revealed through the adventure; that discovery is one key to the final harmony, alongside the contributions of Knot, Shannon, the guardians, and regional communities. Specific lore and abilities remain open.
 14. Knot's hidden name symbolism is revealed only at the conclusion: an ancient guardian explains the tree, Pikka recognizes the connection to Knot, and the Greenwood's communities carry the meaning forward. The exact scene details remain open.
 15. The tree in Knot's final name revelation is the Greenwood's oldest living tree, directly connected to Heartroot and a survivor of the Great Withering. Its exact name, appearance, location, and detailed history remain open.
+16. The First Tree is magnificent and alive, visibly weathered by its long history, and bears a distinctive knot of twisted growth around an ancient wound. Exact visual details remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -570,6 +585,7 @@ These are deliberately unresolved. They are not assumptions:
 | 2.1 | 2026-12-08 | Recorded the approved hidden symbolism of Knot's name: a tree knot represents growth, survival, and resilience despite appearing like a flaw or scar. Its deeper meaning is revealed only at the conclusion and connects Knot's earned strength to the tree nourished by Heartroot. |
 | 2.2 | 2026-12-08 | Recorded the approved combined reveal: an ancient guardian explains the tree's significance, Pikka recognizes its connection to Knot, and the Greenwood's communities carry the symbolism forward. Final scene details remain open. |
 | 2.3 | 2026-12-08 | Defined the ancient tree in Knot's final revelation as the Greenwood's oldest living tree, directly connected to Heartroot and a survivor of the Great Withering. Exact name and scene details remain open. |
+| 2.4 | 2026-12-08 | Recorded the approved First Tree visual direction: magnificent and alive, weathered by history, with a distinctive knot formed by twisted growth around an ancient wound. Detailed visual design remains open. |
 
 ### How changes are approved
 
