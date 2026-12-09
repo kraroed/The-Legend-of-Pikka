@@ -78,6 +78,16 @@ The user has approved the following foundational story decisions:
 
 These are approved story directions. Specific guardian names, factions, chronology, exact mechanics of each sacrifice, and detailed events remain subject to collaborative development and must not be silently promoted to canon.
 
+### 2.8 The waterway regulator and regional gates — CANON DIRECTION
+
+The approved investigation reveals three connected features in the shared waterway network:
+
+- **Ancient regulating mechanism:** A purpose-built mechanism once helped regulate water movement through the network.
+- **Connected regional gates:** Multiple gates controlled branches serving separate communities, suggesting the original design distributed water across regions rather than serving only one settlement.
+- **Later alterations:** Parts of the original structures were modified, showing that the network's operation changed over time. Physical evidence does not yet establish who made the alterations, when, or whether each change was deliberate.
+
+The combined evidence suggests a system originally designed for shared distribution whose later operation diverged from that design. It does not establish the original agreement's exact rules, the mechanism's full capabilities, or the motives and identities of those responsible. Further evidence is required; these details remain **PROPOSED / NEEDS AGREEMENT**.
+
 ### 2.7 The shared waterway network — CANON DIRECTION
 
 The approved discovery at the regional community's damaged waterway reveals that it was part of a **shared distribution network serving multiple communities**. Evidence indicates a combination of:
@@ -759,6 +769,7 @@ These are deliberately unresolved. They are not assumptions:
 | 7.5 | 2026-12-09 | Recorded the approved regional leader response: guarded distrust, candid testimony about community suffering, and gradual cooperation earned through Pikka's listening and actions. Exact grievances and trust-building events remain unresolved. |
 | 7.6 | 2026-12-09 | Recorded the approved interconnected regional consequences of the forgotten arrangement: water deprivation, land deterioration, and abandonment of old protections. Exact historical mechanisms and local testimony remain unresolved. |
 | 7.7 | 2026-12-09 | Recorded the approved shared waterway discovery: a regional distribution network suffered gradual natural failure and apparent uneven redirection; chronology, intent, and responsibility remain unresolved. |
+| 7.8 | 2026-12-09 | Recorded the approved waterway mechanism and connected regional gates, plus evidence of later alterations; authorship, timing, and intent remain unresolved. |
 
 ### How changes are approved
 
