@@ -1150,3 +1150,12 @@ After Knot's private realization, Pikka later shares the lesson with the Greenwo
 The community responds to Pikka's story in three stages: first quiet reflection, then residents sharing personal experiences of hardship and perseverance, and finally a shared act of planting or nurturing a tree. The residents' stories make the lesson collective rather than allowing Knot's journey to overshadow theirs. The tree symbolizes the Greenwood's shared commitment to healing, growth, and renewal; it is not a monument to Knot or a public coronation. Knot is not required to speak or accept recognition. Exact location, species, participants, and staging remain open.
 
 | 7.48 | 2026-12-09 | Recorded the approved community response: quiet reflection, personal stories of perseverance, and a shared tree-planting or nurturing act symbolizing collective renewal rather than a monument to Knot. |
+
+
+## 2.47 The community's renewal tree — CANON DIRECTION
+
+The community's shared act of renewal takes the form of planting a **native tree chosen by the residents**, grown from a **seed connected to the First Tree**, in soil renewed by the restored waterway. The three elements are intentional and complementary: residents exercise local choice and stewardship; the seed carries a living connection to Greenwood's oldest history and the origin of the Heartroot; and the renewed soil makes the planting a consequence and symbol of the land's recovery.
+
+The tree is a shared commitment to Greenwood's future, not a monument to Knot, a royal emblem, or a replacement for the First Tree. Its meaning depends on the community's continued care as well as the planting itself. The exact native species, seed-gathering details, location, and staging remain open.
+
+| 7.49 | 2026-12-09 | Recorded the approved community renewal tree: a native species chosen by residents, grown from a seed connected to the First Tree, and planted in soil renewed by the restored waterway. The act joins local stewardship, ancient living history, and the land's recovery; exact species and staging remain open. |
