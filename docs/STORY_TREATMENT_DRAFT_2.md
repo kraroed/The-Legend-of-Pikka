@@ -1474,3 +1474,20 @@ Knot encounters these perspectives through exploration, artifacts, local histori
 The precise traditions, named communities, surviving records, and the extent to which each perspective is shared within a region remain **PROPOSED / NEEDS AGREEMENT**. The story should not reduce any community to a single opinion or make one group's memory inherently truthful or false.
 
 - **7.34:** Recorded the approved diversity of regional memories of the old water arrangement: some communities romanticize shared prosperity, others condemn exploitation and unequal burdens, and others preserve conflicting accounts that recognize both benefits and harms. No single perspective or source provides the whole history.
+
+
+## 2.85 Knot's investigation across records, memories, and physical evidence — APPROVED DIRECTION
+
+Knot investigates the forgotten history through three complementary kinds of evidence, encountered as part of his central adventure:
+
+- **Written records:** journals, inscriptions, damaged documents, maintenance notes, and other surviving texts can preserve details that living memory has lost. They may be incomplete, altered, biased, or difficult to interpret.
+- **Living memories:** descendants and present-day residents share family accounts, regional traditions, inherited warnings, and personal interpretations. These accounts reveal how events affected people, while also reflecting the limits and changes of memory across generations.
+- **Physical discoveries:** abandoned settlements, old channels, wells, reservoirs, repairs, and damaged infrastructure provide material clues. Their condition and construction can support or challenge written and spoken accounts, but physical traces may admit more than one explanation.
+
+Knot compares the sources rather than accepting any one as automatically authoritative. At times, a written record, a community's memory, and physical evidence reinforce one another. At other times, they conflict or leave gaps. A contradiction is not by itself proof that someone is lying: records may be incomplete or altered, memories may have changed over generations, and physical evidence may support multiple interpretations.
+
+This approach makes historical investigation an active part of gameplay. Exploration reveals material clues; conversations provide lived perspectives; and records help the player compare dates, claims, and responsibilities. The player should be able to distinguish what is directly observed, what is remembered or recorded, and what remains an interpretation. Knot remains the main playable hero and central investigator. Pikka's parallel research may connect discoveries to royal archives and guardian knowledge, but it does not displace Knot's adventure perspective.
+
+Specific documents, speakers, locations, evidence puzzles, and the order in which the three evidence types are encountered remain **PROPOSED / NEEDS AGREEMENT**. No single source should be made infallible, and the investigation should preserve uncertainty where the available evidence does not justify a definitive conclusion.
+
+- **7.35:** Recorded Knot's approved three-source investigation: compare written records, living memories, and physical discoveries; allow sources to reinforce or contradict one another; and treat contradictions as reasons to investigate rather than automatic proof of deception. Historical discovery remains integrated with Knot's central gameplay journey.
