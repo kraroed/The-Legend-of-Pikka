@@ -1250,3 +1250,18 @@ The two strands of work reinforce one another. Repairing local protections gives
 Pikka remains in Briarhaven coordinating residents and the local response while the contact team is away. Her work continues to matter to the story, but this sequence is experienced through Knot's playable journey. The precise route, individual repairs, hazards, discoveries, and the contact team's eventual findings remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.20:** Recorded the approved combined direction for Knot while the downstream contact team is away: help restore local protections and explore the damaged waterway, uncovering practical knowledge and clues about the obstruction through player-centered exploration. Pikka continues coordinating the local response; Knot remains the main playable hero.
+
+
+## 2.71 Knot's discoveries in the damaged waterway — APPROVED DIRECTION
+
+As Knot explores the accessible waterway and helps residents restore local protections, he uncovers three complementary kinds of evidence:
+
+- **Old maintenance infrastructure:** Knot finds tools, repair marks, and maintenance stations that suggest the waterway was once carefully maintained. These traces help him understand the practical work and local knowledge that kept the system functioning.
+- **A forgotten network branch:** Knot discovers an overlooked branch or passage leading toward another part of the ancient waterway system. It demonstrates that the local channel belongs to a wider network, but does not by itself establish how the branches were operated or why their condition changed.
+- **Clues around the obstruction:** Knot notices construction marks and materials around the obstruction. These details give the specialists concrete evidence to examine and compare, but do not yet identify who installed it, when it was placed, or what purpose it served.
+
+The discoveries reward careful exploration and connect the community's everyday maintenance practices to the larger waterway mystery. Knot gathers and recognizes the clues through the player's exploration and interactions; specialists and residents can help interpret them, but the player should not receive a complete explanation prematurely. The obstruction remains undisturbed while the team preserves the site and considers downstream effects.
+
+The exact appearance and location of the maintenance stations, the route and accessibility of the forgotten branch, the specific materials and marks, and what later evidence may establish remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.21:** Recorded the approved combined waterway discoveries for Knot: old maintenance infrastructure, a forgotten branch in the wider network, and physical construction clues around the obstruction. These discoveries deepen the mystery without identifying the obstruction's author, date, or purpose, and are experienced through Knot's player-centered exploration.
