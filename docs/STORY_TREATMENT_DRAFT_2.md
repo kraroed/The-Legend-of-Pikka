@@ -2142,3 +2142,14 @@ A save file is marked **Complete** when the player finishes the main story and r
 The completed-save statistics continue to report story progress, contributions to helping Greenwood, and exploration separately. Optional progress may therefore remain unfinished on a save that correctly carries the Complete status. The exact save-state transition, handling of interrupted credits, and technical implementation remain open.
 
 - **7.84:** Approved marking a save Complete after the main story and credits finish; optional restoration and exploration are not completion requirements.
+
+
+## 3.35 Post-completion progress tracking — APPROVED DIRECTION
+
+After the main story and credits have been completed, the player may continue playing on that save and make further progress in Greenwood. Restoration efforts, community assistance, secrets, collectibles, and optional areas may continue contributing to the save's adventure statistics as the player completes them.
+
+The save's **Complete** status continues to mean that Knot's main story and credits have been finished; it is not revoked or delayed by unfinished optional content. The statistics remain live records of the player's broader progress and can increase after the story is complete. This supports continued exploration without requiring a separate post-game mode or treating the ending as a barrier to optional activities.
+
+The exact post-credits return point, available activities, world-state behavior, and technical tracking implementation remain open for later design.
+
+- **7.85:** Approved continued post-completion play and updating restoration and exploration statistics on the completed save.
