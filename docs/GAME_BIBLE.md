@@ -793,6 +793,18 @@ The first limited repair uncovers a complication that links local work to the wi
 
 This discovery does not prove that the obstruction caused the regional imbalance or identify who installed it. The next repair method and the obstruction's function remain open pending further story decisions.
 
+
+## 2.16 Responding responsibly to the obstruction — CANON DIRECTION
+
+The team adopts a cautious response to the obstruction and the newly recognized downstream connection:
+
+- Residents and waterway specialists secure the shifting ground and establish a safe working area.
+- Specialists examine and document the obstruction in place without moving it. Its function, age, and authorship remain unknown.
+- A small group contacts the connected downstream community to learn about the condition of its water supply and any changes residents have noticed.
+- The team delays substantial flow changes until it better understands the likely consequences for both communities.
+
+Pikka supports the pause: a local repair must not quietly transfer the hardship to another community. The obstruction remains evidence to investigate, not something to remove without understanding its role. Specific findings, contact arrangements, and the downstream community's response remain open.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -867,3 +879,4 @@ This discovery does not prove that the obstruction caused the regional imbalance
 | 7.15 | 2026-12-09 | Recorded the community's approved request: restore immediate water access, investigate the wider network, and rebuild local protections in partnership with residents. |
 | 7.16 | 2026-12-09 | Recorded Pikka's coordinated response: organize residents, have waterway specialists assess the damaged channel, and begin a safe, limited repair while the wider investigation continues. |
 | 7.17 | 2026-12-09 | Recorded the approved combined complication: shifting ground exposes an unexplained obstruction, and a cautious release reveals a connection to another community's water supply; safety and downstream effects must be assessed before proceeding. |
+| 7.18 | 2026-12-09 | Recorded the approved cautious response: secure the site, inspect the obstruction without moving it, contact the downstream community, and delay substantial flow changes until consequences for both communities are understood. |
