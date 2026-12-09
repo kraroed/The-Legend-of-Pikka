@@ -1698,3 +1698,19 @@ The tree remains a shared symbol of resilience and a commitment to Greenwood's f
 The exact native species, seed-gathering details, planting location, and staging remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the symbolic relationship among community choice, the First Tree, and the restored land; it does not finalize botanical or scene details.
 
 - **7.49:** Recorded the approved community renewal tree: a native species chosen by residents, grown from a seed connected to the First Tree, and planted in soil renewed by the restored waterway. The act joins local stewardship, ancient living history, and the land's recovery; exact species and staging remain open.
+
+
+## 3.00 The Guardian entrusts the First Tree's seed to Pikka — APPROVED DIRECTION
+
+The seed for the community's renewal tree reaches the residents through an act of trust shared among the Guardian, Pikka, and the community.
+
+- **The Guardian entrusts the seed to Pikka:** The Guardian personally places the seed connected to the First Tree in Pikka's care. This is an expression of trust, not a transfer of ownership or authority over the First Tree.
+- **Pikka carries that trust to the residents:** Pikka brings the seed to the community and presents it in the spirit in which it was entrusted. Her role connects her renewed understanding of responsibility to the residents' own future; she does not dictate what they must plant or claim the tree as a royal possession.
+- **The community accepts and plants it together:** The residents choose to accept the seed and take part in planting it. Their shared choice and continuing care make the renewal their own.
+- **Knot's contribution remains central to the adventure, not ownership of the gift:** Knot's discoveries and actions helped make the restoration possible. He remains the main playable hero and the central adventuring perspective, but the seed is not a prize awarded to him, and the planting is not a tribute to him.
+
+This chain of trust complements the approved meaning of the tree: a native species chosen by the residents, grown from a seed connected to the First Tree, and planted in soil renewed by the restored waterway. The Guardian offers trust, Pikka carries it forward, and the community makes a collective commitment to nurture the future.
+
+The exact moment of entrusting, the Guardian's words, how Pikka presents the seed, and the planting's staging remain **PROPOSED / NEEDS AGREEMENT**. This is an approved character and thematic direction, not finalized dialogue or scene implementation.
+
+- **7.50:** Recorded the approved passage of the First Tree's seed: the Guardian entrusts it to Pikka, Pikka brings it to the residents, and the community accepts and plants it together. Knot's discoveries and actions make the restoration possible without making the seed his prize or the tree a tribute to him.
