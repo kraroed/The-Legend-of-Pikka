@@ -1525,3 +1525,12 @@ Show the subtly renewed Greenwood title-screen background only when the player l
 The exact completion-state flag, save-slot switching behavior, and technical persistence implementation remain to be specified.
 
 | 7.80 | 2026-12-09 | Approved the renewed title screen as save-specific: completed saves show it, while incomplete and new saves retain the original presentation. |
+
+
+## 2.79 New game after completion — CANON DIRECTION
+
+Starting a new game uses the original Greenwood title-screen presentation and original opening-world state. Completion state and renewed title-screen presentation remain associated with the completed save and do not carry over into the new playthrough. The completed save remains intact and continues to show its post-completion presentation when loaded.
+
+Exact save-slot management and reset behavior remain technical implementation details.
+
+| 7.81 | 2026-12-09 | Approved fresh-start behavior after completion: new games use the original title-screen and opening-world state, while the completed save retains its renewal state. |
