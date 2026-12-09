@@ -762,3 +762,20 @@ This response presents Pikka as an active leader who combines judgment, cooperat
 The specific specialists and their identities, rescue roles, alternate route, hazards, tools, rescue sequence, and gameplay mechanics remain **PROPOSED / NEEDS AGREEMENT**. The scene should preserve meaningful contributions from the community and avoid portraying Pikka as solely responsible for every successful action.
 
 - **5.4:** Recorded Pikka's approved rescue approach: organize the community, consult builders and waterway keepers, and personally explore an alternate route when the collapsed passage is unsafe.
+
+
+## 2.35 Discoveries along the alternate route — APPROVED DIRECTION
+
+The user approved a combination of three discoveries along Pikka's alternate route to the isolated residents:
+
+- **An abandoned waterway structure:** Pikka finds an old channel or water-control structure that indicates the stream once followed a different, deliberately managed course. Its original purpose and operation are not yet understood.
+- **Evidence of the guardians:** Ancient markings or remnants at the site suggest that guardians once protected, maintained, or were otherwise involved with this region. The clues do not yet explain which guardians acted here or what their responsibilities were.
+- **A forgotten royal symbol:** Pikka encounters an emblem or inscription connected to her family's royal history. She does not immediately understand its full meaning or recognize how it relates to the First Tree and Heartroot.
+
+Taken together, the discoveries suggest a forgotten relationship among the waterway, the guardians, and the royal lineage. They connect the immediate community crisis to the larger history Pikka has begun investigating, while leaving the underlying system, agreement, and historical events unresolved.
+
+The clues are discoveries, not answers. Their exact visual form, placement, age, condition, and interpretation; the structure's function; the identity and role of the guardians; and the meaning of the royal symbol remain **PROPOSED / NEEDS AGREEMENT**. The discoveries must not prematurely establish royal ownership or control of Heartroot, or explain the full Great Withering.
+
+Pikka's exploration still serves the rescue: the route must lead toward a practical way to reach the isolated residents, rather than turning the emergency into a detached lore excursion. The precise route, rescue use of the structure, and gameplay sequence remain open.
+
+- **5.5:** Recorded the approved combination of alternate-route discoveries: an abandoned waterway structure, evidence of guardian involvement, and a forgotten royal symbol. Together they suggest a shared history without resolving its mysteries.
