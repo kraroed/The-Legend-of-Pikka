@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 3.8
+# The Legend of Pikka — Story Treatment Draft 3.9
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -521,3 +521,19 @@ This flexibility should feel like an expression of the guardian's extraordinary 
 The exact size, range of variation, physical mechanism, whether the change is literal growth or an altered manifestation, costs or limitations, and how it is staged remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **3.8:** Recorded the approved variable scale and presence of the First Tree's guardian: normally larger than life, able to become smaller for close interaction, and able to reveal a far greater presence when protecting the First Tree.
+
+
+## 2.19 The First Tree's guardian — natural identity and silhouette — APPROVED DIRECTION
+
+The user approved an **original fusion** for the guardian's natural identity and silhouette:
+
+- The guardian should combine carefully selected animal, plant, and ancient natural influences into a distinctive being that belongs uniquely to the Greenwood.
+- Its design must not read as an ordinary member of a recognizable animal species, nor as a conventional humanoid tree.
+- Animal-inspired details may provide familiarity and expressive character; living organic elements should connect it to the First Tree and Heartroot.
+- The fusion should feel coherent and intentional, not like unrelated features assembled together.
+- The design must preserve the already approved qualities: graceful and elegant, ancient and organic, quietly majestic, visibly alive, and capable of a variable presence.
+- Its silhouette should be recognizable at a glance and remain legible in both its approachable, close-interaction presence and its much greater protective presence.
+
+This decision establishes the broad design language only. The specific animal influences, anatomy, proportions, face, limbs, surface materials, colors, adornments, movement, and final visual design remain **PROPOSED / NEEDS AGREEMENT**. No artwork or final model is approved by this decision alone.
+
+- **3.9:** Recorded the approved original-fusion direction for the guardian's natural identity: a coherent, distinctive combination of animal, plant, and ancient natural influences rather than a recognizable ordinary species or conventional humanoid tree.
