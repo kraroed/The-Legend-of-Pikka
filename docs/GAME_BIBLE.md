@@ -691,6 +691,7 @@ These are deliberately unresolved. They are not assumptions:
 | 3.9 | 2026-12-08 | Defined the approved first unmistakable connection: Pikka senses the First Tree's danger, responds instinctively from compassion, and receives a brief impression of its ancient past. The memory remains fragmentary; no sudden mastery, full heritage reveal, or new gameplay power is implied. |
 | 4.0 | 2026-12-08 | Recorded the approved fragments in Pikka's first ancient memory: the First Tree during the Great Withering, the guardians' disagreement, and an unidentified royal figure. The memory remains incomplete and does not imply ownership of Heartroot or inherited powers. |
 | 4.1 | 2026-12-08 | Recorded the approved ending of Pikka's first memory: impressions fade, the guardian gently helps her return, and the First Tree offers a final restrained sign of recognition. The scene confirms significance without explaining the mystery or granting control. |
+| 4.2 | 2026-12-08 | Recorded the guardian's approved response after Pikka's first connection: gentle reassurance followed by a cryptic acknowledgment of the First Tree's forgotten memories. Exact dialogue remains open; the guardian does not explain Pikka's lineage or the full Heartroot mystery. |
 
 ### How changes are approved
 
