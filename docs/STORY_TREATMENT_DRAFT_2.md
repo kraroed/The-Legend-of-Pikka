@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 2.4
+# The Legend of Pikka — Story Treatment Draft 2.5
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -247,7 +247,7 @@ Whether Shannon survives, reconciles, faces justice, or remains an unresolved fi
 4. What precise natural process caused the Heartroot imbalance, and what limits govern a safe restoration? The foundational cause is now established as a natural imbalance that forced the guardians into an extremely difficult choice.
 5. Should Shannon be redeemed, held accountable, or left with an ambiguous outcome?
 6. Which regional dungeons and bosses are essential to the main story, and which are optional?
-7. Knot and Pikka's relationship begins with their first meeting during the attack; further development of their trust and partnership remains open.
+7. Knot and Pikka's first encounter ends with Pikka staying behind to help trapped residents while Knot chooses to rescue another group in immediate danger. A collapsing passage and Shannon's forces separate them, and Pikka is captured. The exact staging and timing remain open.
 
 
 ## 2.4 Knot and Pikka — first meeting and relationship direction
@@ -266,6 +266,23 @@ Pikka must remain resourceful and consequential during the attack. She is not a 
 The precise staging, dialogue, immediate danger, reason for separation, and timing of the identity reveal remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **2.4:** Recorded the approved stranger-to-allies relationship premise and concealed-identity first meeting during Shannon's attack on Briarhaven. Detailed staging and later relationship development remain open.
+
+
+## 2.5 The separation — Pikka stays, Knot chooses to save others
+
+The user has approved a combined version of two story beats for the end of Knot and Pikka's first encounter:
+
+- **Pikka's deliberate choice:** During the attack on Briarhaven, Pikka refuses to abandon residents trapped behind a damaged passage. She stays to help organize and carry out their escape.
+- **Knot's impossible choice:** An opportunity to follow or help Pikka briefly presents itself, but another group of villagers faces immediate danger. Knot chooses to rescue them rather than pursue Pikka.
+- **The separation:** The attack damages or collapses the passage between them. Knot cannot return to Pikka. In the confusion, Shannon's forces capture her.
+- **What Knot knows:** He does not know whether Pikka escaped, was captured, or survived. He knows only that he could not reach her after choosing to save the villagers.
+- **What Pikka knows:** She has seen Knot choose the safety of others rather than abandon them. Her capture is not caused by Knot's selfishness or failure to care; both characters made protective choices under pressure.
+
+This moment establishes their compassion and agency while giving Knot a personal reason to continue searching. It must not imply that Pikka is helpless or that Knot alone determines her fate.
+
+The exact sequence of hazards, how the passage fails, the mechanics of the capture, and whether either character witnesses the other's final moments before separation remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **2.5:** Recorded the approved combined separation: Pikka stays to help trapped residents; Knot chooses to rescue another endangered group; a collapsing passage and the attack separate them, and Shannon's forces capture Pikka. Fine staging remains open.
 
 ## 13. Continuity and approval rules
 
