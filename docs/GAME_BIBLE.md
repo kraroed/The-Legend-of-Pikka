@@ -889,6 +889,15 @@ Other changes appear to be later. They may have expanded the first intervention,
 
 Knot documents and compares the apparent layers with maintenance marks, the partial map, local accounts, and connected infrastructure. He does not restore an earlier configuration or activate the station. The player investigates through Knot's exploration. The original emergency, exact sequence and dates, people, motives, and consequences remain unresolved.
 
+
+## 2.28 What Knot discovers about the original emergency — CANON DIRECTION
+
+The earliest alteration to the station may have been prompted by an interconnected emergency: a failing spring was threatening the water supply of a nearby community, while signs around the connected root and waterway system suggest a wider natural imbalance in the Heartroot. The evidence does not establish the spring's exact cause of failure, the community's identity, or the precise mechanism of the Heartroot deterioration.
+
+The first intervention may have been an attempt to prevent a local water crisis from becoming catastrophic. This makes its motivation potentially understandable without proving that it was authorized, effective, proportionate, or fair to other communities. It remains unknown whether the intervention restored the spring, protected the threatened settlement, shifted scarcity elsewhere, or worsened the wider imbalance. The original emergency does not explain every later alteration or the Great Withering by itself.
+
+Knot compares and records the partial evidence without activating the station or recreating the intervention. The player investigates through Knot's exploration, assembling a history from incomplete clues. The community's identity, original decision-makers, causes, effectiveness, fairness, and consequences remain unresolved.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -975,3 +984,4 @@ Knot documents and compares the apparent layers with maintenance marks, the part
 | 7.27 | 2026-12-09 | Recorded Knot's approved discovery of apparent deliberate bypassing or alteration of station safeguards. Human intervention is suggested, but author, timing, motive, and causal role remain unresolved; Knot documents the evidence without reversing or activating the station. |
 | 7.28 | 2026-12-09 | Recorded Knot's approved combined discovery of a redirected channel, disabled safety limiter, and bypassed community-authorization component. These suggest a substantial distribution change may have been enabled without normal safeguards; sequence, authorship, motive, beneficiaries, and causal consequences remain unresolved. |
 | 7.29 | 2026-12-09 | Recorded the approved layered chronology: an apparent early emergency intervention followed by later alterations that may have expanded, adapted, corrected, or complicated it. The emergency, people, sequence, motives, and consequences remain unresolved. |
+| 7.30 | 2026-12-09 | Recorded the approved interconnected original emergency: a failing spring, a community facing water deprivation, and a deteriorating Heartroot connection may have prompted the first intervention. Its authorship, authorization, effectiveness, fairness, and consequences remain unresolved. |
