@@ -1480,3 +1480,12 @@ Use a minimalist credits design with simple, elegant, readable text against dark
 This is an approved visual direction, not a finalized specification for typography, layout, credit order, background treatment, music, or timing. Those details remain open for production.
 
 | 7.75 | 2026-12-09 | Approved minimalist credits: elegant readable text on dark backgrounds with occasional subtle leaf details; avoid busy backgrounds and large illustrations. |
+
+
+## 2.74 Credits music — CANON DIRECTION
+
+During the minimalist credits, the gentle ending music should gradually grow into a fuller, uplifting arrangement of *The Legend of Pikka*'s main theme. The familiar theme provides emotional resolution and a sense of hope earned through the journey. Develop the arrangement gradually; it should feel warm and expansive without becoming abruptly loud, bombastic, or conventionally triumphant. Preserve the tenderness established by the final image and closing line.
+
+This establishes the musical direction only. Exact instrumentation, arrangement, tempo, duration, transition point, and ending cadence remain open for composition and production.
+
+| 7.76 | 2026-12-09 | Approved credits music to gradually develop from the gentle ending music into a fuller, uplifting arrangement of the main theme, warm and hopeful rather than bombastic. |
