@@ -1961,3 +1961,14 @@ The language should remain clear and understated rather than ornate or overly ex
 The exact sentence remains **PROPOSED / NEEDS AGREEMENT**. This decision approves the metaphorical approach and tone, not final wording or typography.
 
 - **7.67:** Recorded the approved metaphor for the final line: use the seedling's growth to express how care, kindness, and shared effort shape the future, in simple and memorable language.
+
+
+## 3.18 Length and rhythm of the final line — APPROVED DIRECTION
+
+The final written line should be one concise sentence, with a target of roughly 8–12 words. This is a guide rather than a rigid count: natural rhythm, clarity, and emotional resonance take priority over meeting an exact word limit.
+
+The sentence should be brief enough to sit quietly on the black screen and leave space for the music and final image to linger in the player's mind. It must still express a complete thought, drawing on the seedling's growth as a metaphor for how care, kindness, and shared effort shape the future. Avoid padding, elaborate phrasing, or a slogan-like construction.
+
+The exact sentence remains **PROPOSED / NEEDS AGREEMENT**. This decision sets the preferred length and reading rhythm, not final copy or typography.
+
+- **7.68:** Recorded the approved length direction for the final line: approximately 8–12 words, with natural rhythm and emotional meaning taking priority over a strict count.
