@@ -1538,3 +1538,19 @@ Knot remains the main playable hero and central investigator. Pikka and other ch
 The exact hint tiers, triggers, timing, accessibility options, and degree of explicitness remain **PROPOSED / NEEDS AGREEMENT**. This establishes the approved direction, not a completed hint system or implementation.
 
 - **7.38:** Recorded the approved combined hint approach: environmental cues, journal guidance, and optional character conversations provide progressively clearer support while preserving player-led deduction. Exact tiers, triggers, and implementation remain open.
+
+
+## 2.89 Revisitable case histories in Knot's journal — APPROVED DIRECTION
+
+Knot's journal preserves completed investigations as organized, revisitable case histories. Completing an investigation does not close off the evidence or make the first interpretation permanently final:
+
+- **Preserved evidence:** Each case history can retain the clues, written records, physical discoveries, and important conversations gathered during the investigation.
+- **Player-created connections:** The history preserves the connections players made among evidence, along with the conclusions or theories they reached at the time. It should remain clear which elements are observed evidence, which are claims from a source, and which are player interpretations.
+- **Unresolved questions:** Questions and uncertainties left open at the time remain visible rather than being silently converted into settled facts.
+- **Reconsideration after new discoveries:** Players can revisit earlier cases when later evidence changes the picture, review previous connections, and reconsider earlier conclusions. The journal should support the evolving investigation rather than treating an initial answer as irrevocable.
+
+This approach gives the player a coherent record of Knot's investigative journey and makes the Greenwood's history feel like a mystery that can become clearer over time. Knot remains the main playable hero and central investigator; the case history is a tool for following his discoveries, not a replacement for exploration and deduction.
+
+The exact case-history layout, how revisions and changing theories are displayed, and whether the game tracks multiple competing conclusions remain **PROPOSED / NEEDS AGREEMENT**. This is an approved design direction, not a completed journal implementation.
+
+- **7.39:** Recorded the approved revisitable case-history approach: preserve evidence, player-created connections, conclusions, and unresolved questions; allow players to reconsider earlier interpretations when new discoveries emerge. Exact presentation and implementation remain open.
