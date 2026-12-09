@@ -11,6 +11,7 @@ This folder is the permanent in-repository archive for generated, commissioned, 
 5. Use descriptive, stable filenames. Suggested pattern: `subject-purpose-version-status.ext` (for example, `knot-four-direction-sprite-sheet-v01-review.png`).
 6. Prefer lossless PNG for pixel art and sprite sheets. Keep SVG only when vector source is intentional. Never use JPEG for pixel-art masters.
 7. Record frame size, row/column layout, direction order, animation names, transparent-background expectations, and any crop/padding rules for every sprite sheet.
+9. The current art standard is polished, high-detail sprite art based on the clean, clear Knot reference: crisp contours, rich dimensional shading, expressive faces, readable silhouettes, and consistent rendering across every asset. Do not force assets into a low-resolution SNES/16-bit look.
 8. Do not delete old approved art. Mark it superseded and link to the replacement.
 
 ## Suggested organization
@@ -30,4 +31,4 @@ These are organizational categories; create subfolders as needed. The master des
 | ART-KNOT-001 | `../knot-sprites.svg` | Knot prototype sprite sheet; 40×40 cells, 4 columns × 4 rows; rows down, left, right, up; reddish copper tunic and cap | Current prototype palette; **not approved as final art** |
 | ART-KNOT-002 | `characters/knot-sprite-sheet-v01-green-superseded.svg` | Previous green-clad Knot sheet, retained to preserve the design history | Superseded; do not use for new game art |
 
-Add every new render here and in the corresponding section of the game bible. Keep generated concept art distinct from production sprite sheets.
+Add every new render here and in the corresponding section of the game bible. Keep generated concept art distinct from production sprite sheets. The newly selected Knot reference establishes the quality direction; it is a visual target, not yet an engine-ready animation sheet.
