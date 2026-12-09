@@ -1310,3 +1310,20 @@ Together, these clues suggest that the waterway system depended on cooperation a
 The full map, exact maintenance obligations, the complete wording and scope of the warning, and the fairness or enforcement of the historical arrangement remain **PROPOSED / NEEDS AGREEMENT**. The markings do not authorize Knot to operate the station or alter water flow before downstream consequences are understood.
 
 - **7.24:** Recorded the approved combined reading of the station's markings: a partial multi-community distribution map, symbols suggesting shared maintenance responsibilities, and a warning about changing or isolating waterway branches. Missing and damaged information leaves the system's exact operation and fairness unresolved.
+
+
+## 2.75 What the station's warning reveals — APPROVED DIRECTION
+
+The warning preserved on the control station connects three kinds of consequence that can follow when part of the waterway network is changed or isolated:
+
+- **Physical instability:** Altering a branch can affect connected channels and infrastructure, creating instability beyond the place where the change is made.
+- **Natural imbalance:** Disrupting water distribution can affect springs, soil, and the wider Heartroot system. The warning treats waterways as part of a living network rather than independent channels.
+- **Unequal consequences between communities:** A decision that benefits one settlement or region can deprive another community of water or protection on which it depends.
+
+The surviving wording suggests that the ancient system was intended to prevent local decisions from endangering the wider network. It does not explain exactly how those safeguards operated, who had authority to enforce them, how communities participated in decisions, or why the protections eventually failed. The warning is evidence of a recognized systemic risk, not proof that the old arrangement successfully prevented every harmful decision or treated all communities fairly.
+
+Knot interprets the warning by comparing it with the partial distribution map, maintenance symbols, obstruction, and physical condition of the forgotten branch. The player remains central to connecting these clues. The warning reinforces the need to understand downstream effects before any unfamiliar control is operated or water flow is changed.
+
+The complete wording, technical meaning of the safeguards, historical enforcement, and reasons for the system's failure remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.25:** Recorded the approved combined interpretation of the station warning: physical instability, natural imbalance, and unequal consequences between communities are connected risks. The surviving wording suggests safeguards against local decisions endangering the wider network, while their exact operation, enforcement, and failure remain unresolved.
