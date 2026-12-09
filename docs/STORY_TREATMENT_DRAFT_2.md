@@ -2064,3 +2064,12 @@ As the minimalist credits progress, the gentle ending music should gradually dev
 This approves the musical direction, not the exact arrangement, instrumentation, tempo, duration, transition point, or final cadence. Those composition and implementation details remain open.
 
 - **7.76:** Approved a gradual development of the gentle ending music into a fuller, uplifting arrangement of the game's main theme during the credits, remaining warm and earned rather than bombastic.
+
+
+## 3.27 Musical conclusion of the credits — APPROVED DIRECTION
+
+At the end of the minimalist credits, the fuller, uplifting arrangement of the main theme should reach a warm, satisfying musical resolution. After that resolution, let one soft note linger briefly, then fade naturally into silence. The ending should feel complete while leaving a final breath of wonder and emotional space. Avoid an abrupt cutoff or an overly grand finale.
+
+The exact note, harmony, instrumentation, sustain length, fade curve, and synchronization with the final credit remain open for composition and production.
+
+- **7.77:** Approved a combined credits ending: the main theme resolves warmly, followed by one soft lingering note that fades into silence.
