@@ -687,6 +687,7 @@ These are deliberately unresolved. They are not assumptions:
 | 3.5 | 2026-12-08 | Recorded the guardian's approved relationship expression: physical affection and care, intuitive awareness, and ancient tending rituals, without ownership or control. Exact gestures and practices remain open. |
 | 3.6 | 2026-12-08 | Recorded the First Tree's approved response language: subtle natural movement, visible recognition, and restrained Heartroot resonance. Exact presentation and triggers remain open. |
 | 3.7 | 2026-12-08 | Recorded who can perceive and understand the First Tree's responses: ordinary signs are visible to all, the guardian understands intuitively, and Pikka's deeper understanding grows gradually through her Heartroot connection. |
+| 3.8 | 2026-12-08 | Recorded how Pikka's deeper understanding first emerges: subtle signs in quiet moments, clearer recognition through emotional connection, and a first unmistakable expression when the First Tree is endangered. This is discovery, not sudden power or control; specific scenes and abilities remain open. |
 
 ### How changes are approved
 
