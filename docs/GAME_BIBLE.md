@@ -1170,3 +1170,14 @@ Knot's discoveries and actions help make the restoration possible, and he remain
 This direction complements the established renewal tree: a native species chosen by residents, grown from a seed connected to the First Tree, and planted in soil renewed by the restored waterway. Exact dialogue, the moment of entrusting, presentation, and staging remain open.
 
 | 7.50 | 2026-12-09 | Recorded the approved passage of the First Tree's seed: the Guardian entrusts it to Pikka, Pikka brings it to the residents, and the community accepts and plants it together. Knot's discoveries and actions make the restoration possible without making the seed his prize or the tree a tribute to him. |
+
+
+## 2.49 The seed represents possibility and shared responsibility — CANON DIRECTION
+
+The Guardian's handoff of the First Tree's seed to Pikka is quiet and personal rather than ceremonial. As the seed is offered, the First Tree responds subtly: a gentle pulse through its roots briefly connects the tree, Pikka, and the Heartroot. This response conveys a living connection, not a magical guarantee or an instant solution.
+
+The Guardian explains that the seed cannot promise a better future or prevent hardship by itself. Its future depends on the choices, cooperation, and continued care of the community that receives it. The gift is an expression of trust in their capacity to nurture renewal, not certainty about the outcome.
+
+This moment continues the approved chain: the Guardian entrusts the seed to Pikka, Pikka brings it to the residents, and the community chooses to plant and care for it together. Exact wording, visual effects, and staging remain open.
+
+| 7.51 | 2026-12-09 | Recorded the approved seed-handoff moment: a quiet personal gesture from the Guardian, a subtle First Tree/Heartroot response, and an explanation that the seed offers possibility rather than a guaranteed solution; the community's choices and care determine its future. |
