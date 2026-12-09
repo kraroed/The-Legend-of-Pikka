@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 7.1
+# The Legend of Pikka — Story Treatment Draft 7.2
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -1019,3 +1019,18 @@ This gives Pikka a meaningful family connection to the original agreement while 
 The ancestor's identity, exact title, ceremony, authority and limits, concrete duties, and the circumstances by which the responsibility vanished remain **PROPOSED / NEEDS AGREEMENT**. This decision does not establish that the ancestor alone could control the Heartroot, prevent the Great Withering, or determine the guardians' choices.
 
 - **7.1:** Recorded the approved combined nature of the ancestor's forgotten responsibility: stewardship of the shared Heartroot system and diplomatic care for the relationship among the royal family, guardians, and regional communities, potentially expressed through an ancient title or ceremony.
+
+
+## 2.52 Pikka's emotional response to the forgotten responsibility — APPROVED DIRECTION
+
+Pikka's response combines grief, suspicion, and resolve:
+
+- **Sadness over the loss:** She feels the weight of a tradition that once connected her family to the guardians and the Greenwood's communities. Its disappearance represents more than a forgotten title; it means an important relationship and responsibility were allowed to fade.
+- **Questions about how it was lost:** She begins to wonder why the responsibility disappeared, whether her family knowingly abandoned it, and how later generations allowed the relationship to become unequal. These are questions, not conclusions: she does not yet know who was responsible or what happened.
+- **Determination to do better:** Pikka wants to recover the purpose of the responsibility, but she does not intend to restore the old arrangement unchanged. She wants to understand its failures and help create a more honest, fair, and shared relationship among the royal family, guardians, and regional communities.
+
+Her reaction should deepen her personal investment without making her reject her family or assume guilt before she has evidence. It reinforces the larger resolution: the Greenwood must learn from its past and build something better, not simply return to the old system.
+
+The precise scene, dialogue, evidence that sharpens her suspicions, and how she later acts on this determination remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.2:** Recorded Pikka's approved combined emotional response to the forgotten ancestral responsibility: sadness at the loss, suspicion and questions about why it disappeared, and determination to restore its purpose in a fairer new relationship rather than recreate the old system.
