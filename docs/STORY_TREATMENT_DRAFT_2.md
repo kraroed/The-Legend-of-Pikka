@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 5.2
+# The Legend of Pikka — Story Treatment Draft 5.3
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -732,3 +732,18 @@ This establishes three intertwined strands in Pikka's journey: learning to under
 The exact emergency, location and affected community, the guardian's specific direction, the records' location, and the order and staging of later investigation remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **5.2:** Recorded Pikka's approved first steps: she asks the guardian for help understanding the First Tree, is directed toward forgotten royal records, and is interrupted by an urgent need among Greenwood communities.
+
+
+## 2.33 The urgent crisis that interrupts Pikka's investigation — APPROVED DIRECTION
+
+The user approved a combined community emergency that makes the Great Withering's gradual effects tangible:
+
+- **A failing waterway:** A stream that sustains a nearby woodland settlement is drying up. Homes, crops, and local wildlife depend on it, so its decline threatens the community's everyday life.
+- **Unstable ground and a collapsed passage:** As the water recedes, weakened ground contributes to the collapse of a passage used by the settlement. The precise physical chain and geology remain to be developed, but the collapse is connected to the waterway's failure rather than an unrelated accident.
+- **Residents trapped or isolated:** The collapse leaves some residents cut off and in need of help. Pikka responds to the immediate danger before returning to her personal investigation.
+
+The crisis should communicate the Great Withering through consequences people can see and feel, not through a lecture. It gives Pikka a concrete opportunity to demonstrate her responsibility to the kingdom's people and the living Greenwood. The emergency is one local expression of the broader natural imbalance, not proof that the entire crisis can be solved by repairing one stream or passage.
+
+The settlement's name and species makeup, the stream and passage layout, the exact cause and mechanics of the ground failure, the number and identities of residents, the rescue sequence, and any gameplay objectives remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **5.3:** Recorded the approved combined emergency: a sustaining stream dries, weakened ground contributes to a passage collapse, and residents are trapped or isolated. The crisis makes the Great Withering's gradual impact immediate and personal.
