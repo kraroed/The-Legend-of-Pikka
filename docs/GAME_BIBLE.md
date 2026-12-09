@@ -63,6 +63,21 @@ Use the following as a planning framework, not locked story:
 
 The exact inciting incident, Shannon's identity and motives, Pikka's agency and role, region names, dungeon sequence, supporting cast arcs, and ending remain open for collaborative agreement.
 
+
+
+### 2.4 The Great Withering and Ancient Guardians — CANON DIRECTION
+
+The user has approved the following foundational story decisions:
+
+- **The Great Withering:** A natural imbalance—combining failing underground springs, excessive Heartroot growth in some places, and disruption of the natural renewal cycle—forced the ancient guardians to make an extremely difficult decision. Present-day effects develop gradually.
+- **Divided guardians:** The guardians did not agree about the decision or its consequences. Their disagreement led to different fates: some became dormant, some disappeared, and the possibility that some remain alive is retained.
+- **Nature of the guardians:** They are extraordinary woodland beings with recognizable animal identities and a deep connection to Heartroot and natural forces. They are not ordinary animals and not generic, interchangeable spirits.
+- **The Ancient Order:** There was a larger order of guardians and a smaller ruling council. The council made the Great Withering decision; the larger order was not necessarily unanimous. The exact number, membership, ranks, and titles are not established.
+- **Different sacrifices:** The guardians' fates involve a combination of physical transformation into Heartroot, surrendering power, binding themselves to regions or Heartroot channels, and refusal or departure. The specific guardians and precise mechanics are still to be developed.
+- **Shannon's connection:** Shannon's motivation combines personal experience growing up in a forgotten region, a family legacy of unsuccessful reform, and firsthand witness to suffering in other communities. Shannon sincerely seeks to end the injustice; a secret desire for power is not the motivation.
+
+These are approved story directions. Specific guardian names, factions, chronology, exact mechanics of each sacrifice, and detailed events remain subject to collaborative development and must not be silently promoted to canon.
+
 ### 2.3 World-building principles — CANON
 
 - The world is a woodland fantasy setting populated by anthropomorphic mammals, birds, reptiles, and insects.
@@ -444,6 +459,7 @@ These are deliberately unresolved. They are not assumptions:
 | 1.1 | 2026-12-08 | Agreed Knot's signature tunic and pointed cap change from green to reddish copper; preserved the former green sprite sheet as a superseded archive version and updated the current prototype sheet and character canon. |
 | 1.2 | 2026-12-08 | Replaced the SNES/16-bit visual target with a polished, high-detail sprite-art direction based on the clean, clear Knot reference render. This is the quality standard for all characters, environments, items, effects, and UI. |
 | 1.3 | 2026-12-08 | Recorded the expanded Knot animation concept sheet as ART-KNOT-003, including its intended animation groups and requirement to preserve source art before deriving engine assets. Archived the original PNG in the user's ChatGPT Library; repository binary upload is still outstanding. |
+| 1.4 | 2026-12-08 | Added approved Great Withering, Ancient Order, guardian fate/nature/sacrifice, and Shannon-background story directions; unapproved specifics remain proposed. |
 
 ### How changes are approved
 
