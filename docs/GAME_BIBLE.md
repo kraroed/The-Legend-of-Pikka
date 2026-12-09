@@ -1079,4 +1079,12 @@ Exact hint tiers, triggers, timing, accessibility options, and explicitness rema
 
 | 7.36 | 2026-12-09 | Recorded the approved combined evidence gameplay: a journal organizes discoveries, environmental deduction rewards player observation, and evidence unlocks further locations, conversations, and objectives. Guidance should support without automatically solving mysteries; exact interface and mechanics remain open. |
 | 7.37 | 2026-12-09 | Recorded the approved journal approach: automatic organization and concise summaries paired with player-created connections among clues, records, and conversations. The journal preserves uncertainty and does not present unproven theories as facts; exact interface and mechanics remain open. |
+
+## 2.37 Revisitable case histories in Knot's journal — CANON DIRECTION
+
+Knot's journal preserves completed investigations as revisitable case histories. Each history can retain discovered clues, records, physical evidence, important conversations, player-created evidence connections, conclusions or theories reached at the time, and unresolved questions. Players can return to earlier cases when new discoveries change the picture, review previous connections, and reconsider their conclusions. The journal should distinguish observed evidence, source claims, and player interpretations rather than treating an earlier theory as permanently established. Knot remains the main playable hero and central investigator.
+
+The exact case-history layout, display of revised interpretations, and support for multiple competing conclusions remain open. This is an approved design direction, not a completed implementation.
+
 | 7.38 | 2026-12-09 | Recorded the approved combined hint approach: environmental cues, journal guidance, and optional character conversations provide progressively clearer support while preserving player-led deduction. Exact tiers, triggers, and implementation remain open. |
+| 7.39 | 2026-12-09 | Recorded the approved revisitable case-history approach: preserve evidence, player-created connections, conclusions, and unresolved questions; allow players to reconsider earlier interpretations when new discoveries emerge. Exact presentation and implementation remain open. |
