@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 6.5
+# The Legend of Pikka — Story Treatment Draft 6.6
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -931,3 +931,16 @@ This preserves Pikka's agency and curiosity while allowing the guardian's restra
 The exact questions, dialogue, how Pikka notices the guardian's reluctance, and how firmly she states her intention to return remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **6.5:** Recorded Pikka's approved combined response: she asks direct questions, recognizes the guardian's reluctance, explains the symbol feels personal and possibly familial, and chooses to investigate while intending to revisit the subject.
+
+
+## 2.46 The guardian offers three paths toward the truth — APPROVED DIRECTION
+
+The user approved a combined next step after Pikka explains that the familiar royal symbol feels personal and possibly connected to her family. The guardian does not disclose the symbol's full meaning, but offers three complementary ways for Pikka to continue her investigation:
+
+- **A limited historical clue:** The guardian shares a small piece of history associated with the symbol. The clue is deliberately incomplete and does not disclose the symbol's full royal significance, identify the indistinct figure, or settle the question of Pikka's heritage.
+- **Forgotten records and traditions:** The guardian directs Pikka toward old royal archives, records, or traditions that may preserve context lost from current accounts. Research remains an active task for Pikka rather than an answer handed to her.
+- **Learning from the First Tree:** The guardian encourages Pikka to continue observing the First Tree and learning to understand its responses. This is a gradual relationship and discovery, not instant mastery or control of Heartroot.
+
+Together, these paths connect **history, research, and Pikka's growing connection with the First Tree**. They give her several ways to pursue the truth while preserving the guardian's restraint and the mystery around the royal symbol. The exact clue, records, research sequence, and learning practices remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **6.6:** Recorded Pikka's approved three-part investigation path: a limited historical clue from the guardian, direction toward forgotten royal records and traditions, and continued learning from the First Tree.
