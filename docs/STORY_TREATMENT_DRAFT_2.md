@@ -1265,3 +1265,18 @@ The discoveries reward careful exploration and connect the community's everyday 
 The exact appearance and location of the maintenance stations, the route and accessibility of the forgotten branch, the specific materials and marks, and what later evidence may establish remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.21:** Recorded the approved combined waterway discoveries for Knot: old maintenance infrastructure, a forgotten branch in the wider network, and physical construction clues around the obstruction. These discoveries deepen the mystery without identifying the obstruction's author, date, or purpose, and are experienced through Knot's player-centered exploration.
+
+
+## 2.72 What Knot finds along the forgotten network branch — APPROVED DIRECTION
+
+Knot's exploration of the forgotten branch reveals three connected clues:
+
+- **A partially collapsed passage:** The route beyond the branch is partly blocked by a collapse. Signs suggest that some portion of the passage or infrastructure may remain intact farther in, but the route is unsafe to enter without careful assessment. The collapse is not treated as proof of deliberate sabotage.
+- **An old control station:** Near the branch, Knot finds a control station whose surviving features suggest it once regulated the distribution of water between multiple communities. Its exact operating method, original settings, and relationship to the nearby obstruction are not yet understood.
+- **Signs of more recent activity:** Knot notices disturbed material, marks, or other traces that appear newer than the original construction. They suggest that someone visited or worked on this branch at a later time, but do not establish who, when, why, or whether the activity was authorized or harmful.
+
+Together, the findings leave several possibilities open: the branch may have been abandoned, periodically maintained, or deliberately altered at some point. Knot gathers the evidence through exploration and observation; residents and specialists can help assess the passage and interpret the control station without claiming certainty beyond what the clues support. The team continues to protect the unstable site and avoids operating unfamiliar controls or making substantial water changes before understanding the downstream effects.
+
+The precise condition of the passage, the control station's design and capabilities, the nature and age of the newer traces, and the identity or intentions of anyone responsible remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.22:** Recorded the approved combined discoveries along the forgotten branch: a partially collapsed passage with possible intact infrastructure beyond, an old control station that appears to have regulated distribution among communities, and signs of more recent activity. Whether the branch was abandoned, maintained, or deliberately altered remains unresolved.
