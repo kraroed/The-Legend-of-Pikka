@@ -1333,3 +1333,20 @@ This shift in perspective lets the heroes' central journey reach a resting point
 This does not change Knot's status as the main playable hero or Pikka's importance throughout the adventure. It defines only the final scene's focus. The transition into the scene, child's identity, exact composition, and credits treatment remain open. This is an approved narrative direction, not a finalized cinematic or implemented ending.
 
 | 7.62 | 2026-12-09 | Recorded the approved choice to end with the child and seedling alone, without Knot or Pikka appearing in the final scene. |
+
+
+## 2.61 The final image and fade — CANON DIRECTION
+
+The final image combines three established elements:
+
+1. **The leaf:** The seedling's tiny leaf catches the sunlight as it finishes unfolding toward the light.
+2. **The Heartroot:** Nearby roots send one final gentle pulse through the earth. This is a quiet sign of connection, not a dramatic magical burst, a guarantee of recovery, or a complete explanation of the living network's remaining mysteries.
+3. **The child's hands:** The child carefully shelters the young growth, protecting what has only just begun.
+
+The screen then fades to black. The child and seedling remain the sole focus; Knot and Pikka do not appear in this final image. The composition expresses peace through stillness, wonder through the Heartroot's subtle response, and hope through the next generation's act of care.
+
+The sequence should feel intimate and unhurried. The child does not control the Heartroot, and the image does not promise that the tree or Greenwood will recover without continued care. It closes the first game's central journey while leaving the future open.
+
+Exact framing, duration, animation, sound, music, and credits transition remain open. This is an approved final-image direction, not a completed cinematic or implemented ending.
+
+| 7.63 | 2026-12-09 | Recorded the approved final image: sunlight catches the unfolding leaf, the Heartroot gives one final gentle pulse, and the child shelters the seedling before the screen fades. |
