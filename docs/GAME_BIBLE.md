@@ -605,6 +605,7 @@ The interface is a prototype and should be restyled to match the final art direc
 23. The guardian has an original fused natural identity, combining coherent animal, plant, and ancient woodland influences into a distinctive being that is neither an ordinary animal nor a conventional humanoid tree. Specific influences and final design remain open.
 24. The guardian's eyes are warm, compassionate, and expressive in ordinary moments; subtly luminous when connected to the First Tree; and intensely powerful when defending it. The exact eye design, color, light behavior, and animation remain open.
 25. The guardian's voice is warm and approachable in ordinary conversation, deep and resonant when sharing ancient history, and powerful and commanding when protecting the First Tree. The exact vocal qualities, cadence, and sound design remain open.
+26. The guardian moves gracefully and fluidly in ordinary moments, slowly and deliberately when conveying ancient wisdom, and with surprising agility when protecting the First Tree. Exact gait, posture, mechanics, and animation remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -679,6 +680,7 @@ These are deliberately unresolved. They are not assumptions:
 | 3.1 | 2026-12-08 | Recorded the guardian's approved original-fusion identity: a coherent, distinctive blend of animal, plant, and ancient woodland influences, without reducing it to an ordinary species or conventional humanoid tree. Specific features and final artwork remain open. |
 | 3.2 | 2026-12-08 | Recorded the guardian's approved eye-expression direction: warm and compassionate normally, subtly luminous through its connection to the First Tree, and intensely powerful when defending it. Exact eye design and effects remain open. |
 | 3.3 | 2026-12-08 | Recorded the guardian's approved voice direction: warm and approachable in ordinary conversation, deep and resonant when sharing ancient history, and powerful and commanding when protecting the First Tree. Exact vocal qualities and sound design remain open. |
+| 3.4 | 2026-12-08 | Recorded the guardian's approved movement direction: graceful and flowing normally, deliberate when conveying ancient wisdom, and surprisingly agile when protecting the First Tree. Exact body mechanics and animation remain open. |
 
 ### How changes are approved
 
