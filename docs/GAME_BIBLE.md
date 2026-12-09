@@ -693,6 +693,7 @@ These are deliberately unresolved. They are not assumptions:
 | 4.1 | 2026-12-08 | Recorded the approved ending of Pikka's first memory: impressions fade, the guardian gently helps her return, and the First Tree offers a final restrained sign of recognition. The scene confirms significance without explaining the mystery or granting control. |
 | 4.2 | 2026-12-08 | Recorded the guardian's approved response after Pikka's first connection: gentle reassurance followed by a cryptic acknowledgment of the First Tree's forgotten memories. Exact dialogue remains open; the guardian does not explain Pikka's lineage or the full Heartroot mystery. |
 | 4.3 | 2026-12-08 | Recorded Pikka's approved reaction: initial overwhelm, questions once grounded, and a self-directed determination to uncover the truth when the guardian cannot give a complete answer. |
+| 4.4 | 2026-12-08 | Recorded Pikka's approved first steps: she asks the guardian for help understanding the First Tree, is directed toward forgotten royal records, and responds to an urgent need among Greenwood communities before she can investigate fully. |
 
 ### How changes are approved
 
