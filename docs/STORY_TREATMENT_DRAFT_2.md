@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 2.9
+# The Legend of Pikka — Story Treatment Draft 3.0
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -384,3 +384,24 @@ The revelation should feel like the audience finally understands a meaning that 
 The exact scene, speaker, visual metaphor, and wording of the final revelation remain **PROPOSED / NEEDS AGREEMENT**. No specific origin for who gave Knot his name has been established.
 
 - **2.9:** Recorded the approved hidden symbolism of Knot's name: a tree knot may look like a flaw or scar but represents growth, survival, and resilience; its meaning is understood only at the conclusion and connects Knot's earned strength to the tree nourished by Heartroot.
+
+
+## 2.10 Knot's name revelation — combined reveal approach — APPROVED DIRECTION
+
+The user selected a combined approach for bringing the hidden meaning of Knot's name to light:
+
+1. **The ancient guardian explains the tree:** Near the conclusion, an ancient guardian explains the history or significance of an extraordinary tree nourished by Heartroot. Its trunk bears a knot that might once have been mistaken for damage or a flaw, but the tree endured, grew around its wound, and made that place part of its distinctive strength.
+2. **Pikka recognizes the connection:** Pikka sees the parallel with Knot. She understands that his ordinary-sounding name has quietly carried the story's central image of survival, adaptation, and growth. The recognition should feel personal and earned, not like a revelation of destiny.
+3. **The Greenwood gives the meaning a legacy:** In the aftermath, the communities Knot helped come to understand the symbolism in their own way. The name becomes a shared emblem of resilience and the strength that can grow through hardship—not a royal title or a new honorific imposed on Knot.
+
+This is an approved reveal structure, not a finalized scene. The exact guardian, tree, setting, dialogue, staging, and how the communities express the symbolism remain **PROPOSED / NEEDS AGREEMENT**.
+
+**Story safeguards:**
+- The name is not magical, prophetic, or evidence that Knot was secretly chosen.
+- The guardian explains the tree; the guardian does not declare Knot destined for greatness.
+- Pikka makes the personal connection; the communities give the idea a broader legacy.
+- Knot's greatness remains the result of his actions, resilience, and choices to protect others.
+- Keep the meaning largely unspoken before the ending so the audience can recognize it at the same time the characters do.
+- Knot remains simply Knot. The meaning deepens the name; it does not replace it with a title.
+
+- **3.0:** Recorded the approved combined conclusion approach: an ancient guardian explains the tree's significance, Pikka recognizes the connection to Knot, and the Greenwood's communities carry the symbolism forward. The final scene details remain open.
