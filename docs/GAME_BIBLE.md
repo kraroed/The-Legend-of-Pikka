@@ -620,6 +620,7 @@ The interface is a prototype and should be restyled to match the final art direc
 38. When Pikka mentions the familiar symbol, the guardian briefly stills, gently asks whether she has seen it elsewhere, and becomes quietly thoughtful. The guardian does not explain the symbol or reveal what the reaction means. The precise gesture, dialogue, and underlying memory remain open.
 39. Pikka initially asks what the guardian knows about the symbol and why it reacted. Sensing the guardian's reluctance, she explains that the symbol feels personal and may connect to her family. She agrees to investigate it herself but makes clear she intends to return to the subject. Exact dialogue and staging remain open.
 40. The guardian offers Pikka three complementary paths toward understanding the familiar royal symbol: a limited historical clue without revealing its full royal significance; research through forgotten royal archives and traditions; and continued observation and gradual learning from the First Tree. These paths combine history, research, and Pikka's growing connection with the tree. The exact clue, records, research sequence, and learning practices remain open.
+41. The guardian's approved limited historical clue establishes that the familiar symbol predates Briarhaven as the royal capital, was associated with an agreement between royal ancestors and the ancient guardians, and appears in forgotten regions beyond the capital. The guardian does not reveal the agreement's terms, why it was abandoned or forgotten, or the symbol's full significance to Pikka. Exact symbol design and historical details remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -719,6 +720,7 @@ These are deliberately unresolved. They are not assumptions:
 | 5.6 | 2026-12-09 | Recorded the approved guardian reaction to the familiar royal symbol: a brief stillness, a gentle question, and quiet thoughtfulness without explanation. The cause and exact expression remain open. |
 | 5.7 | 2026-12-09 | Recorded Pikka's approved response to the guardian's reluctance: direct questions, a personal explanation of the symbol's possible family connection, and a self-directed investigation with the intention to revisit the subject. Exact dialogue remains open. |
 | 5.8 | 2026-12-09 | Recorded the guardian's approved three-part guidance for Pikka: a limited historical clue, research in forgotten royal records and traditions, and continued learning from the First Tree. Exact details remain open. |
+| 5.9 | 2026-12-09 | Recorded the approved historical clue: the royal symbol predates Briarhaven, marked an agreement with the ancient guardians, and appears in forgotten regions beyond the capital. The agreement's terms and later history remain unresolved. |
 
 ### How changes are approved
 
