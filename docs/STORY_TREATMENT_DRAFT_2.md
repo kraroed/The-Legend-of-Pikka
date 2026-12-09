@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 4.3
+# The Legend of Pikka — Story Treatment Draft 4.4
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -597,3 +597,18 @@ Together, these expressions should make the guardian's relationship with the Fir
 The exact gestures, forms of intuitive perception, ritual practices, their origins, and any visible or audible effects remain **PROPOSED / NEEDS AGREEMENT**. No specific magical ability or ritual outcome is established by this decision.
 
 - **4.3:** Recorded the approved combined expression of the guardian's relationship with the First Tree: physical affection and care, intuitive awareness, and meaningful ancient tending rituals.
+
+
+## 2.24 The First Tree's responses to its guardian — APPROVED DIRECTION
+
+The user approved a combination of three layers through which the First Tree responds to its guardian:
+
+- **Everyday physical responses:** subtle movements such as leaves rustling, branches swaying, and roots shifting gently. These keep the tree's presence alive without making every interaction overtly magical.
+- **Visible recognition during meaningful interactions:** foliage may turn toward the guardian, and branches may seem to welcome its touch. These responses communicate familiarity and connection while remaining recognizably tree-like.
+- **Deeper Heartroot resonance during ancient or emotional moments:** restrained light and organic patterns may travel through the bark and connected roots, suggesting the deeper living network and the significance of the moment.
+
+The First Tree remains unmistakably a living tree, not a human-like character. These responses communicate recognition and feeling without establishing ordinary speech, human-like behavior, or control by the guardian. The tree's responses are expressions of its own living nature and relationship, not proof that the guardian owns or commands it.
+
+The exact visual language, intensity, frequency, triggers, sound design, and limits of these responses remain **PROPOSED / NEEDS AGREEMENT**. No specific dialogue or independent sentience mechanics are established by this decision.
+
+- **4.4:** Recorded the approved combined response language of the First Tree: subtle natural movement, visible recognition in meaningful interactions, and restrained Heartroot resonance during ancient or emotional moments.
