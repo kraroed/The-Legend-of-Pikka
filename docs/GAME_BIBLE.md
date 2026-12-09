@@ -483,7 +483,9 @@ These are deliberately unresolved. They are not assumptions:
 | 1.1 | 2026-12-08 | Agreed Knot's signature tunic and pointed cap change from green to reddish copper; preserved the former green sprite sheet as a superseded archive version and updated the current prototype sheet and character canon. |
 | 1.2 | 2026-12-08 | Replaced the SNES/16-bit visual target with a polished, high-detail sprite-art direction based on the clean, clear Knot reference render. This is the quality standard for all characters, environments, items, effects, and UI. |
 | 1.3 | 2026-12-08 | Recorded the expanded Knot animation concept sheet as ART-KNOT-003, including its intended animation groups and requirement to preserve source art before deriving engine assets. Archived the original PNG in the user's ChatGPT Library; repository binary upload is still outstanding. |
-| 1.4 | 2026-12-08 | Added approved Great Withering, Ancient Order, guardian fate/nature/sacrifice, and Shannon-background story directions; unapproved specifics remain proposed. |\n| 1.5 | 2026-12-08 | Recorded the approved combined Heartroot resolution: ecological restoration, a shared regional agreement, and transformation of the network to prevent recurrence of the old injustice. Specific mechanisms and ending details remain open. |
+| 1.4 | 2026-12-08 | Added approved Great Withering, Ancient Order, guardian fate/nature/sacrifice, and Shannon-background story directions; unapproved specifics remain proposed. |
+| 1.5 | 2026-12-08 | Recorded the approved combined Heartroot resolution: ecological restoration, a shared regional agreement, and transformation of the network to prevent recurrence of the old injustice. Specific mechanisms and ending details remain open. |
+| 1.6 | 2026-12-08 | Recorded Knot and Pikka's approved relationship premise: strangers who first meet during the Briarhaven attack without initially knowing each other's identities; both actively contribute to the encounter. |
 
 ### How changes are approved
 
