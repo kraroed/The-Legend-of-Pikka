@@ -2118,3 +2118,18 @@ A save slot for a completed playthrough should display an explicit completion st
 The displayed details must belong to the selected save file. They should communicate meaningful progress and accomplishments, not encourage rushing or reduce the adventure to a score. The exact statistics, labels, layout, and whether further details appear after selecting the save remain open for a later decision and production design.
 
 - **7.82:** Approved showing completion status and a few meaningful adventure statistics on completed save slots; exact statistics and presentation remain to be defined.
+
+
+## 3.33 Completed-save statistic categories — APPROVED DIRECTION
+
+The small set of statistics shown for a completed save should represent a balanced view of the adventure across three complementary categories:
+
+- **Story progress:** major story milestones reached and regions explored.
+- **Helping Greenwood:** communities helped and restoration efforts completed.
+- **Exploration:** secrets discovered, collectibles found, and optional areas explored.
+
+Together, these categories recognize the central story, Knot's positive impact on Greenwood, and the player's curiosity beyond the main path. Keep the presentation concise and meaningful; it is not a score, speed ranking, or exhaustive checklist, and it should not imply that optional collection is required to have completed the adventure.
+
+The exact counters, names, display limits, treatment of partially completed activities, and save-menu layout remain open for later design and implementation.
+
+- **7.83:** Approved a balanced set of completed-save statistics covering story progress, helping Greenwood, and exploration.
