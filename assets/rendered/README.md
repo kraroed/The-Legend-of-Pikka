@@ -1,0 +1,32 @@
+# Rendered artwork archive
+
+This folder is the permanent in-repository archive for generated, commissioned, and approved visual references for **The Legend of Pikka**.
+
+## Rules
+
+1. Keep original rendered outputs here. Do not overwrite an approved image when making revisions; add a new versioned file.
+2. A rendered concept is not automatically an approved in-game asset. Record its status in `docs/GAME_BIBLE.md` and in the asset manifest below.
+3. Do not silently redesign established characters. Changes to character identity, silhouette, clothing, palette, proportions, or role require agreement and a canon-document update.
+4. Keep source renders at their original resolution and quality. Engine-ready sprite sheets, atlases, optimized images, and derived crops belong beside the source or in the runtime asset folder, with a clear link back to the source render.
+5. Use descriptive, stable filenames. Suggested pattern: `subject-purpose-version-status.ext` (for example, `knot-four-direction-sprite-sheet-v01-review.png`).
+6. Prefer lossless PNG for pixel art and sprite sheets. Keep SVG only when vector source is intentional. Never use JPEG for pixel-art masters.
+7. Record frame size, row/column layout, direction order, animation names, transparent-background expectations, and any crop/padding rules for every sprite sheet.
+8. Do not delete old approved art. Mark it superseded and link to the replacement.
+
+## Suggested organization
+
+- `characters/` — Knot, Princess Pikka, named NPCs, enemies, bosses, portraits, expressions, animation sheets.
+- `environments/` — biome concepts, tilesets, terrain, buildings, props, backgrounds, lighting references.
+- `items/` — weapons, tools, collectibles, quest objects, upgrades, inventory icons.
+- `ui/` — HUD, menus, dialogue frames, icons, maps, typography treatments.
+- `concepts/` — mood boards, composition studies, exploratory renders not yet approved.
+
+These are organizational categories; create subfolders as needed. The master design record is [../..//docs/GAME_BIBLE.md](../../docs/GAME_BIBLE.md).
+
+## Asset manifest
+
+| Asset ID | File | Subject / connection | Status |
+|---|---|---|---|
+| ART-KNOT-001 | `../knot-sprites.svg` | Legacy Knot sprite sheet; 40×40 cells, 4 columns × 4 rows; rows down, left, right, up | Existing prototype asset; **not approved as final art** |
+
+Add every new render here and in the corresponding section of the game bible. Keep generated concept art distinct from production sprite sheets.
