@@ -864,6 +864,13 @@ Knot finds traces of three complementary safeguards associated with the old cont
 
 Together, these clues suggest that the system balanced technical limits, shared responsibility, and the health of a living network. They do not establish how any safeguard worked in detail, whether every community had a meaningful voice, whether the safeguards were effective in practice, or how they became damaged or ineffective. Knot discovers and compares the traces through player-centered exploration. He does not activate unfamiliar controls or bypass incomplete safeguards while the passage and downstream waterways may remain unstable.
 
+
+## 2.25 Evidence that safeguards were deliberately bypassed — CANON DIRECTION
+
+Knot finds physical evidence that at least some control-station safeguards were deliberately bypassed or altered, with traces distinguishable from ordinary wear or gradual environmental deterioration. The exact physical form of the evidence remains open. This establishes possible human intervention but does not identify who made the changes, when, or why.
+
+Possible explanations remain open: an attempt to redirect water, an effort to respond to an urgent repair or crisis, or another purpose not yet understood. The evidence alone is not proof of malicious intent, sabotage, or responsibility for the region's suffering. Knot documents and compares the altered components but does not reverse them, reconnect them, or activate the station. The player discovers the evidence through Knot's exploration; specialists may assess the physical changes without supplying an unsupported conclusion about motive or authorship. Downstream effects and site stability remain concerns.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -947,3 +954,4 @@ Together, these clues suggest that the system balanced technical limits, shared 
 | 7.24 | 2026-12-09 | Recorded the approved combined interpretation of the control station's markings: a partial multi-community distribution map, shared maintenance symbols, and a warning about changes to water flow or isolated branches. Missing information leaves operation and fairness unresolved. |
 | 7.25 | 2026-12-09 | Recorded the approved combined interpretation of the station warning: physical instability, natural imbalance, and unequal consequences between communities are connected risks. The surviving wording suggests safeguards against local decisions endangering the wider network, while their exact operation, enforcement, and failure remain unresolved. |
 | 7.26 | 2026-12-09 | Recorded Knot's approved combined discovery of physical, community, and natural safeguards associated with the control station. The traces suggest a balance of technical limits, shared responsibility, and Heartroot health; exact operation, historical effectiveness, and later failure remain unresolved. |
+| 7.27 | 2026-12-09 | Recorded Knot's approved discovery of apparent deliberate bypassing or alteration of station safeguards. Human intervention is suggested, but author, timing, motive, and causal role remain unresolved; Knot documents the evidence without reversing or activating the station. |
