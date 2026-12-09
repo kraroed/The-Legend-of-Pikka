@@ -1,0 +1,437 @@
+# The Legend of Pikka — Game Bible & Development Canon
+
+> **Living project specification.** This document records the agreed creative direction, story anchors, character canon, game systems, technical connections, and decisions for The Legend of Pikka. It is intended to be updated as we develop the game together.
+>
+> **Change control:** Established facts are marked **CANON**. Current prototype behavior is marked **IMPLEMENTED PROTOTYPE** and is not automatically a final design decision. Unconfirmed ideas are marked **PROPOSED / NEEDS AGREEMENT**. Do not silently convert a proposal into canon. When a change is agreed, update this document and its change log in the same development milestone.
+
+- Project: The Legend of Pikka
+- Primary playable hero: Knot
+- Princess: Pikka
+- Current web entry point: `index.html`
+- Current gameplay module: `src/pixel-game.js`
+- Rendered art archive: `assets/rendered/`
+- Legacy Knot sheet: `assets/knot-sprites.svg`
+- Browser build: GitHub Pages at [https://kraroed.github.io/The-Legend-of-Pikka/](https://kraroed.github.io/The-Legend-of-Pikka/)
+
+---
+
+## 1. Creative vision and pillars
+
+### 1.1 Core identity — CANON
+
+The Legend of Pikka is an original woodland fantasy action-adventure. Its visual target is a polished, richly detailed **2D pixel-art game inspired by the readability, atmosphere, and environmental richness of classic 16-bit top-down action-adventures**. It must remain an original world with original character designs, names, sprites, story, maps, items, and music.
+
+The intended experience combines:
+- Exploration through a connected woodland fantasy world.
+- Real-time action combat with readable enemy tells and responsive controls.
+- Character-led storytelling, quests, dialogue, and memorable NPCs.
+- Discoverable equipment and meaningful upgrades.
+- Environmental puzzles and progression gates.
+- A warm, inviting woodland identity contrasted with dangerous reptile and insect factions.
+
+### 1.2 Visual quality bar — CANON
+
+- Pixel art must be authored as deliberate pixel clusters, not runtime geometric stand-ins.
+- Characters, enemies, terrain, buildings, props, effects, and interface must share one coherent pixel scale, palette logic, lighting direction, outline treatment, and shading language.
+- Character silhouettes must be immediately recognizable at native gameplay size.
+- Animation must visibly communicate walking direction, idle behavior, attacks, damage, and special actions.
+- The game must not ship rough placeholder sprites or procedural circles/polygons as if they were finished character or environment art.
+- Image-generation outputs are source visual references until reviewed and explicitly approved. Engine-ready sprites need correctly aligned frames and transparent backgrounds.
+
+### 1.3 Platform
+
+The active direction is a responsive browser game playable on iPhone, Android, and desktop. The original Swift/SceneKit concept was moved to a web implementation because an available Xcode/iOS SDK build environment was not available. A browser implementation does not preclude a future native wrapper, but native packaging is not a current requirement.
+
+---
+
+## 2. Story and world
+
+### 2.1 Story premise — CANON ANCHOR
+
+The title is **The Legend of Pikka**. The player controls **Knot**, a woodland hero, on an adventure whose central objective is to rescue **Princess Pikka**. The current game introduction states that Knot sets out on a quest to rescue Princess Pikka. The current prototype's victory screen names **Shannon** as the defeated antagonist.
+
+These are established story anchors. The detailed history, motivations, relationships, chapter structure, and ending have not yet been fully agreed and must not be invented as settled lore.
+
+### 2.2 Story structure — PROPOSED / NEEDS AGREEMENT
+
+Use the following as a planning framework, not locked story:
+1. **The call to adventure:** Knot learns that Princess Pikka is in danger and that the woodland is threatened.
+2. **The woodland journey:** Knot helps woodland communities, earns trust, discovers the source of the threat, and gains equipment.
+3. **The deeper danger:** New regions, dungeons, enemy factions, puzzles, and boss encounters reveal the scale of Shannon's threat.
+4. **The rescue and resolution:** Knot confronts Shannon, reaches Princess Pikka, and resolves the central conflict.
+
+The exact inciting incident, Shannon's identity and motives, Pikka's agency and role, region names, dungeon sequence, supporting cast arcs, and ending remain open for collaborative agreement.
+
+### 2.3 World-building principles — CANON
+
+- The world is a woodland fantasy setting populated by anthropomorphic mammals, birds, reptiles, and insects.
+- Towns, trails, forests, waterways, caves, ruins, and other regions should feel inhabited and culturally coherent.
+- Friendly communities should have recognizable trades, customs, architecture, clothing, and useful local knowledge.
+- Environments must support exploration and gameplay, not merely serve as decorative backdrops.
+- New regions should introduce distinct visual palettes, terrain, hazards, inhabitants, music, and gameplay mechanics.
+
+---
+
+## 3. Character canon
+
+### 3.1 Knot — playable hero — CANON
+
+Knot is the player's hero. **Knot is not Pikka.** He is an anthropomorphic squirrel with an Elvish woodland-adventurer design.
+
+Approved defining traits:
+- Compact, appealing, toy-like proportions with a readable heroic silhouette.
+- Brown squirrel fur and a lighter muzzle, small nose, and expressive white eyes with pupils.
+- Pointed Elvish ears with pink inner details.
+- Large, bushy, curled squirrel tail with a lighter tip; the tail is a signature silhouette feature.
+- Bright green Elvish tunic and matching pointed green cap.
+- Dark belt with a gold buckle.
+- Short brown arms and legs, with suitable boots/footwear.
+- Wooden sword as the starting primary weapon.
+- Returning acorn boomerang as a secondary weapon acquired through progression.
+
+Knot must remain recognizably the same character from every direction and in every animation. Clothing, facial proportions, tail shape, and palette must not drift between sprite sheets, portraits, cutscenes, or rendered references without agreement.
+
+### 3.2 Princess Pikka — CANON ROLE
+
+Pikka is the princess character and the central rescue figure, analogous in broad narrative function to a classic fantasy princess. She is **not** the playable hero. Her detailed appearance, personality, abilities, history, and degree of agency in the story remain to be defined together. Do not assume she is passive or create final art before her design is agreed.
+
+### 3.3 Friendly and allied species — CANON
+
+Hero-leaning characters may be woodland mammals and birds, including:
+- Squirrels and chipmunks: villagers, merchants, guides, scouts, adventurers.
+- Beavers: builders, bridge keepers, carpenters, waterway guardians.
+- Sparrows and other small birds: couriers, messengers, shopkeepers, storytellers, guides.
+- Hawks and other larger birds: sky guardians, watch captains, aerial scouts, allies.
+- Other woodland mammals as appropriate to each region and occupation.
+
+Species are a creative guide, not an absolute morality rule; individual exceptions can add depth.
+
+### 3.4 Talking NPC clothing — CANON
+
+Every friendly or neutral NPC who addresses the player must wear human-like attire appropriate to their surroundings, culture, and occupation. Clothing may include tunics, jackets, aprons, belts, bags, scarves, hats, boots, armor, tools, badges, and trade-specific accessories.
+
+Examples:
+- Beaver bridgewright: work apron, tool belt, sturdy clothes, carpentry tools.
+- Sparrow courier: fitted jacket, scarf, satchel, and messenger details.
+
+Clothing is part of character storytelling and should be designed into the sprite, not added as an afterthought.
+
+### 3.5 Antagonist species — CANON
+
+Reptiles and insects are the principal enemy-leaning factions:
+- Lizards and geckos: quick raiders, ambushers, cave dwellers.
+- Crocodilians: heavily armored swamp foes, guardians, and potential minibosses.
+- Beetles: armored ground enemies, chargers, burrowers.
+- Wasps and hornets: flying patrols and ranged attackers.
+- Spiders and other insects: traps, ambushes, poison, and dungeon threats.
+
+Each enemy type needs its own silhouette, palette, movement, attack behavior, hit reaction, and readable combat tell. Bosses should be memorable, larger, more expressive interpretations of their species.
+
+### 3.6 Named prototype NPCs — IMPLEMENTED PROTOTYPE
+
+- **Bramble:** beaver NPC; currently offers a sword-tempering service. The prototype depicts him in work clothing, an apron, and a tool belt. His deeper biography and permanent story role remain open.
+- **Pip:** sparrow NPC; currently gives a missing-message-parcels quest. The prototype depicts Pip in a courier jacket, scarf, and satchel. Pip's deeper biography and permanent story role remain open.
+
+### 3.7 Antagonist named in prototype — IMPLEMENTED STORY ANCHOR
+
+- **Shannon:** named on the current prototype victory screen as the antagonist Knot defeats. Shannon's species, visual design, motives, powers, history, and exact relationship to Pikka are not yet established canon.
+
+---
+
+## 4. Visual asset system and character-to-art connections
+
+### 4.1 Permanent rendered-art archive
+
+All generated and approved visual references must be saved under `assets/rendered/`. Its README defines archive rules and the asset manifest. Keep original renders; create new versioned files rather than overwriting.
+
+Recommended categories:
+- `assets/rendered/characters/`
+- `assets/rendered/environments/`
+- `assets/rendered/items/`
+- `assets/rendered/ui/`
+- `assets/rendered/concepts/`
+
+### 4.2 Asset IDs and traceability
+
+Give every meaningful art asset a stable ID, for example:
+- `ART-KNOT-###` — Knot sprite sheets, portraits, expressions, attack frames.
+- `ART-Pikka-###` — Princess Pikka.
+- `ART-NPC-BRAMBLE-###`, `ART-NPC-PIP-###` — named NPCs.
+- `ART-ENEMY-LIZARD-###`, `ART-ENEMY-BEETLE-###` — enemy families.
+- `ART-ENV-MEADOW-###` — meadow tilesets, props, backgrounds.
+- `ART-ITEM-OAKBLADE-###`, `ART-ITEM-BOOMERANG-###` — equipment and item art.
+
+Every manifest entry must state:
+1. Asset ID and exact repository path.
+2. Character, environment, item, animation, or interface element represented.
+3. Status: concept, review, approved, production, or superseded.
+4. Sprite dimensions, cell size, row/column layout, frame order, directions, and animation labels when applicable.
+5. Associated game entity/system and implementation file.
+6. Source render or predecessor asset, if derived from one.
+
+### 4.3 Existing art mapping — IMPLEMENTED PROTOTYPE / NOT FINAL
+
+| Asset ID | Repository file | Used for | Status / limitation |
+|---|---|---|---|
+| ART-KNOT-001 | `assets/knot-sprites.svg` | Knot in `src/pixel-game.js` | Legacy 160×160 SVG sheet, 4×4 cells of 40×40; rows down, left, right, up; four pose variants per row. This is a temporary prototype sheet, not the approved final-quality character art. |
+| ART-ENV-MEADOW-001 | Meadow tile and scenery drawing in `src/pixel-game.js` | Whispering Meadow | Prototype-only procedural tiles and props; not a finished environment tileset. |
+| ART-NPC-BRAMBLE-001 | NPC drawing function in `src/pixel-game.js` | Bramble | Prototype-only runtime drawing; replace with a cohesive authored NPC sheet. |
+| ART-NPC-PIP-001 | NPC drawing function in `src/pixel-game.js` | Pip | Prototype-only runtime drawing; replace with a cohesive authored NPC sheet. |
+| ART-ENEMY-LIZARD-001 | Enemy drawing function in `src/pixel-game.js` | Lizard | Prototype-only runtime drawing; replace with a cohesive authored enemy sheet. |
+| ART-ENEMY-BEETLE-001 | Enemy drawing function in `src/pixel-game.js` | Beetle | Prototype-only runtime drawing; replace with a cohesive authored enemy sheet. |
+
+### 4.4 Required production art set — PROPOSED NEXT ART MILESTONE
+
+Create and review a coherent production set before replacing runtime art:
+- Knot: four-direction idle, walk cycles, sword attacks, damage, item-use, and any required special animations.
+- Princess Pikka: agreed character turnaround, expressions, and story/gameplay poses.
+- Bramble and Pip: four-direction movement where needed, idle, dialogue/interaction poses, and clothing details.
+- Initial lizard and beetle enemies: idle/movement, attack, damage, defeat.
+- Meadow environment: seamless ground tiles, path edges/corners, forest boundaries, trees, shrubs, rocks, flowers, signs, chest, and readable collision/foreground layers.
+- Core equipment and collectibles: wooden sword, acorn boomerang, forest nuts, message parcels, chest, and upgrade visuals.
+- Interface: consistent HUD, dialogue box, menus, inventory and item icons.
+
+A rendered concept must be visually reviewed before it is called approved or integrated as a production asset.
+
+---
+
+## 5. Gameplay loop and controls
+
+### 5.1 Intended core loop — CANON DIRECTION
+
+1. Explore a region and talk to its inhabitants.
+2. Learn about local needs, story clues, and obstacles.
+3. Fight enemies, collect resources, and find secrets.
+4. Complete quests, solve environmental puzzles, and earn equipment or upgrades.
+5. Use new abilities and equipment to reach previously inaccessible areas.
+6. Defeat major threats and advance the story toward rescuing Princess Pikka.
+
+### 5.2 Browser prototype controls — IMPLEMENTED PROTOTYPE
+
+| Action | Desktop | Touch |
+|---|---|---|
+| Move | Arrow keys or WASD | On-screen virtual stick |
+| Sword attack | Space | A / SLASH |
+| Interact / talk / open chest | X or Enter | X / INTERACT |
+| Throw acorn boomerang | B | B / THROW |
+| Pause / resume | Escape or pause button | Pause button |
+
+Controls must remain usable on phone screens, must not cause accidental page scrolling, and must provide immediate visual feedback. The current prototype uses a virtual stick with pointer and explicit touch event handling. Device testing is still required to verify real iOS behavior.
+
+### 5.3 Combat — IMPLEMENTED PROTOTYPE BASELINE
+
+- Knot faces the direction of movement.
+- Sword attack affects nearby enemies in a short range.
+- Defeated prototype enemies award two forest nuts.
+- Enemies pursue Knot when he is nearby and can damage him on contact.
+- The hero has six hearts in the current prototype; taking damage temporarily grants an invulnerability window.
+- The current prototype includes a lizard and a beetle as test enemies.
+
+Future combat needs readable attack windups, hitboxes, knockback, hit reactions, distinct enemy behaviors, balanced damage, and clear feedback. These refinements are not yet complete.
+
+### 5.4 Interaction and quests — IMPLEMENTED PROTOTYPE BASELINE
+
+- Talking to an NPC opens a dialogue panel.
+- Pip starts a three-parcel retrieval quest. Collecting three parcels and speaking to Pip again awards five forest nuts.
+- Bramble offers to temper the wooden sword for eight forest nuts. The player must confirm by interacting a second time before the currency is spent.
+- A meadow chest grants the Acorn Returning-boomerang.
+- Interactions should explain costs and rewards before committing resources. Never consume currency or unique materials without clear player confirmation.
+
+### 5.5 Progression gates — CANON DIRECTION
+
+Items and abilities should unlock new combat options, puzzle solutions, routes, or exploration opportunities. A new item should have a clear purpose and should be used again after the moment it is obtained. Avoid upgrades that are only numerical or cosmetic unless they also serve a deliberate collection purpose.
+
+---
+
+## 6. Equipment, items, and upgrade progression
+
+### 6.1 Equipment philosophy — CANON
+
+- Basic equipment may be found, earned, or given through story and exploration.
+- Some equipment can be upgraded over time.
+- Advanced upgrades should be earned through meaningful progress: quests, exploration, rare materials, NPC craftsmanship, trials, or boss victories.
+- Upgrades should change function, combat behavior, puzzle access, or traversal where appropriate.
+- Legendary equipment may have a long multi-stage arc. Existing franchise weapons are inspiration only; all weapons and names in this game must be original.
+- Explain upgrade costs and effects before asking the player to confirm.
+
+### 6.2 Current prototype items
+
+| Item / resource | Role | Current behavior | Connection |
+|---|---|---|---|
+| Wooden Sword | Starting weapon | Basic close-range attack; one damage per hit in prototype | Knot starting equipment; combat system in `src/pixel-game.js` |
+| Tempered Oakblade | First sword upgrade | Costs 8 forest nuts; two damage per hit in prototype | Bramble's upgrade service; `hero.sword` tier 2 |
+| Moonheart Blade | Placeholder tier label | HUD label exists for tier 3, but no confirmed acquisition or implemented upgrade path | Future design only; do not present as obtainable |
+| Acorn Returning-boomerang | Ranged/utility secondary item | Found in meadow chest; B throws an acorn projectile in facing direction | Chest, projectile system, and enemy hit detection |
+| Forest nuts | Currency/resource | Collected in meadow, awarded for defeating enemies and completing Pip's quest; spent on sword tempering | HUD counter and upgrade economy |
+| Message parcels | Quest objects | Three collectible parcels for Pip's retrieval quest | Quest progress and reward trigger |
+
+### 6.3 Upgrade design record
+
+The following is the current prototype path, not a complete final equipment tree:
+- Wooden Sword → Tempered Oakblade: Bramble tempers it for 8 forest nuts; player confirms the transaction; attack damage increases.
+- Tempered Oakblade → further tier: not yet designed or implemented.
+- Moonheart Blade: name currently appears in a HUD conditional, but its lore, stats, acquisition, and visual design are unconfirmed.
+
+Future upgrade entries must document: base item, new item, unlock condition, materials/currency, player confirmation, changed behavior/stats, new access or puzzle interactions, visual/sprite IDs, and implementation/tests.
+
+---
+
+## 7. Environments, maps, and progression
+
+### 7.1 Current prototype region — IMPLEMENTED PROTOTYPE
+
+**Whispering Meadow** is the current starter test region. It contains:
+- Grass and path tiles.
+- Trees, shrubs, rocks, stumps, flowers, and a sign.
+- Bramble and Pip.
+- Lizard and beetle enemies.
+- Forest-nut pickups and three message parcels.
+- A chest that grants the acorn boomerang.
+
+The current world is a small tile grid with camera following. Its procedural terrain and props are placeholders and do not meet the agreed final visual quality.
+
+### 7.2 Future region planning — PROPOSED / NEEDS AGREEMENT
+
+Plan regions around meaningful differences in ecology, inhabitants, traversal, hazards, enemy factions, dungeons, and equipment. Region names, order, map connections, and dungeon sequence remain open. No region should be treated as canon until it is agreed and recorded here.
+
+### 7.3 Environment-to-gameplay links
+
+Every environment asset should map to its gameplay role:
+- Ground tiles: walkability and collision.
+- Paths and bridges: route readability and navigation.
+- Trees, rocks, buildings, and props: collision, cover, landmarks, secrets, or interaction as appropriate.
+- Water, cliffs, dense foliage, and other terrain: traversal restrictions or item-gated routes where designed.
+- Signs and landmarks: navigation and world storytelling.
+- Chests and containers: item/reward placement and opening states.
+- Foreground layers: depth and occlusion without hiding Knot or important gameplay feedback.
+
+---
+
+## 8. Audio, interface, and accessibility
+
+### 8.1 Audio — CURRENT STATUS
+
+The active pixel prototype currently exposes a sound toggle control, but the button only changes its displayed glyph; it is not yet a complete sound settings implementation. Music, sound effects, and area themes need a coherent original audio direction. No existing copyrighted game music should be copied.
+
+### 8.2 Interface — IMPLEMENTED PROTOTYPE
+
+The current browser shell includes:
+- Title/start screen.
+- Heart and forest-nut HUD.
+- Current region label and weapon label.
+- Toast notifications and dialogue panel.
+- Pause and restart screens.
+- Touch action buttons and virtual stick.
+
+The interface is a prototype and should be restyled to match the final art direction. It should communicate health, currency, equipped items, quest progress, dialogue, and interaction prompts clearly at phone size.
+
+### 8.3 Accessibility and device behavior
+
+- Readable contrast and text at mobile sizes.
+- Large touch targets with clear action labels.
+- Keyboard controls on desktop.
+- No page scrolling during gameplay.
+- Pause and restart always available.
+- Sound can be muted once audio is fully implemented.
+- Avoid relying on color alone to communicate important states.
+
+---
+
+## 9. Technical implementation map
+
+| Concern | Current file / element | Responsibility |
+|---|---|---|
+| Browser shell and screens | `index.html` | Canvas mount, title, HUD, menus, buttons, controls |
+| Game loop and world state | `src/pixel-game.js` | Input, movement, rendering, combat, NPCs, quests, pickups, chest, HUD |
+| Knot sprite loading | `assets/knot-sprites.svg` | Legacy Knot sheet, currently loaded as a 4×4 grid of 40px frames |
+| Styling | `styles.css` | Responsive layout, game screen, HUD, buttons, touch controls |
+| Offline cache | `service-worker.js` | PWA asset caching; bump cache version when relevant assets change |
+| App metadata | `manifest.webmanifest` | Installable web app metadata |
+| Render archive | `assets/rendered/` | Permanent generated/approved visual references |
+| Design canon | `docs/GAME_BIBLE.md` | Agreed story, art, characters, gameplay, item progression, asset mappings |
+
+### 9.1 Production asset integration rules
+
+- Runtime code should load production sprite sheets and tilesets from explicit, documented paths.
+- Keep asset IDs and frame-layout metadata in the design document or a machine-readable manifest when one is introduced.
+- Do not draw finished characters with runtime primitive geometry. Temporary fallbacks must be clearly marked and must never be mistaken for approved art.
+- Maintain consistent frame sizes, anchor points, direction order, and animation timing across character sheets.
+- Ensure sprite loading failures do not silently make the player invisible. A visible loading/error state is required.
+- Update the service-worker cache version when deployed assets change, and verify the browser actually receives the new asset.
+- Validate that movement direction and sprite-facing direction match in all four directions.
+
+---
+
+## 10. Development decisions and quality gates
+
+### 10.1 Recorded decisions — CANON
+
+1. The playable hero is named **Knot**; Princess **Pikka** is the princess and rescue figure.
+2. Knot retains the approved squirrel/Elvish design described in Section 3.1.
+3. The game uses an original 2D pixel-art visual direction inspired by classic 16-bit action-adventure readability and richness.
+4. Friendly/hero-leaning characters generally draw from woodland mammals and birds; reptile and insect species are the principal antagonistic factions, with room for individual exceptions.
+5. Every friendly or neutral talking NPC wears human-like attire suited to their role and surroundings.
+6. Player-use equipment can be acquired and upgraded through game progression; upgrades should have meaningful gameplay effects.
+7. The game is being developed as a responsive web app for iPhone, Android, and desktop browsers rather than relying on an unavailable local Xcode/iOS SDK build environment.
+8. The repository's rendered imagery must be preserved under `assets/rendered/` and linked to the characters and game systems it represents.
+
+### 10.2 Rejected direction / quality lessons
+
+- The earlier low-poly/primitive 3D appearance did not meet the agreed visual target.
+- Runtime-drawn geometric approximations and simple procedural scenery are not acceptable substitutes for cohesive, authored pixel art.
+- A successful deployment or JavaScript validation does not prove that the game looks correct or works correctly on a user's iPhone.
+- Do not claim an asset is approved, polished, or production-ready without review.
+- Do not make repeated cache/version changes and call them a visual improvement if the actual artwork has not changed meaningfully.
+
+### 10.3 Definition of done for art milestones
+
+Before integrating a major visual set:
+1. Save the original render(s) in `assets/rendered/`.
+2. Assign asset IDs and record their intended use.
+3. Check character identity, silhouette, clothing, palette, scale, and consistency against canon.
+4. Check every sprite frame, direction, transparency, cell alignment, and animation sequence.
+5. Review the asset at actual game display size, not only enlarged.
+6. Confirm the artwork is cohesive across hero, NPCs, enemies, environment, and items.
+7. Mark approved assets and link them to runtime files.
+8. Only then integrate and deploy; after deployment, test on an actual phone.
+
+### 10.4 Definition of done for gameplay milestones
+
+- State the expected player-visible behavior.
+- Implement one bounded feature at a time.
+- Test keyboard and touch controls.
+- Test normal, edge, and failure states.
+- Confirm UI and gameplay state remain synchronized.
+- Check that existing features still work.
+- Verify the deployed build and distinguish automated checks from real-device testing.
+
+---
+
+## 11. Open decisions register
+
+These are deliberately unresolved. They are not assumptions:
+- What exactly happened to Princess Pikka, and what does she do during the story?
+- Who or what is Shannon, what motivates Shannon, and what is Shannon's connection to Pikka?
+- What are the names, themes, order, and map connections of the major regions and dungeons?
+- What is the supporting cast beyond Bramble and Pip?
+- What are the full combat, magic, traversal, puzzle, and boss systems?
+- What are the final equipment tiers and upgrade materials beyond the first sword tempering?
+- What is the final visual design of Princess Pikka, Shannon, Bramble, Pip, and the first enemy roster?
+- What is the final production sprite scale, frame dimensions, and animation frame rate?
+- What is the final soundtrack and sound-effects plan?
+
+## 12. Change log and agreement record
+
+| Version | Date | Change |
+|---|---|---|
+| 1.0 | 2026-12-08 | Initial repository canon: recorded established character and faction rules, story anchors, visual direction, current prototype systems, equipment progression, technical file connections, asset archive policy, and unresolved decisions. |
+
+### How changes are approved
+
+When a new idea or revision is discussed:
+1. Describe the proposed change and what it affects (story, character, art, item, map, mechanics, or implementation).
+2. Keep it marked **PROPOSED / NEEDS AGREEMENT** until the user explicitly agrees.
+3. After agreement, update the relevant canon section, asset manifest, and change log.
+4. Preserve superseded artwork and previous decisions as history; do not silently erase the design trail.
+
+**This document is the project's working source of truth, subject to future changes that we explicitly agree upon.**
