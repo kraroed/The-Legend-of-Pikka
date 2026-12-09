@@ -1987,3 +1987,16 @@ These feelings should remain gentle and understated. The line should not become 
 The established constraints remain: one concise sentence of roughly 8–12 words, poetic but understandable, using growth as a metaphor for care and shared effort. The exact wording remains **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.69:** Recorded the approved emotional destination for the final line: tenderness toward small acts of care, hope through shared effort, and wonder at what a small beginning may become.
+
+
+## 3.20 The final line may imply what comes next without naming the future — APPROVED DIRECTION
+
+The final written line may use a natural image or expression such as **tomorrow**, **new beginnings**, or **what is yet to come**, rather than relying on the word *future* itself. The wording should feel organic, memorable, and emotionally clear in the context of the child sheltering the seedling.
+
+The line should allow the image of growth to carry its meaning. It may suggest possibility and what lies ahead without spelling out the theme too directly or turning the sentence into an explanation. These examples are possible approaches, not mandatory wording.
+
+All previously approved constraints remain: one concise sentence aiming for roughly 8–12 words while prioritizing natural rhythm; poetic but understandable; warm, understated, tender, hopeful, and open to wonder; universal in resonance while grounded in Greenwood; and connected to care, kindness, and shared effort. It should not address or instruct the player, become preachy or grandiose, or promise effortless recovery.
+
+The exact sentence remains **PROPOSED / NEEDS AGREEMENT**. This decision approves the option to imply what comes next through another natural image, not final wording or implementation.
+
+- **7.70:** Recorded the approved direction that the final line may use a natural image such as tomorrow, new beginnings, or what is yet to come instead of naming the future directly, keeping the wording organic and memorable.
