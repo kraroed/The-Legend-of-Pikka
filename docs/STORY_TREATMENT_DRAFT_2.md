@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 3.4
+# The Legend of Pikka — Story Treatment Draft 3.5
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -460,3 +460,18 @@ The guardian should feel like a singular member of the ancient order: extraordin
 This choice establishes the guardian's nature, not its final appearance or abilities. Its species or classification, name, silhouette, materials, clothing or adornments, voice, personality, and any powers remain **PROPOSED / NEEDS AGREEMENT**. Preserve the previously approved role as the First Tree's protector, caretaker, and living companion; do not turn the bond into ownership or unilateral control of Heartroot.
 
 - **3.4:** Recorded the approved nature of the First Tree's guardian as a unique ancient being, neither ordinary animal nor tree, with a recognizable woodland identity. Specific design and abilities remain open.
+
+
+## 2.15 The First Tree's guardian — personality — APPROVED DIRECTION
+
+The user approved a combination of three complementary traits:
+
+- **Gentle and patient in ordinary moments:** The guardian is compassionate, observant, and slow to judge. Its age gives it perspective, not indifference.
+- **Mysterious when speaking of the past:** It does not casually reveal ancient history. Its words may be measured and evocative, reflecting the weight of memories and truths it has carried for ages. Mystery should come from restraint and experience, not deliberate obscurity.
+- **Formidable when protecting the First Tree:** Its gentleness is not weakness. When the tree or those under its protection face genuine danger, its resolve and ancient power become unmistakable.
+
+These qualities should coexist rather than become separate personalities. The guardian can be welcoming without being naïve, mysterious without being evasive, and powerful without being aggressive.
+
+The exact voice, mannerisms, humor, emotional vulnerabilities, boundaries, and behavior in specific scenes remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **3.5:** Recorded the approved combined personality direction for the First Tree's guardian: gentle and patient, mysterious about ancient history, and formidable when protecting the tree.
