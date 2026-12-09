@@ -836,6 +836,13 @@ Knot finds three connected clues along the forgotten branch: a partially collaps
 
 These discoveries raise, but do not answer, whether the branch was abandoned, periodically maintained, or deliberately altered. The collapse is not proof of sabotage, and the newer traces do not identify who visited, when, or with what intent. Knot discovers the clues through exploration and observation. Residents and specialists may assess the passage and help interpret the station, but the team avoids operating unfamiliar controls or making substantial flow changes until the site and downstream effects are understood. Exact designs, dates, identities, and conclusions remain open for future design.
 
+
+## 2.21 Investigating the old control station — CANON DIRECTION
+
+Knot investigates the old control station by carefully examining its construction, mechanisms, markings, and symbols without activating unfamiliar controls; consulting local residents about inherited stories, maintenance practices, and warnings; and comparing the station's physical features with the nearby obstruction and previously discovered maintenance infrastructure.
+
+These three approaches may establish that the station was part of a shared water-management arrangement serving multiple communities. They do not yet reveal its exact operating method, original settings, maintenance history, who may have altered it, or what happened to the wider arrangement. Community recollections can differ and remain partial. Knot and the player connect the clues through exploration and conversation, with residents and specialists contributing perspectives. The site remains protected, and any later mechanism test must account for instability and downstream effects. Specific controls and definitive historical conclusions remain open for future design.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -915,3 +922,4 @@ These discoveries raise, but do not answer, whether the branch was abandoned, pe
 | 7.20 | 2026-12-09 | Recorded Knot's approved combined activity during the downstream contact: restore local protections and explore the damaged waterway, uncovering community water-management practices, hazards, forgotten infrastructure, and clues while keeping the main playable journey centered on Knot. Pikka continues coordinating locally. |
 | 7.21 | 2026-12-09 | Recorded Knot's approved combined discoveries in the damaged waterway: old maintenance infrastructure, a forgotten branch in the wider network, and construction clues around the obstruction. Their meaning remains incomplete, and the discoveries are experienced through Knot's exploration. |
 | 7.22 | 2026-12-09 | Recorded Knot's approved combined discoveries along the forgotten branch: a partially collapsed passage with possible intact infrastructure beyond, an old water-distribution control station, and signs of later activity. Abandonment, maintenance, alteration, timing, and responsibility remain unresolved. |
+| 7.23 | 2026-12-09 | Recorded Knot's approved combined investigation of the old control station: careful examination without activation, consultation with local residents, and comparison with the obstruction and maintenance infrastructure. A shared water-management arrangement is suggested, while its operation and history remain unresolved. |
