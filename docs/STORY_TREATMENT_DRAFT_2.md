@@ -1827,3 +1827,16 @@ This visual moment follows the established sequence: the community plants the se
 The exact appearance, duration, sound, and staging of the pulse and new growth remain **PROPOSED / NEEDS AGREEMENT**. This is an approved narrative and visual direction, not an implemented effect.
 
 - **7.57:** Recorded the approved first-growth image: a fresh shoot emerges, a tiny leaf unfolds, and nearby Heartroot roots respond with a subtle pulse.
+
+
+## 3.08 A child resident witnesses the first growth through everyday care — APPROVED DIRECTION
+
+The seedling's first visible growth is witnessed by a child resident who is carrying out ordinary chores that contribute to tending and restoring the land. The child is not attending a formal ceremony or being assigned a special role; they are simply doing their part in the community's ongoing work when the fresh shoot, unfolding leaf, and subtle Heartroot pulse become apparent.
+
+The child's presence gives the moment an intergenerational meaning. They represent the next generation whose hands will inherit the work of caring for Greenwood. The future is not secured by the seedling's appearance alone; it will be shaped by the everyday choices and continued care of children and adults alike. The child is a symbol of those willing hands, not the sole person responsible for the land's recovery.
+
+This keeps the first-growth scene grounded and intimate. The moment emerges naturally from ordinary stewardship rather than a staged celebration, while connecting the seedling's new life to the people who will help it—and the wider land—continue to grow.
+
+The child's identity, exact chore, dialogue, and staging remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the narrative role and symbolism, not a finalized character or implemented scene.
+
+- **7.58:** Recorded the approved choice for a child resident doing everyday chores to tend the recovering land to witness the seedling's first growth, symbolizing the next generation's hands caring for Greenwood's future.
