@@ -40,7 +40,7 @@ function tile(id,x,y){
 function ellipse(x,y,rx,ry,col){c.fillStyle=col;c.beginPath();c.ellipse(Math.round(x),Math.round(y),rx,ry,0,0,Math.PI*2);c.fill()}
 function poly(points,col){c.fillStyle=col;c.beginPath();c.moveTo(points[0][0],points[0][1]);for(let i=1;i<points.length;i++)c.lineTo(points[i][0],points[i][1]);c.closePath();c.fill()}
 function knot(x,y,face){
- const row={down:0,left:2,right:1,up:3}[face]??0;
+ const row={down:0,left:1,right:2,up:3}[face]??0;
  const frame=hero.moving?Math.floor(clock*9)%4:0;
  if(knotSheetReady&&knotSheet.complete&&knotSheet.naturalWidth){
   ellipse(x,y+2,11,3,'rgba(25,48,29,.42)');
