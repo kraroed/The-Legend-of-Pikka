@@ -1780,3 +1780,20 @@ The tree remains a native species chosen by the residents, grown from a seed con
 The exact ways residents express and pass on these meanings remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the symbolic direction, not finalized dialogue, rituals, or visual staging.
 
 - **7.54:** Recorded the approved combined meaning of the renewal tree: hope after hardship, shared responsibility for Greenwood, and a living connection between the First Tree, guardians, present residents, and future generations.
+
+
+## 3.05 The renewal tree grows with Greenwood — APPROVED DIRECTION
+
+The tree's growth is shown as an evolving part of the world rather than a single ending image. Three forms of change develop together:
+
+- **The tree's own growth:** At meaningful story milestones, the player can see it progress from a newly planted seedling to a young tree and, over a longer span, toward maturity. The stages should feel gradual and believable rather than suggesting that the seed instantly solves the land's problems.
+- **The recovering environment:** The soil and surrounding plants respond over time; wildlife gradually returns where conditions support it; and the restored waterway and nearby landscape show signs of recovery. These changes should remain grounded in the Greenwood's wider ecological healing, not imply that one tree alone restores the entire region.
+- **The community's continued care:** Residents return to tend the tree, gather around it, and share responsibility for its well-being. As time passes, younger generations can take part and inherit both the work and the story behind the planting.
+
+The three dimensions reinforce one another. The tree's visible growth gives the player a clear marker of time; environmental changes show that recovery extends beyond the tree; and the residents' actions demonstrate that renewal is sustained through shared stewardship. The tree is therefore a living measure of Greenwood's gradual recovery, not an instant cure or a guarantee that hardship will never return.
+
+Knot remains the main playable hero and the player's central adventure perspective. The tree and its surroundings can provide visible world-state changes as the adventure progresses, while the community's tending and intergenerational commitment deepen the meaning established in the preceding decisions.
+
+The exact number and timing of growth stages, environmental changes, wildlife appearances, community scenes, and any post-ending time progression remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the combined narrative and presentation direction, not a finalized schedule or implemented world-state system.
+
+- **7.55:** Recorded the approved combined approach to showing the renewal tree over time: visible tree growth, gradual environmental recovery, and continuing community care passed across generations evolve together.
