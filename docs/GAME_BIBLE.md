@@ -1087,4 +1087,12 @@ Knot's journal preserves completed investigations as revisitable case histories.
 The exact case-history layout, display of revised interpretations, and support for multiple competing conclusions remain open. This is an approved design direction, not a completed implementation.
 
 | 7.38 | 2026-12-09 | Recorded the approved combined hint approach: environmental cues, journal guidance, and optional character conversations provide progressively clearer support while preserving player-led deduction. Exact tiers, triggers, and implementation remain open. |
+
+## 2.38 One evolving working theory for the central mystery — CANON DIRECTION
+
+Players maintain one primary, evolving working theory as Knot investigates the central mystery. They can refine, qualify, or replace this working explanation as new evidence emerges, rather than managing several formal competing theories. The journal distinguishes direct observations, claims from sources, player interpretations, and unanswered questions; a working theory is never automatically presented as established truth. Earlier case histories preserve the evidence connections and conclusions reached at the time, so players can revisit the development of their understanding. Knot remains the main playable hero and central investigator.
+
+The exact editing interaction, display of revisions, and detail of any version history remain open. This is an approved design direction, not a completed implementation.
+
 | 7.39 | 2026-12-09 | Recorded the approved revisitable case-history approach: preserve evidence, player-created connections, conclusions, and unresolved questions; allow players to reconsider earlier interpretations when new discoveries emerge. Exact presentation and implementation remain open. |
+| 7.40 | 2026-12-09 | Recorded the approved single evolving working theory: players develop and revise one primary explanation as evidence changes, while the journal distinguishes observations, source claims, interpretations, and unanswered questions. Earlier case histories preserve investigative progress; exact interface remains open. |
