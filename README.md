@@ -1,21 +1,29 @@
 # The Legend of Pikka
 
-A cross-platform 2.5D woodland action-adventure game for mobile and desktop browsers.
+An original woodland fantasy action-adventure for mobile and desktop browsers.
 
 ## Play
 
-The web edition is being deployed with GitHub Pages. Once Pages is enabled for GitHub Actions, the game will be available at:
+[Open the GitHub Pages build](https://kraroed.github.io/The-Legend-of-Pikka/)
 
-**https://kraroed.github.io/The-Legend-of-Pikka/**
+## Project canon and artwork
 
-## Web edition
+- **[Game Bible & Development Canon](docs/GAME_BIBLE.md)** — living record of the story, characters, world factions, visual direction, gameplay, controls, items, upgrades, progression, implementation links, and decisions.
+- **[Rendered Artwork Archive](assets/rendered/README.md)** — permanent repository home for generated and approved imagery, with asset naming and versioning rules.
 
-The playable browser port uses Three.js, JavaScript modules, Web Audio, responsive touch controls, and Progressive Web App support. It is designed for iPhone, Android, and desktop browsers. See [README-WEB.md](README-WEB.md) for local setup, controls, features, and deployment details.
+The game bible distinguishes agreed canon from prototype behavior and unapproved proposals. Update it when a design change is explicitly agreed.
 
-## Original Swift source
+## Current web implementation
 
-The original Swift/SceneKit source archive supplied for the project remains the reference for the web port. The current repository's primary implementation is the web edition; the original Swift files have not yet been committed as a separate archive.
+The active browser prototype is a Canvas 2D game:
+- Entry point: `index.html`
+- Gameplay: `src/pixel-game.js`
+- Legacy Knot sprite sheet: `assets/knot-sprites.svg`
+- Styles: `styles.css`
+- Offline caching: `service-worker.js`
+
+The current in-game artwork is still prototype quality and is not the final approved visual set. Rendered reference artwork is archived under `assets/rendered/`; production assets must be reviewed and linked in the game bible before integration.
 
 ## Deployment
 
-GitHub Actions validates the web JavaScript and deploys the site to GitHub Pages when changes are pushed to `main`. Configure repository Settings → Pages → Build and deployment → Source: **GitHub Actions**.
+GitHub Actions validates the web JavaScript and deploys to GitHub Pages when changes are pushed to `main`. A successful deployment confirms publication, not visual quality or real-device behavior.
