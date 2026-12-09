@@ -1554,3 +1554,19 @@ This approach gives the player a coherent record of Knot's investigative journey
 The exact case-history layout, how revisions and changing theories are displayed, and whether the game tracks multiple competing conclusions remain **PROPOSED / NEEDS AGREEMENT**. This is an approved design direction, not a completed journal implementation.
 
 - **7.39:** Recorded the approved revisitable case-history approach: preserve evidence, player-created connections, conclusions, and unresolved questions; allow players to reconsider earlier interpretations when new discoveries emerge. Exact presentation and implementation remain open.
+
+
+## 2.90 One evolving working theory for the central mystery — APPROVED DIRECTION
+
+Players maintain one primary, evolving working theory as Knot investigates the central mystery. Rather than requiring players to manage several formal competing theories, the journal gives them a focused explanation to develop and revise as new evidence appears:
+
+- **A single working explanation:** Players can shape one current theory from the connections they make among clues, records, conversations, and physical discoveries.
+- **Revision as evidence changes:** New discoveries may strengthen, qualify, contradict, or overturn parts of the working theory. Players should be able to revise it rather than being locked into an early conclusion.
+- **Clear evidence distinctions:** The journal continues to distinguish direct observations, claims preserved in sources, the player's interpretation, and questions that remain unanswered. A working theory is not automatically treated as established truth.
+- **Case-history continuity:** Earlier case histories preserve the state of the investigation and conclusions reached at the time, allowing players to revisit how their understanding developed even as the current working theory changes.
+
+This keeps the central investigation focused and approachable while allowing the truth to emerge gradually. The journal supports the player's reasoning without selecting the correct explanation or prematurely resolving ambiguity. Knot remains the main playable hero and central investigator.
+
+The exact editing interaction, how theory revisions are displayed, and whether the game records a detailed version history remain **PROPOSED / NEEDS AGREEMENT**. This is an approved design direction, not a completed journal feature or implementation.
+
+- **7.40:** Recorded the approved single evolving working theory: players develop and revise one primary explanation as evidence changes, while the journal distinguishes observations, source claims, interpretations, and unanswered questions. Earlier case histories preserve investigative progress; exact interface remains open.
