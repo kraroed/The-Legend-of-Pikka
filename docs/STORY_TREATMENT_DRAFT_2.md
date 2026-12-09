@@ -1917,3 +1917,14 @@ The sequence should remain intimate and unhurried. The sunlight, pulse, and gest
 The precise framing, duration, animation, sound, music, and transition into credits remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the final visual sequence and fade, not a completed cinematic or implemented ending.
 
 - **7.63:** Recorded the approved final image: sunlight catches the unfolding leaf, the Heartroot gives one final gentle pulse, and the child shelters the seedling before the screen fades.
+
+
+## 3.14 The pause, final line, and credits — APPROVED DIRECTION
+
+After the final image established in section 3.13 fades to black, the ending does not rush directly into the credits. Gentle music continues over a brief, quiet pause, giving the child's protective gesture and the Heartroot's final pulse room to resonate.
+
+After that pause, one short meaningful line appears on the black screen. Its purpose is to reinforce the story's themes of renewal, shared care, and hope for the future. The line then gives way to the credits.
+
+The exact wording of the line is **PROPOSED / NEEDS AGREEMENT**. Its typography, duration, fade behavior, musical composition, and the precise timing of the credits are also not yet fixed. This decision approves the sequence and emotional purpose, not the final copy or a completed audiovisual implementation.
+
+- **7.64:** Recorded the approved post-fade sequence: a brief musical pause over black, one short thematic line, then the credits.
