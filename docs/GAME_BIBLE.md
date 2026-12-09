@@ -83,7 +83,7 @@ Approved defining traits:
 - Brown squirrel fur and a lighter muzzle, small nose, and expressive white eyes with pupils.
 - Pointed Elvish ears with pink inner details.
 - Large, bushy, curled squirrel tail with a lighter tip; the tail is a signature silhouette feature.
-- Bright green Elvish tunic and matching pointed green cap.
+- **Reddish copper Elvish clothing:** a reddish copper tunic and matching pointed copper cap, using darker russet shadows and warm copper highlights. This is Knot's signature clothing palette and intentionally differentiates his silhouette from familiar green-clad fantasy heroes.
 - Dark belt with a gold buckle.
 - Short brown arms and legs, with suitable boots/footwear.
 - Wooden sword as the starting primary weapon.
@@ -173,7 +173,7 @@ Every manifest entry must state:
 
 | Asset ID | Repository file | Used for | Status / limitation |
 |---|---|---|---|
-| ART-KNOT-001 | `assets/knot-sprites.svg` | Knot in `src/pixel-game.js` | Legacy 160×160 SVG sheet, 4×4 cells of 40×40; rows down, left, right, up; four pose variants per row. This is a temporary prototype sheet, not the approved final-quality character art. |
+| ART-KNOT-001 | `assets/knot-sprites.svg` | Knot in `src/pixel-game.js` | 160×160 SVG sheet, 4×4 cells of 40×40; rows down, left, right, up; four pose variants per row. Updated to the agreed reddish copper tunic and cap palette; still a temporary prototype sheet, not approved final-quality character art. Previous green version preserved as `assets/rendered/characters/knot-sprite-sheet-v01-green-superseded.svg`. |
 | ART-ENV-MEADOW-001 | Meadow tile and scenery drawing in `src/pixel-game.js` | Whispering Meadow | Prototype-only procedural tiles and props; not a finished environment tileset. |
 | ART-NPC-BRAMBLE-001 | NPC drawing function in `src/pixel-game.js` | Bramble | Prototype-only runtime drawing; replace with a cohesive authored NPC sheet. |
 | ART-NPC-PIP-001 | NPC drawing function in `src/pixel-game.js` | Pip | Prototype-only runtime drawing; replace with a cohesive authored NPC sheet. |
@@ -374,6 +374,7 @@ The interface is a prototype and should be restyled to match the final art direc
 6. Player-use equipment can be acquired and upgraded through game progression; upgrades should have meaningful gameplay effects.
 7. The game is being developed as a responsive web app for iPhone, Android, and desktop browsers rather than relying on an unavailable local Xcode/iOS SDK build environment.
 8. The repository's rendered imagery must be preserved under `assets/rendered/` and linked to the characters and game systems it represents.
+9. Knot's signature tunic and pointed cap use a reddish copper palette, not green, to establish a more original visual identity.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -425,6 +426,7 @@ These are deliberately unresolved. They are not assumptions:
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 2026-12-08 | Initial repository canon: recorded established character and faction rules, story anchors, visual direction, current prototype systems, equipment progression, technical file connections, asset archive policy, and unresolved decisions. |
+| 1.1 | 2026-12-08 | Agreed Knot's signature tunic and pointed cap change from green to reddish copper; preserved the former green sprite sheet as a superseded archive version and updated the current prototype sheet and character canon. |
 
 ### How changes are approved
 
