@@ -2191,3 +2191,12 @@ The post-game hub is populated primarily by familiar faces: characters Knot and 
 The emphasis is on continuity and meaningful reunions rather than filling the hub with a large crowd of unfamiliar characters. The exact returning cast, individual activities, schedules, and how each character's circumstances change after the story remain open for later design.
 
 - **7.89:** Approved familiar characters met during the adventure as the primary population of the post-game hub.
+
+
+## 3.40 Post-game hub activities — APPROVED DIRECTION
+
+The primary purpose of the post-game hub is to prepare Knot for further adventures in Greenwood. Players can return to the gathering place between explorations to access equipment, upgrades, supplies, and useful information before setting out again.
+
+This keeps the hub directly connected to Knot's central adventure and the ongoing gameplay loop. It is a practical home base that supports continued exploration on the completed save, not a separate required game mode. The exact services, vendors, upgrade systems, supply sources, and preparation interactions remain open for later design.
+
+- **7.90:** Approved adventure preparation as the primary post-game hub activity, including access to equipment, upgrades, supplies, and useful information.
