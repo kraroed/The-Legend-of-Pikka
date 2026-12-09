@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 4.5
+# The Legend of Pikka — Story Treatment Draft 4.6
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
