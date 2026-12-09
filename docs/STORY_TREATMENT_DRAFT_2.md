@@ -2055,3 +2055,12 @@ The credits should use a minimalist presentation: simple, elegant, clearly reada
 This approves the overall visual direction, not exact typography, layout, ordering, background treatment, music selection, or timing. Those production details remain open.
 
 - **7.75:** Approved minimalist credits: elegant readable text on dark backgrounds, with occasional tiny leaf details and no busy illustrations.
+
+
+## 3.26 Credits music — APPROVED DIRECTION
+
+As the minimalist credits progress, the gentle ending music should gradually develop into a fuller, uplifting arrangement of *The Legend of Pikka*'s main theme. The transition should feel like an emotional resolution to the adventure: familiar, warm, and hopeful, with a sense of earned possibility. Build richness and lift gradually rather than shifting abruptly into loud or triumphant music, preserving the tenderness of the final scene.
+
+This approves the musical direction, not the exact arrangement, instrumentation, tempo, duration, transition point, or final cadence. Those composition and implementation details remain open.
+
+- **7.76:** Approved a gradual development of the gentle ending music into a fuller, uplifting arrangement of the game's main theme during the credits, remaining warm and earned rather than bombastic.
