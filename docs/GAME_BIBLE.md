@@ -1628,3 +1628,12 @@ The post-game hub primarily functions as Knot's practical home base between adve
 This function reinforces the main gameplay loop and keeps Knot's adventures at the center of post-game play. The hub supports continued exploration on the completed save rather than becoming a separate required mode. Specific services, vendors, upgrade systems, supply sources, and preparation interactions have not yet been defined.
 
 | 7.90 | 2026-12-09 | Approved adventure preparation as the primary purpose of the post-game hub: equipment, upgrades, supplies, and useful information. |
+
+
+## 2.89 Post-game world access — CANON DIRECTION
+
+The post-game hub provides a world map that allows players to travel conveniently to locations they have previously discovered throughout Greenwood. It should make explored destinations easy to review and support revisiting places where optional exploration, restoration, or community activities remain.
+
+The world map is the approved primary method for longer-distance post-game travel from the hub. Its visual design, interaction model, destination eligibility rules, travel restrictions, and any costs have not yet been determined.
+
+| 7.91 | 2026-12-09 | Approved a world map in the post-game hub for convenient travel to previously discovered Greenwood locations. |
