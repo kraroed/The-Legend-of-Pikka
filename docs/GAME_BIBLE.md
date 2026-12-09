@@ -843,6 +843,13 @@ Knot investigates the old control station by carefully examining its constructio
 
 These three approaches may establish that the station was part of a shared water-management arrangement serving multiple communities. They do not yet reveal its exact operating method, original settings, maintenance history, who may have altered it, or what happened to the wider arrangement. Community recollections can differ and remain partial. Knot and the player connect the clues through exploration and conversation, with residents and specialists contributing perspectives. The site remains protected, and any later mechanism test must account for instability and downstream effects. Specific controls and definitive historical conclusions remain open for future design.
 
+
+## 2.22 What the control station's markings reveal — CANON DIRECTION
+
+The station's markings provide three complementary clues: a partial distribution map identifying multiple communities and waterway branches; repeated maintenance symbols suggesting that different communities or groups cared for different sections; and an incomplete warning that changing the flow or isolating a branch could endanger other parts of the network.
+
+Together, these clues indicate a water-management system dependent on cooperation and shared responsibility. They do not establish that the arrangement was fair in practice, that all communities had equal influence, or that responsibilities were consistently honored. Missing and damaged markings prevent a complete reconstruction. Knot discovers and compares the evidence as the player's central investigator, with residents and specialists offering perspectives rather than a definitive explanation. The markings are not permission to operate unfamiliar controls or change water flow before downstream consequences are understood.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -923,3 +930,4 @@ These three approaches may establish that the station was part of a shared water
 | 7.21 | 2026-12-09 | Recorded Knot's approved combined discoveries in the damaged waterway: old maintenance infrastructure, a forgotten branch in the wider network, and construction clues around the obstruction. Their meaning remains incomplete, and the discoveries are experienced through Knot's exploration. |
 | 7.22 | 2026-12-09 | Recorded Knot's approved combined discoveries along the forgotten branch: a partially collapsed passage with possible intact infrastructure beyond, an old water-distribution control station, and signs of later activity. Abandonment, maintenance, alteration, timing, and responsibility remain unresolved. |
 | 7.23 | 2026-12-09 | Recorded Knot's approved combined investigation of the old control station: careful examination without activation, consultation with local residents, and comparison with the obstruction and maintenance infrastructure. A shared water-management arrangement is suggested, while its operation and history remain unresolved. |
+| 7.24 | 2026-12-09 | Recorded the approved combined interpretation of the control station's markings: a partial multi-community distribution map, shared maintenance symbols, and a warning about changes to water flow or isolated branches. Missing information leaves operation and fairness unresolved. |
