@@ -21,7 +21,7 @@ self.addEventListener('fetch', event => {
   const request = event.request;
   if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
 
-  const isAppCode = /\\.(js|css|html)$/.test(new URL(request.url).pathname);
+  const isAppCode = /\.(js|css|html|svg|webmanifest)$/.test(new URL(request.url).pathname);
   if (isAppCode) {
     event.respondWith(
       fetch(request)
