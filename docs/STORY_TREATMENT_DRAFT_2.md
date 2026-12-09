@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 5.6
+# The Legend of Pikka — Story Treatment Draft 5.7
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -794,3 +794,18 @@ This sequence connects exploration, environmental problem-solving, local experti
 The exact structure layout, route geometry, water-control method, specialist identities and tasks, visual form of the royal marker, reason Pikka cannot fully activate the mechanism, rescue staging, and gameplay mechanics remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **5.6:** Recorded the approved combined rescue solution: the old structure reveals a natural passage, waterway specialists restore enough flow to make it safe, and Pikka discovers that the royal symbol marks part of the mechanism but cannot fully activate it.
+
+## 2.37 Reaching the residents and the next rescue complication — APPROVED DIRECTION
+
+The user approved a combined outcome when Pikka reaches the isolated residents:
+
+- **The community is reached:** Pikka and the specialists make contact with the trapped residents through the newly identified and stabilized natural passage. The immediate isolation is relieved, and the residents' safe return becomes a priority.
+- **The residents have protected an old object:** The community has been safeguarding an object connected to the abandoned waterway structure. They may not know its original function, but they consider it important enough to protect. It provides another clue to the structure's history, not an instant explanation of the mechanism.
+- **One resident is still missing:** The rescue is not complete. One member of the community has not returned, creating a second urgent concern.
+- **Pikka coordinates both needs:** She organizes the safe movement of the residents while arranging a search for the missing person. Her leadership requires prioritizing safety and coordinating others, not personally doing every task.
+
+The object should deepen the mystery surrounding the old waterway and its relationship to the guardian markings and royal symbol. It must not by itself explain the mechanism, grant Pikka the ability to activate it, or resolve the wider Heartroot history. The missing resident creates a natural continuation of the rescue and an opportunity for further exploration, while the evacuation remains an active responsibility.
+
+The object's exact form, material, function, age, who entrusted it to the residents, the missing resident's identity and reason for being absent, the search party, hazards, rescue order, and gameplay objectives remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **5.7:** Recorded the approved combined outcome: Pikka reaches the residents, learns they have protected an object connected to the old waterway, and discovers one resident is still missing. She coordinates their safe return while arranging a search.
