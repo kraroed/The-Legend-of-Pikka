@@ -1425,3 +1425,20 @@ Knot compares signs of the initial redirection and later modifications with the 
 The identity of the region that lost water, the scale and duration of the shortages, whether the initial decision-makers understood the trade-off, the purpose of each later modification, and the precise relationship to the Great Withering remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.31:** Recorded the approved outcome of the original intervention: initial temporary success in protecting the threatened community, uneven water distribution that appears to have harmed another region, later modifications attempting to manage or correct the consequences, and continued Heartroot deterioration. Specific communities, knowledge, motives, and causal details remain unresolved.
+
+
+## 2.82 How later generations responded to the growing problem — APPROVED DIRECTION
+
+The evidence suggests that the original intervention was followed by generations of attempts to manage a water system that had become increasingly difficult to understand and balance. These responses were varied rather than part of one continuous plan:
+
+- **Correcting the original intervention:** Some people appear to have tried to restore earlier routes or rebalance distribution. Their efforts were limited by incomplete knowledge, damaged infrastructure, and safeguards whose original operation was no longer fully understood.
+- **Preserving essential supplies:** Other decisions maintained parts of the altered arrangement because abruptly reversing it might have deprived communities that had come to depend on the redirected water. A measure that began as temporary could therefore become difficult to undo safely.
+- **Responding to competing needs:** Different leaders and communities faced urgent but conflicting demands. Some local changes relieved immediate shortages while shifting pressure or deprivation elsewhere. The evidence suggests unequal outcomes accumulated, but does not establish that every decision was made for political advantage or that every decision-maker understood the wider consequences.
+
+Across generations, practical knowledge of the original network, its safeguards, and the responsibilities attached to them was gradually lost or fragmented. Communities increasingly disagreed about how water should be shared and who should bear the costs of maintaining the system. Repeated changes, unresolved grievances, and incomplete explanations weakened trust between regions and the people responsible for stewardship. The station and wider network became harder to interpret, coordinate, and repair.
+
+This history is not a single chain of identical mistakes or proof that every past decision was equally harmful. Some actions may have been necessary to protect lives under difficult conditions; others may have deepened unfairness or concealed the scale of the problem. Each must be judged by its evidence, context, consequences, and the choices available at the time. The accumulated history contributes to the larger crisis but does not replace the established role of natural imbalance in the Great Withering.
+
+Knot pieces together this generational history from physical layers of repair and alteration, maintenance marks, partial records, and community accounts that may disagree. He remains the central investigator and does not activate the station or attempt an improvised restoration. The full chronology, identities and decisions of particular generations, exact distribution changes, and the degree of knowledge or responsibility held by each remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.32:** Recorded the approved generational response: repeated attempts to correct the original intervention, preserve essential supplies, and respond to competing community needs produced mixed local outcomes. Knowledge was lost, inequalities and grievances accumulated, trust deteriorated, and the network became harder to repair; specific generations, decisions, and responsibility remain unresolved.
