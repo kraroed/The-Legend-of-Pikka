@@ -1171,3 +1171,13 @@ The regional leader challenges Pikka's initial hope of restoring the old agreeme
 The leader lets the visible condition of the region speak for itself rather than relying on accusations or a dramatic confrontation. Pikka must confront the consequences of the old arrangement through what she can see. The evidence demonstrates real harm, but does not by itself establish every historical cause, decision, or person's responsibility. Exact locations, visual details, and the scene's sequence remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.13:** Recorded the approved physical evidence shown by the regional leader: abandoned homes, damaged farmland, and neglected water channels. Pikka confronts the old arrangement's consequences through visible conditions rather than a verbal accusation.
+
+## 2.64 Pikka's response to the community's suffering — APPROVED DIRECTION
+
+Pikka is visibly affected by the abandoned homes, damaged farmland, and neglected water channels. She recognizes that her family's history may be connected to the community's suffering, but she does not presume to know the full truth or claim responsibility for decisions she has not yet uncovered.
+
+Rather than defend the royal family, demand forgiveness, or promise a solution she cannot guarantee, Pikka asks what the community needs now and listens to the answer. Her first response is practical help and attention to the people living with the consequences. She begins taking responsibility for what she can do in the present while continuing to investigate the past.
+
+This response does not settle the community's view of the royal family or guarantee trust. The leader and residents retain their own perspectives, and Pikka must demonstrate through subsequent actions that her concern is genuine. Exact dialogue, immediate needs, and the practical task Pikka undertakes remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.14:** Recorded Pikka's approved response to the region's visible suffering: she is affected, acknowledges a possible connection to her family's history without assuming the full truth, and asks what the community needs now before making promises.
