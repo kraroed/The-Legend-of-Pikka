@@ -1181,3 +1181,14 @@ The Guardian explains that the seed cannot promise a better future or prevent ha
 This moment continues the approved chain: the Guardian entrusts the seed to Pikka, Pikka brings it to the residents, and the community chooses to plant and care for it together. Exact wording, visual effects, and staging remain open.
 
 | 7.51 | 2026-12-09 | Recorded the approved seed-handoff moment: a quiet personal gesture from the Guardian, a subtle First Tree/Heartroot response, and an explanation that the seed offers possibility rather than a guaranteed solution; the community's choices and care determine its future. |
+
+
+## 2.50 The community's informed acceptance of the seed — CANON DIRECTION
+
+When Pikka presents the seed entrusted to her by the Guardian, the residents respond with gratitude but do not accept it automatically. They openly discuss concerns about depending on something connected to ancient powers, especially given the harm that can follow when powerful systems are trusted without sufficient understanding.
+
+Pikka listens rather than persuading them. She does not invoke royal authority or the Guardian's standing to secure agreement. The residents ultimately choose together to accept the seed and take responsibility for planting and nurturing it. They understand that it offers possibility, not certainty, and that its future depends on their choices and continued care.
+
+This makes the community an active decision-maker. Greenwood's renewal rests on informed cooperation and shared stewardship, not blind faith in ancient powers, royal authority, or a magical object. Exact dialogue, participants, concerns, and staging remain open.
+
+| 7.52 | 2026-12-09 | Recorded the approved community response to the seed: gratitude followed by open discussion of concerns about ancient powers; Pikka listens without persuasion; residents collectively choose to accept and care for it, understanding that renewal depends on their own stewardship. |
