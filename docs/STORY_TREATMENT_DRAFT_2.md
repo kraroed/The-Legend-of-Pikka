@@ -2000,3 +2000,16 @@ All previously approved constraints remain: one concise sentence aiming for roug
 The exact sentence remains **PROPOSED / NEEDS AGREEMENT**. This decision approves the option to imply what comes next through another natural image, not final wording or implementation.
 
 - **7.70:** Recorded the approved direction that the final line may use a natural image such as tomorrow, new beginnings, or what is yet to come instead of naming the future directly, keeping the wording organic and memorable.
+
+
+## 3.21 Preferred candidate for the final line — WORKING DRAFT, NOT FINAL
+
+The user's preferred candidate from the first wording exploration is:
+
+> Every new beginning grows from something we care for.
+
+This nine-word sentence is the current leading working draft. Its appeal is its warmth and simplicity: it connects the seedling's growth to care without directly naming the future or explaining the story's message. It fits the established concise length target and leaves room for the final image and music to carry meaning.
+
+The sentence is **PREFERRED / PROPOSED — NOT YET FINAL**. It may still be refined for rhythm, natural phrasing, or emotional resonance. Do not treat it as locked final copy or implemented text until the user explicitly approves the exact wording.
+
+- **7.71:** Recorded candidate 7, “Every new beginning grows from something we care for,” as the user's preferred working draft for the final line; exact final wording remains open.
