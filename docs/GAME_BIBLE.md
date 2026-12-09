@@ -130,6 +130,20 @@ The symbolism is a knot in a tree trunk:
 
 The audience should recognize this as a meaning that was present all along, not as an early prophecy or repeated explanation. The name remains simply **Knot**; its significance is revealed rather than turned into an honorific. The exact reveal scene, speaker, wording, visual staging, and the origin of who named him remain open for future development.
 
+
+### 3.1.2 Knot's name revelation — combined conclusion approach — CANON DIRECTION
+
+The user approved a combined approach for revealing the hidden symbolism of Knot's name at the conclusion:
+
+- **Ancient guardian:** Explains the history or significance of an extraordinary tree nourished by Heartroot. A knot in its trunk may look like damage or a flaw, but it records survival and the tree's growth around a wound; the surrounding grain makes it a distinctive part of the trunk's strength.
+- **Pikka:** Recognizes the connection between the tree and Knot. The recognition is personal and earned, not a prophecy or discovery of a secret destiny.
+- **The Greenwood's communities:** Carry the symbolism forward after the adventure. It becomes a shared emblem of resilience and strength grown through hardship, not a royal title or honorific imposed on Knot.
+
+This is an approved reveal structure, not a finalized scene. The exact guardian, tree, location, dialogue, staging, and the communities' expression of the symbolism remain open.
+
+Safeguards: the name is not magical or prophetic; the guardian does not declare Knot chosen; Pikka recognizes the parallel; the communities give it a wider legacy; and Knot's greatness remains earned through his actions, perseverance, adaptation, and choices to protect others. The audience should understand the meaning only at the conclusion. Knot remains simply Knot.
+
+
 ### 3.2 Princess Pikka — CANON ROLE
 
 Pikka is the princess character and the central rescue figure, analogous in broad narrative function to a classic fantasy princess. She is **not** the playable hero. Her detailed appearance, personality, abilities, history, and degree of agency in the story remain to be defined together. Do not assume she is passive or create final art before her design is agreed.
@@ -477,6 +491,7 @@ The interface is a prototype and should be restyled to match the final art direc
 11. Their first encounter ends with Pikka staying to help trapped residents while Knot chooses to rescue another endangered group. The passage collapses between them and Shannon's forces capture Pikka; the exact staging remains open.
 12. During that encounter, Knot gives his real first name while Pikka uses the alias **Fern**; neither reveals titles or royal identity.
 13. Pikka's royal role is grounded in caretaking and protection of the kingdom's residents and the Greenwood's living natural systems. She knows her duty to Heartroot, but the deeper nature of her lineage's connection is a forgotten mystery revealed through the adventure; that discovery is one key to the final harmony, alongside the contributions of Knot, Shannon, the guardians, and regional communities. Specific lore and abilities remain open.
+14. Knot's hidden name symbolism is revealed only at the conclusion: an ancient guardian explains the tree, Pikka recognizes the connection to Knot, and the Greenwood's communities carry the meaning forward. The exact scene details remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -539,6 +554,7 @@ These are deliberately unresolved. They are not assumptions:
 | 1.9 | 2026-12-08 | Recorded Fern as Pikka's chosen alias and the approved stewardship theme: her royal responsibility is to protect the kingdom's residents and the Greenwood's living natural systems. |
 | 2.0 | 2026-12-08 | Recorded the approved combination of known royal stewardship and a deeper, initially unknown royal connection to Heartroot. Pikka's gradual discovery is one key to the final harmony, alongside Knot, Shannon, the guardians, and regional communities. Specific lore and abilities remain open. |
 | 2.1 | 2026-12-08 | Recorded the approved hidden symbolism of Knot's name: a tree knot represents growth, survival, and resilience despite appearing like a flaw or scar. Its deeper meaning is revealed only at the conclusion and connects Knot's earned strength to the tree nourished by Heartroot. |
+| 2.2 | 2026-12-08 | Recorded the approved combined reveal: an ancient guardian explains the tree's significance, Pikka recognizes its connection to Knot, and the Greenwood's communities carry the symbolism forward. Final scene details remain open. |
 
 ### How changes are approved
 
