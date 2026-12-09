@@ -713,6 +713,7 @@ These are deliberately unresolved. They are not assumptions:
 | 5.3 | 2026-12-09 | Recorded Pikka's approved impression fragments: the ancient First Tree, guardians gathered in apparent distress or disagreement, and an indistinct royal figure bearing a recognizable symbol. Pikka senses grief and urgency but receives no definitive answers. |
 | 5.4 | 2026-12-09 | Recorded the approved guardian reaction to Pikka's impression: recognition, quiet concern, gentle questioning, and deliberate restraint from revealing the full truth. Exact dialogue and behavior remain open. |
 | 5.5 | 2026-12-09 | Recorded Pikka's approved disclosure: she describes all three fragments, hesitates over the royal figure, admits the symbol feels familiar, and receives no confirmation or denial from the guardian. Exact dialogue and reactions remain open. |
+| 5.6 | 2026-12-09 | Recorded the approved guardian reaction to the familiar royal symbol: a brief stillness, a gentle question, and quiet thoughtfulness without explanation. The cause and exact expression remain open. |
 
 ### How changes are approved
 
