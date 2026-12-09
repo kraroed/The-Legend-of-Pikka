@@ -1810,3 +1810,20 @@ This is not a promise that the tree will grow without difficulty, nor evidence t
 The exact tending activity, participants, timing, and visual detail remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the sequence and emotional meaning, not finalized staging or an implemented growth trigger.
 
 - **7.56:** Recorded the approved first-growth moment: a modest visible sign of life appears soon after planting, following an early shared act in which residents nurture or protect the seedling.
+
+
+## 3.07 The first visible growth — APPROVED DIRECTION
+
+Following the residents' shared act of tending or protecting the newly planted seed, its first sign of life appears through three connected details:
+
+- **A fresh green shoot** emerges from the soil.
+- **A tiny leaf** begins to unfold, reaching toward the light.
+- **A subtle Heartroot pulse** passes through nearby roots, briefly acknowledging the seedling's new life and its connection to Greenwood's living network.
+
+The moment should be gentle and intimate. The shoot and leaf provide the tangible evidence that the seedling has taken hold; the Heartroot response adds a quiet sense of connection without turning the event into a dramatic magical transformation. The pulse does not cause instant growth, guarantee the tree's future, or imply that the wider land has already healed.
+
+This visual moment follows the established sequence: the community plants the seed, residents care for it together, and the seedling responds with its first modest growth. The scene reinforces hope and shared stewardship while preserving the need for continued care.
+
+The exact appearance, duration, sound, and staging of the pulse and new growth remain **PROPOSED / NEEDS AGREEMENT**. This is an approved narrative and visual direction, not an implemented effect.
+
+- **7.57:** Recorded the approved first-growth image: a fresh shoot emerges, a tiny leaf unfolds, and nearby Heartroot roots respond with a subtle pulse.
