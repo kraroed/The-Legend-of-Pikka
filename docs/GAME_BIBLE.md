@@ -822,6 +822,13 @@ While the trusted local representative and waterway specialist contact the downs
 
 This sequence is part of Knot's playable adventure and is experienced through his exploration and interactions. Restoring local protections provides practical knowledge of the community's former water-management practices; waterway exploration provides physical evidence and context. The obstruction remains undisturbed, and its age, function, authorship, and purpose remain unresolved until supported by further evidence. Pikka stays to coordinate residents and the local response. The exact route, repairs, hazards, discoveries, and downstream contact findings remain open for future design.
 
+
+## 2.19 Knot's discoveries in the damaged waterway — CANON DIRECTION
+
+Knot's exploration reveals three complementary forms of evidence: old maintenance infrastructure (tools, repair marks, and stations) that shows the waterway was once carefully maintained; a forgotten branch or passage that connects the local channel to a wider ancient network; and construction marks and materials around the obstruction that specialists can examine. Together, these discoveries reward exploration and show how local maintenance related to the larger system.
+
+The evidence does not yet establish how the wider branches were operated, who installed the obstruction, when it was placed, or what purpose it served. Knot discovers the clues through the player's exploration and interactions. Residents and specialists may help interpret them, but the obstruction remains undisturbed while the site is protected and downstream consequences are considered. Exact locations, visual details, route, materials, and later conclusions remain open for future design.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -899,3 +906,4 @@ This sequence is part of Knot's playable adventure and is experienced through hi
 | 7.18 | 2026-12-09 | Recorded the approved cautious response: secure the site, inspect the obstruction without moving it, contact the downstream community, and delay substantial flow changes until consequences for both communities are understood. |
 | 7.19 | 2026-12-09 | Recorded the trusted local representative and waterway specialist as the downstream contact team while Pikka coordinates locally; reaffirmed Knot as the main playable hero and central adventure perspective. |
 | 7.20 | 2026-12-09 | Recorded Knot's approved combined activity during the downstream contact: restore local protections and explore the damaged waterway, uncovering community water-management practices, hazards, forgotten infrastructure, and clues while keeping the main playable journey centered on Knot. Pikka continues coordinating locally. |
+| 7.21 | 2026-12-09 | Recorded Knot's approved combined discoveries in the damaged waterway: old maintenance infrastructure, a forgotten branch in the wider network, and construction clues around the obstruction. Their meaning remains incomplete, and the discoveries are experienced through Knot's exploration. |
