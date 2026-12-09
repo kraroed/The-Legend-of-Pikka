@@ -1327,3 +1327,20 @@ Knot interprets the warning by comparing it with the partial distribution map, m
 The complete wording, technical meaning of the safeguards, historical enforcement, and reasons for the system's failure remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.25:** Recorded the approved combined interpretation of the station warning: physical instability, natural imbalance, and unequal consequences between communities are connected risks. The surviving wording suggests safeguards against local decisions endangering the wider network, while their exact operation, enforcement, and failure remain unresolved.
+
+
+## 2.76 What Knot discovers about the station's safeguards — APPROVED DIRECTION
+
+Knot finds traces of three complementary safeguards built into or associated with the old control station:
+
+- **Physical safeguards:** Surviving components and their arrangement suggest that the station included limits or interlocks intended to prevent sudden or excessive changes in water distribution. Their present condition does not establish exactly how they worked or whether they remain functional.
+- **Community safeguards:** Certain controls, symbols, or paired mechanisms suggest that participation or authorization from representatives of multiple communities may once have been required for consequential changes. The evidence does not yet reveal who qualified as a representative, how agreement was reached, or whether every affected community had a meaningful voice.
+- **Natural safeguards:** The station appears to have been connected to living Heartroot indicators that responded to instability in the wider network. Their damaged or dormant state makes their precise signals and role uncertain.
+
+Together, these traces suggest that the ancient system was intended to balance technical limits, shared responsibility, and the health of a living network. It was not simply a machine for directing water: its safe operation appears to have depended on relationships among infrastructure, communities, and the Heartroot. However, the evidence cannot establish whether the safeguards ever worked as intended, whether they were consistently respected, or whether later alterations weakened or bypassed them.
+
+Knot discovers the traces through careful exploration and comparison with the map, warning, maintenance symbols, and nearby infrastructure. The player remains the central investigator. Knot does not activate the station or attempt to bypass incomplete safeguards; the passage and connected waterways remain potentially unstable, and downstream effects are still unknown.
+
+The exact design and operation of each safeguard, the historical process for community authorization, the behavior of the Heartroot indicators, and the reasons the safeguards became damaged or ineffective remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.26:** Recorded the approved combined discovery of physical, community, and natural safeguards associated with the old control station. Their traces suggest a system balancing technical limits, shared responsibility, and Heartroot health, while their exact operation, historical effectiveness, and later failure remain unresolved.
