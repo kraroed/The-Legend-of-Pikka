@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 4.9
+# The Legend of Pikka — Story Treatment Draft 5.0
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -688,3 +688,17 @@ Together, these beats confirm the reality and importance of Pikka's experience w
 The exact staging, gestures, sensory details, duration, and dialogue remain **PROPOSED / NEEDS AGREEMENT**. The guardian does not explain everything in this scene, and the First Tree does not speak or grant Pikka a defined power.
 
 - **4.9:** Recorded the approved combined ending of Pikka's first memory: the impressions fade, the guardian gently helps her return, and the First Tree offers a final restrained sign of recognition. The experience remains meaningful but unexplained.
+
+
+## 2.30 The guardian's words after Pikka's first connection — APPROVED DIRECTION
+
+The user approved a two-stage response from the guardian after Pikka returns from her first unmistakable connection with the First Tree:
+
+- **Gentle reassurance:** The guardian first helps Pikka feel safe and grounded. It communicates that she does not have to face what she experienced alone.
+- **Cryptic acknowledgment:** The guardian then offers a restrained observation that the First Tree remembers more than the Greenwood has allowed itself to remember. This suggests a connection to forgotten history without explaining why the tree responded to Pikka.
+
+The guardian may recognize the significance of the event, but it deliberately withholds a full explanation. This preserves Pikka's agency and her opportunity to discover the truth through the adventure. The moment establishes the guardian as a compassionate potential mentor whose knowledge is shared carefully and at the appropriate time, not as an all-knowing source that immediately resolves the mystery.
+
+The exact dialogue, wording, delivery, and reason for the guardian's restraint remain **PROPOSED / NEEDS AGREEMENT**. The approved direction does not establish that the guardian knows every detail of Pikka's lineage or the complete history of Heartroot.
+
+- **5.0:** Recorded the guardian's approved response after Pikka's first connection: reassurance followed by a cryptic acknowledgment of the First Tree's forgotten memories, without revealing why it recognized her.
