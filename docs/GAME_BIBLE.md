@@ -1262,3 +1262,16 @@ This follows the approved progression in which the community plants the seed, re
 The precise visual design, duration, sound, and staging remain open. This is an approved narrative and visual direction, not an implemented effect.
 
 | 7.57 | 2026-12-09 | Recorded the approved first-growth image: a fresh shoot emerges, a tiny leaf unfolds, and nearby Heartroot roots respond with a subtle pulse. |
+
+
+## 2.56 A child resident witnesses the first growth — CANON DIRECTION
+
+The first-growth moment is witnessed by a child resident while they are performing ordinary chores that help tend and restore the land. The child encounters the moment as part of everyday community life, not as the center of a formal ceremony or a specially appointed guardian of the seedling.
+
+The child symbolizes the next generation and the hands that will care for Greenwood's future. Their presence links the young tree's first signs of life to the continued, practical work of stewardship that will be needed as the land recovers. The child represents that future responsibility; they are not solely responsible for the community's recovery, and the seedling's growth is not a guarantee that recovery is complete.
+
+The scene should remain quiet and grounded: the child's ordinary care for the land creates a natural context for noticing the fresh shoot, unfolding leaf, and subtle Heartroot response established in the preceding decision. This reinforces that renewal is sustained through everyday actions across generations, not through a single magical event.
+
+The child's identity, exact chore, dialogue, and staging remain open. This is an approved narrative direction, not a finalized character design or implemented scene.
+
+| 7.58 | 2026-12-09 | Recorded the approved choice for a child resident doing everyday chores to tend the recovering land to witness the seedling's first growth, symbolizing the next generation's hands caring for Greenwood's future. |
