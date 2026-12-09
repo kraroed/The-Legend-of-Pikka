@@ -1205,3 +1205,15 @@ Pikka brings the community's three priorities together in a coordinated first re
 The response makes practical progress without treating an unfamiliar ancient mechanism as something Pikka should rush to activate. Pikka coordinates and participates, but residents and specialists remain essential decision-makers and contributors. The limited repair does not restore the entire network, settle the historical questions, or resolve the wider imbalance. The exact repair method, hazards, work sequence, and visible outcome remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.16:** Recorded the approved coordinated response: organize residents, have waterway specialists assess the damaged channel, and begin a safe, limited repair while the wider investigation continues.
+
+## 2.67 The complication during the channel repair — APPROVED DIRECTION
+
+The community's limited repair reveals that the damaged channel is part of a more complicated and interconnected system:
+
+- **Unstable ground exposes an obstruction:** As the team works, weakened earth around the channel begins to shift. The movement exposes an old obstruction within the channel. Its construction suggests deliberate placement, but its age, purpose, and authorship are unknown.
+- **The waterway remains connected:** Waterway specialists conduct a cautious, limited release and discover that this branch remains connected to another community's water supply. A local repair or change in flow could affect people downstream.
+- **The team pauses before proceeding:** The immediate instability must be made safe, and the downstream implications must be understood before the team makes a change that could deprive another community of water. Pikka recognizes that the channel cannot be treated as an isolated local problem.
+
+The discovery does not establish who placed the obstruction, why it was installed, whether it caused the wider imbalance, or whether the connection is currently carrying water to the other community. Those questions remain unresolved. Exact physical details, the safety measures, and the next repair step remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.17:** Recorded the approved combined complication: shifting ground exposes a deliberately placed-looking but unexplained obstruction, and a cautious release reveals a continuing connection to another community's water supply. The team pauses to assess safety and downstream consequences before proceeding.
