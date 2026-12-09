@@ -1239,3 +1239,14 @@ The downstream community is contacted by a trusted local representative who unde
 This choice also preserves the story's central gameplay perspective: **Knot is the main playable hero and the player's point of view through the adventure.** Pikka remains an important, active character with her own agency and consequential decisions, but her parallel work does not turn her into the primary playable protagonist or displace Knot's adventures. The downstream contact can become part of Knot's playable journey through meeting the returning team, helping prepare for or accompany a later visit, and discovering the consequences of the connection through exploration and interaction. The exact sequence of Knot's involvement remains **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.19:** Recorded the approved choice of a trusted local representative and waterway specialist to contact the downstream community while Pikka coordinates locally. Reaffirmed Knot as the main playable hero and the player's central adventure perspective; Pikka remains a major active supporting character, not a replacement protagonist.
+
+
+## 2.70 Knot's work during the downstream contact — APPROVED DIRECTION
+
+While the trusted local representative and waterway specialist are away contacting the downstream community, Knot remains actively involved in the local response. He helps residents restore neglected protective structures and follows the accessible portions of the damaged waterway, learning how the community once managed and protected its water.
+
+The two strands of work reinforce one another. Repairing local protections gives Knot practical insight into the community's former water-management practices; exploring the waterway reveals environmental hazards, forgotten infrastructure, and physical clues that may help explain the obstruction. Knot's discoveries are made through the player's exploration and interactions, keeping the main adventure firmly centered on him. The obstruction is not moved or substantially altered, and no conclusion about its age, function, authorship, or purpose is assumed before the evidence supports it.
+
+Pikka remains in Briarhaven coordinating residents and the local response while the contact team is away. Her work continues to matter to the story, but this sequence is experienced through Knot's playable journey. The precise route, individual repairs, hazards, discoveries, and the contact team's eventual findings remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.20:** Recorded the approved combined direction for Knot while the downstream contact team is away: help restore local protections and explore the damaged waterway, uncovering practical knowledge and clues about the obstruction through player-centered exploration. Pikka continues coordinating the local response; Knot remains the main playable hero.
