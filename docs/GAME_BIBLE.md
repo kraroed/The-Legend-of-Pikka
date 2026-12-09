@@ -850,6 +850,13 @@ The station's markings provide three complementary clues: a partial distribution
 
 Together, these clues indicate a water-management system dependent on cooperation and shared responsibility. They do not establish that the arrangement was fair in practice, that all communities had equal influence, or that responsibilities were consistently honored. Missing and damaged markings prevent a complete reconstruction. Knot discovers and compares the evidence as the player's central investigator, with residents and specialists offering perspectives rather than a definitive explanation. The markings are not permission to operate unfamiliar controls or change water flow before downstream consequences are understood.
 
+
+## 2.23 What the station's warning reveals — CANON DIRECTION
+
+The station's surviving warning connects three consequences of disrupting the waterway network: physical instability in connected channels and infrastructure; natural imbalance affecting springs, soil, and the wider Heartroot; and unequal consequences when a decision benefits one community while depriving another. It suggests that the ancient system was intended to prevent local decisions from endangering the wider network.
+
+The warning does not explain exactly how those safeguards operated, who enforced them, how communities participated, or why the protections failed. It is evidence that the wider risks were recognized, not proof that the old arrangement was fair or consistently effective. Knot compares the warning with the partial map, maintenance symbols, obstruction, and physical evidence along the branch. No unfamiliar control should be operated and no substantial water-flow change should be made before downstream effects are understood.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -931,3 +938,4 @@ Together, these clues indicate a water-management system dependent on cooperatio
 | 7.22 | 2026-12-09 | Recorded Knot's approved combined discoveries along the forgotten branch: a partially collapsed passage with possible intact infrastructure beyond, an old water-distribution control station, and signs of later activity. Abandonment, maintenance, alteration, timing, and responsibility remain unresolved. |
 | 7.23 | 2026-12-09 | Recorded Knot's approved combined investigation of the old control station: careful examination without activation, consultation with local residents, and comparison with the obstruction and maintenance infrastructure. A shared water-management arrangement is suggested, while its operation and history remain unresolved. |
 | 7.24 | 2026-12-09 | Recorded the approved combined interpretation of the control station's markings: a partial multi-community distribution map, shared maintenance symbols, and a warning about changes to water flow or isolated branches. Missing information leaves operation and fairness unresolved. |
+| 7.25 | 2026-12-09 | Recorded the approved combined interpretation of the station warning: physical instability, natural imbalance, and unequal consequences between communities are connected risks. The surviving wording suggests safeguards against local decisions endangering the wider network, while their exact operation, enforcement, and failure remain unresolved. |
