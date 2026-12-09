@@ -1489,3 +1489,12 @@ During the minimalist credits, the gentle ending music should gradually grow int
 This establishes the musical direction only. Exact instrumentation, arrangement, tempo, duration, transition point, and ending cadence remain open for composition and production.
 
 | 7.76 | 2026-12-09 | Approved credits music to gradually develop from the gentle ending music into a fuller, uplifting arrangement of the main theme, warm and hopeful rather than bombastic. |
+
+
+## 2.75 Musical conclusion of the credits — CANON DIRECTION
+
+The credits music should conclude with the fuller main-theme arrangement reaching a warm, satisfying resolution. Follow it with one soft sustained note that lingers briefly before fading into silence. This gives the adventure a clear sense of completion while preserving a final moment of wonder and reflection. The music should not cut off abruptly or end with an excessively grand flourish.
+
+The exact note, harmony, instrumentation, sustain duration, fade curve, and synchronization with the final credit remain open for composition and production.
+
+| 7.77 | 2026-12-09 | Approved credits music to resolve warmly on the main theme, then leave one soft lingering note before fading into silence. |
