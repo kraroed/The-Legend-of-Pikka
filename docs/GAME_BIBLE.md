@@ -602,6 +602,7 @@ The interface is a prototype and should be restyled to match the final art direc
 20. The guardian speaks aloud in ordinary interactions and can also communicate through the First Tree and, in deeper moments, the Heartroot. Exact mechanics and limitations remain open.
 21. The guardian's visual direction combines graceful elegance, ancient living organic details, quiet majesty, and vitality; its exact design and final artwork remain open.
 22. The guardian normally has a larger-than-life but approachable presence, can become smaller for close interaction, and can reveal a much greater presence when protecting the First Tree. Exact mechanics and limits remain open.
+23. The guardian has an original fused natural identity, combining coherent animal, plant, and ancient woodland influences into a distinctive being that is neither an ordinary animal nor a conventional humanoid tree. Specific influences and final design remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -673,6 +674,7 @@ These are deliberately unresolved. They are not assumptions:
 | 2.8 | 2026-12-08 | Recorded the guardian's approved communication approach: spoken conversation plus deeper communication through the First Tree and Heartroot. Exact mechanics and limitations remain open. |
 | 2.9 | 2026-12-08 | Recorded the guardian's approved visual direction: graceful, ancient and organic, majestic, and visibly alive, with a distinctive silhouette. Exact character design remains open. |
 | 3.0 | 2026-12-08 | Recorded the guardian's approved variable scale: normally larger than life, able to become smaller for close interaction, and able to reveal a greater presence when protecting the First Tree. Exact mechanics and limits remain open. |
+| 3.1 | 2026-12-08 | Recorded the guardian's approved original-fusion identity: a coherent, distinctive blend of animal, plant, and ancient woodland influences, without reducing it to an ordinary species or conventional humanoid tree. Specific features and final artwork remain open. |
 
 ### How changes are approved
 
