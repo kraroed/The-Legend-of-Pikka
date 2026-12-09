@@ -1397,3 +1397,18 @@ The final written line should be one concise sentence, aiming for roughly 8–12
 It should be brief enough to leave room for the music and final image to linger, while still expressing a complete thought. The line should retain its seedling-growth metaphor for how care, kindness, and shared effort shape the future. Avoid padding, ornate phrasing, or a slogan-like construction. The exact sentence remains undecided.
 
 | 7.68 | 2026-12-09 | Recorded the approved length direction for the final line: approximately 8–12 words, with natural rhythm and emotional meaning taking priority over a strict count. |
+
+
+## 2.67 Emotional destination of the final line — CANON DIRECTION
+
+The final line should combine three quiet emotional notes:
+
+1. **Tenderness:** Caring for something small and vulnerable matters.
+2. **Hope:** Shared effort can help make the future brighter.
+3. **Wonder:** A small beginning may grow into something no one can fully imagine.
+
+Keep this feeling warm and understated, not grandiose, preachy, or an explicitly stated moral. Leave the player with tenderness, hope, and possibility; let the seedling, the child's protective hands, and the music carry much of the meaning.
+
+The line remains one concise, poetic but understandable sentence, aiming for roughly 8–12 words and using growth as a metaphor for care and shared effort. Its exact wording remains undecided.
+
+| 7.69 | 2026-12-09 | Recorded the approved emotional destination for the final line: tenderness toward small acts of care, hope through shared effort, and wonder at what a small beginning may become. |
