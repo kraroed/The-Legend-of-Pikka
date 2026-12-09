@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 2.5
+# The Legend of Pikka — Story Treatment Draft 2.6
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -334,3 +334,18 @@ The exact mechanism of Heartroot's transformation, the form of the new agreement
 
 
 - **2.3:** Recorded the user's approved combined resolution for Heartroot: restore natural systems, establish a shared regional agreement, and transform the network to prevent the old injustice from recurring. Specific implementation and ending details remain proposed.
+
+
+## 2.6 Names and concealed identity — approved combined direction
+
+The user has approved a combination of exchanging first names and Pikka using an alias during the first encounter:
+
+- **Knot gives his real name:** He introduces himself as Knot.
+- **Pikka uses an alias:** She gives Knot a name other than Pikka, concealing her identity and royal status.
+- **No titles or royal identities are exchanged:** Knot has no reason at this point to know that she is the princess, and Pikka does not reveal that she is royalty.
+- **The alias remains undecided:** Its exact wording, origin, and whether it is a familiar nickname or an invented cover name must be chosen later.
+- **Later reveal:** When Knot learns her true identity, he recognizes that the person he met and remembers under the alias is Princess Pikka. The reveal should create surprise without making their earlier cooperation or earned trust feel false.
+
+This is an approved story direction. The alias itself, the dialogue, the precise moment of the identity reveal, and its emotional consequences remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **2.6:** Recorded the approved combination: Knot shares his real first name while Pikka gives an alias, with both identities and titles otherwise concealed. Pikka's alias remains to be selected.
