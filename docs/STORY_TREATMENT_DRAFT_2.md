@@ -2082,3 +2082,12 @@ After the credits have finished and the final sustained note has faded completel
 The exact title-screen transition, menu state, and whether the main theme resumes on the title screen remain production details to be specified separately.
 
 - **7.78:** Approved a direct return to the main title screen after the credits and final note fade; no post-credits scene or additional story reveal.
+
+
+## 3.29 Post-completion title screen — APPROVED DIRECTION
+
+After the credits, return to the familiar main title-screen layout. Preserve its recognizable composition and menu arrangement, while allowing the Greenwood scene behind it to reflect subtle environmental improvements associated with the completed journey. The world should feel healthier and more alive, but remain recognizably the same place; do not imply that every wound or difficulty has vanished or that recovery is complete everywhere.
+
+This is a quiet acknowledgment of the player's journey, not a replacement title screen or a new story scene. The exact environmental details, unlock conditions, persistence across saves, and implementation remain open for production.
+
+- **7.79:** Approved a post-completion title screen that preserves the familiar layout while showing subtle improvements to Greenwood, signaling renewal without implying complete or effortless recovery.
