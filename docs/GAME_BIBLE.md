@@ -1110,3 +1110,9 @@ The exact scene, wording, and staging remain open. This is an approved thematic 
 
 | 7.41 | 2026-12-09 | Recorded the approved definitive central revelation: the main mystery resolves to one clear, established truth, supported by the investigation and connected to the ancient water arrangement, Heartroot's deterioration, and the Great Withering. Secondary motives and details may remain uncertain; the exact revelation remains to be developed. |
 | 7.42 | 2026-12-09 | Recorded the approved convergence of the final revelation with Knot's identity, relationship with Pikka, and place in the Greenwood's future. Knot's name becomes a concluding symbol of resilience and growth, recognized only at the end; this is earned meaning, not prophecy or chosen-one destiny. |
+
+## 2.41 Staged recognition of Knot's name symbolism — CANON DIRECTION
+
+The name symbolism is recognized in three stages. First, the Guardian of the First Tree explains that a tree knot can mark injury or scarring while also representing endurance and continued growth, without connecting the lesson to Knot. Later, Pikka privately recognizes the parallel with Knot's journey but does not reveal it prematurely. During the final revelation, Pikka shares her understanding and Knot makes the personal connection himself. The realization belongs to Knot; neither the Guardian nor Pikka assigns him an identity or destiny. The teaching should feel like natural knowledge about the First Tree rather than an obvious riddle. Exact dialogue, placement, and staging remain open.
+
+| 7.43 | 2026-12-09 | Recorded the approved staged recognition of Knot's name symbolism: the Guardian teaches the meaning of tree knots without identifying Knot; Pikka privately recognizes the parallel and waits; Knot understands the personal meaning himself during the final revelation. |
