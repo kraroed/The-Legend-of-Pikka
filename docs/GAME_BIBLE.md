@@ -1587,3 +1587,12 @@ On a completed save, the end of the credits returns the player to a designated p
 This is a post-credits continuation point within the existing save, not a separate required mode or another narrative ending. The hub's exact location, visual design, inhabitants, available activities, and connections to the wider world remain undecided.
 
 | 7.86 | 2026-12-09 | Approved a designated central Greenwood hub as the post-credits return point for continued optional play. |
+
+
+## 2.85 Post-game hub identity — CANON DIRECTION
+
+The post-game hub is a restored central gathering place in Greenwood. Its atmosphere and design should communicate welcome, shared effort, and renewed cooperation among the communities. It is a place shaped and cared for collectively by residents, not a royal seat, an expression of centralized authority, or a monument to Knot.
+
+It serves as the central starting point for continued post-credits play, including exploration, community assistance, restoration activities, and optional discoveries. The exact site, name, architectural style, residents, services, and links to other areas have not yet been determined.
+
+| 7.87 | 2026-12-09 | Approved a restored central Greenwood gathering place as the post-game hub, symbolizing renewed cooperation among communities. |
