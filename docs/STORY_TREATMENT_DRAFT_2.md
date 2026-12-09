@@ -1598,3 +1598,16 @@ The meaning of Knot's name remains unnoticed and unspoken by the characters, inc
 The exact scene, wording, and staging of the final recognition remain **PROPOSED / NEEDS AGREEMENT**. This is an approved thematic direction, not a finalized ending sequence.
 
 - **7.42:** Recorded the approved convergence of the final revelation with Knot's identity, relationship with Pikka, and place in the Greenwood's future. Knot's name becomes a concluding symbol of resilience and growth, recognized only at the end; this is earned meaning, not prophecy or chosen-one destiny.
+
+
+## 2.93 Staged recognition of Knot's name symbolism — APPROVED DIRECTION
+
+The meaning of Knot's name is foreshadowed through a sequence of discoveries, but no character explicitly connects it to him before the final revelation.
+
+1. **The Guardian's teaching:** The Guardian of the First Tree explains that a knot in a tree can be more than a blemish. It may mark an injury, scar, or difficult period through which the tree endured and continued to grow. The Guardian teaches this as part of the tree's history and living nature, without suggesting that the lesson refers to Knot.
+2. **Pikka's recognition:** Later, Pikka privately recognizes the parallel between the tree's story and Knot's own journey. She understands the emotional significance but chooses not to tell him before the proper moment. Her silence is not a test or manipulation; she does not want to impose an interpretation on Knot or diminish the moment of his own understanding.
+3. **Knot's realization:** During the final revelation, Pikka shares what she has come to understand. Knot makes the connection himself and recognizes the meaning of his name. The realization belongs to Knot, rather than being an identity assigned to him by the Guardian or Pikka.
+
+This structure allows the symbolism to be present and meaningful in retrospect while preserving the surprise. The Guardian's teaching should feel natural to its relationship with the First Tree, not like an obvious riddle about Knot. Pikka's recognition should emerge from observing Knot's choices and resilience. The exact dialogue, placement, and staging remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.43:** Recorded the approved staged recognition of Knot's name symbolism: the Guardian teaches the meaning of tree knots without identifying Knot; Pikka privately recognizes the parallel and waits; Knot understands the personal meaning himself during the final revelation.
