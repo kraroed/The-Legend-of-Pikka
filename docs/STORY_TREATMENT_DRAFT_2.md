@@ -1681,3 +1681,20 @@ The tree is not a monument to Knot and the gathering is not a public coronation.
 The exact location, tree species, participants, and staging remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the emotional progression and symbolic purpose, not a finalized ending scene.
 
 - **7.48:** Recorded the approved community response to Pikka's story: quiet reflection grows into residents' personal accounts of perseverance and concludes with a shared act of planting or nurturing a tree as a commitment to collective renewal, not a monument to Knot.
+
+
+## 2.99 The community's tree carries ancient roots into a renewed future — APPROVED DIRECTION
+
+The shared act of renewal established in the previous decision takes a more specific form: the residents choose a **native tree** for their own community, and that tree is grown from a **seed connected to the First Tree**. It is planted in soil renewed by the restored waterway.
+
+These three elements carry complementary meanings:
+
+- **Community choice:** The residents select a tree suited to their own land and future. The act reflects local knowledge, stewardship, and shared responsibility rather than a decision imposed by royalty or by Knot.
+- **A living connection to the First Tree:** The seed links the community's renewal to Greenwood's oldest living history and the ancient source of the Heartroot. The new tree carries that connection forward without becoming a replacement for, or rival to, the First Tree.
+- **The land's recovery:** Planting it in soil renewed by the restored waterway makes the act a visible consequence of healing the land. The waterway's restoration supports new growth, while the community's care helps that renewal endure.
+
+The tree remains a shared symbol of resilience and a commitment to Greenwood's future. It is not a monument to Knot, a royal emblem, or proof that the wider work of restoration is complete. The residents' choice and continued care matter as much as the planting itself.
+
+The exact native species, seed-gathering details, planting location, and staging remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the symbolic relationship among community choice, the First Tree, and the restored land; it does not finalize botanical or scene details.
+
+- **7.49:** Recorded the approved community renewal tree: a native species chosen by residents, grown from a seed connected to the First Tree, and planted in soil renewed by the restored waterway. The act joins local stewardship, ancient living history, and the land's recovery; exact species and staging remain open.
