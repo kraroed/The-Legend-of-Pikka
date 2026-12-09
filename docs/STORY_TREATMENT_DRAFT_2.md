@@ -1950,3 +1950,14 @@ It should not directly address the player, instruct them, or sound like a comman
 The exact sentence remains **PROPOSED / NEEDS AGREEMENT**. This decision establishes the line's intended audience and resonance, not its final wording or visual treatment.
 
 - **7.66:** Recorded the approved audience for the final line: universal enough to resonate personally with the player, while rooted in Greenwood and its next generation; reflective rather than directly addressed or instructive.
+
+
+## 3.17 Growth as the metaphor in the final line — APPROVED DIRECTION
+
+The final written line should draw on the seedling's growth as a simple, memorable metaphor for how care, kindness, and shared effort shape what comes next. The natural image should connect directly to the child's hands sheltering the young plant, while also carrying meaning beyond the literal seedling: the future takes shape through what people nurture together.
+
+The language should remain clear and understated rather than ornate or overly explanatory. It should not spell out the story's moral, address the player as an instruction, or promise effortless recovery. The line should feel like a quiet reflection that belongs to Greenwood and can also stay with the player after the credits.
+
+The exact sentence remains **PROPOSED / NEEDS AGREEMENT**. This decision approves the metaphorical approach and tone, not final wording or typography.
+
+- **7.67:** Recorded the approved metaphor for the final line: use the seedling's growth to express how care, kindness, and shared effort shape the future, in simple and memorable language.
