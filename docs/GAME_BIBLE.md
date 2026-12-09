@@ -610,6 +610,7 @@ The interface is a prototype and should be restyled to match the final art direc
 28. The First Tree responds through subtle natural movement in everyday moments, visible signs of recognition during meaningful interactions, and restrained Heartroot resonance during ancient or emotional moments. It remains a living tree, not a human-like character; exact visual language and triggers remain open.
 29. Everyone can notice the First Tree's ordinary physical responses; the guardian understands its deeper expressions intuitively; Pikka gradually learns to understand more as her forgotten Heartroot connection unfolds. Others may witness deeper resonance without interpreting it. Pikka's understanding is not control, and exact stages and presentation remain open.
 30. Pikka's approved rescue solution uses the abandoned waterway structure to reveal a natural passage; local builders and waterway keepers restore enough flow to make it safe; the royal symbol marks part of the mechanism, which Pikka cannot fully activate yet. The rescue succeeds through cooperation, and the larger mechanism and lineage mystery remain unresolved.
+31. When Pikka reaches the isolated residents, she discovers they have protected an object connected to the old waterway and that one resident is still missing. She coordinates the residents' safe return while arranging a search. The object adds a clue, not a complete explanation; its identity and the missing resident's circumstances remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -699,6 +700,7 @@ These are deliberately unresolved. They are not assumptions:
 | 4.6 | 2026-12-08 | Recorded Pikka's approved rescue approach: she organizes the community, works with builders and waterway keepers to assess the danger, and explores an alternate route when the direct passage is unsafe. |
 | 4.7 | 2026-12-08 | Recorded the approved alternate-route clues: an abandoned waterway structure, evidence of guardian involvement, and a forgotten royal symbol. Their combined significance is suggested but not explained. |
 | 4.8 | 2026-12-08 | Recorded Pikka's approved combined rescue solution: the abandoned structure reveals a natural passage, waterway specialists restore enough flow to stabilize it, and the royal symbol marks part of the mechanism without allowing Pikka to activate it fully. The rescue depends on cooperation; the wider Heartroot mystery remains unresolved. |
+| 4.9 | 2026-12-09 | Recorded the approved next rescue beat: Pikka reaches the residents, discovers their protected waterway-related object and a missing community member, and coordinates evacuation alongside a search. The object remains a clue, not an explanation. |
 
 ### How changes are approved
 
