@@ -1361,3 +1361,12 @@ One short meaningful line then appears on the black screen before the credits be
 The wording, typography, display duration, fade behavior, music, and precise credits timing remain open. This is an approved narrative sequence, not a completed audiovisual sequence or implementation.
 
 | 7.64 | 2026-12-09 | Recorded the approved post-fade sequence: a brief musical pause over black, one short thematic line, then the credits. |
+
+
+## 2.63 The final written line — CANON DIRECTION
+
+The short line displayed after the musical pause over black should be poetic but clear. Its central meaning is that small acts of care help the future take root. It should quietly reinforce hope, renewal, and shared stewardship without becoming a slogan, explaining the plot, or suggesting that the future is guaranteed without continued care.
+
+The line should feel like a natural final thought after the child shelters the seedling: concise, emotionally resonant, and connected to the future that Greenwood's residents will nurture together. The exact sentence has not been chosen. Final wording, punctuation, typography, display duration, and visual treatment remain open.
+
+| 7.65 | 2026-12-09 | Recorded the approved direction for the final written line: poetic but understandable, expressing hope through the idea that small acts of care help the future take root. |
