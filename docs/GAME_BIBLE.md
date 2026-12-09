@@ -1534,3 +1534,12 @@ Starting a new game uses the original Greenwood title-screen presentation and or
 Exact save-slot management and reset behavior remain technical implementation details.
 
 | 7.81 | 2026-12-09 | Approved fresh-start behavior after completion: new games use the original title-screen and opening-world state, while the completed save retains its renewal state. |
+
+
+## 2.80 Completed-save details — CANON DIRECTION
+
+A completed save slot displays a clear completion status and a small number of meaningful statistics associated with that specific playthrough. Keep the save-selection presentation concise, legible, and useful; it should acknowledge the player's accomplishments without becoming a crowded statistics or achievement dashboard. Do not treat the statistics as a speed-oriented score or imply that one play style is the only valid measure of a completed adventure.
+
+The precise statistics, terminology, visual layout, and any additional detail revealed after selecting a save remain undecided and require later design approval.
+
+| 7.82 | 2026-12-09 | Approved completed save slots displaying completion status and a few meaningful statistics; exact metrics and presentation remain open. |
