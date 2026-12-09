@@ -1,0 +1,238 @@
+# The Legend of Pikka — Story Treatment Draft 2.0
+
+> **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
+>
+> This draft reflects the user's approved direction for the next story iteration: Shannon is a reformer with a legitimate grievance whose methods become dangerous; Princess Pikka is active and independently contributes to the story; the overall tone is balanced fantasy adventure. The detailed lore, names, plot events, and supporting characters below remain proposals until individually or collectively approved.
+>
+> This document supplements `docs/GAME_BIBLE.md`. It does not silently replace established canon.
+
+## 1. Approved narrative direction
+
+- **Shannon:** A reformer whose underlying grievance is legitimate, but whose methods become dangerous.
+- **Princess Pikka:** Active, intelligent, determined, and consequential. She investigates, makes decisions, resists Shannon's plan, and contributes to the resolution.
+- **Tone:** Balanced fantasy adventure: warmth, humor, charming woodland communities, mystery, danger, emotional stakes, and an epic conclusion.
+- **Core theme:** A kingdom can appear peaceful while its foundations are unjust. Saving it may require changing it.
+
+The story begins as a rescue mission and grows into a mystery about history, responsibility, unequal prosperity, and how communities can build a fairer future.
+
+## 2. The Greenwood and the Heartroot
+
+The proposed setting is **the Greenwood**, a woodland realm of interconnected forests, rivers, wetlands, mountains, villages, and ancient places. Its inhabitants have trades, customs, architecture, festivals, regional leadership, and trade routes.
+
+At the center of the story is the **Heartroot**, an ancient living network of roots, springs, and groves. It sustains the land by connecting ecosystems and maintaining natural balance. It is not simply a weapon or an unlimited source of magic.
+
+Long before Briarhaven became the royal capital, the Greenwood consisted of independent communities. During an ancient catastrophe, the ancestors of the royal guardians joined with regional guardians to stabilize the Heartroot using a system of seals and agreements.
+
+The proposed historical injustice: the arrangement protected the central region while isolating other communities from the network's benefits. Over generations, royal histories concealed or softened this unequal bargain. Some regions prospered; others endured failing waterways, depleted resources, and isolation.
+
+The royal family inherited both the duty of protecting the Heartroot and the secrecy surrounding the original agreement.
+
+## 3. Shannon — the reformer
+
+Shannon comes from one of the forgotten regions. Shannon's community has endured failing waterways, depleted forests, dangerous migration routes, and dwindling resources.
+
+As a younger leader, Shannon pursued peaceful remedies: requesting aid from Briarhaven, seeking access to ancient records, proposing restoration of waterways, and attempting to negotiate a new agreement. These efforts failed.
+
+Shannon eventually uncovers fragments of the original Heartroot agreement and concludes that the royal family has concealed the truth.
+
+Shannon's plan is to gather the ancient seals and reactivate the Heartroot, restoring the forgotten regions and ending their dependence on Briarhaven. But Shannon becomes convinced that the mechanism must be activated immediately, regardless of the risks.
+
+Shannon's forces attack Briarhaven because Princess Pikka has access to royal records and information needed to locate the seals. Pikka is taken because Shannon believes she can reveal the location of the missing records, not merely as a political trophy.
+
+**Moral conflict:** Shannon is right that the historical injustice must be addressed, but wrong to risk the entire Greenwood by forcing the Heartroot open. Knot must understand the grievance before he can find a better solution.
+
+Shannon's species, appearance, precise history, personal relationships, and ultimate fate remain open design decisions.
+
+## 4. Princess Pikka — a parallel protagonist
+
+Pikka has been studying old royal documents and suspects that the kingdom's prosperity came at the expense of other communities. During the attack, she realizes Shannon's forces are searching for the same records.
+
+While held by Shannon's faction, Pikka:
+1. Finds evidence that the royal history was altered.
+2. Builds relationships with captives and faction members uneasy about escalating violence.
+3. Discovers that the Heartroot seals represent agreements with regional guardians, not merely keys.
+4. Sabotages part of Shannon's activation process, buying Knot time.
+5. Finds evidence that the Heartroot can be restored without repeating the original injustice.
+
+Pikka's story should be shown through occasional playable or cinematic interludes: studying maps, questioning Shannon, helping captives escape, discovering mechanisms, and leaving clues for Knot.
+
+Pikka must not be depicted as passive or helpless. Her decisions materially affect the events of the adventure. Her exact skills, personality details, and playable status remain to be designed.
+
+## 5. Knot's character arc
+
+Knot begins as a capable but inexperienced woodland adventurer. He is not important because of a royal bloodline or prophecy. He becomes a hero through his choices, compassion, resourcefulness, and perseverance.
+
+| Stage | Development |
+|---|---|
+| Innocence | Wants to rescue Pikka and restore his familiar home |
+| Responsibility | Learns the crisis affects many communities |
+| Doubt | Discovers that the royal kingdom concealed an injustice |
+| Resolve | Understands that defeating Shannon alone will not solve the problem |
+| Leadership | Helps communities cooperate to build a better future |
+
+Optional quests can demonstrate this arc. Knot may choose to help an isolated village even when it delays his pursuit of Shannon. Such actions should have visible consequences later, without making the main story incomprehensible to players who skip optional content.
+
+## 6. Supporting cast proposals
+
+These are new proposals, not established character canon.
+
+- **Bramble — the Bridgewright:** Existing prototype beaver NPC and upgrade contact. His family maintained bridges and waterways. He discovers that some structures he proudly maintained were also used to restrict access to the Heartroot. His crafting role connects naturally to equipment upgrades and restored routes.
+- **Pip — the Courier:** Existing prototype sparrow NPC and quest giver. Pip's missing-parcels quest can introduce a wider messenger network. Pip eventually coordinates communication between communities; the character learns that information is as important as physical resources.
+- **Elder Thistle — the Archivist:** Proposed elderly owl scholar who preserved fragments of forgotten history. Must confront the fact that preserving official records also allowed important truths to remain hidden.
+- **Sable — the Reluctant Scout:** Proposed reptile scout serving Shannon's faction. Sable believes in the original cause but questions the harm being caused and may become an ally.
+
+Friendly woodland mammals and birds remain common allies; reptiles and insects remain principal antagonistic factions, with individual exceptions and moral complexity.
+
+## 7. Five-act structure
+
+### Act I — The Fall of Briarhaven
+
+The Lanternwake festival introduces Knot, Pikka, Bramble, Pip, and ordinary life in the Greenwood. Shannon's forces attack. Pikka disappears amid the confusion.
+
+Key beats:
+- Knot helps villagers escape.
+- Bramble repairs a damaged crossing so families can flee.
+- Pip discovers that messenger routes have been deliberately disrupted.
+- Knot finds a clue hidden by Pikka.
+- Evidence of the Heartroot appears beneath the royal grounds.
+
+**Proposed dungeon:** Royal Underways.  
+**Proposed boss:** An armored reptilian captain ordered to recover royal records.  
+**Reward:** First seal fragment and a route toward Whispering Meadow.  
+**Knot's beat:** He promises to bring Pikka home.
+
+### Act II — The Broken Woodland
+
+The attack has disrupted more than the capital. Communities outside Briarhaven have suffered for years.
+
+Key beats:
+- Help Bramble restore an important crossing.
+- Reconnect Pip's messenger routes.
+- Encounter communities distrustful of Briarhaven.
+- Discover Shannon is collecting ancient seal fragments.
+- Find Pikka's first concealed message.
+
+**Proposed dungeon:** Buried Root Shrine.  
+**Proposed boss:** A massive armored beetle guardian disturbed by the ancient mechanism.  
+**Reward:** An acorn-boomerang technique that activates distant switches.  
+**Knot's beat:** He begins to understand the grievances of the people he helps.
+
+### Act III — The Forgotten Kingdom
+
+Knot enters regions omitted from official maps.
+
+Key beats:
+- Meet settlements that remember the original Heartroot agreement.
+- Learn that forgotten communities were deliberately excluded.
+- Discover that Shannon's peaceful efforts failed before the attack.
+- See Pikka uncovering the same history from captivity.
+- Find evidence that royal guardians knew the truth.
+
+**Proposed dungeon:** The Hollow Canopy.  
+**Proposed boss:** A corrupted guardian affected by the unstable Heartroot.  
+**Reward:** An ancient traversal tool for reaching higher forest paths.  
+**Knot's beat:** He questions whether restoring the old kingdom is the right goal.
+
+### Act IV — The Shadow Beneath the Roots
+
+Shannon accelerates the plan, and the Heartroot becomes unstable.
+
+Key beats:
+- Discover that the ancient seals were designed to work together.
+- Meet Sable and faction members who doubt Shannon's methods.
+- Rescue captives and recover stolen records.
+- Pikka sabotages a critical part of the activation system.
+- Knot learns the Heartroot can be restored through cooperation rather than forced activation.
+
+**Proposed dungeon:** The Sunken Reliquary.  
+**Proposed boss:** A crocodilian guardian empowered by the unstable network.  
+**Reward:** A protective relic for the deepest Heartroot passages.  
+**Knot's beat:** He seeks to stop Shannon without abandoning the people Shannon is trying to help.
+
+### Act V — The Heart of the Greenwood
+
+Knot reaches the fortress where Pikka is held. The two compare what they have learned. Shannon activates the Heartroot mechanism, and regional communities respond to Knot's call.
+
+Key beats:
+- Knot and Pikka reunite as partners.
+- Pikka helps stabilize the ancient system while Knot confronts Shannon.
+- Allies from communities Knot helped contribute to the final effort.
+- The final dungeon tests abilities and knowledge earned throughout the adventure.
+- The resolution establishes a new agreement sharing responsibility for the Greenwood.
+
+**Proposed final dungeon:** Heartroot Sanctuary.  
+**Final encounter:** A multi-stage confrontation with Shannon amid the unstable Heartroot.  
+**Resolution:** Knot and Pikka prevent collapse. The communities begin a new era based on shared responsibility and a more honest history.
+
+## 8. Regional world structure
+
+The proposed world is interconnected rather than a set of disconnected levels.
+
+| Region | Identity and story purpose | Proposed dungeon |
+|---|---|---|
+| Briarhaven | Royal woodland capital; opening attack | Royal Underways |
+| Whispering Meadow | Knot's home territory and early exploration | Buried Root Shrine |
+| Elderbough Forest | Ancient trees, squirrel settlements, hidden paths | The Hollow Canopy |
+| Silverstream Valley | Beaver settlements, waterways, broken bridges | The Floodgate Works |
+| Windwhistle Highlands | Bird communities, cliffs, strong winds | The Skyward Aerie |
+| Mirefen Marsh | Crocodilians, lizards, dangerous wetlands | The Sunken Reliquary |
+| Emberstone Hollows | Underground beetle colonies and mineral caverns | The Furnace Below |
+| Heartroot Depths | Ancient central system beneath the kingdom | Heartroot Sanctuary |
+
+Each region should have distinct ecology, inhabitants, palette, music, hazards, traversal mechanics, side quests, and a dungeon with a unique gameplay identity. Examples include water-level puzzles in the Floodgate Works and wind currents in the Skyward Aerie.
+
+The exact order, map topology, and number of dungeons remain open. The chapter outline above is a narrative spine, not a locked level count.
+
+## 9. Narrative and gameplay connections
+
+| Story event | Gameplay consequence |
+|---|---|
+| Bramble helps Knot | Sword crafting and upgrades become available |
+| Pip reconnects messenger routes | New travel information and side quests |
+| Knot restores a bridge | Previously inaccessible areas open |
+| Knot helps bird communities | Access to highland routes and aerial assistance |
+| Knot defeats a dungeon guardian | New ability or equipment upgrade |
+| Knot discovers ancient records | New story locations and Heartroot passages |
+| Pikka sends clues | Optional secrets and story objectives are revealed |
+| Regional communities unite | Allies assist during the final chapter |
+
+The established equipment foundation remains: Wooden Sword, Tempered Oakblade, Acorn Returning-boomerang, and Forest Nuts. A later Heartroot-linked legendary weapon is a proposal only. Upgrades should change combat, traversal, puzzle solving, or access—not merely statistics.
+
+## 10. Side-story proposals
+
+- **The Lost Courier:** Reconnect Pip's messenger network and discover a message never delivered.
+- **The Bridgewright's Promise:** Help Bramble rebuild a bridge and uncover an old structure beneath the river.
+- **The Missing Hatchlings:** Search for young birds who disappeared near an abandoned watchtower.
+- **The Quiet Marsh:** Discover a frightened reptile community that does not support Shannon's actions.
+- **The Forgotten Orchard:** Restore an abandoned orchard and earn a rare crafting material.
+- **The Old Guardian:** Help a retired woodland guardian remember the true history of the Heartroot.
+
+Side stories should deepen the world and reveal optional context without making required plot comprehension depend on completing every quest.
+
+## 11. Ending and post-game
+
+The ending should not be a simple defeat of Shannon followed by a celebration.
+
+Knot and Pikka prevent the Heartroot from collapsing. Shannon must confront the consequences of the plan. The communities Knot helped contribute to the restoration. Pikka helps establish a new agreement that includes the forgotten regions.
+
+The player should see familiar settlements and characters changed by the adventure. Optional post-game content can include hidden dungeons, legendary equipment challenges, remaining character quests, and exploration of newly restored routes.
+
+Whether Shannon survives, reconciles, faces justice, or remains an unresolved figure is deliberately undecided. The ending should recognize the legitimacy of the grievance while holding Shannon accountable for dangerous choices.
+
+## 12. Open questions for the next story pass
+
+1. Is Shannon's forgotten community primarily reptilian, insect, or a mixed society?
+2. What is Pikka's specific expertise—history, ancient mechanisms, diplomacy, magic, or a combination?
+3. Should Pikka become playable in selected sequences, or remain a parallel story character?
+4. What is the nature of the original catastrophe that led to the Heartroot seals?
+5. Should Shannon be redeemed, held accountable, or left with an ambiguous outcome?
+6. Which regional dungeons and bosses are essential to the main story, and which are optional?
+7. What is Knot's personal connection to Pikka before the opening attack?
+
+## 13. Continuity and approval rules
+
+- Knot remains the playable hero; Pikka remains the princess and active rescue-story counterpart.
+- The established Knot appearance, reddish-copper clothing, NPC attire rules, species direction, visual quality standard, and item-progression philosophy remain unchanged.
+- This treatment does not make proposed names, lore, bosses, regions, or outcomes canon automatically.
+- Once story elements are approved, transfer them into the appropriate canon sections of `docs/GAME_BIBLE.md` and update its change log.
+- Keep this treatment as a dated design artifact so the evolution of the story remains traceable.
