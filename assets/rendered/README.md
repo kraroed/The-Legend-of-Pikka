@@ -27,6 +27,7 @@ These are organizational categories; create subfolders as needed. The master des
 
 | Asset ID | File | Subject / connection | Status |
 |---|---|---|---|
-| ART-KNOT-001 | `../knot-sprites.svg` | Legacy Knot sprite sheet; 40×40 cells, 4 columns × 4 rows; rows down, left, right, up | Existing prototype asset; **not approved as final art** |
+| ART-KNOT-001 | `../knot-sprites.svg` | Knot prototype sprite sheet; 40×40 cells, 4 columns × 4 rows; rows down, left, right, up; reddish copper tunic and cap | Current prototype palette; **not approved as final art** |
+| ART-KNOT-002 | `characters/knot-sprite-sheet-v01-green-superseded.svg` | Previous green-clad Knot sheet, retained to preserve the design history | Superseded; do not use for new game art |
 
 Add every new render here and in the corresponding section of the game bible. Keep generated concept art distinct from production sprite sheets.
