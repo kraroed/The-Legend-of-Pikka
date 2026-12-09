@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 3.3
+# The Legend of Pikka — Story Treatment Draft 3.4
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -449,3 +449,14 @@ This is not merely a keeper of historical records. The guardian's knowledge come
 The exact guardian identity, species or form, name, personality, abilities, and the precise nature of the bond remain **PROPOSED / NEEDS AGREEMENT**. The guardian's bond should not imply ownership of the tree or unilateral control over Heartroot.
 
 - **3.3:** Recorded the approved combined relationship: the First Tree's guardian is its protector, caretaker, and deeply bonded living companion, with a relationship predating the Great Withering. Specific identity and bond mechanics remain open.
+
+
+## 2.14 The First Tree's guardian — nature — APPROVED DIRECTION
+
+The user chose a **unique ancient being**, neither an ordinary animal nor a tree, with a recognizable woodland identity.
+
+The guardian should feel like a singular member of the ancient order: extraordinary and deeply rooted in the Greenwood's natural world, but not reducible to an everyday animal, a talking tree, or a generic disembodied spirit. Its identity should be memorable and specific to this place and its long relationship with the First Tree.
+
+This choice establishes the guardian's nature, not its final appearance or abilities. Its species or classification, name, silhouette, materials, clothing or adornments, voice, personality, and any powers remain **PROPOSED / NEEDS AGREEMENT**. Preserve the previously approved role as the First Tree's protector, caretaker, and living companion; do not turn the bond into ownership or unilateral control of Heartroot.
+
+- **3.4:** Recorded the approved nature of the First Tree's guardian as a unique ancient being, neither ordinary animal nor tree, with a recognizable woodland identity. Specific design and abilities remain open.
