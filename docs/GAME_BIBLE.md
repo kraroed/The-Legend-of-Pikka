@@ -1275,3 +1275,20 @@ The scene should remain quiet and grounded: the child's ordinary care for the la
 The child's identity, exact chore, dialogue, and staging remain open. This is an approved narrative direction, not a finalized character design or implemented scene.
 
 | 7.58 | 2026-12-09 | Recorded the approved choice for a child resident doing everyday chores to tend the recovering land to witness the seedling's first growth, symbolizing the next generation's hands caring for Greenwood's future. |
+
+
+## 2.57 The child's response to the first growth — CANON DIRECTION
+
+The child resident responds to the seedling's first growth through a three-part sequence:
+
+1. **Curiosity:** The child pauses their chores, kneels, and gently examines the tiny leaf as it begins to unfold.
+2. **Care:** The child instinctively protects the fragile shoot from a nearby potential source of damage, taking care not to disturb it. The specific hazard and gesture are not yet defined.
+3. **Shared excitement:** After ensuring the shoot is safe, the child excitedly calls nearby residents over to share the discovery.
+
+This progression lets curiosity become practical care and then shared hope. The child's actions embody the next generation's willingness to look after Greenwood's future, while keeping responsibility communal: the child is not the seedling's only caretaker and is not charged with the land's recovery alone.
+
+The moment should arise naturally during everyday chores, not as a formal ceremony. The fresh shoot, unfolding leaf, and subtle Heartroot pulse remain the established signs of first growth; the child's reaction does not turn the event into a dramatic magical transformation.
+
+The exact hazard, protective gesture, identities of nearby residents, dialogue, and staging remain open. This is an approved narrative direction, not a finalized scene or implemented interaction.
+
+| 7.59 | 2026-12-09 | Recorded the approved combined response: the child pauses to examine the new leaf, instinctively protects the fragile shoot, then excitedly shares the discovery with nearby residents. |
