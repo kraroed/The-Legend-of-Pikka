@@ -25,9 +25,9 @@
 <g transform="translate(80 40)"><use href="#tail" transform="translate(2 -1)"/><use href="#tunic"/><use href="#legs2"/><use href="#sideHead"/><use href="#capSide"/><use href="#sideSword"/></g>
 <g transform="translate(120 40)"><use href="#tail" transform="translate(4 1)"/><use href="#tunic" transform="translate(0 1)"/><use href="#legs3"/><use href="#sideHead" transform="translate(0 1)"/><use href="#capSide" transform="translate(0 1)"/><use href="#sideSword"/></g>
 <!-- RIGHT -->
-<g transform="translate(80 80) scale(-1 1) translate(-40 0)"><use href="#tail" transform="translate(3 0)"/><use href="#tunic"/><use href="#legs0"/><use href="#sideHead"/><use href="#capSide"/><use href="#sideSword"/></g>
-<g transform="translate(120 80) scale(-1 1) translate(-40 0)"><use href="#tail" transform="translate(4 1)"/><use href="#tunic" transform="translate(0 1)"/><use href="#legs1"/><use href="#sideHead" transform="translate(0 1)"/><use href="#capSide" transform="translate(0 1)"/><use href="#sideSword"/></g>
-<g transform="translate(0 80) scale(-1 1)"><use href="#tail" transform="translate(2 -1)"/><use href="#tunic"/><use href="#legs2"/><use href="#sideHead"/><use href="#capSide"/><use href="#sideSword"/></g>
+<g transform="translate(160 80) scale(-1 1)"><use href="#tail" transform="translate(3 0)"/><use href="#tunic"/><use href="#legs0"/><use href="#sideHead"/><use href="#capSide"/><use href="#sideSword"/></g>
+<g transform="translate(80 80) scale(-1 1)"><use href="#tail" transform="translate(4 1)"/><use href="#tunic" transform="translate(0 1)"/><use href="#legs1"/><use href="#sideHead" transform="translate(0 1)"/><use href="#capSide" transform="translate(0 1)"/><use href="#sideSword"/></g>
+<g transform="translate(120 80) scale(-1 1)"><use href="#tail" transform="translate(2 -1)"/><use href="#tunic"/><use href="#legs2"/><use href="#sideHead"/><use href="#capSide"/><use href="#sideSword"/></g>
 <g transform="translate(40 80) scale(-1 1)"><use href="#tail" transform="translate(4 1)"/><use href="#tunic" transform="translate(0 1)"/><use href="#legs3"/><use href="#sideHead" transform="translate(0 1)"/><use href="#capSide" transform="translate(0 1)"/><use href="#sideSword"/></g>
 <!-- UP -->
 <g transform="translate(0 120)"><use href="#tail" transform="translate(0 0) scale(1.15 1.15)"/><use href="#tunic"/><use href="#legs0"/><use href="#backHead"/><use href="#capFront"/></g>
