@@ -1217,3 +1217,16 @@ The community's limited repair reveals that the damaged channel is part of a mor
 The discovery does not establish who placed the obstruction, why it was installed, whether it caused the wider imbalance, or whether the connection is currently carrying water to the other community. Those questions remain unresolved. Exact physical details, the safety measures, and the next repair step remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.17:** Recorded the approved combined complication: shifting ground exposes a deliberately placed-looking but unexplained obstruction, and a cautious release reveals a continuing connection to another community's water supply. The team pauses to assess safety and downstream consequences before proceeding.
+
+## 2.68 Responding responsibly to the obstruction — APPROVED DIRECTION
+
+Pikka and the community agree on a cautious response that protects the worksite and recognizes the channel's connection to another community:
+
+- **Secure the site:** Residents and waterway specialists stabilize the shifting ground and establish a safe working area before further examination.
+- **Examine the obstruction in place:** Specialists document its materials, construction, and possible relationship to the old waterway system without attempting to move or alter it. Its function, age, and authorship remain unknown.
+- **Contact the downstream community:** A small group makes contact with the connected community to learn about the condition of its water supply and whether residents are experiencing restrictions or changes.
+- **Delay substantial flow changes:** The team avoids a major adjustment until it has a better understanding of the likely consequences for both communities. Pikka supports this pause rather than treating local restoration as the only priority.
+
+The decision establishes that a repair is not responsible if it resolves one community's immediate problem by creating an unseen hardship for another. The obstruction is preserved as evidence, not treated as an obstacle to remove at any cost. The exact examination findings, contact method, and downstream community's response remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.18:** Recorded the approved combined response: secure the unstable site, examine the obstruction without moving it, contact the connected downstream community, and defer substantial flow changes until the effects on both communities are better understood.
