@@ -78,6 +78,16 @@ The user has approved the following foundational story decisions:
 
 These are approved story directions. Specific guardian names, factions, chronology, exact mechanics of each sacrifice, and detailed events remain subject to collaborative development and must not be silently promoted to canon.
 
+### 2.6 The forgotten arrangement and regional consequences — CANON DIRECTION
+
+The approved story direction connects the regional communities' suffering to the forgotten arrangement among the royal family, ancient guardians, and Greenwood communities. A regional leader whose community suffered under that arrangement describes three interconnected consequences:
+
+- **Water deprivation:** access to sustaining water was weakened or became less reliable.
+- **Land deterioration:** disrupted water and natural renewal contributed to gradual decline of woodland and productive land.
+- **Abandoned protections:** the community's former relationship with guardians and the protections associated with the old agreement faded, leaving residents more exposed as the Great Withering's effects accumulated.
+
+These consequences reinforce one another. The leader's testimony is an important lived perspective, not a complete or infallible account of the historical arrangement. Pikka must compare it with other evidence and perspectives. The exact mechanisms, local history, degree of intentional favoritism, and specific testimony remain **PROPOSED / NEEDS AGREEMENT**.
+
 ### 2.5 The future of Heartroot — CANON DIRECTION
 
 The user has approved a combined direction for the ultimate restoration:
@@ -737,6 +747,7 @@ These are deliberately unresolved. They are not assumptions:
 | 7.3 | 2026-12-09 | Recorded Pikka's approved evidence-led approach: discreet investigation, comparison with guardian and forgotten-region perspectives, and a later challenge to the royal court when evidence is stronger. Specific sources and confrontation details remain open. |
 | 7.4 | 2026-12-09 | Recorded Pikka's approved first outside contact: a regional leader from a community harmed by the old arrangement, whose perspective Pikka hears before seeking further historical explanations. Specific identity, community, and testimony remain unresolved. |
 | 7.5 | 2026-12-09 | Recorded the approved regional leader response: guarded distrust, candid testimony about community suffering, and gradual cooperation earned through Pikka's listening and actions. Exact grievances and trust-building events remain unresolved. |
+| 7.6 | 2026-12-09 | Recorded the approved interconnected regional consequences of the forgotten arrangement: water deprivation, land deterioration, and abandonment of old protections. Exact historical mechanisms and local testimony remain unresolved. |
 
 ### How changes are approved
 
