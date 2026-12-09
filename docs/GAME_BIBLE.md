@@ -19,7 +19,7 @@
 
 ### 1.1 Core identity — CANON
 
-The Legend of Pikka is an original woodland fantasy action-adventure. Its visual target is a polished, richly detailed **2D pixel-art game inspired by the readability, atmosphere, and environmental richness of classic 16-bit top-down action-adventures**. It must remain an original world with original character designs, names, sprites, story, maps, items, and music.
+The Legend of Pikka is an original woodland fantasy action-adventure. Its visual target is **polished, high-detail character sprite art with the clean, clear, expressive presentation of the newly selected Knot reference**. The game is no longer targeting a constrained SNES/16-bit look. Use a refined, modern sprite-art treatment: crisp readable contours, carefully controlled pixel texture, rich dimensional shading, smooth color transitions where appropriate, expressive faces, clear material definition, and strong silhouettes. Preserve the approachable charm and instant readability of game sprites while allowing substantially more detail and finish than traditional low-resolution 16-bit art. The world, characters, environments, items, effects, and interface must all share this quality bar. All designs remain original; do not copy existing franchise artwork.
 
 The intended experience combines:
 - Exploration through a connected woodland fantasy world.
@@ -31,9 +31,10 @@ The intended experience combines:
 
 ### 1.2 Visual quality bar — CANON
 
-- Pixel art must be authored as deliberate pixel clusters, not runtime geometric stand-ins.
-- Characters, enemies, terrain, buildings, props, effects, and interface must share one coherent pixel scale, palette logic, lighting direction, outline treatment, and shading language.
-- Character silhouettes must be immediately recognizable at native gameplay size.
+- Artwork must match the clean, richly rendered sprite quality of the newly selected Knot reference, not a retro 16-bit/SNES restriction.
+- Use crisp contours, polished pixel-texture detailing, layered shading, subtle highlights, smooth readable forms, expressive faces, and clearly differentiated materials.
+- Characters, enemies, terrain, buildings, props, effects, and interface must share coherent rendering quality, palette logic, lighting direction, outline treatment, and shading language.
+- Character silhouettes must be immediately recognizable at native gameplay size, with enough detail to remain attractive when enlarged and clear when displayed at gameplay scale.
 - Animation must visibly communicate walking direction, idle behavior, attacks, damage, and special actions.
 - The game must not ship rough placeholder sprites or procedural circles/polygons as if they were finished character or environment art.
 - Image-generation outputs are source visual references until reviewed and explicitly approved. Engine-ready sprites need correctly aligned frames and transparent backgrounds.
@@ -368,7 +369,7 @@ The interface is a prototype and should be restyled to match the final art direc
 
 1. The playable hero is named **Knot**; Princess **Pikka** is the princess and rescue figure.
 2. Knot retains the approved squirrel/Elvish design described in Section 3.1.
-3. The game uses an original 2D pixel-art visual direction inspired by classic 16-bit action-adventure readability and richness.
+3. The game uses a polished, high-detail sprite-art direction based on the clean, clear Knot reference; the former SNES/16-bit style target is retired.
 4. Friendly/hero-leaning characters generally draw from woodland mammals and birds; reptile and insect species are the principal antagonistic factions, with room for individual exceptions.
 5. Every friendly or neutral talking NPC wears human-like attire suited to their role and surroundings.
 6. Player-use equipment can be acquired and upgraded through game progression; upgrades should have meaningful gameplay effects.
@@ -427,6 +428,7 @@ These are deliberately unresolved. They are not assumptions:
 |---|---|---|
 | 1.0 | 2026-12-08 | Initial repository canon: recorded established character and faction rules, story anchors, visual direction, current prototype systems, equipment progression, technical file connections, asset archive policy, and unresolved decisions. |
 | 1.1 | 2026-12-08 | Agreed Knot's signature tunic and pointed cap change from green to reddish copper; preserved the former green sprite sheet as a superseded archive version and updated the current prototype sheet and character canon. |
+| 1.2 | 2026-12-08 | Replaced the SNES/16-bit visual target with a polished, high-detail sprite-art direction based on the clean, clear Knot reference render. This is the quality standard for all characters, environments, items, effects, and UI. |
 
 ### How changes are approved
 
