@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 3.7
+# The Legend of Pikka — Story Treatment Draft 3.8
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -506,3 +506,18 @@ The silhouette must be distinctive and recognizable at a glance. The visual dire
 The guardian's exact species-like identity, body plan, proportions, colors, face, materials, adornments, scale, and animation design remain **PROPOSED / NEEDS AGREEMENT**. No final character model or artwork is approved by this decision alone.
 
 - **3.7:** Recorded the approved visual direction for the First Tree's guardian: graceful, ancient and organic, majestic, and visibly alive, with a distinctive silhouette.
+
+
+## 2.18 The First Tree's guardian — scale and presence — APPROVED DIRECTION
+
+The user approved a variable presence:
+
+- **Usual presence:** The guardian is larger than life, clearly taller and more imposing than Knot and Pikka, while remaining approachable in conversation and close interaction.
+- **Greater protective presence:** When the First Tree is threatened, the guardian can reveal a much greater scale or presence, emphasizing its ancient power and resolve.
+- **Smaller presence:** The guardian can make itself smaller when circumstances call for more intimate interaction or practical movement among the Greenwood's inhabitants.
+
+This flexibility should feel like an expression of the guardian's extraordinary nature, not a convenient trick used without limits. Its normal form must remain visually consistent and recognizable. Changes in scale should preserve its established graceful, organic, majestic, and living character.
+
+The exact size, range of variation, physical mechanism, whether the change is literal growth or an altered manifestation, costs or limitations, and how it is staged remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **3.8:** Recorded the approved variable scale and presence of the First Tree's guardian: normally larger than life, able to become smaller for close interaction, and able to reveal a far greater presence when protecting the First Tree.
