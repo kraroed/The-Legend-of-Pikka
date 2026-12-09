@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 3.6
+# The Legend of Pikka — Story Treatment Draft 3.7
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -490,3 +490,19 @@ The two modes should complement one another. The guardian does not need to speak
 The exact mechanics, range, limitations, sensory presentation, whether others can perceive or understand these communications, and whether the guardian can communicate with distant guardians remain **PROPOSED / NEEDS AGREEMENT**. This ability does not imply ownership or unilateral control of the Heartroot.
  
 - **3.6:** Recorded the approved combination of spoken communication and deeper communication through the First Tree and Heartroot.
+
+
+## 2.17 The First Tree's guardian — visual direction — APPROVED DIRECTION
+
+The user approved a combination of elegant, ancient, and regal qualities:
+
+- **Graceful and elegant:** The guardian should have a fluid, memorable silhouette and a sense of natural dignity, rather than appearing clumsy or monstrous.
+- **Ancient and organic:** Its form should incorporate natural materials and details such as bark-like textures, moss, and root-like elements. These should feel like living parts of its body, not costume or random decoration.
+- **Majestic and quietly imposing:** Its presence should communicate that it is an extraordinary being with a profound place in the Greenwood's history. Its stature should come from design and bearing, not simply size or aggression.
+- **Visibly alive:** Despite its age and organic features, it must feel vital and expressive, consistent with its gentle, patient personality and formidable protective nature.
+
+The silhouette must be distinctive and recognizable at a glance. The visual direction should support its established relationship with the First Tree as protector, caretaker, and living companion.
+
+The guardian's exact species-like identity, body plan, proportions, colors, face, materials, adornments, scale, and animation design remain **PROPOSED / NEEDS AGREEMENT**. No final character model or artwork is approved by this decision alone.
+
+- **3.7:** Recorded the approved visual direction for the First Tree's guardian: graceful, ancient and organic, majestic, and visibly alive, with a distinctive silhouette.
