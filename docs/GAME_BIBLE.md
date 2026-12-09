@@ -615,6 +615,7 @@ The interface is a prototype and should be restyled to match the final art direc
 33. Pikka finds the missing resident alive near a dormant ancient mechanism. When the community's protected object is brought near it, the mechanism responds subtly, producing the signal. This establishes a connection among the object, waterway, and mechanism but does not reveal the mechanism's purpose or give Pikka control over it.
 34. The mechanism's first response combines three restrained effects: its ancient markings briefly glow and illuminate nearby roots; a small amount of water moves through a previously dry channel; and Pikka senses a fleeting, unfamiliar impression from the past. The effects are partial clues, not a complete memory, restoration, or grant of control over Heartroot.
 35. Pikka's fleeting impression contains overlapping fragments of the ancient First Tree, several guardians gathered around it in apparent distress or disagreement, and an indistinct royal figure beside the mechanism bearing a symbol she recognizes. She senses grief and urgency but cannot identify the figure, understand the guardians' dispute, or reconstruct the past. The impression is fragmentary, not a complete or infallible historical record.
+36. After Pikka's impression, the First Tree's guardian recognizes that the experience is significant, shows quiet concern, and gently asks what Pikka saw and understood. The guardian deliberately withholds the full explanation, preserving Pikka's agency and the unresolved mystery. Exact dialogue and behavior remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -709,6 +710,7 @@ These are deliberately unresolved. They are not assumptions:
 | 5.1 | 2026-12-09 | Recorded the approved discovery: Pikka finds the missing resident alive near a dormant ancient mechanism; the protected object prompts a subtle response that produces the signal, while the mechanism's purpose remains unknown. |
 | 5.2 | 2026-12-09 | Recorded the approved combined first response of the dormant mechanism: brief illumination of ancient markings and nearby roots, a small water movement through a dry channel, and a fleeting impression sensed by Pikka. The effects remain subtle and unexplained. |
 | 5.3 | 2026-12-09 | Recorded Pikka's approved impression fragments: the ancient First Tree, guardians gathered in apparent distress or disagreement, and an indistinct royal figure bearing a recognizable symbol. Pikka senses grief and urgency but receives no definitive answers. |
+| 5.4 | 2026-12-09 | Recorded the approved guardian reaction to Pikka's impression: recognition, quiet concern, gentle questioning, and deliberate restraint from revealing the full truth. Exact dialogue and behavior remain open. |
 
 ### How changes are approved
 
