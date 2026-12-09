@@ -1887,3 +1887,16 @@ Together, these feelings should leave the player with a sense of completion and 
 The exact final image, camera movement, music, dialogue, and credits transition remain **PROPOSED / NEEDS AGREEMENT**. This decision defines the emotional destination of the ending, not its finalized cinematic execution.
 
 - **7.61:** Recorded the approved combined emotional goal for the ending: peace from the journey's conclusion, wonder from the Heartroot's subtle response, and hope through the child representing the future.
+
+
+## 3.12 The final scene belongs to the next generation — APPROVED DIRECTION
+
+The final scene does not show Knot or Pikka. After the central adventure has reached its meaningful conclusion, the story's final focus shifts entirely to the child resident and the newly growing seedling. The heroes' work has helped make renewal possible, but the closing image belongs to someone who will live in the future they helped protect.
+
+During ordinary chores tending the recovering land, the child notices the fresh shoot and tiny leaf, kneels to examine it, instinctively protects it, and shares the discovery. The subtle Heartroot pulse quietly acknowledges the seedling's connection to the living network. The child remains the sole character focus of this final scene; Knot and Pikka are not shown watching nearby or joining the moment.
+
+This perspective shift allows the player to feel that Knot and Pikka's journey has reached its resting point while Greenwood's next chapter belongs to those who will inherit it. The child represents the next generation and the hands that will continue caring for the land. The ending's peace, wonder, and hope therefore rest on the future itself rather than on a final image of the heroes receiving recognition.
+
+This does not diminish Knot's role as the main playable hero or Pikka's importance to the story. It gives their completed adventure a final consequence beyond themselves. The exact transition into the scene, child's identity, final composition, and credits treatment remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes who occupies the final scene, not the precise cinematic execution.
+
+- **7.62:** Recorded the approved choice to end with the child and seedling alone, without Knot or Pikka appearing in the final scene.
