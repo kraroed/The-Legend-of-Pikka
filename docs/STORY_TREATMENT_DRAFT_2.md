@@ -2013,3 +2013,14 @@ This nine-word sentence is the current leading working draft. Its appeal is its 
 The sentence is **PREFERRED / PROPOSED — NOT YET FINAL**. It may still be refined for rhythm, natural phrasing, or emotional resonance. Do not treat it as locked final copy or implemented text until the user explicitly approves the exact wording.
 
 - **7.71:** Recorded candidate 7, “Every new beginning grows from something we care for,” as the user's preferred working draft for the final line; exact final wording remains open.
+
+
+## 3.22 Final ending line — APPROVED WORDING
+
+The user has approved the exact final line to appear after the ending image fades to black and the brief musical pause:
+
+> Every new beginning grows from something we care for.
+
+This is the **FINAL APPROVED WORDING** for the closing line. Preserve it exactly, including its wording and punctuation, in future story, script, localization-source, and presentation work unless the user explicitly revises it. The line connects the child's seedling to the care shared by Greenwood's residents, expressing tenderness and hope without spelling out a moral or promising effortless recovery.
+
+- **7.72:** Finalized the exact closing line: “Every new beginning grows from something we care for.”
