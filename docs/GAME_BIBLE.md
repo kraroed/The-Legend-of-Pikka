@@ -1070,5 +1070,13 @@ Knot's journal automatically organizes discoveries and provides concise summarie
 
 The precise summary presentation, evidence-linking interaction, and recording of player connections remain open. This is a canon design direction, not a completed implementation or finalized interface.
 
+
+## 2.36 Progressive, multi-source hints for evidence investigation — CANON DIRECTION
+
+When players need help connecting evidence, the game can provide optional, progressively clearer hints through environmental cues (visual details, sounds, and character reactions), journal guidance (unresolved questions and evidence worth reviewing), and conversations with companions or knowledgeable characters. These channels should guide attention and offer plausible perspectives rather than automatically solve the mystery. Support may become clearer when players continue to struggle or actively seek help, but should preserve the opportunity to make the final connection independently. Knot remains the main playable hero and central investigator; other characters can contribute knowledge without taking over his adventure.
+
+Exact hint tiers, triggers, timing, accessibility options, and explicitness remain open. This is a canon design direction, not a completed system or implementation.
+
 | 7.36 | 2026-12-09 | Recorded the approved combined evidence gameplay: a journal organizes discoveries, environmental deduction rewards player observation, and evidence unlocks further locations, conversations, and objectives. Guidance should support without automatically solving mysteries; exact interface and mechanics remain open. |
 | 7.37 | 2026-12-09 | Recorded the approved journal approach: automatic organization and concise summaries paired with player-created connections among clues, records, and conversations. The journal preserves uncertainty and does not present unproven theories as facts; exact interface and mechanics remain open. |
+| 7.38 | 2026-12-09 | Recorded the approved combined hint approach: environmental cues, journal guidance, and optional character conversations provide progressively clearer support while preserving player-led deduction. Exact tiers, triggers, and implementation remain open. |
