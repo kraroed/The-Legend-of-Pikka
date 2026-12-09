@@ -2046,3 +2046,12 @@ After the final sentence has appeared and lingered on black, the words fade away
 Keep the transition restrained and unhurried. Exact timing, leaf artwork, fade curves, music duration, and credits layout remain production details to be determined.
 
 - **7.74:** Approved the credits transition: the final sentence fades first, the tiny leaf remains briefly on black, then fades before the credits appear.
+
+
+## 3.25 Credits visual direction — APPROVED DIRECTION
+
+The credits should use a minimalist presentation: simple, elegant, clearly readable text against dark backgrounds, with occasional tiny leaf details. Keep the visual treatment restrained and uncluttered so the names remain the focus and the credits feel continuous with the quiet final image and leaf motif. Avoid busy woodland backgrounds, large illustrations, or decorative elements that compete with the text.
+
+This approves the overall visual direction, not exact typography, layout, ordering, background treatment, music selection, or timing. Those production details remain open.
+
+- **7.75:** Approved minimalist credits: elegant readable text on dark backgrounds, with occasional tiny leaf details and no busy illustrations.
