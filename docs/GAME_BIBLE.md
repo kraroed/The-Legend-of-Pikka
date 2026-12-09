@@ -1143,3 +1143,10 @@ Knot's final realization begins privately between him and Pikka, with the Guardi
 After Knot's private realization, Pikka later shares the lesson with the Greenwood at a community gathering. She tells a personal story about what Knot's journey has taught her, connecting his choices and endurance to the symbolism of a tree knot: survival and continued growth after hardship. She speaks from personal knowledge, not as an official royal proclamation. The gathering allows the community to carry the lesson forward without turning Knot into a chosen one, requiring him to address the crowd, or making his worth depend on public admiration. The exact gathering, wording, and response remain open.
 
 | 7.47 | 2026-12-09 | Recorded the approved community revelation: Pikka shares a personal account of what Knot's journey taught her at a later gathering, helping the Greenwood understand tree-knot symbolism as resilience and renewal without making Knot perform or accept a public heroic role. |
+
+
+## 2.46 The Greenwood responds through shared stories and renewal — CANON DIRECTION
+
+The community responds to Pikka's story in three stages: first quiet reflection, then residents sharing personal experiences of hardship and perseverance, and finally a shared act of planting or nurturing a tree. The residents' stories make the lesson collective rather than allowing Knot's journey to overshadow theirs. The tree symbolizes the Greenwood's shared commitment to healing, growth, and renewal; it is not a monument to Knot or a public coronation. Knot is not required to speak or accept recognition. Exact location, species, participants, and staging remain open.
+
+| 7.48 | 2026-12-09 | Recorded the approved community response: quiet reflection, personal stories of perseverance, and a shared tree-planting or nurturing act symbolizing collective renewal rather than a monument to Knot. |
