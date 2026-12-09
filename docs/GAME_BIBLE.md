@@ -880,6 +880,15 @@ The evidence does not establish that the alterations occurred together, were mad
 
 Knot documents and compares the clues but does not reconnect the channel, re-engage the limiter, complete the authorization mechanism, or activate the station. The player investigates through Knot; no character supplies a definitive answer about authorship or motive. Sequence, date, purpose, beneficiaries, and consequences remain unresolved.
 
+
+## 2.27 What Knot discovers about the timing of the alterations — CANON DIRECTION
+
+The apparent alterations to the control station were not necessarily made in one operation. The earliest visible modification appears consistent with an emergency intervention, possibly intended to change water routing or station controls in response to an urgent situation. The evidence does not identify the emergency, the people involved, whether the action was authorized, or whether it succeeded.
+
+Other changes appear to be later. They may have expanded the first intervention, adapted it to new conditions, attempted to correct an earlier problem, or introduced further risks. The redirected channel, disabled limiter, and bypassed authorization component cannot yet be assigned to one event, person, or motive. The possibility that an initial attempt to help was followed by changes with different effects complicates the evidence without excusing harm or proving malicious intent.
+
+Knot documents and compares the apparent layers with maintenance marks, the partial map, local accounts, and connected infrastructure. He does not restore an earlier configuration or activate the station. The player investigates through Knot's exploration. The original emergency, exact sequence and dates, people, motives, and consequences remain unresolved.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -965,3 +974,4 @@ Knot documents and compares the clues but does not reconnect the channel, re-eng
 | 7.26 | 2026-12-09 | Recorded Knot's approved combined discovery of physical, community, and natural safeguards associated with the control station. The traces suggest a balance of technical limits, shared responsibility, and Heartroot health; exact operation, historical effectiveness, and later failure remain unresolved. |
 | 7.27 | 2026-12-09 | Recorded Knot's approved discovery of apparent deliberate bypassing or alteration of station safeguards. Human intervention is suggested, but author, timing, motive, and causal role remain unresolved; Knot documents the evidence without reversing or activating the station. |
 | 7.28 | 2026-12-09 | Recorded Knot's approved combined discovery of a redirected channel, disabled safety limiter, and bypassed community-authorization component. These suggest a substantial distribution change may have been enabled without normal safeguards; sequence, authorship, motive, beneficiaries, and causal consequences remain unresolved. |
+| 7.29 | 2026-12-09 | Recorded the approved layered chronology: an apparent early emergency intervention followed by later alterations that may have expanded, adapted, corrected, or complicated it. The emergency, people, sequence, motives, and consequences remain unresolved. |
