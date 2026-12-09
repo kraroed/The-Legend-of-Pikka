@@ -1129,3 +1129,10 @@ The name symbolism is recognized in three stages. First, the Guardian of the Fir
 When Pikka finally shares her understanding, Knot first uses a little modest humor to ease the emotional tension, perhaps joking about how unimpressive or ordinary his name once seemed. The humor gives way to a sincere realization: the tree-knot symbolism reflects endurance, survival, and continued growth through the life he has lived. Knot remains understated and emotionally honest; he does not become boastful, claim a grand destiny, or suddenly see himself as a different person. Pikka shares her understanding, but Knot makes the personal connection himself. The exact joke, dialogue, gestures, and staging remain open.
 
 | 7.45 | 2026-12-09 | Recorded the approved emotional response for Knot's name revelation: gentle humor gives way to sincere, understated recognition of resilience and growth, without boastfulness or a sudden grandiose identity. |
+
+
+## 2.44 Private realization and shared legacy of Knot's name — CANON DIRECTION
+
+Knot's final realization begins privately between him and Pikka, with the Guardian of the First Tree nearby as a quiet witness rather than the speaker or center of attention. This protects the intimacy of Knot's understated, humorous-then-sincere response and ensures that he makes the personal connection himself. The wider community learns the meaning afterward. The symbolism may then become part of the Greenwood's shared understanding of resilience, survival, and renewal, without turning Knot into a chosen one, public monument, or person whose worth depends on admiration. The exact staging and how the community learns remain open.
+
+| 7.46 | 2026-12-09 | Recorded the approved intimate-to-communal structure for Knot's name revelation: Knot and Pikka share the realization privately with the Guardian nearby; the Greenwood's wider community learns the symbolism afterward and carries it forward as a shared symbol of resilience and renewal. |
