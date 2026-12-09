@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 6.1
+# The Legend of Pikka — Story Treatment Draft 6.2
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -867,3 +867,19 @@ The fragments overlap and fade quickly rather than playing as a clear chronologi
 The exact imagery, sequence, visual treatment, emotional sensations, and later interpretation remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **6.1:** Recorded the approved combined impression: the ancient First Tree, guardians gathered in apparent distress or disagreement, and an indistinct royal figure bearing a recognizable symbol. Pikka senses grief and urgency but gains no definitive answers.
+
+
+## 2.42 The guardian responds to Pikka's impression — APPROVED DIRECTION
+
+The user approved a combined response from the First Tree's guardian after Pikka experiences the overlapping fragments:
+
+- **Recognition:** The guardian recognizes that the First Tree has shown Pikka something significant. The experience is not dismissed as an ordinary sensation or coincidence.
+- **Quiet concern:** The indistinct royal figure and the particular fragments stir concern in the guardian. The response suggests that the memory touches a sensitive part of Greenwood's forgotten history.
+- **Gentle questioning:** The guardian asks Pikka what she experienced and what she understood. The questions are careful and compassionate, not an interrogation or a test designed to trap her.
+- **Restraint:** The guardian does not explain the full meaning, identify the royal figure, or disclose the complete history. The guardian is attentive to what Pikka has actually perceived and avoids giving her answers she is not yet ready to understand.
+
+This reaction preserves the guardian's patient and compassionate nature while signaling that Pikka's experience matters. It also gives Pikka room to describe the fragments in her own words and continue directing her investigation.
+
+The guardian's exact dialogue, visible expressions, physical behavior, what specifically triggers concern, and whether the guardian recognizes the royal symbol remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **6.2:** Recorded the approved combined guardian reaction: recognition of the memory's significance, quiet concern, gentle questions about Pikka's experience, and deliberate restraint from revealing the full truth.
