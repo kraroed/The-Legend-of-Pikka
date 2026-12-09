@@ -123,6 +123,17 @@ Knot must remain recognizably the same character from every direction and in eve
 
 Pikka is the princess character and the central rescue figure, analogous in broad narrative function to a classic fantasy princess. She is **not** the playable hero. Her detailed appearance, personality, abilities, history, and degree of agency in the story remain to be defined together. Do not assume she is passive or create final art before her design is agreed.
 
+
+### 3.2.1 Knot and Pikka — relationship premise — CANON DIRECTION
+
+- Knot and Princess Pikka begin as strangers; they have no established friendship or prior personal relationship before the opening attack.
+- Their first meeting occurs during Shannon's attack on Briarhaven, amid the Lanternwake chaos.
+- Neither initially knows the other's identity. They cooperate first, then later discover that she is the princess and he is the woodland hero who helped her.
+- Their initial connection is earned through action rather than titles. Knot is helping residents escape; Pikka is actively helping people and refuses to abandon them.
+- Both contribute meaningfully to the immediate danger. Knot does not single-handedly rescue Pikka, and Pikka is not a passive rescue objective.
+- They are separated before they can fully understand the encounter. The later identity revelation complicates their relationship rather than instantly establishing trust.
+- Their eventual bond and the precise staging, dialogue, and separation remain to be developed.
+
 ### 3.3 Friendly and allied species — CANON
 
 Hero-leaning characters may be woodland mammals and birds, including:
@@ -417,6 +428,7 @@ The interface is a prototype and should be restyled to match the final art direc
 7. The game is being developed as a responsive web app for iPhone, Android, and desktop browsers rather than relying on an unavailable local Xcode/iOS SDK build environment.
 8. The repository's rendered imagery must be preserved under `assets/rendered/` and linked to the characters and game systems it represents.
 9. Knot's signature tunic and pointed cap use a reddish copper palette, not green, to establish a more original visual identity.
+10. Knot and Princess Pikka begin as strangers and first meet during Shannon's attack on Briarhaven without initially knowing each other's identities. Their cooperation begins through their actions; Pikka is an active participant, not a passive rescue objective.
 
 ### 10.2 Rejected direction / quality lessons
 
