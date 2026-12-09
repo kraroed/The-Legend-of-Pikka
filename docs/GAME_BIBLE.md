@@ -1578,3 +1578,12 @@ The save retains its **Complete** status because the main story has been finishe
 The precise post-credits return point, which activities remain available, any world-state changes, and technical tracking behavior remain to be specified.
 
 | 7.85 | 2026-12-09 | Approved continued play after the credits, with restoration and exploration statistics continuing to update while the save remains Complete. |
+
+
+## 2.84 Post-credits return point — CANON DIRECTION
+
+On a completed save, the end of the credits returns the player to a designated post-game hub in Greenwood. This central location provides a clear place from which to continue optional play: exploring, helping communities, completing restoration work, and pursuing remaining discoveries. Activity completed after the credits continues updating the save's statistics without changing its **Complete** main-story status.
+
+This is a post-credits continuation point within the existing save, not a separate required mode or another narrative ending. The hub's exact location, visual design, inhabitants, available activities, and connections to the wider world remain undecided.
+
+| 7.86 | 2026-12-09 | Approved a designated central Greenwood hub as the post-credits return point for continued optional play. |
