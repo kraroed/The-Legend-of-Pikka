@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 4.8
+# The Legend of Pikka — Story Treatment Draft 4.9
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -673,3 +673,18 @@ These fragments should feel like an emotional, partial memory rather than a reli
 The exact imagery, sequence, identity, historical circumstances, and later interpretation remain **PROPOSED / NEEDS AGREEMENT**. The memory does not reveal the full history or resolve any of the connected mysteries.
 
 - **4.8:** Recorded the approved contents of Pikka's first ancient memory impression: the First Tree during the Great Withering, the guardians' disagreement, and an unidentified royal figure. All remain fragmentary and do not establish Heartroot control or inherited powers.
+
+
+## 2.29 How Pikka's first memory experience ends — APPROVED DIRECTION
+
+The user approved a combined ending for Pikka's first unmistakable memory experience:
+
+- **The memory fades:** The ancient impressions gradually fragment and recede. Pikka returns without a complete explanation or reliable historical account; she retains only partial impressions and the emotional certainty that something real occurred.
+- **The guardian intervenes:** The guardian recognizes what is happening and gently helps Pikka return to the present. Its response conveys that it understands the significance of the experience, but it does not immediately disclose the full meaning or answer every question.
+- **The First Tree acknowledges Pikka:** As Pikka returns, the First Tree responds with a final moment of recognition through its branches and restrained Heartroot resonance. This is an acknowledgment, not a declaration of ownership, obedience, or control.
+
+Together, these beats confirm the reality and importance of Pikka's experience while preserving the mystery. The guardian's intervention reinforces its personal bond with the First Tree, and the tree's response gives Pikka a quiet emotional confirmation without prematurely revealing her lineage or the full history of Heartroot.
+
+The exact staging, gestures, sensory details, duration, and dialogue remain **PROPOSED / NEEDS AGREEMENT**. The guardian does not explain everything in this scene, and the First Tree does not speak or grant Pikka a defined power.
+
+- **4.9:** Recorded the approved combined ending of Pikka's first memory: the impressions fade, the guardian gently helps her return, and the First Tree offers a final restrained sign of recognition. The experience remains meaningful but unexplained.
