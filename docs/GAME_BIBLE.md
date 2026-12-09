@@ -1507,3 +1507,12 @@ When the credits have ended and the final sustained musical note has faded into 
 The exact transition, title-screen menu state, and any music behavior after returning to the title screen remain separate production details and are not established here.
 
 | 7.78 | 2026-12-09 | Approved a direct return to the main title screen after the credits and final note fade, with no post-credits scene or additional story reveal. |
+
+
+## 2.77 Post-completion title screen — CANON DIRECTION
+
+After the credits, return to the familiar main title-screen layout and menu arrangement. The background depiction of Greenwood may show subtle environmental improvements that reflect the completed journey, making the world feel healthier and more alive while remaining recognizable. Avoid a dramatic replacement scene or an implication that all damage and hardship have disappeared; recovery remains gradual and ongoing.
+
+This is a restrained acknowledgment of the player's completed adventure. Exact visual changes, unlock conditions, save persistence, and implementation are not yet specified.
+
+| 7.79 | 2026-12-09 | Approved a familiar post-completion title screen with subtle environmental improvements to Greenwood, acknowledging renewal without suggesting that all recovery is complete. |
