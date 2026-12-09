@@ -263,3 +263,24 @@ Whether Shannon survives, reconciles, faces justice, or remains an unresolved fi
 ## Change log
 
 - **2.1:** Added the Great Withering as the proposed name and history of the ancient catastrophe. Records the user's approved foundational direction—a natural imbalance forced the guardians into an extremely difficult decision—and develops the guardians' choice, its unequal consequences, the historical cover-up, and the possibility of a cooperative restoration. Detailed mechanics remain proposed, not canon.
+
+## 2.2 The guardians and Shannon — decisions approved 2026-12-08
+
+The following story directions have been explicitly approved by the user:
+
+- **Guardians' fate:** A combination. Some guardians remain dormant, some disappeared, and potentially some remain alive. Their different fates are rooted in disagreement about the Great Withering decision and its consequences.
+- **Guardians' nature:** They are extraordinary woodland beings with recognizable animal identities, deeply connected to Heartroot and natural forces. They are neither ordinary animals nor generic nature spirits.
+- **The Ancient Order:** The Greenwood once had a larger order of guardians, with a smaller ruling council. The council made the Great Withering decision; the broader order was not necessarily unanimous. Specific ranks, membership, titles, and numbers remain undecided.
+- **The sacrifice:** A combination of different sacrifices. Some guardians lost their physical forms and became part of Heartroot; some surrendered much of their power; some bound themselves to regions or channels; others refused or rejected the decision and disappeared. Exact individuals and mechanics remain to be developed.
+- **Shannon's connection:** A combination of personal experience in a forgotten region, a family legacy of unsuccessful reform, and firsthand witness to suffering in other communities. Shannon's cause is sincere and focused on ending systemic injustice, not secretly motivated by a desire for power.
+
+### Consequences and continuing mysteries — proposed development
+
+The guardians' disagreement fractured the Ancient Order. Some accepted the council's choice as the only way to prevent total collapse; others believed the outer regions had been abandoned for too long; others rejected the council's authority or left to seek another answer. The present-day story can reveal conflicting accounts through sanctuaries, records, dormant guardians, and traces left by those who disappeared.
+
+Shannon's history is intended to develop gradually: early attempts at peaceful reform, discovery of evidence about the old arrangement, repeated failures, and finally the decision to force Heartroot to redistribute its energy. Shannon's central flaw is becoming convinced that urgency justifies making dangerous decisions on behalf of everyone else.
+
+The faction labels, detailed chronology, named guardian characters, the exact voluntary/involuntary nature of each sacrifice, and any link between a particular vanished guardian and Shannon remain **PROPOSED / NEEDS AGREEMENT**.
+
+
+- **2.2:** Added the user's approved directions for guardian fates, their animal-and-Heartroot nature, the larger Ancient Order and smaller ruling council, varied sacrifices, and Shannon's combined personal/family/community connection. Interpretive details and faction terminology remain proposed.
