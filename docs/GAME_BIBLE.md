@@ -135,7 +135,14 @@ Approved thematic direction:
 - Royal authority should be framed as stewardship and service, not ownership or entitlement.
 - Her royal lineage may have an ancestral or traditional relationship with plant life and the stewardship of Heartroot.
 
-The exact origin of the royal family's relationship with plant life, its traditions and symbols, and whether it includes inherited abilities or magic remain **PROPOSED / NEEDS AGREEMENT**. Do not assume Pikka can control plants or that the royal family owns or controls Heartroot. Her agency, knowledge, choices, and care for living things should remain central to the portrayal.
+The user has approved a combination of a known royal stewardship tradition and a deeper, initially unknown connection to Heartroot:
+- Pikka has been raised knowing that her royal responsibility is to care for and protect the kingdom's residents and preserve the living natural world that sustains them.
+- She knows that the royal family bears a responsibility connected to Heartroot, but the true nature and significance of that relationship are a forgotten kingdom mystery. Pikka does not begin the adventure understanding the full truth.
+- The adventure gradually reveals this deeper relationship. Pikka's discovery is **one of the keys to establishing harmony** in the ending.
+- Her role is not to own, command, or single-handedly repair Heartroot. The restoration also requires the contributions and choices of Knot, Shannon, the guardians, and the Greenwood's regional communities.
+- Her lineage may preserve an inherited relationship, duty, knowledge, or capacity to cooperate with Heartroot. The exact form remains open.
+
+The historical origin, rituals, symbols, and precise nature of the royal family's connection remain **PROPOSED / NEEDS AGREEMENT**. Do not assume Pikka has plant-control magic or exclusive authority over Heartroot. Her care, choices, discoveries, and ability to help bring people and regions together remain central.
 
 ### 3.2.1 Knot and Pikka — relationship premise — CANON DIRECTION
 
@@ -458,7 +465,7 @@ The interface is a prototype and should be restyled to match the final art direc
 10. Knot and Princess Pikka begin as strangers and first meet during Shannon's attack on Briarhaven without initially knowing each other's identities. Their cooperation begins through their actions; Pikka is an active participant, not a passive rescue objective.
 11. Their first encounter ends with Pikka staying to help trapped residents while Knot chooses to rescue another endangered group. The passage collapses between them and Shannon's forces capture Pikka; the exact staging remains open.
 12. During that encounter, Knot gives his real first name while Pikka uses the alias **Fern**; neither reveals titles or royal identity.
-13. Pikka's royal role is grounded in caretaking and protection of the kingdom's residents and the Greenwood's living natural systems. Her lineage may carry an ancestral or traditional connection to plant life and Heartroot stewardship; specific lore and abilities remain open.
+13. Pikka's royal role is grounded in caretaking and protection of the kingdom's residents and the Greenwood's living natural systems. She knows her duty to Heartroot, but the deeper nature of her lineage's connection is a forgotten mystery revealed through the adventure; that discovery is one key to the final harmony, alongside the contributions of Knot, Shannon, the guardians, and regional communities. Specific lore and abilities remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -518,7 +525,8 @@ These are deliberately unresolved. They are not assumptions:
 | 1.6 | 2026-12-08 | Recorded Knot and Pikka's approved relationship premise: strangers who first meet during the Briarhaven attack without initially knowing each other's identities; both actively contribute to the encounter. |
 | 1.7 | 2026-12-08 | Recorded the approved combined separation beat: Pikka stays to help trapped residents, Knot chooses to save other villagers, and the collapsing passage separates them before Shannon's forces capture Pikka. |
 | 1.8 | 2026-12-08 | Recorded the approved concealed-name decision: Knot shares his real first name; Pikka uses an alias and conceals her royal identity. |
-| 1.9 | 2026-12-08 | Recorded Fern as Pikka's chosen alias and the approved stewardship theme: her royal responsibility is to protect the kingdom's residents and the Greenwood's living natural systems. An ancestral plant-life connection is a direction for further development; specific lore and abilities remain open. |
+| 1.9 | 2026-12-08 | Recorded Fern as Pikka's chosen alias and the approved stewardship theme: her royal responsibility is to protect the kingdom's residents and the Greenwood's living natural systems. |
+| 2.0 | 2026-12-08 | Recorded the approved combination of known royal stewardship and a deeper, initially unknown royal connection to Heartroot. Pikka's gradual discovery is one key to the final harmony, alongside Knot, Shannon, the guardians, and regional communities. Specific lore and abilities remain open. |
 
 ### How changes are approved
 
