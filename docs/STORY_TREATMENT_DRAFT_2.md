@@ -1,8 +1,8 @@
-# The Legend of Pikka — Story Treatment Draft 2.0
+# The Legend of Pikka — Story Treatment Draft 2.1
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
-> This draft reflects the user's approved direction for the next story iteration: Shannon is a reformer with a legitimate grievance whose methods become dangerous; Princess Pikka is active and independently contributes to the story; the overall tone is balanced fantasy adventure. The detailed lore, names, plot events, and supporting characters below remain proposals until individually or collectively approved.
+> This draft reflects the user's approved direction for the next story iteration: Shannon is a reformer with a legitimate grievance whose methods become dangerous; Princess Pikka is active and independently contributes to the story; the overall tone is balanced fantasy adventure. The user has approved the foundational cause of the ancient catastrophe: a natural imbalance forced the ancient guardians into an extremely difficult decision. The detailed mechanism and consequences below are the current story proposal, not yet canon. Other detailed lore, names, plot events, and supporting characters remain proposals until individually or collectively approved.
 >
 > This document supplements `docs/GAME_BIBLE.md`. It does not silently replace established canon.
 
@@ -23,9 +23,29 @@ At the center of the story is the **Heartroot**, an ancient living network of ro
 
 Long before Briarhaven became the royal capital, the Greenwood consisted of independent communities. During an ancient catastrophe, the ancestors of the royal guardians joined with regional guardians to stabilize the Heartroot using a system of seals and agreements.
 
-The proposed historical injustice: the arrangement protected the central region while isolating other communities from the network's benefits. Over generations, royal histories concealed or softened this unequal bargain. Some regions prospered; others endured failing waterways, depleted resources, and isolation.
+The proposed historical injustice: the arrangement protected the central region while isolating other communities from the network's benefits. The guardians did not set out to punish those communities; they made an emergency choice under impossible conditions. Over generations, royal histories concealed or softened this unequal bargain. Some regions prospered; others endured failing waterways, depleted resources, and isolation.
 
 The royal family inherited both the duty of protecting the Heartroot and the secrecy surrounding the original agreement.
+
+
+## 2.1 The Great Withering — approved foundational cause, detailed mechanism proposed
+
+The ancient catastrophe was **a natural imbalance**, not an attack by a villain or a deliberate act of sabotage. The Heartroot's living network began to fail under pressures the ancient guardians could not simply fight or destroy. Underground springs weakened, watercourses shifted, some groves drew more life than they could return, and other regions began to wither. Animal migrations became dangerous, harvests failed, and communities faced displacement.
+
+The guardians discovered that the Heartroot could still be stabilized, but not without a terrible choice. Its remaining life energy could be redirected through the ancient seals in one of two ways:
+
+- **Attempt to preserve every branch equally:** keep the full network connected and try to restore all regions at once. The guardians believed this carried a serious risk that the Heartroot would collapse entirely, taking the central groves and every connected region with it.
+- **Preserve a stable core:** concentrate enough life energy in the central network to prevent total collapse, while allowing distant branches to weaken or become isolated. This would save much of the Greenwood, but knowingly leave some communities without the water, fertile soil, and protection they had depended on.
+
+They chose to preserve the core. It was not a painless victory or an obviously correct answer. They believed they were preventing the destruction of the entire Greenwood, but the cost fell disproportionately on distant communities. The seals became both the means of stabilization and the physical record of that unequal decision.
+
+In the generations that followed, the central kingdom benefited from the stabilized Heartroot. The suffering of the outer regions became politically inconvenient, then gradually disappeared from official histories. Some descendants remembered the decision as necessary; others remembered only that their ancestors had been abandoned. The royal family inherited the responsibility for maintaining the seals, along with the shame and secrecy surrounding the choice.
+
+This history gives Shannon a legitimate reason to demand change. Shannon wants to reopen the network and restore the neglected regions. The danger is that Shannon intends to reverse the old decision by forcing the system, without fully understanding why the guardians believed the wider network could not survive that approach.
+
+Pikka's discovery should eventually reveal a third possibility: the seals were never meant to be permanent barriers. They were emergency regulators. If the regions and their guardians cooperate, the network may be rebalanced gradually, sharing the burden rather than sacrificing one part of the Greenwood to preserve another. This is a proposed resolution, not a finalized technical or magical rule.
+
+**Story principle:** the ancient guardians should not be portrayed as simple villains, and Shannon should not be portrayed as wrong for seeking justice. The tragedy is that a desperate choice became a permanent system, and later generations mistook that system for the natural order.
 
 ## 3. Shannon — the reformer
 
@@ -224,7 +244,7 @@ Whether Shannon survives, reconciles, faces justice, or remains an unresolved fi
 1. Is Shannon's forgotten community primarily reptilian, insect, or a mixed society?
 2. What is Pikka's specific expertise—history, ancient mechanisms, diplomacy, magic, or a combination?
 3. Should Pikka become playable in selected sequences, or remain a parallel story character?
-4. What is the nature of the original catastrophe that led to the Heartroot seals?
+4. What precise natural process caused the Heartroot imbalance, and what limits govern a safe restoration? The foundational cause is now established as a natural imbalance that forced the guardians into an extremely difficult choice.
 5. Should Shannon be redeemed, held accountable, or left with an ambiguous outcome?
 6. Which regional dungeons and bosses are essential to the main story, and which are optional?
 7. What is Knot's personal connection to Pikka before the opening attack?
@@ -236,3 +256,10 @@ Whether Shannon survives, reconciles, faces justice, or remains an unresolved fi
 - This treatment does not make proposed names, lore, bosses, regions, or outcomes canon automatically.
 - Once story elements are approved, transfer them into the appropriate canon sections of `docs/GAME_BIBLE.md` and update its change log.
 - Keep this treatment as a dated design artifact so the evolution of the story remains traceable.
+
+
+---
+
+## Change log
+
+- **2.1:** Added the Great Withering as the proposed name and history of the ancient catastrophe. Records the user's approved foundational direction—a natural imbalance forced the guardians into an extremely difficult decision—and develops the guardians' choice, its unequal consequences, the historical cover-up, and the possibility of a cooperative restoration. Detailed mechanics remain proposed, not canon.
