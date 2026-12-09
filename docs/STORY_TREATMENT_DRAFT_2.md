@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 7.4
+# The Legend of Pikka — Story Treatment Draft 7.5
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -1060,3 +1060,18 @@ The regional leader speaks from the community's present needs, remembered experi
 This is one perspective, not a complete or automatically infallible account. Pikka will compare it with other evidence and perspectives as her investigation continues. The leader's identity, community, species, personality, specific grievances, and the exact evidence or testimony offered remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.4:** Recorded the approved first outside contact: Pikka approaches a regional leader whose community suffered under the old arrangement, prioritizing the affected community's perspective before seeking further historical explanations.
+
+
+## 2.55 The regional leader's response to Pikka — APPROVED DIRECTION
+
+The regional leader's response combines guarded distrust, honest testimony, and gradually earned cooperation:
+
+- **Initially guarded:** The leader sees Pikka as a representative of the royal family and its history, not as someone automatically separate from the harm associated with the old arrangement. They do not offer immediate trust or assume her intentions are sufficient.
+- **Open about the community's suffering:** Despite their reservations, the leader explains the community's present needs, grievances, and remembered consequences. Their account is direct and may be difficult for Pikka to hear.
+- **Cooperation earned through conduct:** Pikka listens without becoming defensive, acknowledges the harm rather than minimizing it, and takes the community's concerns seriously. The leader gradually becomes willing to work with her as her actions demonstrate sincerity.
+
+Pikka's royal identity does not automatically open doors, and a single conversation does not erase generations of distrust. The leader's cooperation is a beginning, not instant forgiveness or full reconciliation.
+
+The leader's exact words, specific grievances, tests of Pikka's sincerity, practical cooperation, and pace of trust remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.5:** Recorded the approved response: the regional leader is initially guarded, speaks openly about community suffering, and gradually cooperates as Pikka demonstrates that she listens and takes the harm seriously.
