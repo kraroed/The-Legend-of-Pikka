@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 7.3
+# The Legend of Pikka — Story Treatment Draft 7.4
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -1049,3 +1049,14 @@ This makes Pikka an active investigator and gives communities beyond Briarhaven 
 The first outside community, specific guardians consulted, evidence gathered, court participants, timing, and exact confrontation remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.3:** Recorded Pikka's approved investigative approach: discreet research, comparison with guardian and forgotten-region perspectives, then an evidence-based challenge to the royal court.
+
+
+## 2.54 Pikka's first outside contact — APPROVED DIRECTION
+
+Pikka's first approach beyond Briarhaven is to a **regional leader whose community has suffered under the old arrangement**. She chooses to hear directly from people living with its consequences before seeking an explanation from the ancient guardians or relying on royal interpretations.
+
+The regional leader speaks from the community's present needs, remembered experience, and grievances. Their account may reveal effects that are absent from the royal archive and help Pikka understand why the forgotten responsibility mattered beyond the capital. Pikka listens rather than arriving with a ready-made conclusion or promising an easy remedy.
+
+This is one perspective, not a complete or automatically infallible account. Pikka will compare it with other evidence and perspectives as her investigation continues. The leader's identity, community, species, personality, specific grievances, and the exact evidence or testimony offered remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.4:** Recorded the approved first outside contact: Pikka approaches a regional leader whose community suffered under the old arrangement, prioritizing the affected community's perspective before seeking further historical explanations.
