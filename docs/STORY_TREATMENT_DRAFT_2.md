@@ -1939,3 +1939,14 @@ The line should feel like the natural last thought of the adventure: a quiet ref
 The exact sentence has not yet been selected. Wording, punctuation, typography, and display treatment remain **PROPOSED / NEEDS AGREEMENT**. This decision approves the line's poetic-but-clear tone and central idea, not final copy or implementation.
 
 - **7.65:** Recorded the approved direction for the final written line: poetic but understandable, expressing hope through the idea that small acts of care help the future take root.
+
+
+## 3.16 The final line speaks across generations — APPROVED DIRECTION
+
+The final written line should speak on more than one level. It should be universal enough for the player to carry away as a personal reflection, while remaining unmistakably connected to Greenwood and the next generation who will inherit and care for it.
+
+It should not directly address the player, instruct them, or sound like a command. Instead, it should offer a quiet thought that feels true within the story and meaningful beyond it. Its established central idea remains that small acts of care help the future take root. The child's hands sheltering the seedling provide the immediate image; the community's shared stewardship and the future of Greenwood give that image its wider meaning.
+
+The exact sentence remains **PROPOSED / NEEDS AGREEMENT**. This decision establishes the line's intended audience and resonance, not its final wording or visual treatment.
+
+- **7.66:** Recorded the approved audience for the final line: universal enough to resonate personally with the player, while rooted in Greenwood and its next generation; reflective rather than directly addressed or instructive.
