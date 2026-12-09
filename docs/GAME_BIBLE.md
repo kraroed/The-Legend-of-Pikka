@@ -1370,3 +1370,12 @@ The short line displayed after the musical pause over black should be poetic but
 The line should feel like a natural final thought after the child shelters the seedling: concise, emotionally resonant, and connected to the future that Greenwood's residents will nurture together. The exact sentence has not been chosen. Final wording, punctuation, typography, display duration, and visual treatment remain open.
 
 | 7.65 | 2026-12-09 | Recorded the approved direction for the final written line: poetic but understandable, expressing hope through the idea that small acts of care help the future take root. |
+
+
+## 2.64 The final line's audience and resonance — CANON DIRECTION
+
+The final written line should resonate on two levels: universal enough for the player to carry as a personal reflection, and grounded in Greenwood's story and the next generation who will inherit and care for it. It should not address the player directly or issue an instruction. It should feel like a quiet truth that belongs both to this world and to the wider themes of renewal and shared stewardship.
+
+The line's central meaning remains that small acts of care help the future take root. The child's protective gesture is the immediate image, while the community's ongoing care gives it generational meaning. The exact sentence and its visual treatment remain open.
+
+| 7.66 | 2026-12-09 | Recorded the approved audience for the final line: universal enough to resonate personally with the player, while rooted in Greenwood and its next generation; reflective rather than directly addressed or instructive. |
