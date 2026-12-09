@@ -144,6 +144,19 @@ This is an approved reveal structure, not a finalized scene. The exact guardian,
 Safeguards: the name is not magical or prophetic; the guardian does not declare Knot chosen; Pikka recognizes the parallel; the communities give it a wider legacy; and Knot's greatness remains earned through his actions, perseverance, adaptation, and choices to protect others. The audience should understand the meaning only at the conclusion. Knot remains simply Knot.
 
 
+
+### 3.1.3 The First Tree — Heartroot's living witness — CANON DIRECTION
+
+The user approved a combined identity for the ancient tree at the center of Knot's final name revelation:
+
+- It is the **oldest living tree in the Greenwood**, associated with the place where Heartroot first emerged.
+- It is **directly connected to Heartroot**, as a living extension or expression of the ancient root network.
+- It **survived the Great Withering** and bears the history of that survival. A distinctive knot in its trunk provides the final visual and thematic connection to Knot's name.
+- It serves as both an origin landmark and a living witness, connecting the Greenwood's beginnings, the ancient catastrophe, the present restoration, and the communities' shared future.
+
+This foundational identity is approved. Its exact name, appearance, location, the history of the knot, whether it visibly changes during restoration, and the precise nature of its Heartroot connection remain open. The tree did not choose Knot or cause his name.
+
+
 ### 3.2 Princess Pikka — CANON ROLE
 
 Pikka is the princess character and the central rescue figure, analogous in broad narrative function to a classic fantasy princess. She is **not** the playable hero. Her detailed appearance, personality, abilities, history, and degree of agency in the story remain to be defined together. Do not assume she is passive or create final art before her design is agreed.
@@ -492,6 +505,7 @@ The interface is a prototype and should be restyled to match the final art direc
 12. During that encounter, Knot gives his real first name while Pikka uses the alias **Fern**; neither reveals titles or royal identity.
 13. Pikka's royal role is grounded in caretaking and protection of the kingdom's residents and the Greenwood's living natural systems. She knows her duty to Heartroot, but the deeper nature of her lineage's connection is a forgotten mystery revealed through the adventure; that discovery is one key to the final harmony, alongside the contributions of Knot, Shannon, the guardians, and regional communities. Specific lore and abilities remain open.
 14. Knot's hidden name symbolism is revealed only at the conclusion: an ancient guardian explains the tree, Pikka recognizes the connection to Knot, and the Greenwood's communities carry the meaning forward. The exact scene details remain open.
+15. The tree in Knot's final name revelation is the Greenwood's oldest living tree, directly connected to Heartroot and a survivor of the Great Withering. Its exact name, appearance, location, and detailed history remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -555,6 +569,7 @@ These are deliberately unresolved. They are not assumptions:
 | 2.0 | 2026-12-08 | Recorded the approved combination of known royal stewardship and a deeper, initially unknown royal connection to Heartroot. Pikka's gradual discovery is one key to the final harmony, alongside Knot, Shannon, the guardians, and regional communities. Specific lore and abilities remain open. |
 | 2.1 | 2026-12-08 | Recorded the approved hidden symbolism of Knot's name: a tree knot represents growth, survival, and resilience despite appearing like a flaw or scar. Its deeper meaning is revealed only at the conclusion and connects Knot's earned strength to the tree nourished by Heartroot. |
 | 2.2 | 2026-12-08 | Recorded the approved combined reveal: an ancient guardian explains the tree's significance, Pikka recognizes its connection to Knot, and the Greenwood's communities carry the symbolism forward. Final scene details remain open. |
+| 2.3 | 2026-12-08 | Defined the ancient tree in Knot's final revelation as the Greenwood's oldest living tree, directly connected to Heartroot and a survivor of the Great Withering. Exact name and scene details remain open. |
 
 ### How changes are approved
 
