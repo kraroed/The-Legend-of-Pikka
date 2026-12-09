@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 4.6
+# The Legend of Pikka — Story Treatment Draft 4.7
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -643,3 +643,18 @@ This is a discovery earned through Pikka's experiences, not a sudden power awake
 The exact quiet scenes, emotional circumstances, danger, sensory presentation, timing, and what Pikka can do as a result remain **PROPOSED / NEEDS AGREEMENT**. No specific power or mechanical ability is established by this decision.
 
 - **4.6:** Recorded the approved gradual emergence of Pikka's understanding: subtle signs in quiet moments, clearer recognition through emotional connection, and a first unmistakable expression when the First Tree is endangered. Specific scenes and abilities remain open.
+
+
+## 2.27 Pikka's first unmistakable connection — APPROVED DIRECTION
+
+The user approved a combination of three experiences for Pikka's first unmistakable connection with the First Tree:
+
+- **Sensing danger:** Pikka becomes aware of the First Tree's distress, even before she fully understands the source or nature of the threat.
+- **Instinctive response:** She acts from compassion and a desire to protect the tree. The response is natural and unplanned, not a deliberate use of a power she already understands.
+- **An ancient memory impression:** In the same moment, Pikka receives a brief impression of the First Tree's past. It may be conveyed through fragmentary images, emotions, or sensations, not a complete or explanatory memory.
+
+The moment confirms to Pikka that her connection is real, while leaving its origin, purpose, history, and limits unresolved. It should be emotionally meaningful without turning into a full revelation of her heritage or a sudden mastery of Heartroot. The guardian's distinct bond remains intact, and Pikka's response does not make her the sole means of protecting or restoring the tree.
+
+The exact threat, staging, sensory language, memory fragments, and practical consequences remain **PROPOSED / NEEDS AGREEMENT**. No specific new power or gameplay ability is established by this decision.
+
+- **4.7:** Recorded the approved form of Pikka's first unmistakable connection: sensing the First Tree's danger, responding instinctively out of compassion, and receiving a brief, fragmentary impression of its ancient past. Full meaning and mechanics remain open.
