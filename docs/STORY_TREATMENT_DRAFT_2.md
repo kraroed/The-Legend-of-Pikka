@@ -1135,3 +1135,15 @@ The mechanism's partial response reveals three connected fragments:
 Taken together, the fragments suggest the waterway was part of a wider agreement linking the Greenwood's regions and its people. They are partial historical evidence, not a complete or infallible account. The exact map, inscription wording, warning, agreement terms, and later interpretation remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.10:** Recorded the approved combination of a partial regional distribution map, shared-responsibility inscription, and warning about consequences of disturbing the network's balance.
+
+## 2.61 How the characters interpret the historical clues — APPROVED DIRECTION
+
+The partial map, shared-responsibility inscription, and warning about imbalance are interpreted through three distinct perspectives:
+
+- **Pikka recognizes the royal responsibility:** Her knowledge of forgotten family traditions helps her identify the royal dimension of the inscription and connect it to the family's lost stewardship role. She does not know the complete duties or history.
+- **The regional leader recognizes the community consequences:** The leader understands what unequal water access and neglected protections meant for people in the affected regions, and challenges whether the old arrangement was genuinely fair in practice. Their lived experience is essential evidence, not a complete account of the original agreement.
+- **The guardian recognizes the ancient agreement:** The guardian understands that the fragments touch the deeper history of the agreement, but remains cautious about explaining what happened. Recognition does not mean the guardian supplies a complete or unquestionable version of events.
+
+No one character possesses the whole answer. The group must compare, question, and reconcile their different perspectives. The exact conversation, points of disagreement, further evidence, and eventual interpretation remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.11:** Recorded the approved shared interpretation: Pikka recognizes royal responsibility, the regional leader identifies lived community consequences and questions fairness, and the guardian recognizes the ancient agreement while withholding a complete explanation.
