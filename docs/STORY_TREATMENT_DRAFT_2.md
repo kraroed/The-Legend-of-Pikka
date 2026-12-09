@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 3.0
+# The Legend of Pikka — Story Treatment Draft 3.1
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -405,3 +405,17 @@ This is an approved reveal structure, not a finalized scene. The exact guardian,
 - Knot remains simply Knot. The meaning deepens the name; it does not replace it with a title.
 
 - **3.0:** Recorded the approved combined conclusion approach: an ancient guardian explains the tree's significance, Pikka recognizes the connection to Knot, and the Greenwood's communities carry the symbolism forward. The final scene details remain open.
+
+
+## 2.11 The First Tree — the Heartroot's living witness — APPROVED DIRECTION
+
+The user approved a combination for the tree at the center of Knot's final name revelation:
+
+- It is **the oldest living tree in the Greenwood**, associated with the place where Heartroot first emerged.
+- It is **directly connected to Heartroot**, not merely a tree growing nearby. It is a living extension or expression of the ancient root network.
+- It **survived the Great Withering** and bears the history of that survival. Its trunk includes the distinctive knot that provides the final visual and thematic connection to Knot's name.
+- The tree is therefore both an origin landmark and a living witness: it connects the Greenwood's beginnings, the ancient catastrophe, the present restoration, and the future the communities choose to build.
+
+This combination is approved as the tree's foundational identity. Its exact name, appearance, location, how the knot formed, whether it visibly changed during restoration, and the precise nature of its connection to Heartroot remain **PROPOSED / NEEDS AGREEMENT**. Do not imply the tree itself chose Knot or caused his name.
+
+- **3.1:** Recorded the approved identity of the tree in Knot's final revelation: the Greenwood's oldest living tree, directly connected to Heartroot, and a survivor of the Great Withering.
