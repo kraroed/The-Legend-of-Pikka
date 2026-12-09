@@ -1610,3 +1610,12 @@ The visual language should express both continuity with Greenwood's past and ren
 The exact site plan, materials, motifs, and specific contributions from individual communities remain undecided.
 
 | 7.88 | 2026-12-09 | Approved a blended post-game hub aesthetic combining a woodland village square, restored ancient Greenwood features, and architecture contributed by multiple communities. |
+
+
+## 2.87 Post-game hub population — CANON DIRECTION
+
+The post-game hub is populated primarily by familiar characters Knot and the player have encountered during the adventure. Its atmosphere should communicate continuity, recognition, and the warmth of returning to people whose stories and challenges the player knows.
+
+The hub should prioritize meaningful familiar faces over an indiscriminate crowd of newly introduced strangers. The exact returning cast, character activities, schedules, and post-story changes to individual circumstances remain undecided.
+
+| 7.89 | 2026-12-09 | Approved familiar characters encountered during the adventure as the primary population of the post-game hub. |
