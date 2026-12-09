@@ -1374,3 +1374,18 @@ Knot records the position and condition of each clue and compares them with the 
 The sequence and date of the alterations, who made them, who benefited or suffered, whether authorization was attempted by another means, and whether these changes caused or responded to the wider imbalance remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.28:** Recorded the approved combined discovery of a redirected channel, disabled safety limiter, and bypassed community-authorization component. Together they suggest a substantial distribution change may have been enabled without normal safeguards, while sequence, authorship, motive, beneficiaries, and causal consequences remain unresolved.
+
+
+## 2.79 What Knot discovers about the timing of the alterations — APPROVED DIRECTION
+
+Knot's closer examination suggests that the station was not altered in one single operation. The earliest visible modification appears to belong to an emergency intervention: its placement and relationship to the older mechanism suggest someone may have changed the water route or its controls in response to an urgent situation. The evidence does not reveal what the emergency was, who faced it, or whether the intervention was authorized or successful.
+
+Other changes appear to have been made later. Their relationship to the first intervention is unclear. They may have expanded the original change, adapted the station to new conditions, attempted to correct an earlier problem, or introduced further risks. The redirected channel, disabled safety limiter, and bypassed authorization component therefore cannot yet be assigned to one event, one person, or one motive.
+
+This layered history complicates the meaning of the evidence. The first intervention may have begun as an attempt to help during a crisis, while later decisions may have changed its effects or made the station increasingly unsafe. That possibility does not excuse harmful consequences, establish that the initial action was justified, or prove that later alterations were malicious. Knot avoids treating the visible sequence as a complete account of what happened.
+
+Knot documents the apparent differences in age and compares the alterations with maintenance marks, the partial distribution map, local accounts, and the physical condition of the connected waterway. He does not attempt to restore an earlier configuration or activate the station. The player investigates these layers through Knot's exploration, while the wider network and downstream communities remain vulnerable to an uninformed intervention.
+
+The nature of the original emergency, the people involved, the precise sequence and dates, the purpose of each later change, and the consequences attributable to each remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.29:** Recorded the approved layered chronology: an apparent early emergency intervention followed by later alterations that may have expanded, adapted, corrected, or complicated it. The emergency, people, sequence, motives, and consequences remain unresolved.
