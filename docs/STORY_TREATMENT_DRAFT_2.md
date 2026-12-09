@@ -628,3 +628,18 @@ Pikka's growing understanding is a discovery and development within her story, n
 The precise stages of Pikka's understanding, what she can perceive at each stage, how this is conveyed to the player, and whether other individuals can develop partial understanding remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **4.5:** Recorded the approved layered understanding of the First Tree's responses: generally visible natural signs, the guardian's intuitive comprehension, and Pikka's gradual deeper understanding through her Heartroot connection.
+
+
+## 2.26 How Pikka's deeper understanding first emerges — APPROVED DIRECTION
+
+The user approved a gradual, three-stage emergence of Pikka's deeper understanding of the First Tree:
+
+- **Quiet beginnings:** Subtle signs appear in quiet moments when Pikka is near the First Tree. She notices them but does not yet understand their significance.
+- **Emotional recognition:** The responses become clearer through genuine emotional connection, such as compassion, grief, or concern. Pikka begins to recognize that the tree is responding to her, rather than merely moving naturally.
+- **First unmistakable expression:** When the First Tree is in danger, Pikka experiences a clear and unmistakable connection. She understands that something deeper links her to Heartroot, while the history and full nature of that connection remain unknown to her.
+
+This is a discovery earned through Pikka's experiences, not a sudden power awakening. It does not grant her ownership or control of the First Tree or Heartroot, nor does it make her the sole person responsible for restoration. The guardian retains its unique ancient bond, and the wider restoration remains shared among Knot, Pikka, Shannon, the guardians, and the Greenwood's communities.
+
+The exact quiet scenes, emotional circumstances, danger, sensory presentation, timing, and what Pikka can do as a result remain **PROPOSED / NEEDS AGREEMENT**. No specific power or mechanical ability is established by this decision.
+
+- **4.6:** Recorded the approved gradual emergence of Pikka's understanding: subtle signs in quiet moments, clearer recognition through emotional connection, and a first unmistakable expression when the First Tree is endangered. Specific scenes and abilities remain open.
