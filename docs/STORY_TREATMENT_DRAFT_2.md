@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 4.0
+# The Legend of Pikka — Story Treatment Draft 4.1
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -552,3 +552,18 @@ These expressions are facets of one consistent personality: compassionate by nat
 The exact eye shape, color, light behavior, animation, intensity, and visual effects remain **PROPOSED / NEEDS AGREEMENT**. This approval does not establish a specific species influence, final face design, or supernatural power.
 
 - **4.0:** Recorded the approved combined eye-expression direction: warm and compassionate normally, subtly luminous through the First Tree connection, and intensely powerful when defending it.
+
+
+## 2.21 The First Tree's guardian — voice and vocal expression — APPROVED DIRECTION
+
+The user approved a combination of vocal qualities that allows the guardian's voice to express its compassion, age, and protective resolve while remaining recognizably one personality:
+
+- **Ordinary conversation:** warm, gentle, and approachable. The guardian should sound patient and compassionate, able to speak naturally with Knot, Pikka, and other visitors.
+- **Sharing ancient history:** deeper and resonant, carrying the weight of long memory and lived experience. This quality should add gravity without becoming theatrical or needlessly cryptic.
+- **Protecting the First Tree:** powerful and commanding, communicating unwavering resolve and ancient strength without becoming cruel, hateful, or needlessly aggressive.
+
+These are expressive modes of one consistent voice, not separate personalities. Vocal changes should arise naturally from the subject and circumstances, complementing the guardian's approved eye expressions and established personality.
+
+The exact pitch, timbre, accent, cadence, language style, vocal effects, performance, and any sound design remain **PROPOSED / NEEDS AGREEMENT**. This decision does not establish a specific voice actor, species influence, or supernatural vocal ability.
+
+- **4.1:** Recorded the approved combined voice direction: warm and approachable in ordinary conversation, deep and resonant when sharing ancient history, and powerful and commanding when protecting the First Tree.
