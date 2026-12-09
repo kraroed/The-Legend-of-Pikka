@@ -78,6 +78,16 @@ The user has approved the following foundational story decisions:
 
 These are approved story directions. Specific guardian names, factions, chronology, exact mechanics of each sacrifice, and detailed events remain subject to collaborative development and must not be silently promoted to canon.
 
+### 2.13 Physical evidence of the old arrangement's consequences — CANON DIRECTION
+
+The regional leader challenges Pikka's initial hope of restoring the old agreement by showing her the physical condition of the community's surroundings:
+
+- **Abandoned homes:** Places where families and residents could no longer sustain their lives in the region.
+- **Damaged farmland:** Land weakened by unreliable water and gradual environmental deterioration.
+- **Neglected water channels:** Sections of the old network that once connected the region to the wider distribution system but are now damaged or no longer maintained.
+
+The leader lets the visible condition of the region speak for itself rather than relying on accusations or a dramatic confrontation. Pikka must confront the consequences of the old arrangement through what she can see. The evidence demonstrates real harm but does not by itself establish every historical cause, decision, or person's responsibility. Exact locations, visual details, and scene sequence remain **PROPOSED / NEEDS AGREEMENT**.
+
 ### 2.12 Disagreement over restoring the old agreement — CANON DIRECTION
 
 The characters disagree about what the historical clues mean for the Greenwood's future:
@@ -814,6 +824,7 @@ These are deliberately unresolved. They are not assumptions:
 | 7.10 | 2026-12-09 | Recorded the approved partial map, shared-responsibility inscription, and warning about wider consequences of disturbing the water network. |
 | 7.11 | 2026-12-09 | Recorded the shared interpretation of the clues: Pikka recognizes royal responsibility, the regional leader identifies lived community consequences and questions fairness, and the guardian recognizes the ancient agreement without explaining it fully. |
 | 7.12 | 2026-12-09 | Recorded the approved disagreement over the old agreement: preserve shared-stewardship ideals, reject an uncritical return to an unjust system, and acknowledge the original design was contested. |
+| 7.13 | 2026-12-09 | Recorded the regional leader's physical evidence: abandoned homes, damaged farmland, and neglected water channels, confronting Pikka with visible consequences without establishing every historical cause or responsibility. |
 
 ### How changes are approved
 
