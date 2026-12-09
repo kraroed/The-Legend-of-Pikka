@@ -1840,3 +1840,20 @@ This keeps the first-growth scene grounded and intimate. The moment emerges natu
 The child's identity, exact chore, dialogue, and staging remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the narrative role and symbolism, not a finalized character or implemented scene.
 
 - **7.58:** Recorded the approved choice for a child resident doing everyday chores to tend the recovering land to witness the seedling's first growth, symbolizing the next generation's hands caring for Greenwood's future.
+
+
+## 3.09 The child's response to the first growth — APPROVED DIRECTION
+
+When the child resident notices the seedling's first growth during their ordinary land-tending chores, their response unfolds through a connected sequence of curiosity, care, and shared excitement:
+
+1. **They pause and look closely.** The child kneels beside the fresh shoot and gently examines the tiny leaf as it begins to unfold.
+2. **They protect what has begun to grow.** Before drawing attention to it, the child instinctively takes care not to disturb the fragile shoot and shields it from a nearby potential source of damage. The precise hazard and protective action remain open.
+3. **They share the discovery.** Once they have made sure the shoot is safe, the child excitedly calls nearby residents over so they can see the new growth too.
+
+The sequence gives the child a small, meaningful progression: curiosity becomes care, and care becomes shared hope. Their actions demonstrate the everyday stewardship represented by the next generation. The child helps protect the seedling, but does not become its sole caretaker or carry responsibility for Greenwood's recovery alone.
+
+The discovery remains grounded in an ordinary moment rather than becoming a staged ceremony. The fresh shoot, unfolding leaf, and subtle Heartroot pulse established in the previous decisions remain the signs of first growth; the child's response does not make the pulse more powerful or turn the event into a dramatic magical display.
+
+The exact hazard, protective gesture, nearby residents, dialogue, and staging remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the response sequence and emotional meaning, not a finalized scene or implemented interaction.
+
+- **7.59:** Recorded the approved combined response: the child pauses to examine the new leaf, instinctively protects the fragile shoot, then excitedly shares the discovery with nearby residents.
