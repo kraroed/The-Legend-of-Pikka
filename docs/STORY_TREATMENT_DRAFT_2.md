@@ -2133,3 +2133,12 @@ Together, these categories recognize the central story, Knot's positive impact o
 The exact counters, names, display limits, treatment of partially completed activities, and save-menu layout remain open for later design and implementation.
 
 - **7.83:** Approved a balanced set of completed-save statistics covering story progress, helping Greenwood, and exploration.
+
+
+## 3.34 Completed-save status trigger — APPROVED DIRECTION
+
+A save file is marked **Complete** when the player finishes the main story and reaches the end of the credits. This status represents completion of Knot's central adventure. It does not require all restoration objectives, optional areas, secrets, or collectibles to be finished.
+
+The completed-save statistics continue to report story progress, contributions to helping Greenwood, and exploration separately. Optional progress may therefore remain unfinished on a save that correctly carries the Complete status. The exact save-state transition, handling of interrupted credits, and technical implementation remain open.
+
+- **7.84:** Approved marking a save Complete after the main story and credits finish; optional restoration and exploration are not completion requirements.
