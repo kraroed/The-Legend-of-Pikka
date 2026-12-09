@@ -622,6 +622,7 @@ The interface is a prototype and should be restyled to match the final art direc
 40. The guardian offers Pikka three complementary paths toward understanding the familiar royal symbol: a limited historical clue without revealing its full royal significance; research through forgotten royal archives and traditions; and continued observation and gradual learning from the First Tree. These paths combine history, research, and Pikka's growing connection with the tree. The exact clue, records, research sequence, and learning practices remain open.
 41. The guardian's approved limited historical clue establishes that the familiar symbol predates Briarhaven as the royal capital, was associated with an agreement between royal ancestors and the ancient guardians, and appears in forgotten regions beyond the capital. The guardian does not reveal the agreement's terms, why it was abandoned or forgotten, or the symbol's full significance to Pikka. Exact symbol design and historical details remain open.
 42. Pikka's approved response to the clue combines personal determination to uncover her family's history, an intention to investigate forgotten regions where the symbol appears, and growing concern that the ancient agreement may help explain the suffering of communities beyond Briarhaven. She sees the investigation as both personal and part of her responsibility to the Greenwood. Exact dialogue, destination, and discoveries remain open.
+43. Pikka's approved investigative path combines three sources throughout the adventure: surviving royal archives and traditions; evidence and living community memory in a forgotten region beyond Briarhaven; and continued gradual learning from the First Tree. She compares sources rather than treating any single account as complete or unquestionable. The first archive, first region, specific evidence, and order of discoveries remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -723,6 +724,7 @@ These are deliberately unresolved. They are not assumptions:
 | 5.8 | 2026-12-09 | Recorded the guardian's approved three-part guidance for Pikka: a limited historical clue, research in forgotten royal records and traditions, and continued learning from the First Tree. Exact details remain open. |
 | 5.9 | 2026-12-09 | Recorded the approved historical clue: the royal symbol predates Briarhaven, marked an agreement with the ancient guardians, and appears in forgotten regions beyond the capital. The agreement's terms and later history remain unresolved. |
 | 6.0 | 2026-12-09 | Recorded Pikka's approved combined response: investigate her family's history, pursue evidence in forgotten regions, and understand whether the ancient agreement is connected to the Greenwood's wider suffering. Exact next steps remain open. |
+| 6.1 | 2026-12-09 | Recorded Pikka's approved combined investigative path: royal records, comparison with evidence and community memory in a forgotten region, and continued learning from the First Tree. Specific locations, sources, and discovery order remain open. |
 
 ### How changes are approved
 
