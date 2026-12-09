@@ -1652,3 +1652,17 @@ The final recognition of Knot's name symbolism should have an intimate beginning
 The exact location, timing, method by which the community learns, and final staging remain **PROPOSED / NEEDS AGREEMENT**. This is an approved emotional and thematic direction, not a finalized ending scene or implementation.
 
 - **7.46:** Recorded the approved intimate-to-communal structure for Knot's name revelation: Knot and Pikka share the realization privately with the Guardian nearby; the Greenwood's wider community learns the symbolism afterward and carries it forward as a shared symbol of resilience and renewal.
+
+
+## 2.97 Pikka shares the meaning with the Greenwood — APPROVED DIRECTION
+
+After Knot's private realization with Pikka and the Guardian nearby, Pikka later shares the lesson with the wider Greenwood during a community gathering.
+
+- **Pikka tells a personal story:** Pikka explains what Knot's journey has taught her, drawing on his choices, endurance, kindness, and continued growth. She speaks from personal knowledge and affection rather than presenting an official royal interpretation or declaring Knot a destined hero.
+- **The meaning reaches the community:** Through Pikka's story, the community comes to understand the tree-knot symbolism as a reflection of resilience, survival, and growth after hardship. The lesson can become part of the Greenwood's shared understanding and hopes for renewal.
+- **Knot's privacy and agency remain intact:** The gathering happens after Knot's own realization. It does not replace or repeat that intimate moment as a public spectacle. Pikka carries the lesson forward; Knot is not required to address the crowd, accept a title, or become a symbol against his wishes.
+- **A shared lesson, not a public coronation:** The community's response should emphasize the values and possibilities represented by the story, rather than elevating Knot into a chosen one or making his worth dependent on public admiration.
+
+The exact gathering, audience, wording, and community response remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes who shares the meaning and the emotional purpose of doing so, not finalized dialogue or ending staging.
+
+- **7.47:** Recorded the approved community revelation: Pikka shares a personal account of what Knot's journey taught her at a later gathering, helping the Greenwood understand tree-knot symbolism as resilience and renewal without making Knot perform or accept a public heroic role.
