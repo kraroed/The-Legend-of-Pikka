@@ -78,6 +78,16 @@ The user has approved the following foundational story decisions:
 
 These are approved story directions. Specific guardian names, factions, chronology, exact mechanics of each sacrifice, and detailed events remain subject to collaborative development and must not be silently promoted to canon.
 
+### 2.12 Disagreement over restoring the old agreement — CANON DIRECTION
+
+The characters disagree about what the historical clues mean for the Greenwood's future:
+
+- **Pikka initially values the agreement's purpose:** Shared stewardship among the royal family, guardians, and regional communities seems worth recovering. She does not yet fully understand the arrangement's practical history or failure.
+- **The regional leader rejects an uncritical return:** The old arrangement failed to protect their community. Its promises cannot erase unequal consequences, and simply restoring it could reproduce injustice.
+- **The guardian warns against repeating the past:** The original system was contested; even the ancient guardians disagreed about its design and the decision made during the Great Withering. The full disagreement remains unexplained.
+
+The characters begin to distinguish the agreement's worthwhile ideals from the flawed and unequal system that developed around them. The Greenwood needs a better future, not a return to an idealized past. Exact dialogue, examples, emotional turns, and evidence that changes each character's understanding remain **PROPOSED / NEEDS AGREEMENT**.
+
 ### 2.11 Shared interpretation of the historical clues — CANON DIRECTION
 
 The three historical fragments are interpreted through distinct perspectives:
@@ -803,6 +813,7 @@ These are deliberately unresolved. They are not assumptions:
 | 7.9 | 2026-12-09 | Recorded the approved partial waterway activation: former route briefly revealed, limited historical clue exposed, and temporary instability contained through community cooperation. |
 | 7.10 | 2026-12-09 | Recorded the approved partial map, shared-responsibility inscription, and warning about wider consequences of disturbing the water network. |
 | 7.11 | 2026-12-09 | Recorded the shared interpretation of the clues: Pikka recognizes royal responsibility, the regional leader identifies lived community consequences and questions fairness, and the guardian recognizes the ancient agreement without explaining it fully. |
+| 7.12 | 2026-12-09 | Recorded the approved disagreement over the old agreement: preserve shared-stewardship ideals, reject an uncritical return to an unjust system, and acknowledge the original design was contested. |
 
 ### How changes are approved
 
