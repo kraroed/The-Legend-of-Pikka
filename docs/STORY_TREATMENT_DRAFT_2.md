@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 4.1
+# The Legend of Pikka — Story Treatment Draft 4.2
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -567,3 +567,18 @@ These are expressive modes of one consistent voice, not separate personalities. 
 The exact pitch, timbre, accent, cadence, language style, vocal effects, performance, and any sound design remain **PROPOSED / NEEDS AGREEMENT**. This decision does not establish a specific voice actor, species influence, or supernatural vocal ability.
 
 - **4.1:** Recorded the approved combined voice direction: warm and approachable in ordinary conversation, deep and resonant when sharing ancient history, and powerful and commanding when protecting the First Tree.
+
+
+## 2.22 The First Tree's guardian — movement and physical expression — APPROVED DIRECTION
+
+The user approved a combination of movement qualities that express the guardian's elegance, age, and protective capability:
+
+- **Ordinary movement:** graceful and flowing, with natural elegance. Its motion should feel organic and effortless rather than stiff or mechanical.
+- **Moments of ancient wisdom:** slower and deliberate. Gestures and changes in posture should feel considered and purposeful, allowing the guardian's age and experience to come through without making it seem frail.
+- **Protective moments:** remarkably agile and decisive. Despite its normally imposing presence, it can move with surprising speed and precision when the First Tree or those under its protection are threatened.
+
+These are context-sensitive expressions of one coherent physical character. Movement should remain recognizably graceful and organic at every scale, including its smaller close-interaction presence and its much greater protective presence. Agility should communicate capability, not aggression.
+
+The exact gait, posture, limb mechanics, gesture vocabulary, idle behavior, locomotion speed, animation timing, and how movement changes with scale remain **PROPOSED / NEEDS AGREEMENT**. This direction does not establish a final body plan or animation set.
+
+- **4.2:** Recorded the approved combined movement direction: graceful and flowing normally, deliberate when conveying ancient wisdom, and surprisingly agile when protecting the First Tree.
