@@ -1570,3 +1570,16 @@ This keeps the central investigation focused and approachable while allowing the
 The exact editing interaction, how theory revisions are displayed, and whether the game records a detailed version history remain **PROPOSED / NEEDS AGREEMENT**. This is an approved design direction, not a completed journal feature or implementation.
 
 - **7.40:** Recorded the approved single evolving working theory: players develop and revise one primary explanation as evidence changes, while the journal distinguishes observations, source claims, interpretations, and unanswered questions. Earlier case histories preserve investigative progress; exact interface remains open.
+
+
+## 2.91 Definitive central revelation — APPROVED DIRECTION
+
+The central mystery of the adventure ultimately has one definitive, understandable truth. The player's investigation is not designed to end with the fundamental explanation left as a matter of personal interpretation or with several mutually exclusive answers treated as equally valid. Knot's discoveries build toward a clear revelation that establishes what truly happened and resolves the central mystery.
+
+The revelation should make the accumulated clues, the ancient water arrangement, the deterioration of Heartroot, and the Great Withering understandable as parts of a coherent underlying truth. Earlier evidence and the player's evolving working theory should prepare the player to recognize the explanation, while the final disclosure confirms the central facts rather than arbitrarily replacing the investigation with an unrelated twist.
+
+A definitive central truth does not require every detail of the past to be perfectly recoverable. Individual motives, incomplete memories, disputed testimony, and some secondary historical details may remain uncertain where the evidence cannot establish them. Such uncertainty must not undermine the clarity of the main revelation.
+
+The exact final sequence, the precise facts disclosed, and how each clue contributes to the revelation remain **PROPOSED / NEEDS AGREEMENT** until separately developed. This decision establishes the narrative principle, not the specific final answer or ending scene.
+
+- **7.41:** Recorded the approved definitive central revelation: the main mystery resolves to one clear, established truth, supported by the investigation and connected to the ancient water arrangement, Heartroot's deterioration, and the Great Withering. Secondary motives and details may remain uncertain; the exact revelation remains to be developed.
