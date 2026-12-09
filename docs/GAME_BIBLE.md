@@ -1412,3 +1412,16 @@ Keep this feeling warm and understated, not grandiose, preachy, or an explicitly
 The line remains one concise, poetic but understandable sentence, aiming for roughly 8–12 words and using growth as a metaphor for care and shared effort. Its exact wording remains undecided.
 
 | 7.69 | 2026-12-09 | Recorded the approved emotional destination for the final line: tenderness toward small acts of care, hope through shared effort, and wonder at what a small beginning may become. |
+
+
+## 2.68 The final line may imply what comes next — CANON DIRECTION
+
+The final written line may use a natural image or expression such as **tomorrow**, **new beginnings**, or **what is yet to come**, rather than relying on the word *future* itself. The wording should feel organic and memorable after the image of the child sheltering the seedling.
+
+The line may let the growth imagery imply what lies ahead, expressing possibility without spelling out the theme too directly. These examples are possible approaches, not mandatory wording.
+
+The established constraints remain: one concise sentence aiming for roughly 8–12 words, with natural rhythm and clarity taking priority; poetic but understandable; warm, understated, tender, hopeful, and open to wonder; universal in resonance while rooted in Greenwood; and connected to care and shared effort. It should not address or instruct the player, become preachy or grandiose, or promise effortless recovery.
+
+The exact sentence remains undecided. This is an approved language direction, not finalized copy or an implemented ending.
+
+| 7.70 | 2026-12-09 | Recorded the approved direction that the final line may imply what comes next through a natural image such as tomorrow or new beginnings, rather than naming the future directly. |
