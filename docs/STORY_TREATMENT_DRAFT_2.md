@@ -1583,3 +1583,18 @@ A definitive central truth does not require every detail of the past to be perfe
 The exact final sequence, the precise facts disclosed, and how each clue contributes to the revelation remain **PROPOSED / NEEDS AGREEMENT** until separately developed. This decision establishes the narrative principle, not the specific final answer or ending scene.
 
 - **7.41:** Recorded the approved definitive central revelation: the main mystery resolves to one clear, established truth, supported by the investigation and connected to the ancient water arrangement, Heartroot's deterioration, and the Great Withering. Secondary motives and details may remain uncertain; the exact revelation remains to be developed.
+
+
+## 2.92 The final revelation and Knot's personal significance — APPROVED DIRECTION
+
+The definitive revelation of the central mystery also brings three dimensions of Knot's journey into emotional focus: his understanding of his own name, his bond with Pikka, and his place in the Greenwood's future.
+
+- **Knot's name and identity:** At the conclusion, the meaning of Knot's name is revealed as a symbol of resilience, survival, and growth. A knot in a tree may be mistaken for a defect or scar, yet it can also mark where the tree endured injury and continued living. What once sounded unimpressive or irrelevant becomes deeply meaningful. This symbolism is not a prophecy, a sign that Knot was secretly chosen, or proof that he was destined to save the Greenwood.
+- **Knot and Pikka:** Pikka recognizes the significance of Knot's qualities through their shared experiences and the choices he has made. Their relationship gives the revelation personal and emotional weight, without displacing Knot as the main playable hero or making his worth depend on royal approval.
+- **Knot and the Greenwood:** The revelation changes how Knot understands his place in the world's future. His significance comes from resilience, relationships, and actions taken throughout the adventure—not from a predetermined destiny or hidden royal status.
+
+The meaning of Knot's name remains unnoticed and unspoken by the characters, including Knot himself, until the conclusion. The story should allow the player to experience the name as ordinary beforehand, then make its final meaning feel earned through the adventure. The revelation should connect emotionally to the Greenwood's survival and renewal while preserving the distinction between Knot's personal symbolism and the definitive historical truth of the central mystery.
+
+The exact scene, wording, and staging of the final recognition remain **PROPOSED / NEEDS AGREEMENT**. This is an approved thematic direction, not a finalized ending sequence.
+
+- **7.42:** Recorded the approved convergence of the final revelation with Knot's identity, relationship with Pikka, and place in the Greenwood's future. Knot's name becomes a concluding symbol of resilience and growth, recognized only at the end; this is earned meaning, not prophecy or chosen-one destiny.
