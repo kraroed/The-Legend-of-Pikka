@@ -1624,3 +1624,17 @@ Pikka's decision not to tell Knot immediately about the parallel between his nam
 Her silence is an act of care and respect, not a contrived secret or a test. When she eventually shares her understanding during the final revelation, it should feel like an expression of trust and emotional honesty. Knot still makes the connection himself; Pikka does not define his identity or destiny for him. Exact dialogue and staging remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.44:** Recorded the approved emotional reasons for Pikka's silence: respect for Knot's independence, concern about imposing expectations, and her need to understand the personal meaning before sharing it.
+
+
+## 2.95 Knot's understated emotional response to the meaning of his name — APPROVED DIRECTION
+
+When Pikka finally shares what she has come to understand, Knot's reaction combines gentle humor with a sincere, understated realization.
+
+- **A little humor first:** Knot initially responds with modest humor, perhaps making a self-deprecating remark about how ordinary or unimpressive his name has always seemed. The humor briefly eases the emotional tension and remains consistent with his personality; it should not turn the revelation into a joke.
+- **The meaning settles in:** As he considers what Pikka is saying, Knot recognizes the connection between a tree knot's endurance and his own journey. He understands that the meaning is not a grand title or a promise that he was destined for greatness. It reflects the life he has actually lived: enduring hardship, continuing to grow, and choosing how to act.
+- **An understated response:** Knot becomes quietly sincere and emotionally affected. He does not become boastful, declare himself special, or suddenly adopt a grand heroic identity. The moment is powerful because he accepts a meaningful truth about himself without needing to become someone different.
+- **Knot owns the realization:** Pikka can offer her understanding with affection and honesty, but Knot makes the final personal connection himself. His response should feel earned by the adventure and their relationship.
+
+The exact joke, dialogue, gestures, and staging remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the emotional shape of Knot's response, not finalized scene dialogue or ending implementation.
+
+- **7.45:** Recorded the approved emotional response for Knot's name revelation: gentle humor gives way to sincere, understated recognition of resilience and growth, without boastfulness or a sudden grandiose identity.
