@@ -1159,3 +1159,14 @@ The community's shared act of renewal takes the form of planting a **native tree
 The tree is a shared commitment to Greenwood's future, not a monument to Knot, a royal emblem, or a replacement for the First Tree. Its meaning depends on the community's continued care as well as the planting itself. The exact native species, seed-gathering details, location, and staging remain open.
 
 | 7.49 | 2026-12-09 | Recorded the approved community renewal tree: a native species chosen by residents, grown from a seed connected to the First Tree, and planted in soil renewed by the restored waterway. The act joins local stewardship, ancient living history, and the land's recovery; exact species and staging remain open. |
+
+
+## 2.48 The seed passes from the Guardian to the community — CANON DIRECTION
+
+The seed connected to the First Tree is entrusted to the community through a deliberate chain of trust. The **Guardian personally entrusts the seed to Pikka**. Pikka then brings it to the residents, presenting it as something entrusted to her care rather than as royal property or an order. The **community chooses to accept and plant the seed together**, making the act and its ongoing stewardship their own.
+
+Knot's discoveries and actions help make the restoration possible, and he remains the main playable hero and central adventuring perspective. However, the seed is not a prize awarded to Knot, and the planting is not a tribute to him. The Guardian's trust, Pikka's responsibility, and the residents' collective choice each have distinct meaning.
+
+This direction complements the established renewal tree: a native species chosen by residents, grown from a seed connected to the First Tree, and planted in soil renewed by the restored waterway. Exact dialogue, the moment of entrusting, presentation, and staging remain open.
+
+| 7.50 | 2026-12-09 | Recorded the approved passage of the First Tree's seed: the Guardian entrusts it to Pikka, Pikka brings it to the residents, and the community accepts and plants it together. Knot's discoveries and actions make the restoration possible without making the seed his prize or the tree a tribute to him. |
