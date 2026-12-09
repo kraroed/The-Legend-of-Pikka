@@ -124,6 +124,19 @@ Knot must remain recognizably the same character from every direction and in eve
 Pikka is the princess character and the central rescue figure, analogous in broad narrative function to a classic fantasy princess. She is **not** the playable hero. Her detailed appearance, personality, abilities, history, and degree of agency in the story remain to be defined together. Do not assume she is passive or create final art before her design is agreed.
 
 
+### 3.2.2 Fern — Pikka's alias and royal stewardship — CANON DIRECTION
+
+The user selected **Fern** as the alias Princess Pikka gives Knot during their first encounter. The name is meaningful beyond concealing her identity: it evokes the Greenwood's plant life and the natural world she is responsible for protecting.
+
+Approved thematic direction:
+- Pikka's royal role is one of **caretaking and protection**. Her responsibility is to safeguard the kingdom's residents, not simply to hold authority over them.
+- Her concern extends beyond the people to the living systems that sustain them: forests, plant life, waterways, and the life force connected through Heartroot.
+- Her connection to plant life represents nurturing, preservation, renewal, and protection while the Greenwood's natural balance is failing.
+- Royal authority should be framed as stewardship and service, not ownership or entitlement.
+- Her royal lineage may have an ancestral or traditional relationship with plant life and the stewardship of Heartroot.
+
+The exact origin of the royal family's relationship with plant life, its traditions and symbols, and whether it includes inherited abilities or magic remain **PROPOSED / NEEDS AGREEMENT**. Do not assume Pikka can control plants or that the royal family owns or controls Heartroot. Her agency, knowledge, choices, and care for living things should remain central to the portrayal.
+
 ### 3.2.1 Knot and Pikka — relationship premise — CANON DIRECTION
 
 - Knot and Princess Pikka begin as strangers; they have no established friendship or prior personal relationship before the opening attack.
@@ -443,7 +456,9 @@ The interface is a prototype and should be restyled to match the final art direc
 8. The repository's rendered imagery must be preserved under `assets/rendered/` and linked to the characters and game systems it represents.
 9. Knot's signature tunic and pointed cap use a reddish copper palette, not green, to establish a more original visual identity.
 10. Knot and Princess Pikka begin as strangers and first meet during Shannon's attack on Briarhaven without initially knowing each other's identities. Their cooperation begins through their actions; Pikka is an active participant, not a passive rescue objective.
-11. Their first encounter ends with Pikka staying to help trapped residents while Knot chooses to rescue another endangered group. The passage collapses between them and Shannon's forces capture Pikka; the exact staging remains open.\n12. During that encounter, Knot gives his real first name while Pikka uses an alias; neither reveals titles or royal identity. Pikka's alias is still undecided.
+11. Their first encounter ends with Pikka staying to help trapped residents while Knot chooses to rescue another endangered group. The passage collapses between them and Shannon's forces capture Pikka; the exact staging remains open.
+12. During that encounter, Knot gives his real first name while Pikka uses the alias **Fern**; neither reveals titles or royal identity.
+13. Pikka's royal role is grounded in caretaking and protection of the kingdom's residents and the Greenwood's living natural systems. Her lineage may carry an ancestral or traditional connection to plant life and Heartroot stewardship; specific lore and abilities remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -501,7 +516,9 @@ These are deliberately unresolved. They are not assumptions:
 | 1.4 | 2026-12-08 | Added approved Great Withering, Ancient Order, guardian fate/nature/sacrifice, and Shannon-background story directions; unapproved specifics remain proposed. |
 | 1.5 | 2026-12-08 | Recorded the approved combined Heartroot resolution: ecological restoration, a shared regional agreement, and transformation of the network to prevent recurrence of the old injustice. Specific mechanisms and ending details remain open. |
 | 1.6 | 2026-12-08 | Recorded Knot and Pikka's approved relationship premise: strangers who first meet during the Briarhaven attack without initially knowing each other's identities; both actively contribute to the encounter. |
-| 1.7 | 2026-12-08 | Recorded the approved combined separation beat: Pikka stays to help trapped residents, Knot chooses to save other villagers, and the collapsing passage separates them before Shannon's forces capture Pikka. |\n| 1.8 | 2026-12-08 | Recorded the approved concealed-name decision: Knot shares his real first name; Pikka uses an alias and conceals her royal identity. The alias remains undecided. |
+| 1.7 | 2026-12-08 | Recorded the approved combined separation beat: Pikka stays to help trapped residents, Knot chooses to save other villagers, and the collapsing passage separates them before Shannon's forces capture Pikka. |
+| 1.8 | 2026-12-08 | Recorded the approved concealed-name decision: Knot shares his real first name; Pikka uses an alias and conceals her royal identity. |
+| 1.9 | 2026-12-08 | Recorded Fern as Pikka's chosen alias and the approved stewardship theme: her royal responsibility is to protect the kingdom's residents and the Greenwood's living natural systems. An ancestral plant-life connection is a direction for further development; specific lore and abilities remain open. |
 
 ### How changes are approved
 
