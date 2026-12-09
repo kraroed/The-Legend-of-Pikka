@@ -1099,3 +1099,15 @@ Pikka's examination of the regional leader's damaged waterway reveals a **shared
 This discovery links the Great Withering's natural imbalance to historical choices and unequal consequences without reducing the crisis to either purely natural failure or a single deliberate act. Pikka must investigate further and compare physical evidence with records, guardian knowledge, and community testimony. The exact structure, route, evidence, chronology, and responsible parties remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.7:** Recorded the approved waterway discovery: a shared regional distribution network experienced gradual natural failure alongside apparent uneven redirection; timing, intent, and responsibility remain unresolved.
+
+## 2.58 What the waterway structure reveals — APPROVED DIRECTION
+
+Pikka's closer examination reveals a combination of three connected features:
+
+- **An ancient regulating mechanism:** A purpose-built mechanism once helped regulate how water moved through the shared regional network.
+- **Connected regional gates:** Multiple gates controlled different branches serving separate communities. Their arrangement suggests that the system was designed to distribute water across regions rather than serve only the capital or one settlement.
+- **Evidence of later alterations:** Parts of the original structures were modified, indicating that the network's operation changed over time. The physical traces do not yet identify who made the alterations, when they occurred, or whether each change was deliberate.
+
+Together, these clues suggest that the original system embodied shared distribution, while its later operation became different from that design. The discovery does not establish the original agreement's exact rules, the mechanism's complete capabilities, or the motives and identities of those responsible. Those questions remain **PROPOSED / NEEDS AGREEMENT** and must be investigated through further evidence.
+
+- **7.8:** Recorded the approved waterway structure discovery: an ancient regulating mechanism, connected gates serving regional branches, and evidence of later alterations; timing, authorship, and intent remain unresolved.
