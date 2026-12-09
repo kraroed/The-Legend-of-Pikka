@@ -2037,3 +2037,12 @@ Use a soft, elegant, timeless typeface and a tiny leaf motif to accompany the se
 This approves the composition and visual tone, not a specific font family, exact leaf artwork, color values, fade timing, display duration, or credits implementation. Those production details remain open.
 
 - **7.73:** Approved a combination of a centered, gently appearing sentence in a soft elegant typeface and a tiny nature-inspired leaf motif; keep the black-screen presentation timeless and understated.
+
+
+## 3.24 The leaf's transition into the credits — APPROVED DIRECTION
+
+After the final sentence has appeared and lingered on black, the words fade away while the tiny leaf motif remains alone for a brief, quiet moment. The leaf then fades, and the credits emerge. This gives the natural motif a final moment of its own, gently recalling the seedling, the care shared by Greenwood's residents, and the hope passed to the next generation.
+
+Keep the transition restrained and unhurried. Exact timing, leaf artwork, fade curves, music duration, and credits layout remain production details to be determined.
+
+- **7.74:** Approved the credits transition: the final sentence fades first, the tiny leaf remains briefly on black, then fades before the credits appear.
