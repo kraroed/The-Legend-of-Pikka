@@ -78,6 +78,16 @@ The user has approved the following foundational story decisions:
 
 These are approved story directions. Specific guardian names, factions, chronology, exact mechanics of each sacrifice, and detailed events remain subject to collaborative development and must not be silently promoted to canon.
 
+### 2.11 Shared interpretation of the historical clues — CANON DIRECTION
+
+The three historical fragments are interpreted through distinct perspectives:
+
+- **Pikka — royal responsibility:** Her knowledge of forgotten family traditions helps her recognize the royal dimension of the inscription and connect it to the family's lost stewardship role. She does not know the complete duties or history.
+- **Regional leader — community consequences:** The leader understands the lived effects of unequal water access and neglected protections, and challenges whether the old arrangement was genuinely fair in practice. Their testimony is essential but is not a complete account of the agreement.
+- **Guardian — ancient agreement:** The guardian recognizes that the fragments touch the agreement's deeper history but remains cautious about explaining what happened. The guardian's recognition is not a complete or unquestionable account.
+
+No single character possesses the whole answer. The group must compare, question, and reconcile its perspectives. Exact dialogue, disagreement, further evidence, and eventual interpretation remain **PROPOSED / NEEDS AGREEMENT**.
+
 ### 2.10 Historical clues revealed by the mechanism — CANON DIRECTION
 
 The mechanism's partial response reveals three connected fragments:
@@ -792,6 +802,7 @@ These are deliberately unresolved. They are not assumptions:
 | 7.8 | 2026-12-09 | Recorded the approved waterway mechanism and connected regional gates, plus evidence of later alterations; authorship, timing, and intent remain unresolved. |
 | 7.9 | 2026-12-09 | Recorded the approved partial waterway activation: former route briefly revealed, limited historical clue exposed, and temporary instability contained through community cooperation. |
 | 7.10 | 2026-12-09 | Recorded the approved partial map, shared-responsibility inscription, and warning about wider consequences of disturbing the water network. |
+| 7.11 | 2026-12-09 | Recorded the shared interpretation of the clues: Pikka recognizes royal responsibility, the regional leader identifies lived community consequences and questions fairness, and the guardian recognizes the ancient agreement without explaining it fully. |
 
 ### How changes are approved
 
