@@ -1292,3 +1292,16 @@ The moment should arise naturally during everyday chores, not as a formal ceremo
 The exact hazard, protective gesture, identities of nearby residents, dialogue, and staging remain open. This is an approved narrative direction, not a finalized scene or implemented interaction.
 
 | 7.59 | 2026-12-09 | Recorded the approved combined response: the child pauses to examine the new leaf, instinctively protects the fragile shoot, then excitedly shares the discovery with nearby residents. |
+
+
+## 2.58 The child's discovery as the first game's ending — CANON DIRECTION
+
+The child's discovery of the seedling's first growth is the intended emotional closing point for *The Legend of Pikka*. The story should end on the hope and wonder of renewal beginning, rather than extending the discovery into a large celebration or treating it as proof that Greenwood's recovery is complete.
+
+The established moment remains grounded in everyday stewardship: a child resident doing chores notices the fresh shoot and unfolding leaf, gently examines it, instinctively protects it, and shares the discovery. The subtle Heartroot pulse quietly connects the seedling to the living network. The child's presence symbolizes the next generation and the hands that will care for Greenwood's future.
+
+This provides closure to the first game's emotional journey while leaving the future open. The community has begun a path toward renewal, but continued care and further challenges remain. The ending may serve as a cliffhanger or starting point for a possible sequel, inviting curiosity about what happens next without requiring a sequel or establishing its story, antagonist, protagonist, or gameplay structure. Knot remains the main playable hero and central adventure perspective of the first game.
+
+The precise final shot, timing of nearby residents' arrival, music, credits transition, and any post-credits scene remain open. This is an approved narrative ending direction, not a finalized cinematic or a commitment to a sequel.
+
+| 7.60 | 2026-12-09 | Recorded the approved direction to close the first game on the child's discovery of the seedling's first growth, leaving a hopeful sense of wonder and a possible sequel hook without defining a sequel. |
