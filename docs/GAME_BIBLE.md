@@ -175,14 +175,27 @@ Every manifest entry must state:
 | Asset ID | Repository file | Used for | Status / limitation |
 |---|---|---|---|
 | ART-KNOT-001 | `assets/knot-sprites.svg` | Legacy Knot prototype in `src/pixel-game.js` | 160×160 SVG sheet, 4×4 cells of 40×40; rows down, left, right, up. Retired and superseded; do not use as the production art foundation. |
-| ART-KNOT-003 | `assets/rendered/characters/knot-animation-concept-sheet-v01-review.png` (repository binary archive pending) | High-detail Knot animation concept: directional walk/idle, sword attacks, hurt, jump, item use, celebration, defeat, expressions, turnarounds, and equipment motifs. | Concept reference only; generated 1536×1024 illustration, not frame-aligned or engine-ready. Original generated attachment is retained in the originating ChatGPT conversation; repository image upload remains outstanding. Review its individual poses before production conversion. |
+| ART-KNOT-003 | `assets/rendered/characters/knot-animation-concept-sheet-v01-review.png` (repository binary archive pending) | High-detail Knot animation concept: directional walk/idle, sword attacks, hurt, jump, item use, celebration, defeat, expressions, turnarounds, and equipment motifs. | Concept reference only; generated 1536×1024 PNG, not frame-aligned or engine-ready. Original is archived in the user's ChatGPT Library at `/The Legend of Pikka/Rendered Artwork/Knot Animation Concept Sheet v01.png`. A repository binary copy is still outstanding. Review and individually extract poses before production conversion. |
 | ART-ENV-MEADOW-001 | Meadow tile and scenery drawing in `src/pixel-game.js` | Whispering Meadow | Prototype-only procedural tiles and props; not a finished environment tileset. |
 | ART-NPC-BRAMBLE-001 | NPC drawing function in `src/pixel-game.js` | Bramble | Prototype-only runtime drawing; replace with a cohesive authored NPC sheet. |
 | ART-NPC-PIP-001 | NPC drawing function in `src/pixel-game.js` | Pip | Prototype-only runtime drawing; replace with a cohesive authored NPC sheet. |
 | ART-ENEMY-LIZARD-001 | Enemy drawing function in `src/pixel-game.js` | Lizard | Prototype-only runtime drawing; replace with a cohesive authored enemy sheet. |
 | ART-ENEMY-BEETLE-001 | Enemy drawing function in `src/pixel-game.js` | Beetle | Prototype-only runtime drawing; replace with a cohesive authored enemy sheet. |
 
-### 4.4 Required production art set — PROPOSED NEXT ART MILESTONE
+### 4.4 Knot animation concept review — IMPLEMENTATION NOTES
+
+The ART-KNOT-003 reference is a labeled presentation sheet, not a conventional sprite atlas. It contains a dark opaque background, headings, unevenly spaced character poses, decorative slash effects, expression portraits, and equipment icons. It must not be loaded directly into the game canvas or treated as a uniform grid.
+
+Before production integration:
+- Preserve the untouched master PNG in the archive; never overwrite it with crops or edits.
+- Create derived transparent PNG assets in a separate runtime folder, each linked to ART-KNOT-003.
+- Manually isolate and validate each pose; do not assume equal cell dimensions or infer frame boundaries from the labels.
+- Rebuild walk cycles with consistent per-frame canvas bounds, foot baseline, pivot/anchor, character scale, and directional facing.
+- Verify that the four directions are truly distinct and that the back-facing frames remain consistent with Knot's approved tail, ears, cap, tunic, and belt.
+- Treat the shown sword slash and blue item-use effects as visual concepts; separate character frames from effects so timing and hitboxes can be controlled in code.
+- Generate a clean transparent production sheet only after the isolated frames have been reviewed at native gameplay size.
+
+### 4.5 Required production art set — PROPOSED NEXT ART MILESTONE
 
 Create and review a coherent production set before replacing runtime art:
 - Knot: four-direction idle, walk cycles, sword attacks, damage, item-use, and any required special animations.
@@ -430,7 +443,7 @@ These are deliberately unresolved. They are not assumptions:
 | 1.0 | 2026-12-08 | Initial repository canon: recorded established character and faction rules, story anchors, visual direction, current prototype systems, equipment progression, technical file connections, asset archive policy, and unresolved decisions. |
 | 1.1 | 2026-12-08 | Agreed Knot's signature tunic and pointed cap change from green to reddish copper; preserved the former green sprite sheet as a superseded archive version and updated the current prototype sheet and character canon. |
 | 1.2 | 2026-12-08 | Replaced the SNES/16-bit visual target with a polished, high-detail sprite-art direction based on the clean, clear Knot reference render. This is the quality standard for all characters, environments, items, effects, and UI. |
-| 1.3 | 2026-12-08 | Recorded the expanded Knot animation concept sheet as ART-KNOT-003, including its intended animation groups and the requirement to preserve source art before deriving engine assets. The original generated image is retained in the originating conversation; repository binary upload is still outstanding. |
+| 1.3 | 2026-12-08 | Recorded the expanded Knot animation concept sheet as ART-KNOT-003, including its intended animation groups and requirement to preserve source art before deriving engine assets. Archived the original PNG in the user's ChatGPT Library; repository binary upload is still outstanding. |
 
 ### How changes are approved
 
