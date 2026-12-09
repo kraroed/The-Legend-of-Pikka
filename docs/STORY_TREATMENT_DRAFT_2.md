@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 6.3
+# The Legend of Pikka — Story Treatment Draft 6.4
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -899,3 +899,19 @@ This keeps Pikka honest and curious while allowing her connection to her royal h
 Pikka's exact words, the intensity and visible form of her hesitation, the guardian's expressions and response, and whether the guardian privately recognizes the symbol remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **6.3:** Recorded Pikka's approved combined disclosure: she describes all three fragments, hesitates over the royal figure, admits the symbol feels familiar, and receives no confirmation or denial from the guardian.
+
+
+## 2.44 The guardian reacts to the familiar royal symbol — APPROVED DIRECTION
+
+The user approved a combined response when Pikka admits that the symbol associated with the indistinct royal figure feels familiar:
+
+- **A brief involuntary reaction:** The guardian momentarily stills at the mention of the symbol. The pause is noticeable but restrained, not an exaggerated display of shock or fear.
+- **A gentle question:** The guardian asks Pikka whether she has seen the symbol somewhere before. The question is calm and compassionate, allowing Pikka to reflect rather than pressuring her.
+- **Quiet thoughtfulness:** After asking, the guardian becomes more thoughtful and guarded, as though the symbol has stirred a difficult or painful memory.
+- **No explanation yet:** The guardian does not identify the symbol, reveal the royal figure's identity, or explain Pikka's heritage. The reaction signals significance without resolving the mystery.
+
+This gives the player a visible clue that the symbol matters to the guardian while preserving Pikka's role as the person who must investigate its meaning. The precise cause of the guardian's reaction remains deliberately unresolved.
+
+The exact physical gesture, timing, dialogue, emotional intensity, and whether the guardian's response reflects recognition, grief, guilt, or another memory remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **6.4:** Recorded the approved combined reaction: a brief stillness, a gentle question about where Pikka has seen the symbol, and a quiet, thoughtful change in demeanor without an explanation.
