@@ -2109,3 +2109,12 @@ Starting a new game begins with the original Greenwood title-screen presentation
 This preserves the distinction between a fresh playthrough and the player's separately completed adventure. Exact save-slot management and reset behavior remain implementation details.
 
 - **7.81:** Approved a fresh beginning for new games after completion: use the original title-screen and opening-world presentation, without carrying over completed-save state; preserve the completed save.
+
+
+## 3.32 Completed-save details — APPROVED DIRECTION
+
+A save slot for a completed playthrough should display an explicit completion status together with a small selection of meaningful statistics from that adventure. The purpose is to help the player recognize and revisit the accomplishments of that particular journey, while keeping the save-selection interface clear and readable rather than turning it into a dense achievement or analytics screen.
+
+The displayed details must belong to the selected save file. They should communicate meaningful progress and accomplishments, not encourage rushing or reduce the adventure to a score. The exact statistics, labels, layout, and whether further details appear after selecting the save remain open for a later decision and production design.
+
+- **7.82:** Approved showing completion status and a few meaningful adventure statistics on completed save slots; exact statistics and presentation remain to be defined.
