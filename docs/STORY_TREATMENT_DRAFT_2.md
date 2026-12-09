@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 4.7
+# The Legend of Pikka — Story Treatment Draft 4.8
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -658,3 +658,18 @@ The moment confirms to Pikka that her connection is real, while leaving its orig
 The exact threat, staging, sensory language, memory fragments, and practical consequences remain **PROPOSED / NEEDS AGREEMENT**. No specific new power or gameplay ability is established by this decision.
 
 - **4.7:** Recorded the approved form of Pikka's first unmistakable connection: sensing the First Tree's danger, responding instinctively out of compassion, and receiving a brief, fragmentary impression of its ancient past. Full meaning and mechanics remain open.
+
+
+## 2.28 What Pikka's first ancient memory impression reveals — APPROVED DIRECTION
+
+The user approved a combination of three incomplete impressions within Pikka's first memory experience:
+
+- **The Great Withering:** A fragmentary glimpse of the First Tree during the ancient catastrophe, when the Greenwood's natural balance was failing. The impression conveys crisis and distress, not a complete account of its cause or chronology.
+- **The guardians' disagreement:** Pikka senses or glimpses guardians gathered around the First Tree, facing an extraordinarily difficult decision. Their tension and differing convictions are apparent, but she does not learn what divided them, what each chose, or the full consequences.
+- **An unidentified royal figure:** An indistinct figure from an ancient royal lineage stands in meaningful connection with the First Tree. Pikka senses that the figure matters, but cannot identify them or understand the nature of their relationship.
+
+These fragments should feel like an emotional, partial memory rather than a reliable historical recording. They connect the royal lineage, the guardians, and the Great Withering as mysteries for Pikka and the player to investigate. They do not establish that the royal figure owned or controlled Heartroot, nor that Pikka automatically inherits the figure's abilities.
+
+The exact imagery, sequence, identity, historical circumstances, and later interpretation remain **PROPOSED / NEEDS AGREEMENT**. The memory does not reveal the full history or resolve any of the connected mysteries.
+
+- **4.8:** Recorded the approved contents of Pikka's first ancient memory impression: the First Tree during the Great Withering, the guardians' disagreement, and an unidentified royal figure. All remain fragmentary and do not establish Heartroot control or inherited powers.
