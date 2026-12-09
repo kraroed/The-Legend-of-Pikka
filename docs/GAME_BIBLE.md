@@ -1246,3 +1246,19 @@ This moment expresses possibility, not certainty. It does not guarantee the tree
 The precise tending activity, participants, timing, and visual staging remain open. This is an approved narrative direction, not a completed gameplay feature.
 
 | 7.56 | 2026-12-09 | Recorded the approved first-growth moment: a modest visible sign of life appears soon after planting, following an early shared act in which residents nurture or protect the seedling. |
+
+## 2.55 The first growth's visual expression — CANON DIRECTION
+
+The seedling's first visible growth combines three subtle details after the residents' shared act of care:
+
+1. A fresh green shoot emerges from the soil.
+2. A tiny leaf begins to unfold toward the light.
+3. Nearby Heartroot roots give a gentle pulse, quietly acknowledging the seedling's new life and its connection to the living network.
+
+The shoot and leaf are the tangible signs that the seedling has taken hold. The Heartroot response adds a sense of connection, but it remains restrained: it does not cause instant growth, guarantee the tree's future, or suggest that the wider Greenwood has already recovered. The moment should feel intimate and hopeful rather than like a dramatic display of power.
+
+This follows the approved progression in which the community plants the seed, residents tend or protect it together, and the first modest sign of growth follows their care. Continued growth still depends on ongoing stewardship.
+
+The precise visual design, duration, sound, and staging remain open. This is an approved narrative and visual direction, not an implemented effect.
+
+| 7.57 | 2026-12-09 | Recorded the approved first-growth image: a fresh shoot emerges, a tiny leaf unfolds, and nearby Heartroot roots respond with a subtle pulse. |
