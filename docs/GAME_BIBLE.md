@@ -1218,3 +1218,19 @@ The meanings reinforce one another: hope inspires the community, stewardship mak
 The tree remains a native species chosen by residents, grown from a seed connected to the First Tree, and planted in soil renewed by the restored waterway. It is not a monument to Knot, a royal emblem, or a replacement for the First Tree. Exact expressions, traditions, dialogue, and visual staging remain open.
 
 | 7.54 | 2026-12-09 | Recorded the approved combined meaning of the renewal tree: hope after hardship, shared responsibility for Greenwood, and a living connection between the First Tree, guardians, present residents, and future generations. |
+
+## 2.53 The renewal tree's growth reflects Greenwood's recovery — CANON DIRECTION
+
+The renewal tree and its surroundings evolve over time through three connected forms of change:
+
+1. **Visible tree growth:** The tree progresses through meaningful stages, from seedling to young tree and eventually toward maturity. Its development should be gradual and legible at important story milestones, not an instant magical transformation.
+2. **Environmental recovery:** The surrounding soil, plants, wildlife, and restored waterway show gradual signs of healing. These changes express the wider recovery of the land; the single tree does not independently cure the Greenwood or replace the work of restoring its natural systems.
+3. **Community stewardship:** Residents continue returning to tend the tree and gather around it. Responsibility and knowledge pass to younger generations, showing that the community's commitment extends beyond the original planting.
+
+These elements should evolve together. The tree provides a visible passage-of-time marker, the environment demonstrates recovery beyond the planting site, and residents' ongoing care makes shared responsibility observable. Together they make the tree a living measure of Greenwood's gradual healing, while preserving the truth that renewal requires continued effort and does not guarantee freedom from future hardship.
+
+Knot remains the main playable hero and central adventure perspective. The evolving tree and surrounding world may reflect progress across the adventure without shifting the game's central gameplay focus away from Knot.
+
+The exact growth stages, timing, environmental details, wildlife changes, community scenes, and implementation of later time progression remain open. This is an approved narrative and presentation direction, not a completed gameplay or world-state feature.
+
+| 7.55 | 2026-12-09 | Recorded the approved combined approach to showing the renewal tree over time: visible tree growth, gradual environmental recovery, and continuing community care passed across generations evolve together. |
