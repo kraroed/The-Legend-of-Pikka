@@ -783,6 +783,16 @@ These are deliberately unresolved. They are not assumptions:
 - What is the final production sprite scale, frame dimensions, and animation frame rate?
 - What is the final soundtrack and sound-effects plan?
 
+## 2.15 The complication during the channel repair — CANON DIRECTION
+
+The first limited repair uncovers a complication that links local work to the wider waterway system:
+
+- Shifting, weakened ground exposes an old obstruction in the channel. Its appearance suggests deliberate placement, but its age, purpose, and authorship are not established.
+- A cautious, limited release reveals that the branch remains connected to another community's water supply. Any change in flow may affect downstream residents.
+- The team does not proceed blindly. It must secure the unstable area and assess downstream consequences before making a change that could reduce another community's water access.
+
+This discovery does not prove that the obstruction caused the regional imbalance or identify who installed it. The next repair method and the obstruction's function remain open pending further story decisions.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -853,27 +863,7 @@ These are deliberately unresolved. They are not assumptions:
 | 7.11 | 2026-12-09 | Recorded the shared interpretation of the clues: Pikka recognizes royal responsibility, the regional leader identifies lived community consequences and questions fairness, and the guardian recognizes the ancient agreement without explaining it fully. |
 | 7.12 | 2026-12-09 | Recorded the approved disagreement over the old agreement: preserve shared-stewardship ideals, reject an uncritical return to an unjust system, and acknowledge the original design was contested. |
 | 7.13 | 2026-12-09 | Recorded the regional leader's physical evidence: abandoned homes, damaged farmland, and neglected water channels, confronting Pikka with visible consequences without establishing every historical cause or responsibility. |
-| 7.14 | 2026-12-09 | Recorded Pikka's response: acknowledge a possible family-history connection without assuming the full truth, listen to present community needs, and offer practical help without premature promises. |\n| 7.15 | 2026-12-09 | Recorded the community's approved request: restore immediate water access, investigate the wider network, and rebuild local protections in partnership with residents. |
+| 7.14 | 2026-12-09 | Recorded Pikka's response: acknowledge a possible family-history connection without assuming the full truth, listen to present community needs, and offer practical help without premature promises. |
+| 7.15 | 2026-12-09 | Recorded the community's approved request: restore immediate water access, investigate the wider network, and rebuild local protections in partnership with residents. |
 | 7.16 | 2026-12-09 | Recorded Pikka's coordinated response: organize residents, have waterway specialists assess the damaged channel, and begin a safe, limited repair while the wider investigation continues. |
 | 7.17 | 2026-12-09 | Recorded the approved combined complication: shifting ground exposes an unexplained obstruction, and a cautious release reveals a connection to another community's water supply; safety and downstream effects must be assessed before proceeding. |
-
-
-## 2.15 The complication during the channel repair — CANON DIRECTION
-
-The first limited repair uncovers a complication that links local work to the wider waterway system:
-
-- Shifting, weakened ground exposes an old obstruction in the channel. Its appearance suggests deliberate placement, but its age, purpose, and authorship are not established.
-- A cautious, limited release reveals that the branch remains connected to another community's water supply. Any change in flow may affect downstream residents.
-- The team does not proceed blindly. It must secure the unstable area and assess downstream consequences before making a change that could reduce another community's water access.
-
-This discovery does not prove that the obstruction caused the regional imbalance or identify who installed it. The next repair method and the obstruction's function remain open pending further story decisions.
-
-### How changes are approved
-
-When a new idea or revision is discussed:
-1. Describe the proposed change and what it affects (story, character, art, item, map, mechanics, or implementation).
-2. Keep it marked **PROPOSED / NEEDS AGREEMENT** until the user explicitly agrees.
-3. After agreement, update the relevant canon section, asset manifest, and change log.
-4. Preserve superseded artwork and previous decisions as history; do not silently erase the design trail.
-
-**This document is the project's working source of truth, subject to future changes that we explicitly agree upon.**
