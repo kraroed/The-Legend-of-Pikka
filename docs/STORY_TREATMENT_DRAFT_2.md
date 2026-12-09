@@ -1928,3 +1928,14 @@ After that pause, one short meaningful line appears on the black screen. Its pur
 The exact wording of the line is **PROPOSED / NEEDS AGREEMENT**. Its typography, duration, fade behavior, musical composition, and the precise timing of the credits are also not yet fixed. This decision approves the sequence and emotional purpose, not the final copy or a completed audiovisual implementation.
 
 - **7.64:** Recorded the approved post-fade sequence: a brief musical pause over black, one short thematic line, then the credits.
+
+
+## 3.15 The final line expresses hope through care — APPROVED DIRECTION
+
+The single line that appears after the brief musical pause over black should be poetic but immediately understandable. Its central thought is that small acts of care help the future take root. It should express hope without sounding like a slogan, explaining the story, or promising that recovery will happen without continued effort.
+
+The line should feel like the natural last thought of the adventure: a quiet reflection connecting the child's protection of the seedling to the wider themes of renewal, shared stewardship, and the future Greenwood's residents will nurture together. It should remain concise and emotionally resonant, allowing the image and music to carry much of the meaning.
+
+The exact sentence has not yet been selected. Wording, punctuation, typography, and display treatment remain **PROPOSED / NEEDS AGREEMENT**. This decision approves the line's poetic-but-clear tone and central idea, not final copy or implementation.
+
+- **7.65:** Recorded the approved direction for the final written line: poetic but understandable, expressing hope through the idea that small acts of care help the future take root.
