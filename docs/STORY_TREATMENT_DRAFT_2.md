@@ -1797,3 +1797,16 @@ Knot remains the main playable hero and the player's central adventure perspecti
 The exact number and timing of growth stages, environmental changes, wildlife appearances, community scenes, and any post-ending time progression remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the combined narrative and presentation direction, not a finalized schedule or implemented world-state system.
 
 - **7.55:** Recorded the approved combined approach to showing the renewal tree over time: visible tree growth, gradual environmental recovery, and continuing community care passed across generations evolve together.
+
+
+## 3.06 The first visible sign of the renewal tree's growth — APPROVED DIRECTION
+
+Soon after the community plants the seed, the residents' first shared act of tending or protecting the new planting is followed by an unmistakable but modest sign of life. The timing gives the community early encouragement, while the connection to their care makes the moment meaningful rather than an unexplained magical reward.
+
+The first sign should be small and believable for a newly planted tree: for example, a fresh shoot, a newly unfurled leaf, or another clear indication that the seedling has taken hold. The precise visual expression remains open. The important relationship is that residents act together to nurture or protect it, and the tree's first visible development follows that care.
+
+This is not a promise that the tree will grow without difficulty, nor evidence that the wider Greenwood has already recovered. It is an early sign of possibility that reinforces the established themes of hope, shared responsibility, and renewal through continued stewardship.
+
+The exact tending activity, participants, timing, and visual detail remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the sequence and emotional meaning, not finalized staging or an implemented growth trigger.
+
+- **7.56:** Recorded the approved first-growth moment: a modest visible sign of life appears soon after planting, following an early shared act in which residents nurture or protect the seedling.
