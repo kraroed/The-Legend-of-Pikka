@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 2.7
+# The Legend of Pikka — Story Treatment Draft 2.8
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -358,8 +358,13 @@ The user selected **Fern** as Pikka's alias and approved the thematic meaning be
 - Pikka's royal role is fundamentally one of **caretaking and protection**: safeguarding the kingdom's residents, especially those threatened by the Great Withering.
 - Her connection to plant life reflects a wider responsibility to nurture and protect the Greenwood's living force while its natural systems are failing.
 - This reframes royal authority as stewardship rather than ownership or entitlement. Pikka's responsibility is to care for both the people of the kingdom and the living world that sustains them.
-- The royal lineage may have an ancestral or traditional relationship with plant life and the stewardship of Heartroot. The exact nature of that relationship remains to be developed; no specific inherited magic or power is established by this decision.
+- The royal lineage has **both a known stewardship tradition and a deeper, hidden relationship with Heartroot**.
+- Pikka has been raised knowing her responsibility to the kingdom: to care for and protect its residents and to preserve the living world that sustains them.
+- She also knows that the royal family has a responsibility connected to Heartroot, but the true nature and significance of that connection are among the kingdom's forgotten mysteries. Pikka does not begin the adventure understanding the full truth.
+- The adventure gradually brings this deeper relationship to light. The revelation is one of the keys to restoring harmony, but it is not a claim that Pikka owns, commands, or can single-handedly repair Heartroot.
+- Pikka's lineage may preserve a form of inherited relationship, duty, knowledge, or capacity for cooperation with Heartroot. The precise nature remains to be developed.
+- The final restoration depends on Pikka's discovery and participation alongside Knot, Shannon, the guardians, and the Greenwood's regional communities. Her role helps make a new, shared harmony possible rather than replacing the contributions of others.
 
-The name Fern is the alias she gives Knot during their first encounter. It can carry an additional layer of meaning for the audience as the story later reveals her lineage and responsibilities. The exact historical origin of the royal plant connection, its practices, symbols, and any abilities remain **PROPOSED / NEEDS AGREEMENT**.
+The name Fern is the alias she gives Knot during their first encounter. Its plant-world resonance foreshadows the deeper relationship between her royal heritage and the living Greenwood. The exact historical origin, practices, symbols, and nature of the Heartroot connection remain **PROPOSED / NEEDS AGREEMENT**. No specific inherited spell, plant-control ability, or exclusive royal authority over Heartroot is established.
 
-- **2.7:** Recorded Fern as Pikka's chosen alias and the approved thematic direction that her royal role and lineage are tied to caregiving, protection, plant life, and stewardship of the Greenwood. Specific lore and abilities remain open.
+- **2.8:** Recorded the user's approved combination of a known royal stewardship tradition and a deeper, initially unknown royal connection to Heartroot. Pikka's gradual discovery of that connection is one key to the final restoration of harmony, alongside the agency and contributions of Knot, Shannon, the guardians, and the regional communities.
