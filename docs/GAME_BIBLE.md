@@ -206,6 +206,19 @@ These qualities coexist rather than becoming separate personalities. The guardia
 The exact voice, mannerisms, humor, emotional vulnerabilities, boundaries, and behavior in specific scenes remain open.
 
 
+### 3.1.8 The First Tree's guardian — communication — CANON DIRECTION
+
+The guardian uses a combination of ordinary spoken communication and a deeper connection through the First Tree and Heartroot:
+
+- **Spoken voice:** It can speak aloud when interacting with visitors and other characters, giving it a recognizable voice and allowing natural conversation.
+- **Tree-borne communication:** Through its bond with the First Tree, it can communicate in ways carried through the living tree and its surroundings.
+- **Deeper Heartroot connection:** In more intimate or significant moments, communication may extend through the Heartroot, conveying impressions, memories, or feelings beyond ordinary speech.
+
+These modes complement one another. The guardian need not speak cryptically at all times; its deeper communication should feel distinct from ordinary conversation.
+
+Exact mechanics, range, limitations, sensory presentation, who can perceive or understand these communications, and whether it can communicate with distant guardians remain open. This ability does not imply ownership or unilateral control of the Heartroot.
+
+
 ### 3.2 Princess Pikka — CANON ROLE
 
 Pikka is the princess character and the central rescue figure, analogous in broad narrative function to a classic fantasy princess. She is **not** the playable hero. Her detailed appearance, personality, abilities, history, and degree of agency in the story remain to be defined together. Do not assume she is passive or create final art before her design is agreed.
@@ -559,6 +572,7 @@ The interface is a prototype and should be restyled to match the final art direc
 17. The First Tree's guardian is its protector, caretaker, and deeply bonded living companion; their relationship predates the Great Withering. The guardian's identity and the exact nature of the bond remain open.
 18. The First Tree's guardian is a unique ancient being, neither ordinary animal nor tree, with a recognizable woodland identity. Its specific design and abilities remain open.
 19. The First Tree's guardian is gentle and patient in ordinary moments, mysterious and measured when speaking of the past, and formidable when protecting the tree. Detailed mannerisms and voice remain open.
+20. The guardian speaks aloud in ordinary interactions and can also communicate through the First Tree and, in deeper moments, the Heartroot. Exact mechanics and limitations remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -627,6 +641,7 @@ These are deliberately unresolved. They are not assumptions:
 | 2.5 | 2026-12-08 | Recorded the approved First Tree guardian relationship: protector, caretaker, and living companion whose bond predates the Great Withering. The guardian's identity and precise bond remain open. |
 | 2.6 | 2026-12-08 | Defined the First Tree guardian's nature as a unique ancient being, neither ordinary animal nor tree, with a recognizable woodland identity. Specific design and abilities remain open. |
 | 2.7 | 2026-12-08 | Recorded the approved First Tree guardian personality: gentle and patient, mysterious when discussing the past, and formidable when protecting the tree. Specific voice and mannerisms remain open. |
+| 2.8 | 2026-12-08 | Recorded the guardian's approved communication approach: spoken conversation plus deeper communication through the First Tree and Heartroot. Exact mechanics and limitations remain open. |
 
 ### How changes are approved
 
