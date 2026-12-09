@@ -1462,3 +1462,12 @@ The presentation combines a soft, elegant, timeless typeface with a tiny leaf mo
 This establishes the approved visual direction, not exact font selection, leaf artwork, color values, fade timing, display duration, or implementation details. Those remain open for production.
 
 | 7.73 | 2026-12-09 | Approved the final line's presentation: centered and gently appearing in a soft elegant typeface, accompanied by a tiny leaf motif; keep the black-screen treatment timeless and understated. |
+
+
+## 2.72 The leaf's transition into the credits — CANON DIRECTION
+
+Following the final line's quiet appearance on black, fade the sentence away while leaving the tiny leaf motif visible by itself for a brief moment. Then fade the leaf and bring in the credits. This small pause gives the motif a final symbolic beat, recalling the seedling, the community's shared care, and the hope entrusted to the next generation.
+
+The transition should remain gentle and unhurried. Exact durations, fade curves, final leaf artwork, music timing, and credits layout are not yet specified and remain open for production.
+
+| 7.74 | 2026-12-09 | Approved the credits transition: fade the sentence first, leave the tiny leaf briefly on black, then fade the leaf before the credits appear. |
