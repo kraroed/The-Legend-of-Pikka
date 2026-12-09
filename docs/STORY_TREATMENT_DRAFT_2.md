@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 4.2
+# The Legend of Pikka — Story Treatment Draft 4.3
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -582,3 +582,18 @@ These are context-sensitive expressions of one coherent physical character. Move
 The exact gait, posture, limb mechanics, gesture vocabulary, idle behavior, locomotion speed, animation timing, and how movement changes with scale remain **PROPOSED / NEEDS AGREEMENT**. This direction does not establish a final body plan or animation set.
 
 - **4.2:** Recorded the approved combined movement direction: graceful and flowing normally, deliberate when conveying ancient wisdom, and surprisingly agile when protecting the First Tree.
+
+
+## 2.23 The First Tree's guardian — relationship expressed through care — APPROVED DIRECTION
+
+The user approved a combination of three complementary ways the guardian's bond with the First Tree is expressed:
+
+- **Physical affection and care:** the guardian may touch the tree's bark, rest against it, and tend to its branches. These small physical gestures make the relationship feel familiar, intimate, and lived-in.
+- **Intuitive awareness:** through its deep connection with the First Tree, the guardian senses the tree's needs, distress, and changes. This is awareness and empathy, not ownership or unilateral control.
+- **Ancient tending rituals:** the guardian maintains meaningful practices developed over generations. These rituals preserve the history of their bond and express ongoing care, rather than functioning as commands that control the tree or Heartroot.
+
+Together, these expressions should make the guardian's relationship with the First Tree feel affectionate, attentive, and ancient. The bond is reciprocal and personal: the guardian is protector, caretaker, and living companion, never the tree's owner or master.
+
+The exact gestures, forms of intuitive perception, ritual practices, their origins, and any visible or audible effects remain **PROPOSED / NEEDS AGREEMENT**. No specific magical ability or ritual outcome is established by this decision.
+
+- **4.3:** Recorded the approved combined expression of the guardian's relationship with the First Tree: physical affection and care, intuitive awareness, and meaningful ancient tending rituals.
