@@ -2182,3 +2182,12 @@ The space should feel organically rooted in Greenwood's history and renewed thro
 The precise layout, materials, architectural motifs, and individual community contributions remain open for later design.
 
 - **7.88:** Approved a blended visual identity for the post-game hub: woodland village square, restored ancient features, and architecture contributed by different communities.
+
+
+## 3.39 Post-game hub population — APPROVED DIRECTION
+
+The post-game hub is populated primarily by familiar faces: characters Knot and the player have already met during the adventure. Returning to the shared gathering place should feel personal and welcoming, like coming home to people whose stories, challenges, and contributions the player recognizes.
+
+The emphasis is on continuity and meaningful reunions rather than filling the hub with a large crowd of unfamiliar characters. The exact returning cast, individual activities, schedules, and how each character's circumstances change after the story remain open for later design.
+
+- **7.89:** Approved familiar characters met during the adventure as the primary population of the post-game hub.
