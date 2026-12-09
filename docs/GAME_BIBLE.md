@@ -608,6 +608,7 @@ The interface is a prototype and should be restyled to match the final art direc
 26. The guardian moves gracefully and fluidly in ordinary moments, slowly and deliberately when conveying ancient wisdom, and with surprising agility when protecting the First Tree. Exact gait, posture, mechanics, and animation remain open.
 27. The guardian's bond with the First Tree is expressed through physical affection and tending, intuitive awareness of the tree's needs and changes, and meaningful ancient care rituals. These express companionship and stewardship, not ownership or control; exact gestures, perception, and rituals remain open.
 28. The First Tree responds through subtle natural movement in everyday moments, visible signs of recognition during meaningful interactions, and restrained Heartroot resonance during ancient or emotional moments. It remains a living tree, not a human-like character; exact visual language and triggers remain open.
+29. Everyone can notice the First Tree's ordinary physical responses; the guardian understands its deeper expressions intuitively; Pikka gradually learns to understand more as her forgotten Heartroot connection unfolds. Others may witness deeper resonance without interpreting it. Pikka's understanding is not control, and exact stages and presentation remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -685,6 +686,7 @@ These are deliberately unresolved. They are not assumptions:
 | 3.4 | 2026-12-08 | Recorded the guardian's approved movement direction: graceful and flowing normally, deliberate when conveying ancient wisdom, and surprisingly agile when protecting the First Tree. Exact body mechanics and animation remain open. |
 | 3.5 | 2026-12-08 | Recorded the guardian's approved relationship expression: physical affection and care, intuitive awareness, and ancient tending rituals, without ownership or control. Exact gestures and practices remain open. |
 | 3.6 | 2026-12-08 | Recorded the First Tree's approved response language: subtle natural movement, visible recognition, and restrained Heartroot resonance. Exact presentation and triggers remain open. |
+| 3.7 | 2026-12-08 | Recorded who can perceive and understand the First Tree's responses: ordinary signs are visible to all, the guardian understands intuitively, and Pikka's deeper understanding grows gradually through her Heartroot connection. |
 
 ### How changes are approved
 
