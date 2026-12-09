@@ -1389,3 +1389,22 @@ Knot documents the apparent differences in age and compares the alterations with
 The nature of the original emergency, the people involved, the precise sequence and dates, the purpose of each later change, and the consequences attributable to each remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.29:** Recorded the approved layered chronology: an apparent early emergency intervention followed by later alterations that may have expanded, adapted, corrected, or complicated it. The emergency, people, sequence, motives, and consequences remain unresolved.
+
+
+## 2.80 What Knot discovers about the original emergency — APPROVED DIRECTION
+
+Knot finds evidence suggesting that the earliest alteration to the control station may have been made during an emergency involving three connected conditions:
+
+- **A failing spring:** A spring supplying the local waterway appears to have been losing water or becoming unreliable. The surviving traces suggest a serious decline, but do not establish its exact cause or how quickly it was failing.
+- **A community facing water deprivation:** Evidence near the old route suggests that a settlement depended on the threatened supply and faced an immediate risk when the spring weakened. The surviving clues do not yet identify the community or reveal the full extent of its hardship.
+- **A deteriorating Heartroot connection:** Signs around the connected root and waterway system suggest that the spring's decline may have been part of a wider natural imbalance rather than an isolated failure. The evidence does not establish the precise direction or mechanism of that deterioration.
+
+Together, these clues suggest that the first intervention may have been an attempt to prevent a local water crisis from becoming catastrophic. Someone may have redirected water or changed the station's operation because the existing arrangement could no longer meet an urgent need. This gives the initial action a potentially understandable motivation, but does not establish that it was authorized, effective, proportionate, or fair to other communities.
+
+The evidence does not yet show whether the intervention restored the failing spring, protected the threatened settlement, shifted the shortage elsewhere, or worsened the Heartroot imbalance. Nor does it establish whether the later alterations were intended to maintain the emergency response, correct its consequences, or pursue different aims. The original emergency must not be treated as a complete explanation for every later change or for the Great Withering as a whole.
+
+Knot compares the physical clues with the distribution map, station safeguards, local testimony, and evidence of the later modifications. He records the possible connection without activating the station or attempting to recreate the intervention. The player remains the central investigator through Knot's exploration; the history is assembled from partial evidence rather than a single authoritative account.
+
+The identity of the threatened community, cause and severity of the spring failure, nature of the Heartroot deterioration, original decision-makers, effectiveness and fairness of the intervention, and its eventual consequences remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.30:** Recorded the approved interconnected original emergency: a failing spring, a community facing water deprivation, and a deteriorating Heartroot connection may have prompted the first intervention. Its authorship, authorization, effectiveness, fairness, and consequences remain unresolved.
