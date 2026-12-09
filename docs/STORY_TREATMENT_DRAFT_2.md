@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 6.9
+# The Legend of Pikka — Story Treatment Draft 7.0
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -989,3 +989,18 @@ The three paths should inform one another. Pikka compares sources, notices contr
 This direction does not yet select the first archive, the first forgotten region, the particular records or local traditions encountered, or the exact order and timing of discoveries. Those details remain **PROPOSED / NEEDS AGREEMENT**. The agreement's terms, the royal family's deeper relationship with Heartroot, and the guardians' historical disagreement remain unresolved.
 
 - **6.9:** Recorded Pikka's approved combined investigative path: surviving royal records, comparison with evidence and living memory in a forgotten region, and continued learning from the First Tree.
+
+
+## 2.50 Pikka's first discoveries in the royal records — APPROVED DIRECTION
+
+The user approved a combined first discovery when Pikka begins examining the surviving royal records. The archive provides several connected clues rather than a single clean answer:
+
+- **An incomplete agreement:** Pikka finds fragments or references to the original agreement between royal ancestors and the ancient guardians, but crucial pages or passages are missing. The gaps prevent her from reconstructing the agreement's full terms.
+- **A contradiction in the official account:** The surviving official history presents the agreement as fair and voluntary. Older notes, marginalia, or less formal records suggest disagreement and unequal consequences. These traces do not yet prove exactly what happened, but they give Pikka reason to question the official account.
+- **A personal ancestral connection:** Among the records, Pikka finds the name of one of her ancestors associated with a royal responsibility that no longer appears in current royal tradition. She recognizes the family connection, but does not yet understand what the responsibility involved or why it disappeared.
+
+Together, these discoveries make the archive useful but unreliable as a complete account. Pikka must compare its fragments with evidence and living memory in forgotten regions and continue learning from the First Tree. The records should raise focused questions: what was removed, whose account was preserved, what responsibility did the ancestor hold, and why was it forgotten?
+
+The missing pages must not be treated as proof of a specific culprit or motive until further evidence emerges. The contradiction does not yet establish the exact terms of the agreement or settle the guardians' disagreement. The ancestor's identity, title, precise responsibility, the records' physical form, and the circumstances of the missing material remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.0:** Recorded the approved combined archive discovery: missing portions of the original agreement, tension between the official fair-and-voluntary account and older evidence of disagreement and unequal consequences, and an ancestor connected to a forgotten royal responsibility.
