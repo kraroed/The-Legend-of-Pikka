@@ -614,6 +614,7 @@ The interface is a prototype and should be restyled to match the final art direc
 32. The missing resident went deeper into the passage to protect another section of the waterway, noticed an unexplained sound or light seemingly connected to the protected object, and has not returned. Their safety is unknown. Pikka organizes a search while the signal's source and meaning remain unresolved.
 33. Pikka finds the missing resident alive near a dormant ancient mechanism. When the community's protected object is brought near it, the mechanism responds subtly, producing the signal. This establishes a connection among the object, waterway, and mechanism but does not reveal the mechanism's purpose or give Pikka control over it.
 34. The mechanism's first response combines three restrained effects: its ancient markings briefly glow and illuminate nearby roots; a small amount of water moves through a previously dry channel; and Pikka senses a fleeting, unfamiliar impression from the past. The effects are partial clues, not a complete memory, restoration, or grant of control over Heartroot.
+35. Pikka's fleeting impression contains overlapping fragments of the ancient First Tree, several guardians gathered around it in apparent distress or disagreement, and an indistinct royal figure beside the mechanism bearing a symbol she recognizes. She senses grief and urgency but cannot identify the figure, understand the guardians' dispute, or reconstruct the past. The impression is fragmentary, not a complete or infallible historical record.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -707,6 +708,7 @@ These are deliberately unresolved. They are not assumptions:
 | 5.0 | 2026-12-09 | Recorded the approved missing-resident mystery: the resident went deeper to protect another waterway section, encountered an unexplained sound or light seemingly connected to the protected object, and has not returned. Pikka organizes a search; the signal remains unexplained. |
 | 5.1 | 2026-12-09 | Recorded the approved discovery: Pikka finds the missing resident alive near a dormant ancient mechanism; the protected object prompts a subtle response that produces the signal, while the mechanism's purpose remains unknown. |
 | 5.2 | 2026-12-09 | Recorded the approved combined first response of the dormant mechanism: brief illumination of ancient markings and nearby roots, a small water movement through a dry channel, and a fleeting impression sensed by Pikka. The effects remain subtle and unexplained. |
+| 5.3 | 2026-12-09 | Recorded Pikka's approved impression fragments: the ancient First Tree, guardians gathered in apparent distress or disagreement, and an indistinct royal figure bearing a recognizable symbol. Pikka senses grief and urgency but receives no definitive answers. |
 
 ### How changes are approved
 
