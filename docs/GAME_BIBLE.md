@@ -1136,3 +1136,10 @@ When Pikka finally shares her understanding, Knot first uses a little modest hum
 Knot's final realization begins privately between him and Pikka, with the Guardian of the First Tree nearby as a quiet witness rather than the speaker or center of attention. This protects the intimacy of Knot's understated, humorous-then-sincere response and ensures that he makes the personal connection himself. The wider community learns the meaning afterward. The symbolism may then become part of the Greenwood's shared understanding of resilience, survival, and renewal, without turning Knot into a chosen one, public monument, or person whose worth depends on admiration. The exact staging and how the community learns remain open.
 
 | 7.46 | 2026-12-09 | Recorded the approved intimate-to-communal structure for Knot's name revelation: Knot and Pikka share the realization privately with the Guardian nearby; the Greenwood's wider community learns the symbolism afterward and carries it forward as a shared symbol of resilience and renewal. |
+
+
+## 2.45 Pikka shares the meaning with the Greenwood — CANON DIRECTION
+
+After Knot's private realization, Pikka later shares the lesson with the Greenwood at a community gathering. She tells a personal story about what Knot's journey has taught her, connecting his choices and endurance to the symbolism of a tree knot: survival and continued growth after hardship. She speaks from personal knowledge, not as an official royal proclamation. The gathering allows the community to carry the lesson forward without turning Knot into a chosen one, requiring him to address the crowd, or making his worth depend on public admiration. The exact gathering, wording, and response remain open.
+
+| 7.47 | 2026-12-09 | Recorded the approved community revelation: Pikka shares a personal account of what Knot's journey taught her at a later gathering, helping the Greenwood understand tree-knot symbolism as resilience and renewal without making Knot perform or accept a public heroic role. |
