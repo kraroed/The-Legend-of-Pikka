@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 2.6
+# The Legend of Pikka — Story Treatment Draft 2.7
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -343,9 +343,23 @@ The user has approved a combination of exchanging first names and Pikka using an
 - **Knot gives his real name:** He introduces himself as Knot.
 - **Pikka uses an alias:** She gives Knot a name other than Pikka, concealing her identity and royal status.
 - **No titles or royal identities are exchanged:** Knot has no reason at this point to know that she is the princess, and Pikka does not reveal that she is royalty.
-- **The alias remains undecided:** Its exact wording, origin, and whether it is a familiar nickname or an invented cover name must be chosen later.
+- **The alias is Fern:** Pikka gives Knot the name Fern while concealing her royal identity. The precise origin of the alias and the dialogue around it remain open.
 - **Later reveal:** When Knot learns her true identity, he recognizes that the person he met and remembers under the alias is Princess Pikka. The reveal should create surprise without making their earlier cooperation or earned trust feel false.
 
 This is an approved story direction. The alias itself, the dialogue, the precise moment of the identity reveal, and its emotional consequences remain **PROPOSED / NEEDS AGREEMENT**.
 
-- **2.6:** Recorded the approved combination: Knot shares his real first name while Pikka gives an alias, with both identities and titles otherwise concealed. Pikka's alias remains to be selected.
+- **2.6:** Recorded the approved combination: Knot shares his real first name while Pikka gives an alias, with both identities and titles otherwise concealed.
+
+## 2.7 Fern — alias and royal stewardship — approved direction
+
+The user selected **Fern** as Pikka's alias and approved the thematic meaning behind it:
+
+- The name evokes a living connection to the Greenwood's plant life and natural systems.
+- Pikka's royal role is fundamentally one of **caretaking and protection**: safeguarding the kingdom's residents, especially those threatened by the Great Withering.
+- Her connection to plant life reflects a wider responsibility to nurture and protect the Greenwood's living force while its natural systems are failing.
+- This reframes royal authority as stewardship rather than ownership or entitlement. Pikka's responsibility is to care for both the people of the kingdom and the living world that sustains them.
+- The royal lineage may have an ancestral or traditional relationship with plant life and the stewardship of Heartroot. The exact nature of that relationship remains to be developed; no specific inherited magic or power is established by this decision.
+
+The name Fern is the alias she gives Knot during their first encounter. It can carry an additional layer of meaning for the audience as the story later reveals her lineage and responsibilities. The exact historical origin of the royal plant connection, its practices, symbols, and any abilities remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **2.7:** Recorded Fern as Pikka's chosen alias and the approved thematic direction that her royal role and lineage are tied to caregiving, protection, plant life, and stewardship of the Greenwood. Specific lore and abilities remain open.
