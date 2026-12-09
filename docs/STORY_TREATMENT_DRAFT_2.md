@@ -1900,3 +1900,20 @@ This perspective shift allows the player to feel that Knot and Pikka's journey h
 This does not diminish Knot's role as the main playable hero or Pikka's importance to the story. It gives their completed adventure a final consequence beyond themselves. The exact transition into the scene, child's identity, final composition, and credits treatment remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes who occupies the final scene, not the precise cinematic execution.
 
 - **7.62:** Recorded the approved choice to end with the child and seedling alone, without Knot or Pikka appearing in the final scene.
+
+
+## 3.13 The final image — APPROVED DIRECTION
+
+The final visual detail of *The Legend of Pikka* combines the seedling, the Heartroot, and the child's protective care in one quiet image:
+
+- The tiny new leaf catches the sunlight as it finishes opening toward the light.
+- The Heartroot sends one final gentle pulse through the nearby roots and into the earth, a restrained sign of connection rather than a burst of magic or a promise that all mysteries are solved.
+- The child carefully shelters the young growth with their hands, protecting what has only just begun.
+
+The image then fades to black. Knot and Pikka do not appear; the child and seedling remain the sole focus. The final composition brings the ending's three emotional notes together: peace in the stillness, wonder in the Heartroot's response, and hope in the child's hands protecting the future.
+
+The sequence should remain intimate and unhurried. The sunlight, pulse, and gesture should feel connected without implying that the child controls the Heartroot or that the seedling's future is guaranteed. The image closes the first game's journey while leaving Greenwood's continuing renewal—and the possibility of future adventures—open.
+
+The precise framing, duration, animation, sound, music, and transition into credits remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the final visual sequence and fade, not a completed cinematic or implemented ending.
+
+- **7.63:** Recorded the approved final image: sunlight catches the unfolding leaf, the Heartroot gives one final gentle pulse, and the child shelters the seedling before the screen fades.
