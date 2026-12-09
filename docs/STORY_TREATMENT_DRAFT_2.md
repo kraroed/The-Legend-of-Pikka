@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 6.4
+# The Legend of Pikka — Story Treatment Draft 6.5
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -915,3 +915,19 @@ This gives the player a visible clue that the symbol matters to the guardian whi
 The exact physical gesture, timing, dialogue, emotional intensity, and whether the guardian's response reflects recognition, grief, guilt, or another memory remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **6.4:** Recorded the approved combined reaction: a brief stillness, a gentle question about where Pikka has seen the symbol, and a quiet, thoughtful change in demeanor without an explanation.
+
+
+## 2.45 Pikka responds to the guardian's reluctance — APPROVED DIRECTION
+
+The user approved a combination for Pikka's response after the guardian reacts to the familiar royal symbol but does not explain what it knows:
+
+- **A few direct questions:** Pikka initially asks what the guardian knows about the symbol and why it reacted. Her questions are sincere and purposeful, not accusatory.
+- **She notices the reluctance:** Pikka recognizes that the guardian is withholding an explanation or is not ready to discuss the memory behind its reaction. She does not force an immediate answer.
+- **A personal explanation:** Pikka tells the guardian that the symbol feels personal to her and may be connected to her family, though she cannot yet explain why.
+- **Determined independence:** Pikka agrees to investigate the symbol herself, using the clues and forgotten records available to her. She makes clear that she intends to return to the subject with the guardian rather than abandon the question.
+
+This preserves Pikka's agency and curiosity while allowing the guardian's restraint to remain meaningful. Their relationship can develop through patience and trust without removing the unresolved mystery or making Pikka passively accept silence.
+
+The exact questions, dialogue, how Pikka notices the guardian's reluctance, and how firmly she states her intention to return remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **6.5:** Recorded Pikka's approved combined response: she asks direct questions, recognizes the guardian's reluctance, explains the symbol feels personal and possibly familial, and chooses to investigate while intending to revisit the subject.
