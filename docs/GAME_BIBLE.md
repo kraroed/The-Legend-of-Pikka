@@ -78,6 +78,14 @@ The user has approved the following foundational story decisions:
 
 These are approved story directions. Specific guardian names, factions, chronology, exact mechanics of each sacrifice, and detailed events remain subject to collaborative development and must not be silently promoted to canon.
 
+### 2.14 Pikka responds to the community's suffering — CANON DIRECTION
+
+Pikka is visibly affected by the abandoned homes, damaged farmland, and neglected water channels. She recognizes that her family's history may be connected to the community's suffering, but does not presume to know the full truth or claim responsibility for decisions she has not yet uncovered.
+
+Rather than defend the royal family, demand forgiveness, or promise a solution she cannot guarantee, Pikka asks what the community needs now and listens. Her first response is practical help and attention to the people living with the consequences. She begins taking responsibility for what she can do in the present while continuing to investigate the past.
+
+This does not settle the community's view of the royal family or guarantee trust. The leader and residents retain their own perspectives; Pikka must demonstrate through subsequent actions that her concern is genuine. Exact dialogue, immediate needs, and the practical task she undertakes remain **PROPOSED / NEEDS AGREEMENT**.
+
 ### 2.13 Physical evidence of the old arrangement's consequences — CANON DIRECTION
 
 The regional leader challenges Pikka's initial hope of restoring the old agreement by showing her the physical condition of the community's surroundings:
@@ -825,6 +833,7 @@ These are deliberately unresolved. They are not assumptions:
 | 7.11 | 2026-12-09 | Recorded the shared interpretation of the clues: Pikka recognizes royal responsibility, the regional leader identifies lived community consequences and questions fairness, and the guardian recognizes the ancient agreement without explaining it fully. |
 | 7.12 | 2026-12-09 | Recorded the approved disagreement over the old agreement: preserve shared-stewardship ideals, reject an uncritical return to an unjust system, and acknowledge the original design was contested. |
 | 7.13 | 2026-12-09 | Recorded the regional leader's physical evidence: abandoned homes, damaged farmland, and neglected water channels, confronting Pikka with visible consequences without establishing every historical cause or responsibility. |
+| 7.14 | 2026-12-09 | Recorded Pikka's response: acknowledge a possible family-history connection without assuming the full truth, listen to present community needs, and offer practical help without premature promises. |
 
 ### How changes are approved
 
