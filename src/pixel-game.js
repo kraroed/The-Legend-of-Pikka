@@ -125,7 +125,7 @@ function render(){
  [{x:58,y:54},{x:292,y:120},{x:300,y:260},{x:38,y:260}].forEach(p=>{let x=p.x-camX,y=p.y-camY;R(x,y,8,5,'#347447');R(x+2,y-3,4,4,'#e7c77b')});
  let cx=chest.x-camX,cy=chest.y-camY;R(cx-7,cy-5,14,10,chest.open?'#6b5137':'#9a5b2e');R(cx-8,cy-7,16,4,chest.open?'#8b704a':'#d29a4b');R(cx-1,cy-3,3,4,'#f4d36f');
  npcs.forEach(n=>{let x=n.x-camX,y=n.y-camY;npc(n,x,y);R(x-14,y-19,n.name.length*4+8,8,'#263b32');c.fillStyle='#f5e8bf';c.font='5px monospace';c.fillText(n.name,x-10,y-13)});
- enemies.forEach(e=>{if(!e.dead)foe(e,e.x-camX,e.y-camY)});
+ enemies.forEach(e=>{if(!e.dead){foe(e,e.x-camX,e.y-camY);if(e.hit>0){c.globalAlpha=.58;R(e.x-camX-10,e.y-camY-10,20,17,'#fff1b8');c.globalAlpha=1}}});
  pickups.forEach(p=>{if(!p.got){let x=p.x-camX,y=p.y-camY+Math.sin(clock*4+p.x)*2;if(p.type==='parcel'){R(x-5,y-4,10,8,'#c89a5a');R(x-5,y-4,10,2,'#e2bd7a');R(x-1,y-4,2,8,'#8b5b36');R(x-5,y-1,10,1,'#8b5b36');R(x+3,y-6,4,3,'#6d9b63')}else{R(x-3,y-3,7,7,'#a66a32');R(x-2,y-5,4,3,'#e4b75e');R(x,y-6,2,2,'#5a8d49')}}});
  knot(hero.x-camX,hero.y-camY,hero.face);
  shots.forEach(p=>{c.save();c.translate(p.x-camX,p.y-camY);c.rotate(clock*18);R(-5,-3,10,6,'#a66a32');R(-3,-2,6,3,'#e4b75e');R(-1,-5,2,10,'#f1d08a');c.restore()});
@@ -133,7 +133,7 @@ function render(){
  if(toastTime>0){R(5,5,310,15,'#243b30');c.fillStyle='#fff0c4';c.font='7px monospace';c.fillText(toast.slice(0,72),10,15)}
  if(dialogTime>0){R(8,128,304,42,'#20372c');R(10,130,300,38,'#3b5940');c.fillStyle='#fff0c4';c.font='7px monospace';let words=dialog.split(' '),line='',yy=141;for(const word of words){if((line+word).length>68){c.fillText(line,16,yy);line='';yy+=9}line+=word+' '}c.fillText(line,16,yy)}
 }
-function attack(){if(!started||paused||ended||slash>0)return;slash=.22;enemies.forEach(e=>{if(!e.dead&&Math.hypot(e.x-hero.x,e.y-hero.y)<24){e.hp-=hero.sword===1?1:2;if(e.hp<=0){e.dead=true;hero.nuts+=2;say('A foe defeated. Two forest nuts!')}}});enemies=enemies.filter(e=>!e.dead);hud()}
+function attack(){if(!started||paused||ended||slash>0)return;slash=.22;enemies.forEach(e=>{if(!e.dead&&Math.hypot(e.x-hero.x,e.y-hero.y)<24){e.hp-=hero.sword===1?1:2;e.hit=.16;let push=Math.max(1,Math.hypot(e.x-hero.x,e.y-hero.y));e.x+=(e.x-hero.x)/push*5;e.y+=(e.y-hero.y)/push*5;if(e.hp<=0){e.dead=true;hero.nuts+=2;say('A foe defeated. Two forest nuts!')}}});enemies=enemies.filter(e=>!e.dead);hud()}
 function throwBoomerang(){if(!hero.boomerang){say('Find the acorn boomerang in the meadow chest.');return}let d={up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]}[hero.face];shots.push({x:hero.x+d[0]*8,y:hero.y+d[1]*8,vx:d[0]*100,vy:d[1]*100,life:.75});say('Acorn away!')}
 function interact(){
  if(!started||paused)return;
@@ -160,8 +160,8 @@ function update(dt){if(!started||paused||ended)return;clock+=dt;hero.inv=Math.ma
  hero.moving=Math.abs(dx)+Math.abs(dy)>.08;let nx=hero.x+dx*68*dt,ny=hero.y+dy*68*dt;if(![2,3].includes(tiles[Math.floor((hero.y+5)/T)]?.[Math.floor(nx/T)]))hero.x=nx;if(![2,3].includes(tiles[Math.floor(ny/T)]?.[Math.floor(hero.x/T)]))hero.y=ny;
  hero.x=Math.max(18,Math.min(494,hero.x));hero.y=Math.max(28,Math.min(326,hero.y));
  pickups.forEach(p=>{if(!p.got&&Math.hypot(hero.x-p.x,hero.y-p.y)<12){p.got=true;if(p.type==='parcel'){parcelCount++;say('Lost parcel recovered ('+parcelCount+'/3).')}else{hero.nuts++;say('Forest nut collected.')}hud()}});
- enemies.forEach(e=>{if(e.dead)return;let d=Math.hypot(hero.x-e.x,hero.y-e.y);e.cool=Math.max(0,e.cool-dt);if(d<50){e.x+=(hero.x-e.x)/Math.max(d,1)*14*dt;e.y+=(hero.y-e.y)/Math.max(d,1)*14*dt}if(d<12&&e.cool===0&&hero.inv===0){hero.hp=Math.max(0,hero.hp-1);hero.inv=.9;e.cool=1.1;hud();say('Ouch! Watch your hearts.');if(!hero.hp){ended=true;$('end-screen').classList.remove('hidden');$('end-title').textContent='GAME OVER';$('end-copy').textContent='The meadow still needs Knot. Try again!'}}});
- shots.forEach(p=>{p.x+=p.vx*dt;p.y+=p.vy*dt;p.life-=dt;enemies.forEach(e=>{if(!e.dead&&Math.hypot(p.x-e.x,p.y-e.y)<10){e.hp--;p.life=0;if(e.hp<=0){e.dead=true;hero.nuts+=2;hud()}}})});shots=shots.filter(p=>p.life>0);enemies=enemies.filter(e=>!e.dead);
+ enemies.forEach(e=>{if(e.dead)return;e.hit=Math.max(0,(e.hit||0)-dt);let d=Math.hypot(hero.x-e.x,hero.y-e.y);e.cool=Math.max(0,e.cool-dt);if(d<50){e.x+=(hero.x-e.x)/Math.max(d,1)*14*dt;e.y+=(hero.y-e.y)/Math.max(d,1)*14*dt}if(d<12&&e.cool===0&&hero.inv===0){hero.hp=Math.max(0,hero.hp-1);hero.inv=.9;e.cool=1.1;hud();say('Ouch! Watch your hearts.');if(!hero.hp){ended=true;$('end-screen').classList.remove('hidden');$('end-title').textContent='GAME OVER';$('end-copy').textContent='The meadow still needs Knot. Try again!'}}});
+ shots.forEach(p=>{p.x+=p.vx*dt;p.y+=p.vy*dt;p.life-=dt;enemies.forEach(e=>{if(!e.dead&&Math.hypot(p.x-e.x,p.y-e.y)<10){e.hp--;e.hit=.16;p.life=0;if(e.hp<=0){e.dead=true;hero.nuts+=2;hud()}}})});shots=shots.filter(p=>p.life>0);enemies=enemies.filter(e=>!e.dead);
 }
 function frame(t){let dt=Math.min(.04,(t-(frame.last||t))/1000);frame.last=t;update(dt);if(started&&!paused&&!ended)render();requestAnimationFrame(frame)}
 $('start').onclick=async()=>{const loaded=await knotSheetPromise;if(!loaded){say('Knot’s character art could not load. Please reload the game.',4);return}init()};$('again').onclick=init;$('restart').onclick=init;
