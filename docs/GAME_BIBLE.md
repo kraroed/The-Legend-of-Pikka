@@ -193,6 +193,19 @@ The guardian is a singular member of the ancient order: extraordinary and deeply
 This choice establishes the guardian's nature, not its final appearance or abilities. Its species or classification, name, silhouette, materials, clothing or adornments, voice, personality, and any powers remain open. Preserve its approved role as the First Tree's protector, caretaker, and living companion; the bond does not grant ownership or unilateral control over Heartroot.
 
 
+### 3.1.7 The First Tree's guardian — personality — CANON DIRECTION
+
+The user approved a combination of three complementary traits:
+
+- **Gentle and patient in ordinary moments:** Compassionate, observant, and slow to judge. Its age gives it perspective, not indifference.
+- **Mysterious when speaking of the past:** It does not casually reveal ancient history. Its words may be measured and evocative, reflecting the weight of memories and truths it has carried for ages. Mystery comes from restraint and experience, not deliberate obscurity.
+- **Formidable when protecting the First Tree:** Its gentleness is not weakness. When the tree or those under its protection face genuine danger, its resolve and ancient power become unmistakable.
+
+These qualities coexist rather than becoming separate personalities. The guardian can be welcoming without being naïve, mysterious without being evasive, and powerful without being aggressive.
+
+The exact voice, mannerisms, humor, emotional vulnerabilities, boundaries, and behavior in specific scenes remain open.
+
+
 ### 3.2 Princess Pikka — CANON ROLE
 
 Pikka is the princess character and the central rescue figure, analogous in broad narrative function to a classic fantasy princess. She is **not** the playable hero. Her detailed appearance, personality, abilities, history, and degree of agency in the story remain to be defined together. Do not assume she is passive or create final art before her design is agreed.
@@ -545,6 +558,7 @@ The interface is a prototype and should be restyled to match the final art direc
 16. The First Tree is magnificent and alive, visibly weathered by its long history, and bears a distinctive knot of twisted growth around an ancient wound. Exact visual details remain open.
 17. The First Tree's guardian is its protector, caretaker, and deeply bonded living companion; their relationship predates the Great Withering. The guardian's identity and the exact nature of the bond remain open.
 18. The First Tree's guardian is a unique ancient being, neither ordinary animal nor tree, with a recognizable woodland identity. Its specific design and abilities remain open.
+19. The First Tree's guardian is gentle and patient in ordinary moments, mysterious and measured when speaking of the past, and formidable when protecting the tree. Detailed mannerisms and voice remain open.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -612,6 +626,7 @@ These are deliberately unresolved. They are not assumptions:
 | 2.4 | 2026-12-08 | Recorded the approved First Tree visual direction: magnificent and alive, weathered by history, with a distinctive knot formed by twisted growth around an ancient wound. Detailed visual design remains open. |
 | 2.5 | 2026-12-08 | Recorded the approved First Tree guardian relationship: protector, caretaker, and living companion whose bond predates the Great Withering. The guardian's identity and precise bond remain open. |
 | 2.6 | 2026-12-08 | Defined the First Tree guardian's nature as a unique ancient being, neither ordinary animal nor tree, with a recognizable woodland identity. Specific design and abilities remain open. |
+| 2.7 | 2026-12-08 | Recorded the approved First Tree guardian personality: gentle and patient, mysterious when discussing the past, and formidable when protecting the tree. Specific voice and mannerisms remain open. |
 
 ### How changes are approved
 
