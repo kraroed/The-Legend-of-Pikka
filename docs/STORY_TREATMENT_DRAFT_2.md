@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 2.8
+# The Legend of Pikka — Story Treatment Draft 2.9
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -368,3 +368,19 @@ The user selected **Fern** as Pikka's alias and approved the thematic meaning be
 The name Fern is the alias she gives Knot during their first encounter. Its plant-world resonance foreshadows the deeper relationship between her royal heritage and the living Greenwood. The exact historical origin, practices, symbols, and nature of the Heartroot connection remain **PROPOSED / NEEDS AGREEMENT**. No specific inherited spell, plant-control ability, or exclusive royal authority over Heartroot is established.
 
 - **2.8:** Recorded the user's approved combination of a known royal stewardship tradition and a deeper, initially unknown royal connection to Heartroot. Pikka's gradual discovery of that connection is one key to the final restoration of harmony, alongside the agency and contributions of Knot, Shannon, the guardians, and the regional communities.
+
+## 2.9 Knot's name — hidden symbolism — APPROVED THEMATIC DIRECTION
+
+Knot's name carries a meaning that is not understood by the characters—or by Knot himself—until the conclusion of the game. It should initially sound ordinary, unimpressive, or even irrelevant. It is not presented as a prophecy, a royal title, or evidence that Knot was secretly chosen for greatness.
+
+The meaning emerges through the image of a knot in a tree:
+- A knot in the trunk can be mistaken for a defect, scar, or irregularity.
+- It is also a record of growth and survival: the tree has grown around a branch or endured damage, and the surrounding grain has twisted and strengthened around that place.
+- In the same way, Knot's resilience is formed through what he endures, how he adapts, and the choices he makes—especially his determination to protect others. His greatness is not bestowed by a prophecy or hidden status.
+- At the conclusion, the name becomes a symbol of the strength and distinctive growth within the tree nourished by Heartroot: what might once have been dismissed as a flaw can become part of what makes the tree enduring and remarkable.
+
+The revelation should feel like the audience finally understands a meaning that has quietly accompanied the story from the beginning. Do not explain or foreshadow the symbolism so heavily that the reveal becomes obvious. Knot's name remains simply **Knot** throughout; the meaning is discovered, not used as an honorific.
+
+The exact scene, speaker, visual metaphor, and wording of the final revelation remain **PROPOSED / NEEDS AGREEMENT**. No specific origin for who gave Knot his name has been established.
+
+- **2.9:** Recorded the approved hidden symbolism of Knot's name: a tree knot may look like a flaw or scar but represents growth, survival, and resilience; its meaning is understood only at the conclusion and connects Knot's earned strength to the tree nourished by Heartroot.
