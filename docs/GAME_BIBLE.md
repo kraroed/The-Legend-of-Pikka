@@ -946,6 +946,20 @@ Knot encounters these perspectives through exploration, artifacts, local histori
 
 Specific traditions, communities, surviving records, and the prevalence of each perspective remain unresolved. No community should be reduced to one opinion, and no group's memory should be treated as inherently truthful or false.
 
+## 2.33 Knot's investigation across records, memories, and physical evidence — CANON DIRECTION
+
+Knot investigates the forgotten history through three complementary evidence sources as part of his central adventure:
+
+- **Written records:** journals, inscriptions, damaged documents, and maintenance notes can preserve details but may be incomplete, altered, biased, or difficult to interpret.
+- **Living memories:** descendants and present-day residents provide family accounts, regional traditions, inherited warnings, and personal interpretations. They reveal lived consequences while reflecting the limits and changes of memory across generations.
+- **Physical discoveries:** abandoned settlements, channels, wells, reservoirs, repairs, and damaged infrastructure provide material clues. Their condition and construction can support or challenge other accounts, but may allow more than one explanation.
+
+Knot compares these sources rather than treating any one as automatically authoritative. Sometimes they reinforce one another; sometimes they conflict or leave gaps. A contradiction alone does not prove deception. Records may be incomplete or altered, memories may change over generations, and physical evidence may support multiple interpretations.
+
+Historical investigation is an active gameplay activity: exploration uncovers material clues, conversations reveal lived perspectives, and records help the player compare claims, dates, and responsibilities. The player should be able to distinguish direct observations from remembered or recorded claims and from interpretations. Knot remains the main playable hero and central investigator. Pikka's parallel research may connect discoveries to royal archives and guardian knowledge without displacing Knot's adventure perspective.
+
+Specific documents, speakers, locations, evidence puzzles, and discovery order remain open. No source is infallible, and the story preserves uncertainty where evidence does not justify a definitive conclusion.
+
 ## 12. Change log and agreement record
 
 | Version | Date | Change |
@@ -1037,3 +1051,4 @@ Specific traditions, communities, surviving records, and the prevalence of each 
 | 7.32 | 2026-12-09 | Recorded the approved generational response: repeated attempts to correct the original intervention, preserve essential supplies, and respond to competing community needs produced mixed local outcomes. Knowledge was lost, inequalities and grievances accumulated, trust deteriorated, and the network became harder to repair; specific generations, decisions, and responsibility remain unresolved. |
 | 7.33 | 2026-12-09 | Recorded the approved varied regional outcomes of declining water access: some settlements were abandoned, others survived through alternative local systems but became more isolated, and many communities lost shared infrastructure and protections. Distinct regional memories and priorities persist; specific places, timelines, and causes remain unresolved. |
 | 7.34 | 2026-12-09 | Recorded the approved diversity of regional memories of the old water arrangement: some communities romanticize shared prosperity, others condemn exploitation and unequal burdens, and others preserve conflicting accounts that recognize both benefits and harms. No single perspective or source provides the whole history. |
+| 7.35 | 2026-12-09 | Recorded Knot's approved three-source investigation: compare written records, living memories, and physical discoveries; allow sources to reinforce or contradict one another; and treat contradictions as reasons to investigate rather than automatic proof of deception. Historical discovery remains integrated with Knot's central gameplay journey. |
