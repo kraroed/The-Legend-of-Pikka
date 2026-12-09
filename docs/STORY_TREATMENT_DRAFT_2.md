@@ -1193,3 +1193,15 @@ The regional community asks Pikka to take on three connected responsibilities:
 Pikka's response turns her concern into practical service while connecting the immediate task to the wider investigation. The community is not waiting for a princess to solve its problems; its members participate in the work and shape the local response. The request does not imply that one repair will restore the whole network or settle the historical injustice. The specific channel, repair method, local protections, resident roles, and sequence of events remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.15:** Recorded the community's approved combined request: restore immediate water access, investigate the wider distribution network, and rebuild local protections in partnership with residents.
+
+## 2.66 Coordinating the community's first response — APPROVED DIRECTION
+
+Pikka brings the community's three priorities together in a coordinated first response:
+
+- **Organize local participation:** She helps residents organize and contribute their knowledge of the waterway, the land, and the protections that have been neglected.
+- **Assess the channel safely:** Waterway specialists inspect the damaged channel and determine which work can be undertaken without worsening the instability.
+- **Begin a limited repair:** The community and specialists begin a careful, local repair intended to restore immediate water access while the broader investigation of the distribution network continues.
+
+The response makes practical progress without treating an unfamiliar ancient mechanism as something Pikka should rush to activate. Pikka coordinates and participates, but residents and specialists remain essential decision-makers and contributors. The limited repair does not restore the entire network, settle the historical questions, or resolve the wider imbalance. The exact repair method, hazards, work sequence, and visible outcome remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.16:** Recorded the approved coordinated response: organize residents, have waterway specialists assess the damaged channel, and begin a safe, limited repair while the wider investigation continues.
