@@ -443,7 +443,7 @@ The interface is a prototype and should be restyled to match the final art direc
 8. The repository's rendered imagery must be preserved under `assets/rendered/` and linked to the characters and game systems it represents.
 9. Knot's signature tunic and pointed cap use a reddish copper palette, not green, to establish a more original visual identity.
 10. Knot and Princess Pikka begin as strangers and first meet during Shannon's attack on Briarhaven without initially knowing each other's identities. Their cooperation begins through their actions; Pikka is an active participant, not a passive rescue objective.
-11. Their first encounter ends with Pikka staying to help trapped residents while Knot chooses to rescue another endangered group. The passage collapses between them and Shannon's forces capture Pikka; the exact staging remains open.
+11. Their first encounter ends with Pikka staying to help trapped residents while Knot chooses to rescue another endangered group. The passage collapses between them and Shannon's forces capture Pikka; the exact staging remains open.\n12. During that encounter, Knot gives his real first name while Pikka uses an alias; neither reveals titles or royal identity. Pikka's alias is still undecided.
 
 ### 10.2 Rejected direction / quality lessons
 
@@ -501,7 +501,7 @@ These are deliberately unresolved. They are not assumptions:
 | 1.4 | 2026-12-08 | Added approved Great Withering, Ancient Order, guardian fate/nature/sacrifice, and Shannon-background story directions; unapproved specifics remain proposed. |
 | 1.5 | 2026-12-08 | Recorded the approved combined Heartroot resolution: ecological restoration, a shared regional agreement, and transformation of the network to prevent recurrence of the old injustice. Specific mechanisms and ending details remain open. |
 | 1.6 | 2026-12-08 | Recorded Knot and Pikka's approved relationship premise: strangers who first meet during the Briarhaven attack without initially knowing each other's identities; both actively contribute to the encounter. |
-| 1.7 | 2026-12-08 | Recorded the approved combined separation beat: Pikka stays to help trapped residents, Knot chooses to save other villagers, and the collapsing passage separates them before Shannon's forces capture Pikka. |
+| 1.7 | 2026-12-08 | Recorded the approved combined separation beat: Pikka stays to help trapped residents, Knot chooses to save other villagers, and the collapsing passage separates them before Shannon's forces capture Pikka. |\n| 1.8 | 2026-12-08 | Recorded the approved concealed-name decision: Knot shares his real first name; Pikka uses an alias and conceals her royal identity. The alias remains undecided. |
 
 ### How changes are approved
 
