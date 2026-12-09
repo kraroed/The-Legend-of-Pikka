@@ -2,7 +2,9 @@
 const $=id=>document.getElementById(id),root=$('scene'),canvas=document.createElement('canvas');
 canvas.width=320;canvas.height=180;canvas.setAttribute('aria-label','Pixel-art woodland game world');root.replaceChildren(canvas);
 const c=canvas.getContext('2d');c.imageSmoothingEnabled=false;
-const knotSheet=new Image();knotSheet.decoding='async';knotSheet.src=new URL('../assets/knot-sprites.svg',import.meta.url).href;knotSheet.onerror=()=>console.error('Knot sprite sheet failed to load:',knotSheet.src);
+const knotSheet=new Image();knotSheet.decoding='async';knotSheet.src=new URL('../assets/knot-sprites.svg',import.meta.url).href;
+let knotSheetReady=false;
+const knotSheetPromise=new Promise(resolve=>{knotSheet.onload=()=>{knotSheetReady=true;resolve(true)};knotSheet.onerror=()=>{console.error('Knot sprite sheet failed to load:',knotSheet.src);resolve(false)}});
 const W=320,H=180,T=16,MW=32,MH=22;
 const tiles=Array.from({length:MH},(_,y)=>Array.from({length:MW},(_,x)=>x===0||y===0||x===MW-1||y===MH-1?2:((x*13+y*7)%61===0?3:((x*5+y*11)%71===0?4:0))));
 for(let y=3;y<MH-3;y++)tiles[y][15]=1;for(let x=4;x<MW-4;x++)tiles[10][x]=1;tiles[10][15]=0;
@@ -40,7 +42,7 @@ function poly(points,col){c.fillStyle=col;c.beginPath();c.moveTo(points[0][0],po
 function knot(x,y,face){
  const row={down:0,left:1,right:2,up:3}[face]??0;
  const frame=hero.moving?Math.floor(clock*9)%4:0;
- if(knotSheet.complete&&knotSheet.naturalWidth){
+ if(knotSheetReady&&knotSheet.complete&&knotSheet.naturalWidth){
   ellipse(x,y+2,11,3,'rgba(25,48,29,.42)');
   c.drawImage(knotSheet,frame*40,row*40,40,40,Math.round(x-20),Math.round(y-39),40,40);
   if(slash>0){
@@ -153,7 +155,7 @@ function update(dt){if(!started||paused||ended)return;clock+=dt;hero.inv=Math.ma
  shots.forEach(p=>{p.x+=p.vx*dt;p.y+=p.vy*dt;p.life-=dt;enemies.forEach(e=>{if(!e.dead&&Math.hypot(p.x-e.x,p.y-e.y)<10){e.hp--;p.life=0;if(e.hp<=0){e.dead=true;hero.nuts+=2;hud()}}})});shots=shots.filter(p=>p.life>0);enemies=enemies.filter(e=>!e.dead);
 }
 function frame(t){let dt=Math.min(.04,(t-(frame.last||t))/1000);frame.last=t;update(dt);if(started&&!paused&&!ended)render();requestAnimationFrame(frame)}
-$('start').onclick=init;$('again').onclick=init;$('restart').onclick=init;
+$('start').onclick=async()=>{const loaded=await knotSheetPromise;if(!loaded){say('Knot’s character art could not load. Please reload the game.',4);return}init()};$('again').onclick=init;$('restart').onclick=init;
 $('pause').onclick=()=>{if(!started||ended)return;paused=!paused;$('pause-screen').classList.toggle('hidden',!paused)};$('resume').onclick=()=>{paused=false;$('pause-screen').classList.add('hidden')};
 $('sound').onclick=()=>{$('sound').textContent=$('sound').textContent==='♫'?'♪̸':'♫'};$('sword').onclick=attack;$('boomerang').onclick=throwBoomerang;$('interact').onclick=interact;
 window.addEventListener('keydown',e=>{keys[e.key]=true;if(e.key===' '){e.preventDefault();attack()}if(e.key.toLowerCase()==='b')throwBoomerang();if(e.key.toLowerCase()==='x'||e.key==='Enter')interact();if(e.key==='Escape')$('pause').click()});window.addEventListener('keyup',e=>keys[e.key]=false);
