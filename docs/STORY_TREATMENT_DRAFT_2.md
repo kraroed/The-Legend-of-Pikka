@@ -1506,3 +1506,18 @@ Together, these elements make investigation useful and accessible without removi
 The exact journal interface, clue-linking rules, hint structure, quest triggers, and degree of player-directed deduction remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the combined design direction, not a completed implementation or finalized user interface.
 
 - **7.36:** Recorded the approved combined evidence gameplay: a journal organizes discoveries, environmental deduction rewards player observation, and evidence unlocks further locations, conversations, and objectives. Guidance should support without automatically solving mysteries; exact interface and mechanics remain open.
+
+
+## 2.87 Knot's journal and player-connected evidence — APPROVED DIRECTION
+
+Knot's journal automatically organizes discoveries and provides concise summaries, while players actively connect evidence to develop their own interpretations:
+
+- **Automatic organization and summaries:** The journal records discovered clues, written records, important conversations, and unresolved questions. It keeps information accessible and provides concise summaries so players can review what Knot has learned without having to maintain every entry manually.
+- **Player-created evidence connections:** Players can manually connect clues, records, and conversations to explore relationships, compare conflicting accounts, and build their own theories. Making connections is an active part of investigation rather than an answer supplied automatically by the journal.
+- **Uncertainty remains visible:** The journal distinguishes established observations and source claims from interpretations that remain uncertain. It does not declare an unproven theory to be fact or force one explanation when the evidence does not justify it.
+
+This combination supports players who want help keeping track of a complex mystery while preserving meaningful deduction and discovery. Knot remains the main playable hero and the player's central adventure perspective. The journal assists the adventure; it does not replace exploration, conversations, or the player's judgment.
+
+The exact presentation of summaries, evidence-linking interaction, and how connections are recorded remain **PROPOSED / NEEDS AGREEMENT**. This is an approved design direction, not a claim that the journal interface or mechanics have been implemented.
+
+- **7.37:** Recorded the approved journal approach: automatic organization and concise summaries paired with player-created connections among clues, records, and conversations. The journal preserves uncertainty and does not present unproven theories as facts; exact interface and mechanics remain open.
