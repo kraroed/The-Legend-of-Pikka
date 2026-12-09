@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 3.1
+# The Legend of Pikka — Story Treatment Draft 3.2
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -419,3 +419,18 @@ The user approved a combination for the tree at the center of Knot's final name 
 This combination is approved as the tree's foundational identity. Its exact name, appearance, location, how the knot formed, whether it visibly changed during restoration, and the precise nature of its connection to Heartroot remain **PROPOSED / NEEDS AGREEMENT**. Do not imply the tree itself chose Knot or caused his name.
 
 - **3.1:** Recorded the approved identity of the tree in Knot's final revelation: the Greenwood's oldest living tree, directly connected to Heartroot, and a survivor of the Great Withering.
+
+
+## 2.12 The First Tree — visual character — APPROVED DIRECTION
+
+The user approved a combination of three visual qualities for the First Tree:
+
+- **Magnificent and alive:** It should feel like a thriving, extraordinary ancient tree, not a dead monument or a ruined stump. Its life and presence should be unmistakable.
+- **Weathered by history:** Its bark, trunk, and branches show age and survival. Scars, weathering, and twisted growth suggest that it endured the Great Withering and many seasons before and after it.
+- **A distinctive knot around an ancient wound:** One remarkable area of the trunk shows how the tree grew around an old wound or lost branch. The grain twists around this feature, making it a natural part of the tree's strength and identity.
+
+The tree should balance grandeur, vitality, and visible hardship. Its appearance should communicate that survival did not mean remaining untouched; it continued to grow and became distinctive through what it endured.
+
+This visual direction is approved. Exact silhouette, scale, bark pattern, branch structure, foliage, lighting, and the design of the knot itself remain **PROPOSED / NEEDS AGREEMENT**. The knot should feel like a believable feature of living wood, not a carved symbol or a face-like marking.
+
+- **3.2:** Recorded the approved visual direction for the First Tree: magnificent and alive, visibly weathered by history, with a distinctive area of twisted growth around an ancient wound.
