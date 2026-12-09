@@ -1457,3 +1457,20 @@ These outcomes created distinct regional memories. Displaced communities may rem
 Knot encounters these histories through the places he explores, the people he meets, and the physical evidence they preserve. His discoveries should reveal variation rather than treating every forgotten region as interchangeable. Pikka's wider investigation can connect these local experiences to the lost agreements and shared protections, but Knot remains the player's central adventure perspective. The names and precise locations of affected communities, the chronology and causes of individual departures, and the specific technologies each surviving settlement developed remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.33:** Recorded the approved varied regional outcomes of declining water access: some settlements were abandoned, others survived through alternative local systems but became more isolated, and many communities lost shared infrastructure and protections. Distinct regional memories and priorities persist; specific places, timelines, and causes remain unresolved.
+
+
+## 2.84 How communities remember the old water arrangement — APPROVED DIRECTION
+
+The old water arrangement survives in regional memory, but no single account represents its full history. Different communities interpret it through the benefits they received, the burdens they carried, and the losses that followed:
+
+- **A remembered era of shared prosperity:** Some communities preserve stories of reliable water, productive land, exchange, and cooperation. Over generations, these accounts may idealize the arrangement or minimize the inequalities and sacrifices that accompanied it.
+- **A remembered system of exploitation:** Other communities remember that dependable water and protection were distributed unfairly, with vulnerable regions bearing costs for the benefit of more influential or better-served places. Their accounts emphasize neglect, displacement, and promises that were not honored.
+- **A complicated inheritance:** Some communities retain conflicting traditions, records, and testimony. They recognize that the arrangement enabled genuine cooperation and provided real benefits, while also acknowledging that its structure and later operation caused serious harm.
+
+These perspectives may coexist within a region or even within the same family. Memories are shaped by local experience, incomplete records, inherited grievances, and the needs of later generations. A community's account is meaningful evidence of what its people experienced and remember, but it is not automatically a complete explanation of the network's design, every historical decision, or the causes of the Great Withering.
+
+Knot encounters these perspectives through exploration, artifacts, local histories, and conversations with people whose accounts may disagree. The player should be able to compare evidence and recognize what each account explains, what it omits, and where uncertainty remains. Pikka's investigation can connect these memories with royal records, guardian knowledge, and the lost shared agreements, without treating any one source as infallible. Knot remains the central playable perspective and investigator.
+
+The precise traditions, named communities, surviving records, and the extent to which each perspective is shared within a region remain **PROPOSED / NEEDS AGREEMENT**. The story should not reduce any community to a single opinion or make one group's memory inherently truthful or false.
+
+- **7.34:** Recorded the approved diversity of regional memories of the old water arrangement: some communities romanticize shared prosperity, others condemn exploitation and unequal burdens, and others preserve conflicting accounts that recognize both benefits and harms. No single perspective or source provides the whole history.
