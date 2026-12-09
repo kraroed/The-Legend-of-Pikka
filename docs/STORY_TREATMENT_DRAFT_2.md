@@ -2200,3 +2200,12 @@ The primary purpose of the post-game hub is to prepare Knot for further adventur
 This keeps the hub directly connected to Knot's central adventure and the ongoing gameplay loop. It is a practical home base that supports continued exploration on the completed save, not a separate required game mode. The exact services, vendors, upgrade systems, supply sources, and preparation interactions remain open for later design.
 
 - **7.90:** Approved adventure preparation as the primary post-game hub activity, including access to equipment, upgrades, supplies, and useful information.
+
+
+## 3.41 Post-game world access — APPROVED DIRECTION
+
+Players use a world map from the post-game hub to travel conveniently to locations they have previously discovered throughout Greenwood. The map provides a clear overview of explored places and makes it easier to revisit areas with unfinished exploration, restoration, or optional activities.
+
+This is the approved primary access method for longer journeys from the hub. The map's visual presentation, exact interaction, travel rules, destination eligibility, and any restrictions or costs remain open for later design.
+
+- **7.91:** Approved a world map at the post-game hub for convenient travel to previously discovered locations.
