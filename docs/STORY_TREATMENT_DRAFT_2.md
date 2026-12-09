@@ -1730,3 +1730,19 @@ The moment reinforces the established chain of trust: the Guardian entrusts the 
 The exact words, visual expression of the root pulse, and staging remain **PROPOSED / NEEDS AGREEMENT**. This is an approved emotional and thematic direction, not finalized dialogue, effects, or scene implementation.
 
 - **7.51:** Recorded the approved seed-handoff moment: a quiet personal gesture from the Guardian, a subtle First Tree/Heartroot response, and an explanation that the seed offers possibility rather than a guaranteed solution; the community's choices and care determine its future.
+
+
+## 3.02 The residents choose to accept the First Tree's seed — APPROVED DIRECTION
+
+When Pikka presents the seed entrusted to her by the Guardian, the residents' response combines gratitude, honest discussion, and a decision made collectively.
+
+- **Gratitude without automatic acceptance:** The residents initially respond warmly to the gift and to the trust it represents. Their gratitude does not require them to accept it immediately or without question.
+- **Concerns are voiced openly:** Some residents raise thoughtful concerns about relying on something connected to ancient powers. The Greenwood has suffered from decisions made through incomplete understanding of ancient systems; they do not want renewal to repeat that pattern or place their future in an object whose meaning they have not considered.
+- **Pikka listens rather than persuades:** Pikka gives the residents room to express their concerns. She does not use her royal identity, the Guardian's authority, or the First Tree's response to pressure them. Her role is to bring the entrusted seed and respect the community's judgment.
+- **The community makes its own decision:** After discussion, the residents choose together to accept the seed and take responsibility for planting and nurturing it. They understand that the seed offers possibility, not certainty, and that its future depends on their ongoing care and choices.
+
+The decision reinforces that Greenwood's renewal must rest on informed cooperation and shared stewardship, not blind faith in ancient powers, royal authority, or a magical object. The seed is accepted because the community chooses to take responsibility for it.
+
+The exact speakers, objections, discussion, and staging remain **PROPOSED / NEEDS AGREEMENT**. This decision establishes the emotional and ethical progression, not finalized dialogue or scene implementation.
+
+- **7.52:** Recorded the approved community response to the seed: gratitude followed by open discussion of concerns about ancient powers; Pikka listens without persuasion; residents collectively choose to accept and care for it, understanding that renewal depends on their own stewardship.
