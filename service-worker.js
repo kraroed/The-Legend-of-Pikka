@@ -1,4 +1,4 @@
-const CACHE = 'pikka-pixel-v6';
+const CACHE = 'pikka-pixel-v7';
 const CORE = ['./', './index.html', './styles.css', './src/pixel-game.js', './assets/knot-sprites.svg', './manifest.webmanifest', './favicon.svg'];
 
 self.addEventListener('install', event => {
