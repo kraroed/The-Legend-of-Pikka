@@ -1280,3 +1280,18 @@ Together, the findings leave several possibilities open: the branch may have bee
 The precise condition of the passage, the control station's design and capabilities, the nature and age of the newer traces, and the identity or intentions of anyone responsible remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **7.22:** Recorded the approved combined discoveries along the forgotten branch: a partially collapsed passage with possible intact infrastructure beyond, an old control station that appears to have regulated distribution among communities, and signs of more recent activity. Whether the branch was abandoned, maintained, or deliberately altered remains unresolved.
+
+
+## 2.73 Knot's investigation of the old control station — APPROVED DIRECTION
+
+Knot investigates the old control station through three complementary approaches:
+
+- **Careful physical examination:** He studies the station's construction, surviving mechanisms, markings, and symbols. He does not activate unfamiliar controls or change water flow merely to see what happens.
+- **Community knowledge:** Knot asks local residents about inherited stories, customary maintenance practices, and any warnings or memories associated with the old waterway. Their knowledge may be incomplete or differ between families, and no single recollection is treated as definitive proof.
+- **Comparison of physical evidence:** Knot compares the station's construction and markings with the nearby obstruction and the older maintenance infrastructure he has already discovered. Similarities and differences provide clues about how these structures may relate, without establishing a complete chronology or author.
+
+Taken together, the evidence may support the conclusion that the station belonged to a shared water-management arrangement serving multiple communities. It does not yet establish the station's exact operating method, original settings, who maintained or altered it, or what happened to the wider arrangement. Knot and the player connect the clues through exploration and conversations; residents and specialists contribute useful perspectives without replacing the player's discovery. The site remains protected, and any future test of the mechanism must account for the unstable passage and downstream communities.
+
+The station's exact controls, the content and reliability of individual recollections, and the final interpretation of the comparison remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **7.23:** Recorded the approved combined investigation of the old control station: careful examination without activation, consultation with local residents about inherited knowledge, and comparison with the obstruction and maintenance infrastructure. The evidence may identify a shared water-management arrangement, while its operation, history, and responsibility remain unresolved.
