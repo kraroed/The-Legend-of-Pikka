@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id),root=$('scene'),canvas=document.createElement('canvas');
 canvas.width=320;canvas.height=180;canvas.setAttribute('aria-label','Pixel-art woodland game world');root.replaceChildren(canvas);
 const c=canvas.getContext('2d');c.imageSmoothingEnabled=false;
-const knotSheet=new Image();knotSheet.src='./assets/knot-sprites.svg';
+const knotSheet=new Image();knotSheet.decoding='async';knotSheet.src=new URL('../assets/knot-sprites.svg',import.meta.url).href;knotSheet.onerror=()=>console.error('Knot sprite sheet failed to load:',knotSheet.src);
 const W=320,H=180,T=16,MW=32,MH=22;
 const tiles=Array.from({length:MH},(_,y)=>Array.from({length:MW},(_,x)=>x===0||y===0||x===MW-1||y===MH-1?2:((x*13+y*7)%61===0?3:((x*5+y*11)%71===0?4:0))));
 for(let y=3;y<MH-3;y++)tiles[y][15]=1;for(let x=4;x<MW-4;x++)tiles[10][x]=1;tiles[10][15]=0;
