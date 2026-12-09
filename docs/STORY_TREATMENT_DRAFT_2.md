@@ -1,4 +1,4 @@
-# The Legend of Pikka — Story Treatment Draft 6.6
+# The Legend of Pikka — Story Treatment Draft 6.7
 
 > **Status: PROPOSED STORY TREATMENT — NOT YET CANON**
 >
@@ -944,3 +944,18 @@ The user approved a combined next step after Pikka explains that the familiar ro
 Together, these paths connect **history, research, and Pikka's growing connection with the First Tree**. They give her several ways to pursue the truth while preserving the guardian's restraint and the mystery around the royal symbol. The exact clue, records, research sequence, and learning practices remain **PROPOSED / NEEDS AGREEMENT**.
 
 - **6.6:** Recorded Pikka's approved three-part investigation path: a limited historical clue from the guardian, direction toward forgotten royal records and traditions, and continued learning from the First Tree.
+
+
+## 2.47 The guardian's limited historical clue — APPROVED DIRECTION
+
+The user approved a combined clue connecting the familiar royal symbol to the Greenwood's older history, while keeping its full meaning unresolved. The guardian shares three related facts:
+
+- **Older than Briarhaven:** The symbol was in use before Briarhaven existed as the royal capital. This suggests the royal family's relationship to the symbol and the Heartroot reaches further back than the kingdom's current official history.
+- **A mark of agreement:** The symbol was associated with an agreement between royal ancestors and the ancient guardians. The guardian does not explain the agreement's terms, the responsibilities it established, or the circumstances in which it was made.
+- **Present beyond the capital:** The same symbol can be found in forgotten regions outside Briarhaven. Its presence suggests that the old relationship was not confined to the royal center and may have involved communities throughout the Greenwood.
+
+The guardian deliberately stops short of explaining what the agreement required, why it was abandoned or forgotten, how the symbol relates to Pikka's family, or what the indistinct royal figure was doing beside the ancient mechanism. The clue points Pikka toward records and places where she can investigate rather than supplying a complete answer.
+
+This connects royal history, the ancient guardians, and the wider Greenwood without prematurely resolving the Great Withering or the deeper Heartroot mystery. The symbol's exact design, the agreement's wording and purpose, its historical distribution, and the reasons its meaning was lost remain **PROPOSED / NEEDS AGREEMENT**.
+
+- **6.7:** Recorded the approved combined historical clue: the symbol predates Briarhaven, marked an agreement with the ancient guardians, and appears in forgotten regions beyond the capital; the agreement's terms and later history remain unresolved.
