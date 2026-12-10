@@ -204,3 +204,15 @@ The Greenwood will evolve through a combination of major story events, Knot's op
 - **Meaningful revisits:** returning to familiar places should reveal appropriate changes, new activities, and residents responding to events and to Knot's contributions.
 
 The world should feel as though it remembers what Knot has accomplished. Not every improvement needs to appear immediately; some changes may unfold gradually through continued care and recovery. Specific world-state systems, timing, and persistence rules remain open for later design and implementation planning.
+
+
+## 19. Approved time, weather, and environmental atmosphere principles
+
+Exploration atmosphere will combine time-of-day variation, weather, seasonal changes where appropriate, and distinctive regional conditions:
+
+- **Day and night:** lighting, wildlife behavior, NPC routines, and selected activities may vary with the time of day.
+- **Weather:** rain, wind, fog, and other conditions can change the atmosphere and, where useful, influence traversal or exploration.
+- **Seasonal changes:** where appropriate to the region and story, seasonal shifts may affect vegetation, waterways, wildlife, and the appearance of locations.
+- **Regional conditions:** each region should respond in ways that reinforce its identity, allowing forests, mountains, marshes, and settlements to have distinctive environmental character.
+
+These systems should enrich exploration and make revisiting places feel fresh rather than frustrate players. Essential progression and important routes should not become inaccessible solely because of inconvenient random time or weather changes. The exact cycle length, weather frequency, seasonal scope, and gameplay effects remain open for later design and testing.
