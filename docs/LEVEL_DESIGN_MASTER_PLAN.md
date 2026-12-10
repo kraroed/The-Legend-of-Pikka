@@ -848,3 +848,19 @@ Relationships will develop through meaningful interactions between Knot, individ
 - **Knot's central role:** Relationship systems support Knot's adventures and the Greenwood's sense of community without shifting the playable-protagonist role away from Knot.
 
 Exact relationship variables, thresholds, and dialogue implementation remain open for detailed character and systems design.
+
+
+## 65. NPC Daily Routines and Dynamic Behavior
+
+NPCs throughout the Greenwood will have recognizable daily routines while responding naturally to changes in their surroundings and circumstances.
+
+- **Daily schedules:** Residents may move between homes, workplaces, shops, and gathering places according to their roles and routines.
+- **Time of day:** Behavior and available activities may differ between morning, afternoon, evening, and night, helping settlements feel inhabited and consistent.
+- **Weather response:** Rain, wind, and other environmental conditions may influence where characters go, what work they do, and how they spend their time.
+- **Festivals and events:** Special occasions can introduce unique activities, gatherings, dialogue, and temporary routines.
+- **Community improvements:** Restored settlements, reopened services, and completed quests may create lasting changes in residents' routines and opportunities.
+- **Story events:** Important developments can produce meaningful, context-sensitive changes in character behavior and dialogue.
+- **Player accessibility:** Important characters should remain reasonably findable. Quest guidance and contextual schedule information should prevent essential interactions from becoming frustrating searches.
+- **Continuity:** NPC routines should reflect character roles, personalities, relationships, and the condition of their communities rather than feeling like identical schedules applied to everyone.
+
+Exact schedule timings, routine complexity, and implementation remain open for detailed world simulation and quest design.
