@@ -1752,3 +1752,12 @@ Fast travel normally plays as a short, uninterrupted illustrated journey. Select
 Exact routes, event content, frequency, and presentation remain undecided.
 
 | 8.01 | 2026-12-09 | Approved normally uninterrupted illustrated fast travel, with occasional intentional, route-specific discoveries, character encounters, or story events. |
+
+
+## 2.100 Knot's position on the world map — CANON DIRECTION
+
+The player's current position on the world map is primarily shown with a small illustrated marker of Knot. A subtle directional or positional indicator may supplement it where needed for clarity, particularly when navigating larger or more detailed regions. The illustrated character marker remains the primary cue; supporting navigation information must not overpower the map's visual identity or personal adventure-journal quality.
+
+Exact marker artwork, scale, animation, indicator design, and contextual variations remain undecided.
+
+| 8.02 | 2026-12-09 | Approved illustrated Knot as the primary world-map position marker, with subtle supporting directional or positional guidance when useful. |
