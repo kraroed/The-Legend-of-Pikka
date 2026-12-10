@@ -748,3 +748,17 @@ Knot's save system will combine manual saving, automatic milestone saves, and ch
 - **Consistency:** Manual saves, automatic saves, checkpoints, and completed milestones should work together without undermining the previously established defeat, recovery, and progress-preservation systems.
 
 Exact save-slot capacity, save interface, autosave timing, and any additional restrictions remain open for later technical and interface design.
+
+
+## 58. Save Slots and Adventure Management
+
+The game will support multiple independent save slots, with safeguards that protect each player's adventure.
+
+- **Independent adventures:** Players can maintain multiple separate playthroughs without one adventure overwriting another.
+- **Clear identification:** Each occupied slot should display useful information to distinguish its adventure and progress. The exact summary fields and presentation remain open for interface design.
+- **Overwrite protection:** Existing saves must be protected against accidental replacement.
+- **Explicit confirmation:** Replacing an occupied slot requires a clear confirmation step before the existing adventure is overwritten.
+- **New-game protection:** Starting a new adventure should not silently replace an existing save. The player must deliberately choose an available slot or explicitly confirm replacement.
+- **Consistency:** Slot management should work with manual saves, automatic saves, checkpoint recovery, and completed-game continuation without confusing or unexpectedly mixing separate adventures.
+
+The exact number of slots, backup retention policy, and save-management interface remain open for later technical and interface design.
