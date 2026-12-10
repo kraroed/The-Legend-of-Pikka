@@ -864,3 +864,18 @@ NPCs throughout the Greenwood will have recognizable daily routines while respon
 - **Continuity:** NPC routines should reflect character roles, personalities, relationships, and the condition of their communities rather than feeling like identical schedules applied to everyone.
 
 Exact schedule timings, routine complexity, and implementation remain open for detailed world simulation and quest design.
+
+
+## 66. NPC Dialogue, Context, and Player Choices
+
+NPC dialogue will combine natural character conversations, contextual reactions, meaningful branching choices, and evolving conversations.
+
+- **Natural conversations:** Ordinary interactions should feel relaxed and characterful. Not every conversation should require the player to make a decision.
+- **Contextual dialogue:** Characters may respond differently according to Knot's progress, current location, recent actions, completed quests, community conditions, and relevant story events.
+- **Meaningful choices:** Selected conversations may offer branching dialogue that influences relationships, information revealed, opportunities, or quest outcomes.
+- **Evolving conversations:** Important characters should acknowledge previous meetings and meaningful events rather than repeating identical dialogue regardless of what Knot has done.
+- **Character identity:** Dialogue should reflect each NPC's personality, background, knowledge, and perspective. Characters may disagree, misunderstand events, or know only part of a larger story.
+- **Clear consequences:** When a dialogue choice has a meaningful or lasting consequence, provide enough context for the player to make an informed choice without revealing every future outcome.
+- **Low-pressure interactions:** Routine conversations should remain approachable, with no constant stream of consequential decisions or unnecessary dialogue interruptions.
+
+Exact dialogue interface, choice presentation, branching depth, and consequence tracking remain open for detailed narrative and interface design.
