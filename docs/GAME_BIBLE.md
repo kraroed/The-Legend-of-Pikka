@@ -1671,3 +1671,12 @@ Heartroot's visual presence should be atmospheric and restrained, reinforcing th
 Exact illustration style, symbols, annotations, discovery-update behavior, and travel presentation remain undecided.
 
 | 7.92 | 2026-12-09 | Approved a traditional illustrated world map enhanced by subtle Heartroot magic and Knot's personal discoveries. |
+
+
+## 2.91 World map exploration and discovery — CANON DIRECTION
+
+The world map presents Greenwood's general geography while preserving the mystery of unexplored areas through obscured or incomplete regional presentation. As Knot explores and makes meaningful discoveries, important landmarks, local details, and useful information are gradually revealed.
+
+The map represents Knot's growing knowledge of Greenwood rather than providing an omniscient view from the beginning. It should support orientation and convenient revisiting while preserving the reward of exploration. Exact visual treatment of unknown regions, discovery triggers, and the information revealed remain undecided.
+
+| 7.93 | 2026-12-09 | Approved general geography with mysterious unexplored regions and gradual map revelations through Knot's discoveries. |
