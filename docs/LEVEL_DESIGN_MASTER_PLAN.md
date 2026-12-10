@@ -179,3 +179,16 @@ The game will communicate points of interest through a combination of environmen
 - **Map and journal clues:** Knot's map, notes, sketches, and recorded discoveries help players remember leads, connect clues, and recognize possible destinations.
 
 These methods should complement one another. The goal is to guide curiosity and reduce unnecessary confusion without turning exploration into a sequence of explicit instructions or revealing every secret. The exact map and journal presentation, hint frequency, and optional guidance settings remain open for later design.
+
+
+## 17. Approved optional exploration and main-story relationship
+
+Optional exploration will enrich the central adventure through several complementary forms of narrative and world interaction, without making every optional activity mandatory:
+
+- **Deeper lore:** discoveries can reveal additional history about the Greenwood, Heartroot, ancient guardians, and forgotten civilizations.
+- **Character development:** optional encounters can deepen relationships and reveal personal stories that may not appear in the main path.
+- **Community history:** helping inhabitants can uncover local experiences, traditions, and perspectives that broaden the player's understanding of the world.
+- **Selective story influence:** some optional discoveries and actions may meaningfully affect events, relationships, or the context of particular story moments.
+- **Player freedom:** the central adventure should remain coherent and completable for players who focus on Knot's main journey, while thorough explorers receive a richer experience.
+
+Optional content should feel connected to the world and its characters rather than detached side activities. The specific optional storylines, consequences, and boundaries of story influence remain open for later design.
