@@ -805,3 +805,17 @@ Optional quests will combine short activities, longer character-driven storyline
 - **Main-adventure balance:** Optional content enriches the Greenwood and Knot's relationships without making completion of the central adventure depend on finishing every side quest. Knot remains the central playable hero and the focus of gameplay.
 
 Quest lengths, reward values, tracking behavior, and the exact number of questlines remain open for detailed content and progression design.
+
+
+## 62. Optional Quest Rewards and Meaningful Outcomes
+
+Optional quest rewards will combine practical benefits, meaningful progression, discoveries, and lasting improvements to the Greenwood. Rewards should fit the nature of each quest rather than making every activity feel transactional.
+
+- **Material rewards:** Appropriate quests may provide currency, supplies, consumables, and useful materials that support Knot's continuing adventures.
+- **Progression rewards:** Some quests may offer equipment improvements, new tools, or upgrades when those rewards fit the character, challenge, and progression.
+- **Narrative rewards:** Character relationships, personal stories, historical discoveries, and a deeper understanding of the Greenwood are meaningful outcomes in their own right.
+- **Community rewards:** Helping residents may restore locations, establish services, reopen routes, create activities, or improve local living conditions. These changes should be visible and persistent where appropriate.
+- **Quest-appropriate outcomes:** Not every quest needs a powerful item or monetary payment. A resolved personal problem, renewed relationship, or healthier community can be the central reward.
+- **Balanced progression:** Optional rewards should enrich Knot's choices and the world without making optional content mandatory for essential main-story progression or creating excessive power gaps.
+
+Exact reward quantities, upgrade values, and quest-specific outcomes remain open for detailed quest and progression balancing.
