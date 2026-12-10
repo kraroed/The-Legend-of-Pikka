@@ -329,3 +329,16 @@ Players will discover boss weaknesses through a combination of visual communicat
 - **Varied clarity:** Some weaknesses should be easier to recognize, while others reward closer observation and experimentation. Difficulty should come from understanding and execution, not arbitrary hidden rules.
 
 Boss encounters should communicate enough for players to form and test hypotheses, making victory feel earned through attention, exploration, and mastery.
+
+
+## 29. Boss Victory Rewards and Consequences
+
+Major boss victories will combine meaningful gameplay rewards, regional consequences, and story revelations. Each victory should feel like a genuine milestone in Knot's adventure rather than simply opening the way to the next level.
+
+- **Gameplay rewards:** A boss may provide a new item, ability, upgrade, key, or other progression reward appropriate to its identity and region. Rewards should expand what Knot can do or meaningfully support his continuing adventure.
+- **Regional restoration:** Defeating a boss may remove a major threat, allow a natural system to recover, reopen an important route, or help the surrounding environment and communities improve.
+- **Story revelations:** Boss encounters and their aftermath may reveal important information about the Greenwood, Heartroot, ancient history, regional relationships, or the central conflict.
+- **Contextual outcomes:** Not every boss must deliver all three kinds of outcome in the same way or at the same scale. The reward and consequences should fit the boss, its location, and its role in the adventure.
+- **Visible follow-through:** Where a victory changes a region, players should be able to recognize and experience that change when they continue exploring or revisit the area.
+
+Boss victories should connect gameplay progression to the wider world and story, reinforcing Knot's role as the central playable hero.
