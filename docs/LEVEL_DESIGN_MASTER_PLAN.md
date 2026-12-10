@@ -277,3 +277,15 @@ Enemy behavior will combine individual instincts, coordinated group activity, an
 - **Player opportunities:** These interactions can give Knot opportunities to observe, avoid, distract, or creatively influence encounters instead of always fighting.
 
 Not every creature needs elaborate simulation. Interactions should be purposeful, readable, and appropriate to each species and location, supporting a believable ecosystem without obscuring gameplay.
+
+
+## 25. Enemy Defeat Rewards and World Impact
+
+Defeating enemies will support a combination of practical rewards, environmental recovery, and discovery opportunities. Rewards should depend on the creature, location, and encounter context rather than follow one repetitive rule.
+
+- **Practical rewards:** Appropriate enemies may provide useful materials, currency, health recovery, or other supplies. Drops should make sense for the creature and remain balanced with the wider progression economy.
+- **Environmental recovery:** Removing particular threats may allow wildlife, vegetation, waterways, or other parts of a damaged natural area to recover. These effects should be context-specific and should not imply that every creature is harmful to the ecosystem.
+- **Discovery opportunities:** Some enemies may guard treasures, hidden passages, secrets, or important locations. Overcoming or outsmarting them can create access to those discoveries.
+- **Varied outcomes:** Not every enemy needs to drop an item or trigger a visible world change. Rewards should feel earned, readable, and appropriate to the encounter.
+
+Combat should connect meaningfully to exploration and the Greenwood's restoration without turning every enemy into a predictable reward container.
