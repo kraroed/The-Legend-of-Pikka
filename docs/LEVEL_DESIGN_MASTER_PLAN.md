@@ -762,3 +762,17 @@ The game will support multiple independent save slots, with safeguards that prot
 - **Consistency:** Slot management should work with manual saves, automatic saves, checkpoint recovery, and completed-game continuation without confusing or unexpectedly mixing separate adventures.
 
 The exact number of slots, backup retention policy, and save-management interface remain open for later technical and interface design.
+
+
+## 59. Difficulty Settings and Accessibility Assistance
+
+The game will provide a carefully balanced default difficulty, optional easier and harder settings, and independently adjustable assistance features.
+
+- **Default experience:** The standard setting represents the intended adventure balance across exploration, combat, puzzles, and progression.
+- **Easier experience:** An optional gentler setting may make combat and recovery more forgiving for players who want a less demanding adventure. It must preserve the core experience and access to the story.
+- **Harder experience:** An optional more demanding setting may increase combat and encounter challenges for experienced players. Difficulty should come from meaningful challenge rather than arbitrary frustration.
+- **Independent assistance:** Players may adjust available puzzle hints, navigation guidance, and other accessibility supports separately from the overall difficulty setting.
+- **Player freedom:** Assistance options should not unnecessarily restrict exploration, discoveries, rewards, or story progression.
+- **Clarity and consistency:** Explain what each setting changes, and avoid unexpected changes to difficulty or assistance during play. Exact values and implementation remain to be established through balancing and accessibility testing.
+
+The objective is to make Knot's adventure welcoming to a broad range of players while preserving discovery, meaningful challenge, and a satisfying sense of accomplishment.
