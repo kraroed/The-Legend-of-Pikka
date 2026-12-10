@@ -369,3 +369,16 @@ Dungeon mapping will combine an initial navigational reference, automatic mappin
 - **Preserve mystery:** Maps should support navigation without automatically exposing every secret, puzzle solution, or undiscovered area.
 
 The goal is to make dungeon navigation understandable and convenient while preserving the satisfaction of discovering hidden spaces.
+
+
+## 32. Dungeon Puzzle Design
+
+Dungeon puzzles will combine traditional interactive mechanics, environmental systems, and creative uses of Knot's abilities. The mix should provide variety while making each dungeon's puzzles feel connected to its setting.
+
+- **Traditional mechanics:** Switches, movable blocks, pressure plates, keys, doors, and other readable interactions establish familiar puzzle language and help players learn core concepts.
+- **Environmental interactions:** Water flow, light, wind, plants, moving platforms, and other natural or mechanical elements can create puzzles tied to each dungeon's identity.
+- **Knot's abilities:** His tools and abilities should interact creatively with dungeon mechanisms and environmental elements. Abilities should remain useful beyond combat and meaningfully expand how players approach problems.
+- **Progressive complexity:** Puzzles should introduce concepts clearly, then build toward layered and multi-stage challenges that combine previously learned ideas.
+- **Fair experimentation:** Players should have enough visual and contextual information to understand what can be interacted with and learn from testing possible solutions. Avoid arbitrary solutions that depend on guessing.
+
+The overall puzzle experience should reward observation, experimentation, and understanding of the environment while giving Knot's growing abilities a central role in exploration and progression.
