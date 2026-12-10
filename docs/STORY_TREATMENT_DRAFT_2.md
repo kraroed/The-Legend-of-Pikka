@@ -2319,3 +2319,10 @@ Knot's illustrated world-map marker may change to reflect meaningful activities,
 The marker must remain recognizably Knot across its variations and continue to function clearly as the player's position indicator. Exact activity categories, poses, expressions, and visual treatments remain open for later design.
 
 - **8.03:** Approved context-based variations to Knot's world-map marker for meaningful activities, while keeping him recognizable.
+
+
+## 3.54 Facing direction on Knot's world-map marker — APPROVED DIRECTION
+
+Knot's world-map marker does not communicate or track the direction he is facing. Its purpose is to show his current location and, where applicable, meaningful contextual activity rather than provide a compass-like facing cue. This keeps the illustrated map visually clean and avoids adding directional detail that is not needed to understand his position.
+
+- **8.04:** Approved no facing-direction indicator for Knot's world-map marker.
