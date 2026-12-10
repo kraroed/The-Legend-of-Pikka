@@ -579,3 +579,19 @@ Dungeon progress should be communicated through complementary visual, navigation
 - **Consistent communication:** Important changes receive clear feedback appropriate to their scale, while small discoveries can remain subtle and reward attentive observation.
 
 The goal is to keep dungeon exploration understandable without removing the pleasure of interpreting clues, remembering discoveries, and figuring out what to do next.
+
+
+## 47. Dungeon Music and Sound Design
+
+Dungeon audio should combine distinctive musical identities, atmospheric environmental soundscapes, and dynamic responses to Knot's actions. Sound should strengthen each dungeon's identity, support gameplay readability, and contribute to storytelling without overwhelming exploration.
+
+- **Unique musical identity:** Each dungeon should have music reflecting its region, history, atmosphere, and inhabitants. Musical palettes and motifs can distinguish locations while fitting the broader sound of the Greenwood.
+- **Environmental audio:** Water, wind, roots, machinery, wildlife, distant activity, and architectural echoes help make each dungeon feel like a real place with its own acoustic character.
+- **Dynamic music:** Music may shift in response to danger, enemy encounters, puzzle progress, discoveries, environmental transformations, and other meaningful gameplay events.
+- **Boss encounters:** Bosses should receive distinctive musical treatments. Sound cues can reinforce their identity and communicate important attacks, phase changes, or opportunities for Knot to respond.
+- **Discovery moments:** Significant revelations, hidden rooms, activated mechanisms, and major restorations can receive carefully chosen musical or sound feedback appropriate to their importance.
+- **Space for quiet:** Calm exploration should have room to breathe. Not every action or small discovery needs a musical flourish; silence and subtle ambience can be equally expressive.
+- **Gameplay clarity:** Important audio cues should be recognizable and consistent enough to help players understand relevant events without making sound the only way essential information is communicated.
+
+Dungeon sound should be an integral part of atmosphere, storytelling, and gameplay—not merely background decoration.
+
