@@ -61,6 +61,7 @@ As planning progresses, this document or linked design documents should track:
 | World structure | Structured Zelda-style main adventure within a large interconnected world, with exploration freedom, optional routes, secrets, shortcuts, ability-driven access, and meaningful revisits. | Approved |
 | World geography | Natural geography forms the foundation; settlements, roads, ruins, and ancient civilizations give the land history; the Heartroot network connects places through underground roots, springs, groves, and forgotten passages. | Approved |
 | Exploration experience | A varied combination of intimate, secret-filled areas; expansive landscapes that invite longer journeys; and layered above-ground/underground spaces interconnected by caves, ancient structures, and Heartroot passages. The balance may vary by region. | Approved |
+| Regional connections | Natural routes (roads, trails, bridges, passes, rivers) provide everyday travel; ancient infrastructure reveals forgotten connections; rare Heartroot passages and groves offer special discoveries and shortcuts. | Approved |
 
 ## 6. Open design work
 
@@ -85,3 +86,13 @@ Exploration across the Greenwood will combine three complementary spatial experi
 - **Layered and interconnected spaces:** caves, underground chambers, ancient structures, and Heartroot passages add vertical and subterranean depth and can connect otherwise distant places.
 
 The balance will vary by region to keep the world from feeling uniform. These principles guide the feel and structure of exploration; they do not yet determine specific region layouts or dimensions.
+
+## 9. Approved regional connection principles
+
+Regions will connect through a layered travel network:
+
+- **Natural routes:** roads, woodland trails, bridges, mountain passes, and rivers provide the ordinary, visible ways inhabitants travel between places.
+- **Ancient routes:** forgotten tunnels, ruins, underground waterways, and abandoned transportation systems preserve older connections that Knot can uncover.
+- **Heartroot routes:** rare passages through ancient roots and groves create special discoveries and shortcuts between locations that may otherwise be far apart.
+
+The layers should complement one another. Natural routes establish geographic readability; ancient routes reward investigation; Heartroot routes feel unusual and significant rather than replacing ordinary travel. Specific routes, access conditions, and destinations remain open for later mapping.
