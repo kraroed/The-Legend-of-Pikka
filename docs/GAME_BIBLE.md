@@ -1770,3 +1770,10 @@ Knot's illustrated position marker may reflect meaningful activities, including 
 Exact activity categories, poses, expressions, and visual treatments remain undecided.
 
 | 8.03 | 2026-12-09 | Approved context-based variations to Knot's world-map marker for meaningful activities, while keeping him recognizable. |
+
+
+## 2.102 Facing direction on Knot's world-map marker — CANON DIRECTION
+
+Knot's illustrated world-map marker communicates his location and may reflect meaningful contextual activity, but it does not show or track which direction he is facing. No facing-direction indicator is needed; the map should remain visually clean and focused on clear position information.
+
+| 8.04 | 2026-12-09 | Approved no facing-direction indicator for Knot's world-map marker. |
