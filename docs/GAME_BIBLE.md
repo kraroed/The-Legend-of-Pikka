@@ -1648,3 +1648,15 @@ The world map is the approved primary method for longer-distance post-game trave
 - **Character continuity:** Knot remains the brown-furred anthropomorphic squirrel hero with expressive eyes, pointed ears, large curled cream-tipped tail, reddish-copper tunic and matching cap, dark belt with gold buckle, boots, and wooden sword. Copper remains the canonical clothing palette; alternate equipment colorways visible in the concept are exploratory only and do not change canon.
 - **Production status:** Concept reference only. Not approved as a runtime atlas. Before integration, redraw/reconstruct selected poses as a consistent transparent sprite atlas; define exact frame bounds, facing-direction order, animation frame counts, pivot/foot anchors, and timing; verify silhouettes and equipment consistency at gameplay scale.
 - **Next production milestone:** Build and review a dedicated Knot set for four-direction idle, walk cycles, and wooden-sword attacks. Preserve this original concept unchanged and create derived production versions as separately versioned assets.
+
+
+## Visual asset record — ART-KNOT-004
+
+- **Name:** Knot Four-Direction Animation Sheet v02.
+- **Source:** Generated 1024×1536 RGBA PNG. The file has an alpha channel with transparent background pixels; the brown appearance in some previews is not a solid background layer.
+- **Archive status:** Original PNG preserved in the ChatGPT Library at `/The Legend of Pikka/Rendered Artwork/Knot Four-Direction Animation Sheet v02.png`. A binary copy in this GitHub repository is still outstanding; do not describe it as repository-archived until the PNG itself is committed under `assets/rendered/characters/`.
+- **Layout:** 4 columns × 12 rows. Rows 1–4 are idle poses (front, left, right, rear); rows 5–8 are walking poses in the same direction order; rows 9–12 are wooden-sword attack poses in the same direction order. Each row is intended as a four-frame sequence.
+- **Visual role:** Focused production-reference atlas to guide Knot's core directional movement and combat animation. It supersedes neither the original ART-KNOT-003 concept nor the established character canon.
+- **Character continuity:** Preserve Knot's brown fur, expressive eyes, pointed ears, large curled cream-tipped tail, reddish-copper tunic and matching cap, dark belt with gold buckle, boots, and wooden sword. Copper remains the canonical clothing palette.
+- **Production status:** Better scoped for frame extraction than ART-KNOT-003, but still a generated concept—not yet approved as a runtime atlas. Before integration, inspect frame boundaries and per-row continuity, normalize frame cells and foot pivots, verify left/right facing against movement, test alpha edges, and confirm attack timing at gameplay scale. Do not connect it to the game until those checks pass.
+- **Next production milestone:** Validate and prepare a derived runtime atlas with fixed frame dimensions, row metadata, animation timing, and a small in-browser preview/test harness. Keep this original PNG unchanged and version any derived output separately.
