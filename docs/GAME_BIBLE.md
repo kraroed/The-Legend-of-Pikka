@@ -1707,3 +1707,12 @@ The post-game world map supports convenient fast travel to destinations the play
 Fast travel is for revisiting discovered destinations; it does not reveal or unlock unknown locations by itself. Exact animation design, duration, transition behavior, and any additional eligibility rules remain undecided.
 
 | 7.96 | 2026-12-09 | Approved fast travel to previously discovered destinations with a short illustrated journey sequence featuring Knot. |
+
+
+## 2.95 Fast-travel destination eligibility — CANON DIRECTION
+
+Fast travel is generally available to discovered locations that are established as safe arrival points. Selected destinations require relevant story progress, completed restoration, or other meaningful preparation before becoming eligible for fast travel. Eligibility requirements should be grounded in each location's actual condition and the player's progress, not arbitrary restrictions.
+
+Fast travel must not bypass important adventure progression or allow Knot to arrive in places that are not yet safe or accessible. Exact destination categories, unlock conditions, and map communication of eligibility remain undecided.
+
+| 7.97 | 2026-12-09 | Approved safe discovered destinations as the general fast-travel rule, with selected destinations gated by story progress, restoration, or preparation. |
