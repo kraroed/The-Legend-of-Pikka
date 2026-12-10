@@ -1637,3 +1637,14 @@ The post-game hub provides a world map that allows players to travel convenientl
 The world map is the approved primary method for longer-distance post-game travel from the hub. Its visual design, interaction model, destination eligibility rules, travel restrictions, and any costs have not yet been determined.
 
 | 7.91 | 2026-12-09 | Approved a world map in the post-game hub for convenient travel to previously discovered Greenwood locations. |
+
+
+## Visual asset record — ART-KNOT-003
+
+- **Name:** Knot Animation Concept Sheet v01.
+- **Source:** Generated concept image, 1536×1024 RGBA PNG; the source contains transparency (alpha channel).
+- **Archive status:** Original PNG preserved in the ChatGPT Library at `/The Legend of Pikka/Rendered Artwork/Knot Animation Concept Sheet v01(1).png`. A binary copy in this GitHub repository is still outstanding; do not describe it as repository-archived until the PNG itself is committed under `assets/rendered/characters/`.
+- **Visual role:** Expanded concept reference for Knot's four-direction walking and idle poses, sword attacks, hurt, jump, item use, celebration, defeat, expressions, turnaround views, and equipment motifs.
+- **Character continuity:** Knot remains the brown-furred anthropomorphic squirrel hero with expressive eyes, pointed ears, large curled cream-tipped tail, reddish-copper tunic and matching cap, dark belt with gold buckle, boots, and wooden sword. Copper remains the canonical clothing palette; alternate equipment colorways visible in the concept are exploratory only and do not change canon.
+- **Production status:** Concept reference only. Not approved as a runtime atlas. Before integration, redraw/reconstruct selected poses as a consistent transparent sprite atlas; define exact frame bounds, facing-direction order, animation frame counts, pivot/foot anchors, and timing; verify silhouettes and equipment consistency at gameplay scale.
+- **Next production milestone:** Build and review a dedicated Knot set for four-direction idle, walk cycles, and wooden-sword attacks. Preserve this original concept unchanged and create derived production versions as separately versioned assets.
