@@ -790,3 +790,18 @@ Puzzle guidance will prioritize environmental discovery and player observation w
 - **Consistency and accessibility:** Present hints clearly and in a way that does not rely exclusively on color, sound, or a single sensory cue. Exact hint thresholds, wording, and interface behavior remain open for later design and testing.
 
 The goal is to prevent unnecessary frustration while preserving curiosity, experimentation, and the satisfaction of solving puzzles.
+
+
+## 61. Optional Quest Variety and World Impact
+
+Optional quests will combine short activities, longer character-driven storylines, exploration discoveries, and meaningful community and environmental restoration.
+
+- **Short side quests:** Include approachable tasks with clear goals and satisfying rewards. These can introduce local characters, reveal small details about a place, or provide useful supplies and opportunities.
+- **Character storylines:** Offer multi-stage quests that develop relationships, reveal personal histories, and allow residents' circumstances to change through Knot's involvement.
+- **World-building quests:** Let Knot help restore communities, environments, waterways, structures, and forgotten places. Show meaningful results in the world when appropriate.
+- **Exploration discoveries:** Connect some quests to hidden locations, unusual inhabitants, historical clues, and discoveries found through curiosity rather than only through explicit requests.
+- **Connected questlines:** Some optional quests may build on one another, involve several characters or communities, or reveal different perspectives on a shared issue. They should remain understandable when encountered in a different order where practical.
+- **Lasting consequences:** Appropriate quests can unlock services, routes, activities, relationships, or visible improvements that persist when Knot revisits a location.
+- **Main-adventure balance:** Optional content enriches the Greenwood and Knot's relationships without making completion of the central adventure depend on finishing every side quest. Knot remains the central playable hero and the focus of gameplay.
+
+Quest lengths, reward values, tracking behavior, and the exact number of questlines remain open for detailed content and progression design.
