@@ -1680,3 +1680,12 @@ The world map presents Greenwood's general geography while preserving the myster
 The map represents Knot's growing knowledge of Greenwood rather than providing an omniscient view from the beginning. It should support orientation and convenient revisiting while preserving the reward of exploration. Exact visual treatment of unknown regions, discovery triggers, and the information revealed remain undecided.
 
 | 7.93 | 2026-12-09 | Approved general geography with mysterious unexplored regions and gradual map revelations through Knot's discoveries. |
+
+
+## 2.92 World map location markers and annotations — CANON DIRECTION
+
+Discovered destinations use a layered visual language: attractive illustrated icons provide character and distinguish locations; simple recognizable symbols support quick reading; and occasional handwritten notes or small sketches from Knot give the map a personal adventure-journal quality.
+
+The combination must remain clear and uncluttered, with navigation information easy to identify. Exact icon designs, symbol meanings, handwriting treatment, annotation triggers, and the selection of discoveries that receive notes remain undecided.
+
+| 7.94 | 2026-12-09 | Approved illustrated location icons with clear supporting symbols and occasional handwritten notes or sketches from Knot. |
