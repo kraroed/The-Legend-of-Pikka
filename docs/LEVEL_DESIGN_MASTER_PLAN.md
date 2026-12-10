@@ -62,6 +62,7 @@ As planning progresses, this document or linked design documents should track:
 | World geography | Natural geography forms the foundation; settlements, roads, ruins, and ancient civilizations give the land history; the Heartroot network connects places through underground roots, springs, groves, and forgotten passages. | Approved |
 | Exploration experience | A varied combination of intimate, secret-filled areas; expansive landscapes that invite longer journeys; and layered above-ground/underground spaces interconnected by caves, ancient structures, and Heartroot passages. The balance may vary by region. | Approved |
 | Regional connections | Natural routes (roads, trails, bridges, passes, rivers) provide everyday travel; ancient infrastructure reveals forgotten connections; rare Heartroot passages and groves offer special discoveries and shortcuts. | Approved |
+| World-map discovery | Knot begins with a useful basic regional map; exploration reveals new areas and landmarks; historical map fragments uncover forgotten places and routes; Heartroot discoveries reveal deeper connections. | Approved |
 
 ## 6. Open design work
 
@@ -96,3 +97,14 @@ Regions will connect through a layered travel network:
 - **Heartroot routes:** rare passages through ancient roots and groves create special discoveries and shortcuts between locations that may otherwise be far apart.
 
 The layers should complement one another. Natural routes establish geographic readability; ancient routes reward investigation; Heartroot routes feel unusual and significant rather than replacing ordinary travel. Specific routes, access conditions, and destinations remain open for later mapping.
+
+## 10. Approved world-map discovery principles
+
+The world map will be revealed progressively through a combination of practical orientation, exploration, and historical discovery:
+
+- **Basic starting map:** Knot begins with a limited but useful map of known surroundings and major established landmarks, so the player has orientation without seeing the entire world.
+- **Exploration reveals geography:** New areas, settlements, paths, and landmarks are added as Knot encounters and explores them.
+- **Historical map fragments:** Recovered documents and old maps can reveal forgotten roads, abandoned places, and routes no longer present in modern knowledge.
+- **Heartroot discoveries:** As Knot uncovers the ancient network, deeper connections can become visible on the map.
+
+The map serves both as a navigation aid and as a record of Knot's discoveries. It should preserve meaningful mysteries rather than disclose every secret in advance. The exact map interface, fragment format, and reveal conditions remain to be designed.
