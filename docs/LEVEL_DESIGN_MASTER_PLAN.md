@@ -925,3 +925,18 @@ Crafting will be a useful supporting system in Knot's adventure, combining acces
 - **Progression balance:** Crafted items should provide useful choices without making exploration rewards, merchants, or major progression rewards feel redundant.
 
 Exact recipes, material categories, crafting locations, upgrade costs, and interface behavior remain open for detailed item and economy design.
+
+
+## 70. Resource Gathering and Material Discovery
+
+Resource gathering will combine convenient collection of common materials with more specialized activities for rare and valuable resources.
+
+- **Common materials:** Make ordinary resources easy to collect during exploration, without repeatedly interrupting movement or requiring unnecessary interactions.
+- **Interactive gathering:** Let Knot perform appropriate actions such as harvesting plants, collecting wood, and gathering natural materials from the environment.
+- **Specialized resources:** Some materials require particular tools, abilities, techniques, or preparation, giving Knot's equipment and progression additional purpose.
+- **Observation and discovery:** Rare resources may be found in unusual environments, concealed locations, or through careful observation and experimentation.
+- **Natural integration:** Gathering should complement exploration, puzzles, quests, crafting, and environmental restoration rather than becoming repetitive busywork.
+- **Fair availability:** Important crafting and progression materials should have understandable sources and should not depend on excessively rare random drops or compulsory grinding.
+- **World consistency:** Resource availability should reflect regional environments, seasons, restoration, and local ecology where appropriate. Gathering should not undermine the Greenwood's recovery or encourage indiscriminate damage to healthy habitats.
+
+Exact material types, gathering interactions, tool requirements, and resource rates remain open for detailed item, ecology, and economy design.
