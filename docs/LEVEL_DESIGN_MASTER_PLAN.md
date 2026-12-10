@@ -239,3 +239,16 @@ Exploration will use a deliberate rhythm that combines peaceful travel, occasion
 - **Memorable discoveries:** important landmarks, secrets, and story moments should have enough space around them to feel significant rather than being crowded by unrelated activity.
 
 Different regions should establish different encounter rhythms. For example, woodland paths may emphasize discovery, dangerous ruins may concentrate enemies and puzzles, and peaceful settlements may focus on characters and community life. The goal is purposeful encounters balanced with room to breathe. Exact encounter rates and pacing require later level design and playtesting.
+
+
+## 22. Enemy Design and Exploration Encounters
+
+Enemy design will combine recognizable ecology, distinct behavior, combat variety, and occasional environmental or puzzle-oriented encounters. Enemies should feel like inhabitants of the Greenwood rather than interchangeable obstacles.
+
+- **Habitats and territories:** Species should have recognizable environments and places where they naturally appear. Their presence should make sense in relation to regional terrain and conditions.
+- **Distinct behavior:** Enemies should have characteristic movement, awareness, reactions, and interactions with the environment. Encounters should reward observing those behaviors.
+- **Combat variety:** Different species and situations should call for different tactics. A single attack pattern or strategy should not solve every encounter.
+- **Environmental interaction:** Some encounters should invite Knot to use terrain, objects, hazards, or other environmental features creatively.
+- **Puzzle-oriented encounters:** Selected enemies or situations should be solvable through observation, experimentation, and Knot's abilities rather than simply defeating every creature.
+
+The balance between combat, environmental interaction, and puzzle-solving should vary by species, location, and encounter purpose. These principles support a believable ecosystem and make exploration more varied while keeping Knot at the center of gameplay.
