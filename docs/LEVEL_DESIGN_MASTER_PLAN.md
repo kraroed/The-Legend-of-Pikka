@@ -674,3 +674,18 @@ Major dungeon rewards should create lasting gameplay progression for Knot while 
 
 The goal is to make Knot's growth tangible and ensure major abilities remain useful beyond the dungeon where they are discovered, while keeping temporary puzzle mechanics purposeful and distinct from permanent progression.
 
+
+
+## 53. Knot's Inventory Organization and Item Access
+
+Knot's inventory should support a growing collection of tools and equipment without interrupting exploration or making item management cumbersome.
+
+- **Organized categories:** Keep tools, equipment, collectibles, and quest items in clearly separated categories so players can find what they need.
+- **Quick access:** Frequently used tools and abilities can be assigned to convenient quick-access slots, allowing players to use them during exploration and combat with minimal interruption.
+- **Context-sensitive interactions:** Where appropriate, the game can recognize compatible tools and interactive objects, reducing unnecessary menu navigation while preserving player choice when multiple actions are possible.
+- **Equipment upgrades:** Improved equipment and abilities should be clearly identified, and their effects should be understandable before players equip or use them.
+- **Quest-item organization:** Important story objects, records, and collected evidence should remain organized separately from everyday gameplay tools.
+- **Simple navigation:** Inventory controls and presentation should remain readable and comfortable with a controller, with efficient navigation and minimal menu friction.
+- **Player control:** Convenience features should not make consequential choices unexpectedly. Players should retain clear control over equipment selection and important item use.
+
+The goal is to preserve satisfying tool-based Zelda-style gameplay while keeping inventory management intuitive, accessible, and unobtrusive.
