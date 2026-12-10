@@ -1725,3 +1725,12 @@ World-map destinations remain visible even when fast travel to them is unavailab
 The presentation should clarify requirements without unnecessarily revealing discoveries or removing appropriate mystery. Exact icons, wording, and hint presentation remain undecided.
 
 | 7.98 | 2026-12-09 | Approved visible unavailable destinations with clear fast-travel status, concise explanation, and optional unlock hint. |
+
+
+## 2.97 Fast-travel costs and requirements — CANON DIRECTION
+
+Fast travel between established safe destinations is free and does not consume currency or a dedicated resource. Special or unusually distant journeys may carry meaningful requirements when those requirements are grounded in story progression, Heartroot conditions, or preparation in the world. These should not become routine travel taxes.
+
+Specific exceptional journeys and their requirements remain undecided.
+
+| 7.99 | 2026-12-09 | Approved free fast travel between established safe destinations, with meaningful story- or world-based requirements reserved for exceptional journeys. |
