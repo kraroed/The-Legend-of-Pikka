@@ -108,3 +108,16 @@ The world map will be revealed progressively through a combination of practical 
 - **Heartroot discoveries:** As Knot uncovers the ancient network, deeper connections can become visible on the map.
 
 The map serves both as a navigation aid and as a record of Knot's discoveries. It should preserve meaningful mysteries rather than disclose every secret in advance. The exact map interface, fragment format, and reveal conditions remain to be designed.
+
+
+## 11. Approved exploration reward principles
+
+Exploration rewards will offer several different kinds of value, so discovery remains worthwhile even when it does not directly increase Knot's combat strength:
+
+- **Useful equipment:** tools, upgrades, and abilities that expand Knot's capabilities and may open new gameplay opportunities.
+- **Meaningful discoveries:** lore, history, hidden places, and clues that deepen understanding of the Greenwood and its mysteries.
+- **Collectibles:** treasures and special finds that reward thorough exploration and may contribute to collections or other reward systems.
+- **Character interactions:** optional encounters, personal stories, and opportunities to help the inhabitants of the world.
+- **Secrets:** concealed routes, unusual locations, and surprises that reward observant and curious players.
+
+Rewards should vary in purpose and significance. Some should affect gameplay, some should enrich the story or world, and others should make exploration memorable in their own right. Not every discovery needs to provide a combat advantage. Specific reward types, quantities, and progression systems remain open for later design.
