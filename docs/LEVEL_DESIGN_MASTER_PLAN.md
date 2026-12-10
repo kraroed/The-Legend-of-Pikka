@@ -449,3 +449,17 @@ Dungeon interiors will respond to Knot's actions through mechanical changes, env
 - **Readable feedback:** Visual, audio, and environmental cues should help players recognize what changed and understand the relationship between their actions and the result.
 
 Dungeons should feel like functioning ancient systems with histories and connections to the Greenwood, not collections of isolated rooms.
+
+
+## 38. Dungeon Storytelling and Historical Discovery
+
+Dungeon storytelling will combine environmental clues, character interactions, and discoverable historical records. Players should gradually piece together each location's history rather than receive one complete explanation from a single source.
+
+- **Environmental storytelling:** Murals, inscriptions, architecture, abandoned objects, mechanisms, and visual details can reveal clues about former inhabitants, beliefs, events, and changes over time.
+- **Character interactions:** Guardians, spirits, and other relevant characters may share memories, interpretations, warnings, or knowledge connected to a dungeon. Their perspectives should reflect what they could reasonably know.
+- **Historical records:** Journals, tablets, artifacts, and documents can preserve information from earlier civilizations, including incomplete or conflicting accounts.
+- **Multiple perspectives:** Sources may support one another, contradict one another, or preserve only fragments of the truth. No single source needs to explain the entire history.
+- **Player discovery:** Knot's exploration allows players to compare clues and form a deeper understanding at their own pace. Essential gameplay comprehension should remain clear even when optional historical mysteries are unresolved.
+- **Connection to the wider story:** Dungeon histories should enrich the Greenwood, Heartroot, regional communities, and the central conflict without displacing Knot as the main playable hero.
+
+This approach reinforces the larger story's view that history is complicated, memories are incomplete, and understanding comes from comparing different perspectives.
