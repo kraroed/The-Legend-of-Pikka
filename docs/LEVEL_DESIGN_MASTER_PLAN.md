@@ -316,3 +316,16 @@ Boss encounters will combine multi-stage combat, environmental problem-solving, 
 - **Fair discovery:** Important attack cues, environmental clues, and opportunities to respond should be readable. Players should be able to learn, experiment, and improve.
 
 The intended experience is a memorable Zelda-style encounter in which combat, exploration knowledge, and understanding of the world come together.
+
+
+## 28. Boss Weakness Discovery
+
+Players will discover boss weaknesses through a combination of visual communication, behavioral observation, environmental experimentation, and clues found through exploration. The process should reward curiosity and learning without relying on obscure trial and error.
+
+- **Visual clues:** Animations, markings, exposed areas, changes in appearance, and other readable visual details may suggest vulnerabilities or indicate when an opportunity is available.
+- **Behavioral observation:** Studying movement, attack patterns, defensive habits, and recovery periods can reveal openings and useful timing.
+- **Environmental experimentation:** Players can test how arena objects, mechanisms, hazards, and Knot's abilities affect the boss or change the encounter.
+- **Exploration discoveries:** Clues found elsewhere in a dungeon or surrounding region may provide context about a boss, its history, or an effective approach.
+- **Varied clarity:** Some weaknesses should be easier to recognize, while others reward closer observation and experimentation. Difficulty should come from understanding and execution, not arbitrary hidden rules.
+
+Boss encounters should communicate enough for players to form and test hypotheses, making victory feel earned through attention, exploration, and mastery.
