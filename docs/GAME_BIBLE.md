@@ -1660,3 +1660,14 @@ The world map is the approved primary method for longer-distance post-game trave
 - **Character continuity:** Preserve Knot's brown fur, expressive eyes, pointed ears, large curled cream-tipped tail, reddish-copper tunic and matching cap, dark belt with gold buckle, boots, and wooden sword. Copper remains the canonical clothing palette.
 - **Production status:** Better scoped for frame extraction than ART-KNOT-003, but still a generated concept—not yet approved as a runtime atlas. Inspection confirms transparent background pixels, but some character artwork touches or crosses the nominal 256×128 cell boundaries. The visual 4×12 arrangement is therefore not safe for direct frame slicing. Reconstruct or re-space the selected poses into isolated, consistently bounded frames; normalize foot pivots, verify left/right facing against movement, test alpha edges, and confirm attack timing at gameplay scale. Do not connect it to the game until those checks pass.
 - **Next production milestone:** Validate and prepare a derived runtime atlas with fixed frame dimensions, row metadata, animation timing, and a small in-browser preview/test harness. Keep this original PNG unchanged and version any derived output separately.
+
+
+## 2.90 Post-game world map presentation — CANON DIRECTION
+
+The post-game hub's world map combines a traditional illustrated fantasy-map presentation with subtle magical details connected to Heartroot and personal discoveries recorded by Knot. Greenwood's forests, rivers, settlements, landmarks, and known destinations should be presented clearly and invitingly.
+
+Heartroot's visual presence should be atmospheric and restrained, reinforcing the living connection between regions without compromising map readability. Knot's discoveries should give the map a personal adventure-journal quality, reflecting meaningful places and findings as his knowledge of Greenwood grows. The map remains a functional navigation aid, not merely decorative artwork.
+
+Exact illustration style, symbols, annotations, discovery-update behavior, and travel presentation remain undecided.
+
+| 7.92 | 2026-12-09 | Approved a traditional illustrated world map enhanced by subtle Heartroot magic and Knot's personal discoveries. |
