@@ -264,3 +264,16 @@ Enemy difficulty will combine adventure progression, regional danger identity, a
 - **Fair communication:** Enemy actions and escalating encounter demands should remain readable enough for players to learn from mistakes and improve.
 
 The overall curve should reward exploration and growing player skill while preserving meaningful differences between regions. Difficulty should not be expressed solely through enemies with larger health bars.
+
+
+## 24. Enemy Relationships and Ecosystem Behavior
+
+Enemy behavior will combine individual instincts, coordinated group activity, and natural interactions among different species so the Greenwood feels alive beyond Knot's direct involvement.
+
+- **Individual behavior:** Creatures retain recognizable instincts, routines, territorial responses, and reactions to Knot.
+- **Group behavior:** Some species may patrol together, coordinate attacks, protect one another, communicate warnings, or respond to nearby allies.
+- **Interactions between species:** Different creatures may compete for resources, avoid one another, defend territory, or react differently to shared environmental conditions.
+- **Environmental influence:** Changes to habitats and regional conditions may affect where creatures gather and how they behave.
+- **Player opportunities:** These interactions can give Knot opportunities to observe, avoid, distract, or creatively influence encounters instead of always fighting.
+
+Not every creature needs elaborate simulation. Interactions should be purposeful, readable, and appropriate to each species and location, supporting a believable ecosystem without obscuring gameplay.
