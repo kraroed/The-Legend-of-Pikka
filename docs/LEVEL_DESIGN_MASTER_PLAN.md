@@ -705,3 +705,18 @@ Knot's health and recovery should combine familiar Zelda-style progression with 
 
 Recovery should reinforce the relationship between Knot, the communities he helps, and the natural world, while keeping player decisions about risk and preparation meaningful.
 
+
+
+## 55. Knot's Defeat, Checkpoints, and Recovery
+
+Knot's defeat system should balance meaningful consequences with respect for the player's time. Failure should encourage learning and another attempt rather than make players regret exploring the Greenwood.
+
+- **Checkpoint recovery:** Ordinary defeats return Knot to a recent checkpoint or suitable safe location, chosen to avoid unnecessary repetition.
+- **Modest penalties:** Defeat may involve a carefully balanced loss of some consumable resources, but should not erase substantial progress or create a punishing recovery loop.
+- **Protected milestones:** Important discoveries, completed dungeon objectives, collected key items, and major story milestones should remain preserved after defeat.
+- **Special story encounters:** Certain major encounters may use unique recovery sequences when those sequences serve the narrative and remain fair to the player.
+- **Encouraging experimentation:** Players should feel comfortable trying new abilities, exploring dangerous places, and learning enemy patterns without fearing excessive punishment.
+- **Clear expectations:** Checkpoint behavior and any defeat penalties should be communicated clearly, so players understand what is at stake before taking risks.
+
+The system should make danger and combat meaningful while keeping recovery fair, predictable, and supportive of exploration.
+
