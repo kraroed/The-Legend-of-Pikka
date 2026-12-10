@@ -1698,3 +1698,12 @@ The world map displays clear markers for important active quests and objectives.
 The map and journal are complementary: the map communicates location and supports travel, while the journal offers optional remembered context. The system should remain helpful without turning exploration into a checklist. Exact marker hierarchy, journal structure, hint treatment, and filtering controls remain undecided.
 
 | 7.95 | 2026-12-09 | Approved important quest markers, optional journal details, and subtle hints for side activities on the world map. |
+
+
+## 2.94 Post-game world map fast travel — CANON DIRECTION
+
+The post-game world map supports convenient fast travel to destinations the player has previously discovered. Selecting a known destination triggers a short illustrated travel sequence showing Knot journeying across Greenwood before arriving, preserving a sense of adventure rather than using an abrupt teleport transition.
+
+Fast travel is for revisiting discovered destinations; it does not reveal or unlock unknown locations by itself. Exact animation design, duration, transition behavior, and any additional eligibility rules remain undecided.
+
+| 7.96 | 2026-12-09 | Approved fast travel to previously discovered destinations with a short illustrated journey sequence featuring Knot. |
