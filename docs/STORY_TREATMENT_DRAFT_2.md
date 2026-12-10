@@ -2220,3 +2220,12 @@ Heartroot details add a restrained sense of living magic and connection across t
 The precise illustration style, symbols, annotation system, discovery updates, and presentation of travel destinations remain open for later design.
 
 - **7.92:** Approved a traditional illustrated world map enhanced by subtle Heartroot magic and Knot's personal discoveries.
+
+
+## 3.43 World map exploration and discovery — APPROVED DIRECTION
+
+The world map balances useful geographic orientation with the mystery of unexplored places. It shows the broad geography of Greenwood while representing unknown regions in an obscured, incomplete, or otherwise mysterious way. As Knot explores and makes meaningful discoveries, the map gradually reveals important landmarks, local details, and useful information.
+
+This gradual revelation makes the map a record of Knot's growing knowledge rather than an omniscient guide. It should help players understand the wider world without removing the satisfaction of finding places and details for themselves. The exact fog, obscuring treatment, discovery triggers, and information revealed at each stage remain open for later design.
+
+- **7.93:** Approved a combination of general geographic visibility, mysterious unexplored regions, and gradual revelation of landmarks and details through Knot's discoveries.
