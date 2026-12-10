@@ -658,3 +658,19 @@ Completed dungeons should remain meaningful places that Knot can revisit as his 
 
 Dungeons should feel like enduring parts of the living Greenwood rather than disposable levels that lose their purpose after completion.
 
+
+
+## 52. Dungeon Items, Permanent Abilities, and Equipment Progression
+
+Major dungeon rewards should create lasting gameplay progression for Knot while allowing specialized temporary objects and mechanisms to support unique dungeon challenges.
+
+- **Permanent abilities:** Major dungeon rewards become permanent additions to Knot's toolkit, expanding his capabilities as the adventure progresses.
+- **Wider-world usefulness:** New tools and abilities should have meaningful applications throughout the Greenwood, including exploration, puzzles, combat, traversal, and environmental interactions.
+- **Optional upgrades:** Some abilities or equipment can be improved through optional discoveries, challenges, and exploration, rewarding players who engage deeply with the world.
+- **Creative applications:** Abilities should encourage experimentation and may have useful or surprising applications beyond their original intended purpose.
+- **Temporary dungeon objects:** Specialized objects, borrowed tools, and environmental mechanisms can support unique puzzles without unnecessarily cluttering Knot's permanent inventory.
+- **Meaningful progression and revisits:** New abilities should open possibilities in previously visited areas as well as future locations, making world exploration evolve alongside Knot's growing capabilities.
+- **Clear player understanding:** The game should communicate what a new ability does and provide safe, understandable opportunities to learn its core uses before relying on more complex combinations.
+
+The goal is to make Knot's growth tangible and ensure major abilities remain useful beyond the dungeon where they are discovered, while keeping temporary puzzle mechanics purposeful and distinct from permanent progression.
+
