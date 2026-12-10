@@ -2209,3 +2209,14 @@ Players use a world map from the post-game hub to travel conveniently to locatio
 This is the approved primary access method for longer journeys from the hub. The map's visual presentation, exact interaction, travel rules, destination eligibility, and any restrictions or costs remain open for later design.
 
 - **7.91:** Approved a world map at the post-game hub for convenient travel to previously discovered locations.
+
+
+## 3.42 Post-game world map presentation — APPROVED DIRECTION
+
+The post-game world map uses a traditional illustrated fantasy-map foundation, enhanced with subtle magical details associated with Heartroot and personal discoveries recorded by Knot. Its geography should remain clear and readable while presenting Greenwood's forests, rivers, settlements, landmarks, and previously discovered destinations in an inviting illustrated style.
+
+Heartroot details add a restrained sense of living magic and connection across the land without overwhelming the map or obscuring useful information. Knot's discoveries make the map feel like part of his own adventure record: meaningful places and findings can be reflected in its presentation as his knowledge of Greenwood grows. The map should feel personal to Knot while remaining a practical navigation tool.
+
+The precise illustration style, symbols, annotation system, discovery updates, and presentation of travel destinations remain open for later design.
+
+- **7.92:** Approved a traditional illustrated world map enhanced by subtle Heartroot magic and Knot's personal discoveries.
