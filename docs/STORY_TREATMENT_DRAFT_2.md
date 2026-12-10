@@ -2310,3 +2310,12 @@ Knot's current position on the world map is primarily represented by a small ill
 This combination keeps the map personal and reinforces that the player is following Knot's journey, while still making it easy to orient oneself across larger or more detailed regions. The illustrated Knot marker should remain the primary visual cue; supporting navigation information is secondary and should be used only where it improves clarity. Exact illustration, scale, animation, indicator design, and contextual variations remain open for later design.
 
 - **8.02:** Approved an illustrated Knot marker as the primary world-map position indicator, supported by subtle directional or positional guidance when useful.
+
+
+## 3.53 Contextual variations for Knot's world-map marker — APPROVED DIRECTION
+
+Knot's illustrated world-map marker may change to reflect meaningful activities, such as exploring, visiting settlements, or investigating discoveries. These contextual variations give the map additional personality and help communicate what Knot is doing without requiring the player to open another interface.
+
+The marker must remain recognizably Knot across its variations and continue to function clearly as the player's position indicator. Exact activity categories, poses, expressions, and visual treatments remain open for later design.
+
+- **8.03:** Approved context-based variations to Knot's world-map marker for meaningful activities, while keeping him recognizable.
