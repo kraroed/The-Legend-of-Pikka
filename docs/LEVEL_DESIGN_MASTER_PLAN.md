@@ -477,3 +477,17 @@ Dungeons will contain a varied mix of inhabitants whose behavior reflects each l
 - **More than combat:** Not every encounter should require fighting. Knot may be able to observe, communicate, help, avoid, or peacefully interact with inhabitants, depending on the situation.
 
 The mix should vary from dungeon to dungeon. Inhabitants should support the location's identity and storytelling while keeping Knot at the center of exploration and gameplay.
+
+
+## 40. Dungeon Connections to the Wider Greenwood
+
+Dungeons will connect to the wider Greenwood at local, regional, and world-spanning levels. They should feel like functioning parts of one interconnected world rather than isolated levels.
+
+- **Local connections:** Dungeon entrances, surrounding terrain, waterways, nearby settlements, wildlife, and regional history should establish meaningful relationships with the places around them.
+- **Heartroot connections:** Some dungeons contain ancient roots, underground springs, groves, or mechanisms that form part of the wider Heartroot network. Their condition may reflect changes elsewhere in the network.
+- **Distant connections:** Hidden passages, ancient routes, underground waterways, mechanisms, and historical evidence may reveal links to faraway regions. These connections should be discovered gradually rather than explained all at once.
+- **Persistent consequences:** Completing or restoring a dungeon may improve its surrounding environment, reopen routes, restore water flow, affect connected places, or reveal new opportunities elsewhere in the Greenwood.
+- **Meaningful discovery:** Knot's exploration should help players understand how seemingly separate regions are connected. The full network and its history remain discoveries that unfold over the adventure.
+- **Coherent cause and effect:** Changes beyond a dungeon should follow understandable relationships established through exploration and storytelling. Large-scale effects should not feel arbitrary.
+
+Dungeon progression therefore contributes to the restoration and understanding of the Greenwood as a whole, while preserving each dungeon's distinct identity and local story.
