@@ -408,3 +408,16 @@ Dungeon difficulty will combine gradual adventure progression, regional variatio
 - **Fair progression:** Main-story challenges should remain learnable and reasonably paced, while optional content can offer greater demands for players seeking mastery.
 
 The intended experience is for players to feel that their own understanding and skill are growing alongside Knot.
+
+
+## 35. Dungeon Themes and Visual Identity
+
+Each dungeon will have a distinct identity shaped by a flexible combination of regional nature, ancient civilizations, elemental influences, and Heartroot magic. Themes should guide both visual presentation and gameplay rather than function as rigid categories.
+
+- **Elemental influences:** Water, fire, ice, earth, wind, and other natural forces may shape a dungeon's atmosphere, hazards, mechanisms, and puzzle language.
+- **Ancient civilizations:** Forgotten temples, abandoned settlements, royal structures, and mysterious machinery can reveal the history and former inhabitants of the Greenwood.
+- **Living environments:** Ancient roots, enchanted groves, underground ecosystems, and Heartroot-connected spaces should make selected dungeons feel alive and responsive.
+- **Blended themes:** A dungeon may combine several influences—for example, an ancient water temple with living roots woven through its mechanisms. The combination should feel coherent and specific to its location.
+- **Visual and mechanical identity:** Architecture, materials, lighting, sound, environmental details, puzzles, hazards, and encounters should reinforce the dungeon's theme and distinguish it from other locations.
+
+Every dungeon should be visually recognizable, mechanically distinctive, and meaningfully connected to its region and history.
