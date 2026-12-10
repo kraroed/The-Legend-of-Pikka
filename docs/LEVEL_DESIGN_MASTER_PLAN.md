@@ -720,3 +720,17 @@ Knot's defeat system should balance meaningful consequences with respect for the
 
 The system should make danger and combat meaningful while keeping recovery fair, predictable, and supportive of exploration.
 
+
+
+## 56. Checkpoint Distribution and Recovery
+
+Checkpoint placement throughout the Greenwood will use a combination of important fixed checkpoints, settlements, restored safe places, and selected dungeon checkpoints.
+
+- **Fixed checkpoints:** Place reliable checkpoints at meaningful points along major adventure routes, especially where they support fair recovery after demanding sections.
+- **Settlements:** Friendly settlements and appropriate shelters can serve as natural places for Knot to recover and prepare.
+- **Restored safe places:** Locations that Knot and local communities restore may become dependable recovery points, reinforcing the lasting value of helping the Greenwood.
+- **Dungeon checkpoints:** Selected checkpoints within dungeons reduce unnecessary repetition while preserving the sense of progression and challenge.
+- **Sensible spacing:** Distribute checkpoints according to route length, encounter difficulty, traversal demands, and the consequences of failure. Avoid long stretches that force players to repeat substantial content.
+- **Progress preservation:** Important discoveries, completed milestones, and meaningful dungeon progress should remain preserved after defeat, consistent with the checkpoint recovery and defeat-system rules.
+
+The checkpoint network should make exploration feel fair and encourage players to take on challenges without making danger meaningless or turning recovery into a repetitive chore. Exact checkpoint locations, activation rules, and any resource costs remain to be defined during detailed level design.
