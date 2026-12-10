@@ -819,3 +819,17 @@ Optional quest rewards will combine practical benefits, meaningful progression, 
 - **Balanced progression:** Optional rewards should enrich Knot's choices and the world without making optional content mandatory for essential main-story progression or creating excessive power gaps.
 
 Exact reward quantities, upgrade values, and quest-specific outcomes remain open for detailed quest and progression balancing.
+
+
+## 63. Quest Tracking, Knot's Journal, and Map Guidance
+
+Quest tracking will combine a practical quest log with Knot's personal journal, useful map indicators, and optional reminders. The system should support players without turning exploration into a checklist.
+
+- **Quest log:** Organize active and completed quests, important objectives, and current progress so players can easily understand what they have undertaken and what remains unresolved.
+- **Knot's journal:** Preserve relevant conversations, sketches, historical clues, discoveries, character stories, and observations. Its presentation should feel like a personal record Knot maintains as he learns about the Greenwood, rather than a generic task list.
+- **Map indicators:** Show relevant quest locations and useful leads when appropriate. Avoid automatically exposing every secret, hidden location, or optional discovery.
+- **Optional reminders:** Let players review or receive gentle reminders about unfinished tasks without constant interruptions or intrusive notifications.
+- **Context and clarity:** Distinguish practical objectives from broader narrative clues and unresolved mysteries. Preserve enough context that players can return to a quest after time away and understand why it matters.
+- **Player-led exploration:** Tracking should support curiosity and independent discovery. Players should not feel compelled to clear every marker or complete every optional task.
+
+The exact journal layout, quest categories, reminder controls, and map-marker behavior remain open for detailed interface design.
