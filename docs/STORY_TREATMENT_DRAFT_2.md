@@ -2256,3 +2256,12 @@ Players can select previously discovered destinations on the post-game world map
 This balances convenient revisiting with the sense of a continuous adventure and gives the illustrated map a role in the game's presentation. Fast travel is limited to destinations Knot has already discovered. The precise sequence artwork, duration, transition behavior, and any additional eligibility rules remain open for later design.
 
 - **7.96:** Approved fast travel between previously discovered destinations, presented with a short illustrated journey sequence featuring Knot.
+
+
+## 3.47 Fast-travel destination eligibility — APPROVED DIRECTION
+
+Fast travel is generally available to discovered destinations that are established as safe places for Knot to arrive. Some destinations require relevant story progress, completed restoration work, or other meaningful preparation before they become eligible travel points. These requirements should reflect the condition and circumstances of each place, rather than functioning as arbitrary barriers.
+
+This approach preserves convenient travel while preventing the map from bypassing important adventure progression or sending Knot into places that are not yet safe or accessible. Exact destination categories, individual unlock conditions, and how eligibility is communicated on the map remain open for later design.
+
+- **7.97:** Approved safe discovered destinations as the general fast-travel rule, with selected destinations gated by story progress, restoration, or meaningful preparation.
