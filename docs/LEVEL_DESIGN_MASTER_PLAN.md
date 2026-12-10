@@ -216,3 +216,14 @@ Exploration atmosphere will combine time-of-day variation, weather, seasonal cha
 - **Regional conditions:** each region should respond in ways that reinforce its identity, allowing forests, mountains, marshes, and settlements to have distinctive environmental character.
 
 These systems should enrich exploration and make revisiting places feel fresh rather than frustrate players. Essential progression and important routes should not become inaccessible solely because of inconvenient random time or weather changes. The exact cycle length, weather frequency, seasonal scope, and gameplay effects remain open for later design and testing.
+
+
+## 20. Approved environmental hazard principles
+
+Environmental hazards will combine straightforward dangers, interactive environmental elements, and more complex challenges that draw on Knot's growing abilities:
+
+- **Simple hazards:** recognizable dangers such as thorn patches, falling rocks, deep water, and unstable ground teach players to read and respond to their surroundings.
+- **Interactive hazards:** Knot can manipulate, redirect, disable, or creatively use environmental dangers to overcome obstacles and solve problems.
+- **Complex environmental challenges:** later encounters can combine movement, timing, abilities, and environmental puzzles to test the player's growing skills.
+
+Hazards should become more sophisticated as Knot progresses, while their visual clues and behavior remain understandable. Challenges should feel fair and learnable rather than relying on surprise damage. Environmental hazards may serve different roles in exploration, puzzles, and combat, not merely obstruct paths. Specific hazard types, damage rules, and regional variations remain open for later design and testing.
