@@ -302,3 +302,17 @@ Enemy return behavior will combine natural population renewal, meaningful persis
 - **Consistency:** Respawning and population changes should respect each species' habitat, regional ecology, and the visible consequences of Knot's actions.
 
 The world should remember meaningful accomplishments while remaining a living place. Restoration should make the Greenwood healthier, not simply emptier of enemies.
+
+
+## 27. Boss Encounter Design
+
+Boss encounters will combine multi-stage combat, environmental problem-solving, Knot's abilities, and meaningful connections to the Greenwood. Each boss should be a distinctive gameplay and storytelling moment rather than simply a stronger version of an ordinary enemy.
+
+- **Multi-stage combat:** Bosses may have distinct phases, attack patterns, and escalating demands. Changes between stages should be understandable and create meaningful opportunities for the player to adapt.
+- **Environmental puzzles:** Arenas should reward observation and interaction with their surroundings. Players may discover ways to use terrain, mechanisms, hazards, or objects to change the encounter.
+- **Knot's abilities:** Boss design should encourage creative use of tools and abilities acquired during the adventure. Abilities should feel useful and integrated rather than included as arbitrary keys.
+- **Story and regional connections:** Each boss should have a meaningful relationship to its location, local history, inhabitants, or the Greenwood's condition. The encounter should help communicate something about that place.
+- **Distinct identity:** Bosses should differ in appearance, behavior, arena, mechanics, and narrative purpose. Their solutions should not all follow the same formula.
+- **Fair discovery:** Important attack cues, environmental clues, and opportunities to respond should be readable. Players should be able to learn, experiment, and improve.
+
+The intended experience is a memorable Zelda-style encounter in which combat, exploration knowledge, and understanding of the world come together.
