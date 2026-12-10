@@ -2265,3 +2265,12 @@ Fast travel is generally available to discovered destinations that are establish
 This approach preserves convenient travel while preventing the map from bypassing important adventure progression or sending Knot into places that are not yet safe or accessible. Exact destination categories, individual unlock conditions, and how eligibility is communicated on the map remain open for later design.
 
 - **7.97:** Approved safe discovered destinations as the general fast-travel rule, with selected destinations gated by story progress, restoration, or meaningful preparation.
+
+
+## 3.48 Communicating fast-travel availability — APPROVED DIRECTION
+
+Destinations remain visible on the world map even when Knot cannot yet fast-travel to them. The map clearly indicates when fast travel is unavailable and gives a concise explanation. Where helpful, it may offer an optional hint about what Knot needs to accomplish before the destination becomes eligible.
+
+This keeps the wider world legible without implying that every visible location is immediately reachable by fast travel. Explanations should be useful rather than over-revealing, preserving appropriate mystery while avoiding arbitrary or confusing restrictions. Exact iconography, wording, and hint presentation remain open for later design.
+
+- **7.98:** Approved visible unavailable destinations with clear fast-travel status, concise explanation, and optional unlock hint.
