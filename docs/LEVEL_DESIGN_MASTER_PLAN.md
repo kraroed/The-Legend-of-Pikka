@@ -145,3 +145,15 @@ Secrets throughout the Greenwood will use a combination of observation, puzzle-s
 - **Exploration-based secrets:** difficult-to-reach locations, alternate paths, and creative uses of Knot's abilities reward adventurous players.
 
 Some secrets should be discoverable through simple curiosity, while others may require multiple clues, newly acquired abilities, or more involved challenges. Provide fair indications where appropriate so players can reason that something may be hidden nearby without giving away the solution. Specific secret types, clue language, difficulty, and reward placement remain open for later design.
+
+
+## 14. Approved ability-driven exploration principles
+
+Knot's abilities will support straightforward progression, creative experimentation, and increasingly layered challenges:
+
+- **Progression access:** newly acquired abilities unlock recognizable obstacles, routes, and locations that were previously inaccessible, helping players understand how their capabilities open the world.
+- **Creative experimentation:** abilities should interact with the environment in ways that invite experimentation and can produce useful or surprising results beyond a single prescribed obstacle.
+- **Layered ability challenges:** later puzzles and environmental challenges may combine multiple abilities in increasingly clever sequences as Knot's capabilities grow.
+- **Meaningful revisits:** earlier locations should sometimes offer new routes, interactions, secrets, or solutions when Knot returns with a new ability.
+
+Abilities should remain useful beyond the moment they are acquired. Their purpose is not limited to increasing combat strength; they should deepen traversal, puzzle-solving, and interaction with the Greenwood so the world feels progressively richer. The specific abilities, acquisition order, and individual challenge designs remain open for later planning.
