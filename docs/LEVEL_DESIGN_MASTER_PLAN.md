@@ -59,7 +59,18 @@ As planning progresses, this document or linked design documents should track:
 | Decision | Approved direction | Status |
 |---|---|---|
 | World structure | Structured Zelda-style main adventure within a large interconnected world, with exploration freedom, optional routes, secrets, shortcuts, ability-driven access, and meaningful revisits. | Approved |
+| World geography | Natural geography forms the foundation; settlements, roads, ruins, and ancient civilizations give the land history; the Heartroot network connects places through underground roots, springs, groves, and forgotten passages. | Approved |
 
 ## 6. Open design work
 
-All specific geography, region identities and order, dungeon count and themes, room layouts, boss encounters, ability sequence, and level-by-level content remain to be designed and approved.
+Specific geography, region identities and order, dungeon count and themes, room layouts, boss encounters, ability sequence, and level-by-level content remain to be designed and approved.
+
+## 7. Approved geography principles
+
+The Greenwood's macro geography will combine three complementary layers:
+
+- **Natural foundation:** forests, rivers, mountains, valleys, marshes, and caves establish the physical shape and environmental variety of the world.
+- **Civilization and history:** settlements, roads, ancient kingdoms, ruins, and abandoned structures show how inhabitants have shaped and occupied the land over time.
+- **Heartroot connections:** ancient roots, underground springs, groves, and forgotten passages link distant places beneath the surface, creating opportunities for exploration, discovery, and routes that may become accessible as Knot progresses.
+
+These are guiding principles, not a finalized map. Specific region names, locations, routes, and their arrangement remain open for later design.
