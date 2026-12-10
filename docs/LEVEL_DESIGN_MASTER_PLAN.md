@@ -909,3 +909,19 @@ The Greenwood will use one primary currency for straightforward transactions, su
 - **Balanced economy:** Currency and trade should support exploration and preparation without making players grind repetitive activities or hoard excessive resources.
 
 The name and source of the primary currency, earning rates, prices, and specific barter systems remain open for detailed economy and worldbuilding design.
+
+
+## 69. Crafting, Recipes, and Character Expertise
+
+Crafting will be a useful supporting system in Knot's adventure, combining accessible creation of consumables and supplies with selected equipment upgrades and special creations. It must complement exploration rather than become a mandatory grind.
+
+- **Consumables and supplies:** Allow Knot to use gathered materials to craft appropriate food, healing items, and useful adventure supplies.
+- **Equipment upgrades:** Selected equipment and tools may receive meaningful improvements through crafting, repair, or the work of skilled specialists.
+- **Special creations:** Unique items may be tied to exploration discoveries, quests, merchants, rare materials, and the expertise of particular characters.
+- **Character expertise:** Residents with relevant skills may teach Knot recipes, explain techniques, or help create unusual items. These interactions can strengthen relationships and give communities distinctive roles.
+- **Natural resource gathering:** Materials should come from ordinary exploration, appropriate encounters, environmental interaction, and community activities. Avoid requiring repetitive grinding for routine crafting.
+- **Optional depth:** Players may engage with crafting at the level they enjoy. Mastering every recipe or crafting every possible item must not be required to complete the main adventure.
+- **Clear requirements:** Show required materials and the resulting item or improvement before crafting. Avoid hidden costs and unnecessary menu friction.
+- **Progression balance:** Crafted items should provide useful choices without making exploration rewards, merchants, or major progression rewards feel redundant.
+
+Exact recipes, material categories, crafting locations, upgrade costs, and interface behavior remain open for detailed item and economy design.
