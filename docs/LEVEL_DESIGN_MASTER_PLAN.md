@@ -734,3 +734,17 @@ Checkpoint placement throughout the Greenwood will use a combination of importan
 - **Progress preservation:** Important discoveries, completed milestones, and meaningful dungeon progress should remain preserved after defeat, consistent with the checkpoint recovery and defeat-system rules.
 
 The checkpoint network should make exploration feel fair and encourage players to take on challenges without making danger meaningless or turning recovery into a repetitive chore. Exact checkpoint locations, activation rules, and any resource costs remain to be defined during detailed level design.
+
+
+## 57. Save System and Progress Protection
+
+Knot's save system will combine manual saving, automatic milestone saves, and checkpoint-based recovery.
+
+- **Manual saves:** Allow players to save at appropriate times during exploration, outside combat and other restricted situations. The system should communicate clearly when manual saving is unavailable.
+- **Automatic saves:** Save at important story milestones, meaningful discoveries, and other significant progression events so that substantial progress is protected.
+- **Checkpoint recovery:** Defeat follows the established checkpoint recovery rules rather than simply forcing the player to reload an arbitrary older manual save.
+- **Dungeon safeguards:** Saving must not provide a way to bypass meaningful encounter or dungeon challenges. The precise restrictions should be fair, consistent, and clearly communicated.
+- **Player convenience:** Make saving straightforward and predictable, with clear feedback when a save succeeds and sensible protection against losing progress.
+- **Consistency:** Manual saves, automatic saves, checkpoints, and completed milestones should work together without undermining the previously established defeat, recovery, and progress-preservation systems.
+
+Exact save-slot capacity, save interface, autosave timing, and any additional restrictions remain open for later technical and interface design.
