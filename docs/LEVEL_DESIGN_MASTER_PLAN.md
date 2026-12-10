@@ -611,3 +611,19 @@ Each dungeon should have a distinctive visual atmosphere, while its lighting and
 
 The goal is to make each dungeon visually memorable and responsive while keeping its spaces readable and its gameplay fair.
 
+
+
+## 49. Dungeon Layout Variety and Spatial Design
+
+Dungeon layouts should vary according to their themes, histories, environments, and gameplay purposes rather than following one repeated floor plan. The design should preserve the satisfying structure and readability of classic Zelda-style dungeons while allowing each location to develop its own spatial identity.
+
+- **Traditional room structures:** Connected rooms, corridors, locked doors, keys, and recognizable progression preserve familiar dungeon exploration and puzzle structure.
+- **Open interconnected spaces:** Larger chambers and expansive areas encourage exploration, reveal spatial relationships, and allow players to understand how different parts of a dungeon connect.
+- **Vertical exploration:** Towers, shafts, underground depths, bridges, climbing routes, and layered environments create varied traversal challenges and distinctive spatial experiences.
+- **Environmental traversal:** Waterways, moving platforms, roots, machinery, and natural passages provide navigation challenges grounded in each dungeon's environment and mechanics.
+- **Unusual architecture:** Selected dungeons may feature rotating rooms, shifting structures, moving walls, reconfigurable passages, or other changes to spatial relationships when those mechanics serve the dungeon's identity.
+- **Theme-driven layout:** Each dungeon's layout should reinforce its history, inhabitants, environmental systems, and gameplay focus. Unusual mechanics should feel purposeful rather than added solely for novelty.
+- **Player orientation:** Even when layouts become complex or transform, visual landmarks, map updates, environmental cues, and consistent spatial rules should help players understand where they are and how spaces connect.
+
+The goal is to create memorable dungeon spaces with meaningful variety while retaining clear navigation, fair puzzles, and the rewarding interconnected structure expected from a Zelda-style adventure.
+
