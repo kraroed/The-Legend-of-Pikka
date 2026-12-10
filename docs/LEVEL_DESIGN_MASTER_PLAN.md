@@ -252,3 +252,15 @@ Enemy design will combine recognizable ecology, distinct behavior, combat variet
 - **Puzzle-oriented encounters:** Selected enemies or situations should be solvable through observation, experimentation, and Knot's abilities rather than simply defeating every creature.
 
 The balance between combat, environmental interaction, and puzzle-solving should vary by species, location, and encounter purpose. These principles support a believable ecosystem and make exploration more varied while keeping Knot at the center of gameplay.
+
+
+## 23. Enemy Difficulty Progression
+
+Enemy difficulty will combine adventure progression, regional danger identity, and skill-based mastery.
+
+- **Gradual progression:** As Knot advances, enemies can introduce greater strength, more complex behaviors, and new tactical demands. Progression should expand challenge rather than rely only on larger health values.
+- **Regional identity:** Each region should communicate its own danger level through its creatures, habitats, and encounter design. Some more dangerous areas may be reachable earlier, allowing adventurous players to test themselves without making those challenges mandatory.
+- **Skill-based mastery:** Later encounters should test what players have learned by combining familiar enemy behaviors and requiring more deliberate observation, positioning, timing, ability use, or environmental interaction.
+- **Fair communication:** Enemy actions and escalating encounter demands should remain readable enough for players to learn from mistakes and improve.
+
+The overall curve should reward exploration and growing player skill while preserving meaningful differences between regions. Difficulty should not be expressed solely through enemies with larger health bars.
