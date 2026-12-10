@@ -520,3 +520,19 @@ Dungeon completion should make returning to the wider Greenwood convenient while
 
 Dungeon exits should feel like meaningful spatial discoveries. Completing a dungeon should often make the world feel more connected and open, not simply return Knot to the point where he entered.
 
+
+
+## 43. Dungeon Secrets and Optional Discoveries
+
+Dungeon secrets should reward curiosity through a varied combination of hidden spaces, optional challenges, rare discoveries, and connections to the wider world. They should enrich the experience without becoming mandatory barriers to the central adventure.
+
+- **Hidden rooms and passages:** Concealed doors, chambers, alternate routes, and passages connecting otherwise separate dungeon sections reward careful exploration.
+- **Optional puzzles:** More challenging puzzles can test observation, experimentation, environmental understanding, and creative use of Knot's abilities.
+- **Rare discoveries:** Secrets may reveal unique treasures, historical artifacts, unusual inhabitants, or forgotten locations that add character and depth to a dungeon.
+- **Environmental clues:** Visual details, unusual architecture, markings, sounds, and contextual hints should help attentive players recognize opportunities without exposing every solution.
+- **Ability-based secrets:** Some discoveries may require a particular tool or ability, while others reward players who experiment with abilities in unexpected ways.
+- **Wider connections:** Certain secrets can reveal routes, mechanisms, or historical discoveries that extend beyond the dungeon and affect exploration elsewhere in the Greenwood.
+- **Meaningful rewards:** Discoveries can provide upgrades, lore, new opportunities, or contributions to regional restoration and world changes.
+
+Secret challenges should be fair and satisfying to discover. Clues should support observation and experimentation rather than relying on arbitrary hidden triggers, and optional secrets should remain optional rather than blocking essential progression.
+
