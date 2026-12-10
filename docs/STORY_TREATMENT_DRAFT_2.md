@@ -2301,3 +2301,12 @@ Fast-travel journeys are normally short, uninterrupted illustrated sequences. Se
 They should remain occasional rather than random or routine interruptions, so fast travel continues to provide convenient movement. Exact routes, event content, frequency, and presentation remain open for later design.
 
 - **8.01:** Approved normally uninterrupted illustrated fast travel, with occasional intentional, route-specific discoveries, character encounters, or story events.
+
+
+## 3.52 Knot's position on the world map — APPROVED DIRECTION
+
+Knot's current position on the world map is primarily represented by a small illustrated marker of Knot himself. When additional navigational clarity is useful, a subtle directional or positional indicator may support the character marker without competing with the map's artwork.
+
+This combination keeps the map personal and reinforces that the player is following Knot's journey, while still making it easy to orient oneself across larger or more detailed regions. The illustrated Knot marker should remain the primary visual cue; supporting navigation information is secondary and should be used only where it improves clarity. Exact illustration, scale, animation, indicator design, and contextual variations remain open for later design.
+
+- **8.02:** Approved an illustrated Knot marker as the primary world-map position indicator, supported by subtle directional or positional guidance when useful.
