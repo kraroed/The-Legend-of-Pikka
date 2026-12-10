@@ -168,3 +168,14 @@ Exploration difficulty will balance a readable progression curve with optional c
 - **Player choice:** where appropriate, alternative routes can offer different levels of risk and complexity, allowing players to choose how adventurous they want to be.
 
 The main adventure should remain welcoming and fair without making the entire world feel easy. Optional difficulty should reward mastery and curiosity, but should not become an unfair barrier to understanding the central story. Specific challenge ratings, accessibility options, and difficulty tuning remain open for later design and playtesting.
+
+
+## 16. Approved points-of-interest communication principles
+
+The game will communicate points of interest through a combination of environmental visual clues, character guidance, and Knot's map and journal:
+
+- **Visual clues:** distinctive landmarks, unusual structures, and environmental details should naturally attract attention or suggest that an area deserves closer inspection.
+- **Character guidance:** residents, travelers, and other inhabitants can share rumors, directions, personal experiences, and contextual hints about interesting places.
+- **Map and journal clues:** Knot's map, notes, sketches, and recorded discoveries help players remember leads, connect clues, and recognize possible destinations.
+
+These methods should complement one another. The goal is to guide curiosity and reduce unnecessary confusion without turning exploration into a sequence of explicit instructions or revealing every secret. The exact map and journal presentation, hint frequency, and optional guidance settings remain open for later design.
