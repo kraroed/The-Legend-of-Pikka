@@ -2247,3 +2247,12 @@ The world map provides clear markers for important active quests and objectives 
 The map and journal function as complementary tools: the map supports spatial orientation and travel decisions, while the journal provides optional context and remembered information. This approach should guide without turning Greenwood into a checklist or removing the pleasure of exploration. Exact marker hierarchy, journal organization, hint presentation, and filtering controls remain open for later design.
 
 - **7.95:** Approved clear markers for important active quests, optional journal details, and subtle hints for side activities.
+
+
+## 3.46 Post-game world map fast travel — APPROVED DIRECTION
+
+Players can select previously discovered destinations on the post-game world map for convenient fast travel. Travel is presented through a short illustrated sequence showing Knot journeying across Greenwood before arriving at the selected destination, rather than an abrupt unexplained teleport.
+
+This balances convenient revisiting with the sense of a continuous adventure and gives the illustrated map a role in the game's presentation. Fast travel is limited to destinations Knot has already discovered. The precise sequence artwork, duration, transition behavior, and any additional eligibility rules remain open for later design.
+
+- **7.96:** Approved fast travel between previously discovered destinations, presented with a short illustrated journey sequence featuring Knot.
