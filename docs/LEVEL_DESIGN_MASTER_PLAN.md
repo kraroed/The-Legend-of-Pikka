@@ -342,3 +342,17 @@ Major boss victories will combine meaningful gameplay rewards, regional conseque
 - **Visible follow-through:** Where a victory changes a region, players should be able to recognize and experience that change when they continue exploring or revisit the area.
 
 Boss victories should connect gameplay progression to the wider world and story, reinforcing Knot's role as the central playable hero.
+
+
+## 30. Dungeon Structure and Design
+
+Dungeons will combine the recognizable progression of classic Zelda-style dungeons with interconnected exploration, layered mechanisms, regional identity, and meaningful secrets.
+
+- **Classic dungeon progression:** Dungeons may use themed rooms, keys, locked doors, puzzles, useful discoveries, and a memorable final boss. Progress should provide a satisfying sense of understanding and advancement through the space.
+- **Interconnected exploration:** Layouts should include multiple routes, hidden rooms, shortcuts, optional challenges, and opportunities to revisit earlier spaces with new knowledge or abilities.
+- **Ancient mechanisms:** Some dungeons should feature interconnected devices, environmental changes, and layered puzzles that encourage creative use of Knot's abilities and understanding of the environment.
+- **Regional identity:** Architecture, atmosphere, hazards, puzzles, and visual storytelling should reflect each dungeon's region, history, and relationship to the Greenwood and Heartroot.
+- **Meaningful secrets:** Optional discoveries should reward curiosity and observation without making essential progression unnecessarily obscure or confusing.
+- **Distinct experiences:** Not every dungeon should follow an identical formula. The balance of combat, puzzles, traversal, exploration, and story should vary to give each dungeon a memorable identity.
+
+The intended result preserves the satisfaction and clarity of traditional Zelda dungeons while making each location feel like a distinctive, ancient place embedded in the wider world.
