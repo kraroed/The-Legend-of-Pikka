@@ -879,3 +879,18 @@ NPC dialogue will combine natural character conversations, contextual reactions,
 - **Low-pressure interactions:** Routine conversations should remain approachable, with no constant stream of consequential decisions or unnecessary dialogue interruptions.
 
 Exact dialogue interface, choice presentation, branching depth, and consequence tracking remain open for detailed narrative and interface design.
+
+
+## 67. Merchants, Shops, and Community Commerce
+
+Merchants and shops throughout the Greenwood will combine traditional buying and selling, specialized services, community-driven improvements, and occasional unique trading opportunities.
+
+- **Traditional shops:** Allow Knot to buy and sell appropriate goods using in-game currency. Prices, stock, and transaction rules should be clear to the player.
+- **Specialized merchants:** Give different merchants recognizable specialties, such as supplies, equipment, upgrades, tools, and unique items. Avoid making every shop interchangeable.
+- **Community development:** Restoring settlements and helping residents may improve shops, expand services, and unlock additional merchandise or opportunities.
+- **Regional identity:** Merchant inventories should reflect local culture, available resources, regional needs, and each merchant's specialty.
+- **Unique opportunities:** Some merchants may offer rare goods, special trades, quest-related items, or merchandise discovered through exploration and relationships.
+- **Fair availability:** Essential progression should not depend on obscure random shop stock. Communicate meaningful requirements and avoid making ordinary preparation unnecessarily tedious.
+- **World continuity:** Changes to a settlement should be reflected in its shops and services when appropriate, reinforcing the visible benefits of helping the Greenwood.
+
+Exact currency values, price balancing, stock refresh rules, and merchant interface remain open for detailed economy and systems design.
