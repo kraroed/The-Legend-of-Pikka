@@ -421,3 +421,17 @@ Each dungeon will have a distinct identity shaped by a flexible combination of r
 - **Visual and mechanical identity:** Architecture, materials, lighting, sound, environmental details, puzzles, hazards, and encounters should reinforce the dungeon's theme and distinguish it from other locations.
 
 Every dungeon should be visually recognizable, mechanically distinctive, and meaningfully connected to its region and history.
+
+
+## 36. Dungeon Entrance Discovery and Access
+
+Dungeon entrances will combine recognizable landmarks with exploration, puzzle-solving, story progression, and, where appropriate, local restoration requirements.
+
+- **Recognizable major entrances:** Main dungeons should have distinctive landmarks, architecture, or environmental features that players can recognize from the surrounding landscape and understand as meaningful destinations.
+- **Exploration requirements:** Reaching or opening an entrance may involve following environmental clues, finding a concealed route, or solving a local puzzle.
+- **Story-driven access:** Some entrances may depend on quests, character interactions, important discoveries, or progress in the regional story.
+- **Restoration requirements:** Selected ancient entrances or mechanisms may become accessible only after Knot helps restore a local natural system or damaged structure.
+- **Optional dungeon discovery:** Optional dungeons may use more concealed entrances and subtle clues, rewarding curiosity and careful observation.
+- **Clear communication:** Requirements should be discoverable and fair. Players should have enough contextual clues to understand why an entrance is inaccessible and what kinds of actions might help.
+
+Major dungeons should feel like meaningful destinations, while optional discoveries can reward players who explore beyond the obvious path.
