@@ -2274,3 +2274,12 @@ Destinations remain visible on the world map even when Knot cannot yet fast-trav
 This keeps the wider world legible without implying that every visible location is immediately reachable by fast travel. Explanations should be useful rather than over-revealing, preserving appropriate mystery while avoiding arbitrary or confusing restrictions. Exact iconography, wording, and hint presentation remain open for later design.
 
 - **7.98:** Approved visible unavailable destinations with clear fast-travel status, concise explanation, and optional unlock hint.
+
+
+## 3.49 Fast-travel costs and requirements — APPROVED DIRECTION
+
+Fast travel between established safe destinations is free; routine journeys do not consume currency or a dedicated resource. Special or unusually distant journeys may have meaningful requirements when justified by the story, the condition of the Heartroot, or preparation in the world. Such requirements should arise naturally from the journey and its circumstances, not function as a routine travel tax.
+
+The exact circumstances, mechanics, and any specific requirements for exceptional journeys remain open for later design.
+
+- **7.99:** Approved free fast travel between established safe destinations, with meaningful story- or world-based requirements reserved for exceptional journeys.
