@@ -491,3 +491,18 @@ Dungeons will connect to the wider Greenwood at local, regional, and world-spann
 - **Coherent cause and effect:** Changes beyond a dungeon should follow understandable relationships established through exploration and storytelling. Large-scale effects should not feel arbitrary.
 
 Dungeon progression therefore contributes to the restoration and understanding of the Greenwood as a whole, while preserving each dungeon's distinct identity and local story.
+
+
+## 41. Dungeon Rewards and Their Wider Impact
+
+Dungeon rewards should support both meaningful gameplay progression and rewarding optional discovery. Major rewards provide Knot with important progression benefits, while optional discoveries enrich exploration, storytelling, and the wider world.
+
+- **Major progression rewards:** Important dungeon milestones can grant tools, abilities, equipment, or upgrades that expand what Knot can do and support progression through the central adventure.
+- **Optional discoveries:** Hidden treasures, collectibles, materials, and additional upgrades reward players who investigate thoroughly without making every secret mandatory.
+- **Story rewards:** Journals, tablets, artifacts, environmental revelations, and character encounters deepen understanding of each dungeon's history and the Greenwood.
+- **New opportunities:** Discoveries may reveal shortcuts, previously inaccessible places, side activities, or new approaches to exploration.
+- **Regional and world impact:** Some rewards and dungeon accomplishments contribute to local restoration and meaningful changes elsewhere in the interconnected Greenwood.
+- **Flexible reward balance:** Not every room or secret needs a major item. Rewards should suit the discovery, its challenge, and its narrative or environmental context.
+
+The central adventure should provide the progression Knot needs, while optional rewards make curiosity worthwhile and allow players to engage more deeply with the world. Dungeon rewards should feel connected to the place and its history rather than like interchangeable prizes.
+
