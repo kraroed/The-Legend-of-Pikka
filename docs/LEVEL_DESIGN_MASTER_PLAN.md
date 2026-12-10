@@ -289,3 +289,16 @@ Defeating enemies will support a combination of practical rewards, environmental
 - **Varied outcomes:** Not every enemy needs to drop an item or trigger a visible world change. Rewards should feel earned, readable, and appropriate to the encounter.
 
 Combat should connect meaningfully to exploration and the Greenwood's restoration without turning every enemy into a predictable reward container.
+
+
+## 26. Enemy Respawning and Persistent World State
+
+Enemy return behavior will combine natural population renewal, meaningful persistent victories, and changes in regional conditions. Respawning should reinforce the distinction between hostile threats and healthy wildlife.
+
+- **Ordinary enemies:** Appropriate common hostile creatures may return naturally after some in-game time, maintaining exploration and combat opportunities without requiring immediate respawning whenever Knot re-enters an area.
+- **Persistent victories:** Certain unique threats, story-linked enemies, or specific groups can remain defeated until a meaningful story or world condition changes. Their return should have a clear reason rather than being automatic.
+- **Restored areas:** Places Knot helps restore may remain safer, with reduced hostile activity or changed encounter patterns where appropriate.
+- **Healthy habitats:** Native creatures can continue to inhabit recovered environments. Restoration does not mean eliminating wildlife or treating every creature as a threat.
+- **Consistency:** Respawning and population changes should respect each species' habitat, regional ecology, and the visible consequences of Knot's actions.
+
+The world should remember meaningful accomplishments while remaining a living place. Restoration should make the Greenwood healthier, not simply emptier of enemies.
