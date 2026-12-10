@@ -833,3 +833,18 @@ Quest tracking will combine a practical quest log with Knot's personal journal, 
 - **Player-led exploration:** Tracking should support curiosity and independent discovery. Players should not feel compelled to clear every marker or complete every optional task.
 
 The exact journal layout, quest categories, reminder controls, and map-marker behavior remain open for detailed interface design.
+
+
+## 64. NPC Relationships, Trust, and Community Response
+
+Relationships will develop through meaningful interactions between Knot, individual characters, and the wider communities of the Greenwood.
+
+- **Individual friendships:** Repeated conversations, shared experiences, and meaningful help can build familiarity and trust between Knot and individual NPCs.
+- **Character storylines:** Important NPCs may have evolving personal stories, challenges, goals, and relationships that develop through optional and main-adventure interactions.
+- **Community relationships:** Knot's actions can influence how settlements and their residents respond to him. Communities may remember meaningful assistance, restoration work, and consequential choices.
+- **Visible responses:** Characters may acknowledge past interactions and accomplishments, offer new conversations or opportunities, and behave differently as their circumstances and communities improve.
+- **Natural development:** Relationships should grow through meaningful choices and actions rather than repetitive gift-giving, arbitrary affection meters, or mandatory social chores.
+- **Distinct characters:** NPCs should retain their own personalities, priorities, and perspectives. Trust does not require every character to agree with Knot or respond identically.
+- **Knot's central role:** Relationship systems support Knot's adventures and the Greenwood's sense of community without shifting the playable-protagonist role away from Knot.
+
+Exact relationship variables, thresholds, and dialogue implementation remain open for detailed character and systems design.
