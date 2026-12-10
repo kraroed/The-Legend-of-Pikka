@@ -2238,3 +2238,12 @@ Discovered locations on Knot's world map are represented through a complementary
 These elements should work together without overcrowding the map or compromising navigation readability. The exact icon language, symbol meanings, handwriting style, annotation triggers, and which discoveries receive personal notes remain open for later design.
 
 - **7.94:** Approved illustrated location icons, readable supporting symbols, and occasional handwritten notes or sketches by Knot.
+
+
+## 3.45 World map quest and activity information — APPROVED DIRECTION
+
+The world map provides clear markers for important active quests and objectives so players can understand where meaningful story and progression tasks can be continued. Optional journal details connect the map to Knot's adventure record, allowing players to review relevant objectives, discoveries, and clues when they want more context. Smaller optional activities use subtle visual hints rather than filling the map with prominent markers.
+
+The map and journal function as complementary tools: the map supports spatial orientation and travel decisions, while the journal provides optional context and remembered information. This approach should guide without turning Greenwood into a checklist or removing the pleasure of exploration. Exact marker hierarchy, journal organization, hint presentation, and filtering controls remain open for later design.
+
+- **7.95:** Approved clear markers for important active quests, optional journal details, and subtle hints for side activities.
