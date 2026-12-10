@@ -2292,3 +2292,12 @@ Ordinary fast travel is unavailable while Knot is engaged in combat or facing an
 Such exceptions should be clearly grounded in the situation and designed as meaningful moments, not as a general bypass of combat or danger. Exact conditions and mechanics remain open for later design.
 
 - **8.00:** Approved normal fast-travel restrictions during combat and immediate danger, with intentional story-, location-, or ability-based exceptions.
+
+
+## 3.51 Events during fast travel — APPROVED DIRECTION
+
+Fast-travel journeys are normally short, uninterrupted illustrated sequences. Selected routes may include carefully chosen, location-specific events, such as meaningful discoveries, encounters with familiar characters, or story-related moments. These events should be intentional and connected to the places Knot travels through, reinforcing the sense that the Greenwood is a living world.
+
+They should remain occasional rather than random or routine interruptions, so fast travel continues to provide convenient movement. Exact routes, event content, frequency, and presentation remain open for later design.
+
+- **8.01:** Approved normally uninterrupted illustrated fast travel, with occasional intentional, route-specific discoveries, character encounters, or story events.
