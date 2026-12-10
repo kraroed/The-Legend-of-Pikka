@@ -192,3 +192,15 @@ Optional exploration will enrich the central adventure through several complemen
 - **Player freedom:** the central adventure should remain coherent and completable for players who focus on Knot's main journey, while thorough explorers receive a richer experience.
 
 Optional content should feel connected to the world and its characters rather than detached side activities. The specific optional storylines, consequences, and boundaries of story influence remain open for later design.
+
+
+## 18. Approved world evolution and progression principles
+
+The Greenwood will evolve through a combination of major story events, Knot's optional actions, and gradual environmental and community recovery:
+
+- **Story-driven changes:** major milestones in the central adventure can visibly transform regions, settlements, and environments.
+- **Player-driven improvements:** Knot's optional actions can restore local areas, help communities, and improve individual locations beyond what the main story requires.
+- **Gradual environmental recovery:** nature, waterways, wildlife, and vegetation can respond over time as conditions improve and inhabitants continue caring for their surroundings.
+- **Meaningful revisits:** returning to familiar places should reveal appropriate changes, new activities, and residents responding to events and to Knot's contributions.
+
+The world should feel as though it remembers what Knot has accomplished. Not every improvement needs to appear immediately; some changes may unfold gradually through continued care and recovery. Specific world-state systems, timing, and persistence rules remain open for later design and implementation planning.
