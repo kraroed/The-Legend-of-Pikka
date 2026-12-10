@@ -1743,3 +1743,12 @@ Ordinary fast travel cannot be used during active combat or immediate danger. Sp
 Exact trigger conditions and mechanics remain undecided.
 
 | 8.00 | 2026-12-09 | Approved normal fast-travel restrictions during combat and immediate danger, with intentional story-, location-, or ability-based exceptions. |
+
+
+## 2.99 Events during fast travel — CANON DIRECTION
+
+Fast travel normally plays as a short, uninterrupted illustrated journey. Selected routes may feature meaningful events tied to the locations along the way, including discoveries, familiar-character encounters, or story-related moments. Such events are intentional and occasional, not random or routine interruptions. They should enrich the sense of a living Greenwood without undermining the convenience of fast travel.
+
+Exact routes, event content, frequency, and presentation remain undecided.
+
+| 8.01 | 2026-12-09 | Approved normally uninterrupted illustrated fast travel, with occasional intentional, route-specific discoveries, character encounters, or story events. |
