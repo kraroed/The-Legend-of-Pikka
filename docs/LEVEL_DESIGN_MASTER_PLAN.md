@@ -776,3 +776,17 @@ The game will provide a carefully balanced default difficulty, optional easier a
 - **Clarity and consistency:** Explain what each setting changes, and avoid unexpected changes to difficulty or assistance during play. Exact values and implementation remain to be established through balancing and accessibility testing.
 
 The objective is to make Knot's adventure welcoming to a broad range of players while preserving discovery, meaningful challenge, and a satisfying sense of accomplishment.
+
+
+## 60. Puzzle Clues, Journal Records, and Progressive Hints
+
+Puzzle guidance will prioritize environmental discovery and player observation while providing optional assistance when needed.
+
+- **Environmental clues:** Use visual details, sounds, symbols, architecture, environmental behavior, and contextual character dialogue to communicate puzzle logic. Important clues should be fair and discoverable rather than arbitrary.
+- **Knot's journal:** Preserve relevant discoveries, clues, sketches, inscriptions, and information encountered during exploration so players can review what they have learned.
+- **Optional hints:** Allow players to request puzzle assistance when they become stuck. Hints should be available without forcing guidance on players who prefer independent discovery.
+- **Progressive assistance:** Begin with gentle nudges that draw attention to relevant observations. If the player requests further help, provide increasingly specific guidance, potentially explaining the next useful action without immediately revealing the entire solution.
+- **Player control and reward:** Players remain free to solve puzzles independently. Optional hints should not remove access to normal progression or make independently solved puzzles feel less rewarding.
+- **Consistency and accessibility:** Present hints clearly and in a way that does not rely exclusively on color, sound, or a single sensory cue. Exact hint thresholds, wording, and interface behavior remain open for later design and testing.
+
+The goal is to prevent unnecessary frustration while preserving curiosity, experimentation, and the satisfaction of solving puzzles.
