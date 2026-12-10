@@ -1734,3 +1734,12 @@ Fast travel between established safe destinations is free and does not consume c
 Specific exceptional journeys and their requirements remain undecided.
 
 | 7.99 | 2026-12-09 | Approved free fast travel between established safe destinations, with meaningful story- or world-based requirements reserved for exceptional journeys. |
+
+
+## 2.98 Fast travel during danger — CANON DIRECTION
+
+Ordinary fast travel cannot be used during active combat or immediate danger. Specific story events, special locations, or abilities may provide intentional exceptions that let Knot escape in a contextually meaningful way. These exceptions must not turn fast travel into a routine way to bypass encounters.
+
+Exact trigger conditions and mechanics remain undecided.
+
+| 8.00 | 2026-12-09 | Approved normal fast-travel restrictions during combat and immediate danger, with intentional story-, location-, or ability-based exceptions. |
