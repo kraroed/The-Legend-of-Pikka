@@ -157,3 +157,14 @@ Knot's abilities will support straightforward progression, creative experimentat
 - **Meaningful revisits:** earlier locations should sometimes offer new routes, interactions, secrets, or solutions when Knot returns with a new ability.
 
 Abilities should remain useful beyond the moment they are acquired. Their purpose is not limited to increasing combat strength; they should deepen traversal, puzzle-solving, and interaction with the Greenwood so the world feels progressively richer. The specific abilities, acquisition order, and individual challenge designs remain open for later planning.
+
+
+## 15. Approved exploration difficulty principles
+
+Exploration difficulty will balance a readable progression curve with optional challenges and player choice:
+
+- **Natural progression:** the main adventure gradually introduces more demanding exploration challenges as Knot gains experience and abilities. New mechanics should be introduced clearly before they are combined or made more demanding.
+- **Optional difficulty:** hidden areas, advanced puzzles, dangerous routes, and optional challenges can provide additional tests for players who seek them.
+- **Player choice:** where appropriate, alternative routes can offer different levels of risk and complexity, allowing players to choose how adventurous they want to be.
+
+The main adventure should remain welcoming and fair without making the entire world feel easy. Optional difficulty should reward mastery and curiosity, but should not become an unfair barrier to understanding the central story. Specific challenge ratings, accessibility options, and difficulty tuning remain open for later design and playtesting.
