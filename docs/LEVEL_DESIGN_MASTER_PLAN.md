@@ -1,0 +1,65 @@
+# The Legend of Pikka — Level Design Master Plan
+
+**Status:** Active planning document  
+**Purpose:** Establish the structure and design workflow for the game's overworld, regions, dungeons, and playable spaces.
+
+## 1. Approved world-structure direction
+
+The game will use a **structured Zelda-style main adventure within a large interconnected world**.
+
+The main adventure has a carefully paced progression through regions, discoveries, dungeons, and story milestones. The world remains interconnected rather than being a sequence of disconnected stages. Players should have room for exploration, optional routes, secrets, shortcuts, and meaningful revisits as Knot gains abilities and tools.
+
+Core principles:
+- **Knot is the main playable protagonist.** The player's exploration and gameplay progression center on Knot's adventures.
+- **Structured main progression:** Story and ability progression guide the overall adventure without making every route strictly linear.
+- **Interconnected geography:** Regions should connect through believable paths and passages, with shortcuts and alternate routes where appropriate.
+- **Exploration freedom:** Optional discoveries, hidden areas, side activities, and secrets reward curiosity.
+- **Ability-driven access:** New equipment and abilities can open routes and opportunities, including in previously visited areas.
+- **Meaningful revisits:** Returning to earlier places can reveal new paths, activities, characters, and changes in the world.
+- **Story integration:** Regional challenges and discoveries should contribute to the larger Greenwood and Heartroot narrative.
+- **Pikka's role:** Pikka remains an important supporting character with her own story agency, while Knot remains the playable hero.
+
+## 2. Proposed planning workflow
+
+The following is the recommended order for developing the level design. It is a workflow proposal, not a commitment to a specific number of regions, dungeons, or levels.
+
+1. **World geography and macro layout** — establish major regions, settlements, landmarks, routes, connections, and broad environmental identities.
+2. **Main adventure progression** — map the intended story and gameplay sequence, including where player freedom opens up and where progression gates apply.
+3. **Regional design** — define each region's identity, inhabitants, hazards, local challenges, exploration opportunities, and relationship to the main story.
+4. **Dungeon design** — define each major dungeon's theme, spatial structure, puzzle language, keys and shortcuts, encounters, boss, and reward.
+5. **Knot's equipment and ability progression** — connect tools and upgrades to combat, traversal, puzzles, and newly accessible areas.
+6. **Story and environmental storytelling** — place narrative discoveries, character interactions, clues, and world changes within playable spaces.
+7. **Individual level and room design** — detail room connections, encounters, puzzles, secrets, collectibles, checkpoints, and pacing.
+8. **Prototype and validation** — build and test representative spaces before scaling the design, including movement, combat, exploration, puzzles, touch controls, and visual readability.
+
+## 3. Master design inventory
+
+As planning progresses, this document or linked design documents should track:
+- World regions and their connections.
+- Settlements, hubs, landmarks, caves, ruins, and optional areas.
+- Main story route and optional branches.
+- Dungeons and other major challenge spaces.
+- Ability gates, shortcuts, and revisitable locations.
+- Regional characters, enemies, hazards, and side activities.
+- Collectibles, upgrades, rewards, and secrets.
+- Save/checkpoint locations and progression pacing.
+- Post-game exploration and restoration activities.
+
+## 4. Design constraints and continuity
+
+- Preserve established story canon and the central role of Knot as the playable hero.
+- Keep level-design proposals distinct from approved canon until explicitly agreed.
+- Do not assume region count, dungeon count, names, order, boss roster, or equipment progression before those decisions are developed.
+- Avoid disconnected level islands unless a specific story or gameplay purpose justifies them.
+- Favor readable, memorable spaces with multiple layers of discovery over empty scale.
+- Validate the core gameplay and controls in a representative area before treating the design as production-ready.
+
+## 5. Current decision record
+
+| Decision | Approved direction | Status |
+|---|---|---|
+| World structure | Structured Zelda-style main adventure within a large interconnected world, with exploration freedom, optional routes, secrets, shortcuts, ability-driven access, and meaningful revisits. | Approved |
+
+## 6. Open design work
+
+All specific geography, region identities and order, dungeon count and themes, room layouts, boss encounters, ability sequence, and level-by-level content remain to be designed and approved.
