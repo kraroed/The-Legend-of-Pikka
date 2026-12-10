@@ -435,3 +435,17 @@ Dungeon entrances will combine recognizable landmarks with exploration, puzzle-s
 - **Clear communication:** Requirements should be discoverable and fair. Players should have enough contextual clues to understand why an entrance is inaccessible and what kinds of actions might help.
 
 Major dungeons should feel like meaningful destinations, while optional discoveries can reward players who explore beyond the obvious path.
+
+
+## 37. Reactive Dungeon Interiors and Persistent Changes
+
+Dungeon interiors will respond to Knot's actions through mechanical changes, environmental transformations, connected systems, and, in selected cases, lasting effects beyond the dungeon.
+
+- **Mechanical changes:** Solving puzzles may open doors, move platforms, redirect water, activate machinery, alter lighting, or change how rooms connect.
+- **Environmental transformations:** Areas may become flooded, drained, illuminated, overgrown, or otherwise transformed as ancient systems respond to Knot's actions.
+- **Connected systems:** An action in one room may affect distant rooms or interconnected mechanisms elsewhere in the dungeon. Players should be able to observe or discover meaningful cause-and-effect relationships.
+- **Regional consequences:** Major actions may sometimes influence nearby environments or natural systems outside the dungeon, connecting dungeon progress to the wider Greenwood.
+- **Persistent progress:** Changes caused by Knot should remain when appropriate, so revisiting explored areas reveals the results of his accomplishments.
+- **Readable feedback:** Visual, audio, and environmental cues should help players recognize what changed and understand the relationship between their actions and the result.
+
+Dungeons should feel like functioning ancient systems with histories and connections to the Greenwood, not collections of isolated rooms.
