@@ -395,3 +395,16 @@ Dungeon shortcuts will combine locked connections, ability-based routes, hidden 
 - **Satisfying connections:** Dungeon layouts should create moments when players recognize that formerly separate rooms or routes are now connected, reinforcing their growing understanding of the space.
 
 Shortcuts should support a coherent dungeon layout and reward exploration without making essential progression dependent on arbitrary hidden passages.
+
+
+## 34. Dungeon Difficulty Progression
+
+Dungeon difficulty will combine gradual adventure progression, regional variation, and increasing mastery of Knot's abilities.
+
+- **Gradual progression:** Main-story dungeons should introduce increasingly demanding challenges as the adventure advances. New concepts should be taught clearly before being combined into more complex tests.
+- **Regional variation:** Each region should have its own dungeon identity and difficulty character. Optional challenging dungeons may be accessible earlier for players who want to test themselves.
+- **Ability mastery:** Later dungeons should combine abilities and mechanics learned throughout the adventure in fresh ways, rewarding understanding rather than merely requiring a newly acquired tool.
+- **Layered challenges:** Puzzles, combat, traversal, and exploration can become more interconnected as difficulty rises. Complexity should come from meaningful combinations and decisions, not simply longer puzzles or stronger enemies.
+- **Fair progression:** Main-story challenges should remain learnable and reasonably paced, while optional content can offer greater demands for players seeking mastery.
+
+The intended experience is for players to feel that their own understanding and skill are growing alongside Knot.
