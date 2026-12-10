@@ -550,3 +550,18 @@ Dungeon bosses should have varied identities and meaningful relationships with t
 
 Bosses should feel like meaningful inhabitants, protectors, creations, or consequences of the Greenwood's history—not interchangeable obstacles placed at the end of a dungeon. Their defeat or resolution should make sense in the context of who or what they are.
 
+
+
+## 45. Dungeon Boss Outcomes and Consequences
+
+Resolving a dungeon boss should have consequences beyond the encounter itself. Outcomes should reflect the identity, circumstances, and role of the boss within the dungeon and the wider Greenwood.
+
+- **Main progression reward:** Knot receives an important tool, ability, equipment upgrade, or other meaningful reward appropriate to the dungeon and its place in the adventure.
+- **Immediate threat resolution:** The danger affecting the dungeon, its inhabitants, or its surrounding environment is addressed in a way consistent with the encounter's story.
+- **Environmental restoration:** Ancient mechanisms may resume functioning, waterways may begin flowing again, and damaged environments may start recovering. Changes should be appropriate to the dungeon rather than automatic or identical after every boss.
+- **Story revelations:** The encounter or its aftermath may reveal information about the dungeon, ancient civilizations, guardians, Heartroot, or regional history.
+- **Gradual consequences:** Some changes may occur immediately, while others unfold over time as the surrounding region and its inhabitants recover.
+- **Alternative resolutions:** Not every boss must be killed. Where its nature and circumstances support it, Knot may calm, free, repair, reconcile with, or otherwise resolve the situation without a conventional defeat.
+
+Boss outcomes should feel earned and specific. The resolution should follow from understanding the being or system involved, not simply from winning a fight, and should provide meaningful follow-through in the world.
+
