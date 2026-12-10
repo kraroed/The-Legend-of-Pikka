@@ -463,3 +463,17 @@ Dungeon storytelling will combine environmental clues, character interactions, a
 - **Connection to the wider story:** Dungeon histories should enrich the Greenwood, Heartroot, regional communities, and the central conflict without displacing Knot as the main playable hero.
 
 This approach reinforces the larger story's view that history is complicated, memories are incomplete, and understanding comes from comparing different perspectives.
+
+
+## 39. Dungeon Inhabitants and Their Behavior
+
+Dungeons will contain a varied mix of inhabitants whose behavior reflects each location's history, ecology, current condition, and relationship with the surrounding world. They should feel like places with their own lives rather than abandoned buildings populated exclusively by enemies.
+
+- **Hostile creatures:** Some enemies occupy territories, defend resources, protect nests, or react aggressively to intruders. Their behavior should remain consistent with their species and habitat.
+- **Neutral wildlife:** Other creatures simply inhabit the environment and may avoid Knot, observe him, or react defensively rather than attack without cause.
+- **Ancient guardians:** Certain beings may protect important places, mechanisms, objects, or forgotten knowledge. Their motivations and responses should fit the history of the dungeon.
+- **Mysterious spirits:** Some inhabitants may have unusual connections to the dungeon's past, regional traditions, or Heartroot.
+- **Friendly inhabitants:** Selected dungeons may contain characters with their own routines, relationships, needs, and reasons for being there. Interactions with them can add context, assistance, or optional discoveries.
+- **More than combat:** Not every encounter should require fighting. Knot may be able to observe, communicate, help, avoid, or peacefully interact with inhabitants, depending on the situation.
+
+The mix should vary from dungeon to dungeon. Inhabitants should support the location's identity and storytelling while keeping Knot at the center of exploration and gameplay.
