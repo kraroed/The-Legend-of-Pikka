@@ -134,3 +134,14 @@ Optional exploration should be capable of producing meaningful, lasting effects 
 - **Visible lasting change:** revisiting locations should allow players to recognize the results of Knot's efforts through appropriate changes in the environment, communities, and available interactions.
 
 The overall goal is for optional exploration to make the Greenwood feel increasingly alive, interconnected, and responsive to the player's actions—not merely like a checklist of collectibles. The scale, persistence, and specific implementation of individual world changes remain open for later design.
+
+
+## 13. Approved secret-discovery principles
+
+Secrets throughout the Greenwood will use a combination of observation, puzzle-solving, and exploration. The design should offer varied discovery experiences while making secrets feel earned rather than arbitrary:
+
+- **Observation-based secrets:** unusual environmental details, suspicious objects, visual clues, and concealed passages reward attentive players who examine their surroundings.
+- **Puzzle-based secrets:** switches, environmental interactions, item use, and clever problem-solving reveal hidden areas or rewards.
+- **Exploration-based secrets:** difficult-to-reach locations, alternate paths, and creative uses of Knot's abilities reward adventurous players.
+
+Some secrets should be discoverable through simple curiosity, while others may require multiple clues, newly acquired abilities, or more involved challenges. Provide fair indications where appropriate so players can reason that something may be hidden nearby without giving away the solution. Specific secret types, clue language, difficulty, and reward placement remain open for later design.
