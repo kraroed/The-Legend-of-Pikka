@@ -356,3 +356,16 @@ Dungeons will combine the recognizable progression of classic Zelda-style dungeo
 - **Distinct experiences:** Not every dungeon should follow an identical formula. The balance of combat, puzzles, traversal, exploration, and story should vary to give each dungeon a memorable identity.
 
 The intended result preserves the satisfaction and clarity of traditional Zelda dungeons while making each location feel like a distinctive, ancient place embedded in the wider world.
+
+
+## 31. Dungeon Map and Navigation
+
+Dungeon mapping will combine an initial navigational reference, automatic mapping through exploration, optional discovery details, and occasional special map fragments.
+
+- **Basic map:** Each dungeon should provide a basic map so players can understand its general layout and orient themselves. The initial map need not reveal every room or connection.
+- **Exploration mapping:** Rooms and passages should fill in as Knot explores them, helping players track where they have been and understand newly discovered routes.
+- **Optional discoveries:** Hidden rooms, secret passages, unusual mechanisms, and other optional details may be revealed through exploration or by finding relevant clues.
+- **Special map fragments:** Selected unusual or ancient dungeons may require players to find fragments that reveal additional sections or details of the map.
+- **Preserve mystery:** Maps should support navigation without automatically exposing every secret, puzzle solution, or undiscovered area.
+
+The goal is to make dungeon navigation understandable and convenient while preserving the satisfaction of discovering hidden spaces.
