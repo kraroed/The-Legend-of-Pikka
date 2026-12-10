@@ -565,3 +565,17 @@ Resolving a dungeon boss should have consequences beyond the encounter itself. O
 
 Boss outcomes should feel earned and specific. The resolution should follow from understanding the being or system involved, not simply from winning a fight, and should provide meaningful follow-through in the world.
 
+
+
+## 46. Dungeon Progress Communication and Player Orientation
+
+Dungeon progress should be communicated through complementary visual, navigational, written, and environmental feedback. Players should understand what Knot has accomplished without constant objective markers or intrusive instructions.
+
+- **Visual progression:** Opened doors, activated mechanisms, changed lighting, moved platforms, altered water levels, and transformed rooms make the consequences of Knot's actions visible.
+- **Map updates:** Knot's map records explored rooms, discovered passages, and important locations, while preserving uncertainty about hidden areas and secrets.
+- **Journal notes:** Contextual notes preserve significant clues, discoveries, character information, and unresolved mysteries.
+- **Environmental feedback:** Changes in sounds, machinery, water, light, wildlife, and inhabitant behavior communicate progress and the effects of important actions.
+- **Natural guidance:** Feedback helps players stay oriented without constantly directing them with objective markers, intrusive prompts, or excessive instructions.
+- **Consistent communication:** Important changes receive clear feedback appropriate to their scale, while small discoveries can remain subtle and reward attentive observation.
+
+The goal is to keep dungeon exploration understandable without removing the pleasure of interpreting clues, remembering discoveries, and figuring out what to do next.
