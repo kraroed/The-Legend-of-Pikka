@@ -227,3 +227,15 @@ Environmental hazards will combine straightforward dangers, interactive environm
 - **Complex environmental challenges:** later encounters can combine movement, timing, abilities, and environmental puzzles to test the player's growing skills.
 
 Hazards should become more sophisticated as Knot progresses, while their visual clues and behavior remain understandable. Challenges should feel fair and learnable rather than relying on surprise damage. Environmental hazards may serve different roles in exploration, puzzles, and combat, not merely obstruct paths. Specific hazard types, damage rules, and regional variations remain open for later design and testing.
+
+
+## 21. Approved exploration encounter pacing principles
+
+Exploration will use a deliberate rhythm that combines peaceful travel, occasional surprises, focused challenge spaces, and memorable discoveries. Encounter density should vary according to each region's identity and purpose:
+
+- **Peaceful travel:** open stretches allow players to enjoy scenery, atmosphere, and the sense of adventure without constant interruption.
+- **Occasional surprises:** unexpected encounters, hidden discoveries, and environmental events maintain curiosity and make travel feel alive.
+- **Deliberate challenge areas:** enemy territories, ruins, caves, and puzzle spaces can concentrate combat, hazards, and problem-solving where they make contextual sense.
+- **Memorable discoveries:** important landmarks, secrets, and story moments should have enough space around them to feel significant rather than being crowded by unrelated activity.
+
+Different regions should establish different encounter rhythms. For example, woodland paths may emphasize discovery, dangerous ruins may concentrate enemies and puzzles, and peaceful settlements may focus on characters and community life. The goal is purposeful encounters balanced with room to breathe. Exact encounter rates and pacing require later level design and playtesting.
