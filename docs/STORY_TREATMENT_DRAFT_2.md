@@ -2283,3 +2283,12 @@ Fast travel between established safe destinations is free; routine journeys do n
 The exact circumstances, mechanics, and any specific requirements for exceptional journeys remain open for later design.
 
 - **7.99:** Approved free fast travel between established safe destinations, with meaningful story- or world-based requirements reserved for exceptional journeys.
+
+
+## 3.50 Fast travel during danger — APPROVED DIRECTION
+
+Ordinary fast travel is unavailable while Knot is engaged in combat or facing an immediate threat. This preserves the stakes of encounters and prevents routine fast travel from trivializing danger. Deliberate exceptions may be introduced through particular story events, special locations, or abilities that intentionally provide an escape opportunity.
+
+Such exceptions should be clearly grounded in the situation and designed as meaningful moments, not as a general bypass of combat or danger. Exact conditions and mechanics remain open for later design.
+
+- **8.00:** Approved normal fast-travel restrictions during combat and immediate danger, with intentional story-, location-, or ability-based exceptions.
