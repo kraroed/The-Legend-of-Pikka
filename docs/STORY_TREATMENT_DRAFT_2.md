@@ -2229,3 +2229,12 @@ The world map balances useful geographic orientation with the mystery of unexplo
 This gradual revelation makes the map a record of Knot's growing knowledge rather than an omniscient guide. It should help players understand the wider world without removing the satisfaction of finding places and details for themselves. The exact fog, obscuring treatment, discovery triggers, and information revealed at each stage remain open for later design.
 
 - **7.93:** Approved a combination of general geographic visibility, mysterious unexplored regions, and gradual revelation of landmarks and details through Knot's discoveries.
+
+
+## 3.44 World map location markers and annotations — APPROVED DIRECTION
+
+Discovered locations on Knot's world map are represented through a complementary combination of attractive illustrated icons, simple recognizable symbols, and occasional handwritten notes or small sketches from Knot. Illustrated icons give settlements, landmarks, caves, and other destinations visual character; clear symbols help players recognize useful location types quickly; and Knot's personal annotations make the map feel like a record of his own journey.
+
+These elements should work together without overcrowding the map or compromising navigation readability. The exact icon language, symbol meanings, handwriting style, annotation triggers, and which discoveries receive personal notes remain open for later design.
+
+- **7.94:** Approved illustrated location icons, readable supporting symbols, and occasional handwritten notes or sketches by Knot.
