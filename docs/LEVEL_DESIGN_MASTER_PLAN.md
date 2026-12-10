@@ -642,3 +642,19 @@ Dungeon difficulty should balance a carefully paced main adventure with optional
 
 The intended experience is welcoming and flexible without sacrificing the identity, depth, or meaningful challenge of Zelda-style dungeon exploration.
 
+
+
+## 51. Dungeon Revisiting and Evolving Content
+
+Completed dungeons should remain meaningful places that Knot can revisit as his abilities develop and the Greenwood changes. Revisiting should reward curiosity and reflect persistent world evolution without requiring players to repeat the entire original dungeon experience.
+
+- **Missed discoveries:** Players can return to find treasures, hidden rooms, collectibles, optional puzzles, and other discoveries they did not uncover during their first visit.
+- **Ability-based exploration:** Newly acquired tools and abilities can reveal passages, mechanisms, and secrets that were inaccessible during the initial visit.
+- **Environmental evolution:** Restored waterways, renewed vegetation, functioning mechanisms, and changing ecosystems may transform dungeon spaces over time, reflecting the wider consequences of Knot's actions.
+- **Changing inhabitants:** Some dungeons may develop new wildlife, guardians, visitors, or other inhabitants as their conditions improve or their original purpose changes.
+- **New opportunities:** Regional story developments and world changes can reveal additional routes, activities, interactions, and discoveries within previously completed dungeons.
+- **Persistent completion:** Major accomplishments should remain recognized. Players should not normally need to repeat the original boss encounter or redo completed progression simply to explore new content.
+- **Respect for player time:** Revisits should offer meaningful new experiences, not repetitive chores or mandatory backtracking.
+
+Dungeons should feel like enduring parts of the living Greenwood rather than disposable levels that lose their purpose after completion.
+
