@@ -595,3 +595,19 @@ Dungeon audio should combine distinctive musical identities, atmospheric environ
 
 Dungeon sound should be an integral part of atmosphere, storytelling, and gameplay—not merely background decoration.
 
+
+
+## 48. Dungeon Lighting and Visual Atmosphere
+
+Each dungeon should have a distinctive visual atmosphere, while its lighting and environmental effects evolve in response to Knot's exploration and actions. Visual changes should reinforce place identity, communicate progress, and make important discoveries memorable.
+
+- **Distinctive visual identity:** Every dungeon should have its own lighting palette, atmosphere, architecture, materials, and environmental character, grounded in its region and history.
+- **Reactive lighting:** Torches, glowing roots, ancient crystals, magical sources, and machinery can respond to Knot's actions and to changes in dungeon systems.
+- **Environmental transformations:** Activating mechanisms, restoring ancient systems, opening passages, or changing water levels can visibly transform individual rooms and, where appropriate, larger connected spaces.
+- **Dynamic atmosphere:** Shadows, floating particles, mist, reflections, and other environmental effects help bring locations to life and can change as conditions change.
+- **Memorable encounters:** Major discoveries, boss introductions, and important victories may create distinctive visual transformations that suit the event and its significance.
+- **Visual storytelling:** Lighting and environmental changes should communicate a dungeon's condition, history, and the consequences of Knot's actions without relying entirely on dialogue or written explanations.
+- **Gameplay readability:** Atmospheric effects must preserve clear visibility of hazards, interactable objects, enemies, puzzle clues, and traversal routes. Essential information should not depend on color alone.
+
+The goal is to make each dungeon visually memorable and responsive while keeping its spaces readable and its gameplay fair.
+
