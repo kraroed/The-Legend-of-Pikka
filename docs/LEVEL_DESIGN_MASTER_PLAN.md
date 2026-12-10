@@ -382,3 +382,16 @@ Dungeon puzzles will combine traditional interactive mechanics, environmental sy
 - **Fair experimentation:** Players should have enough visual and contextual information to understand what can be interacted with and learn from testing possible solutions. Avoid arbitrary solutions that depend on guessing.
 
 The overall puzzle experience should reward observation, experimentation, and understanding of the environment while giving Knot's growing abilities a central role in exploration and progression.
+
+
+## 33. Dungeon Shortcuts and Interconnected Routes
+
+Dungeon shortcuts will combine locked connections, ability-based routes, hidden passages, and progressively interconnected spaces. As Knot advances, players should gain a clearer and more efficient understanding of the dungeon.
+
+- **Locked shortcuts:** Keys, switches, and mechanisms can open doors or passages that connect previously explored areas.
+- **Ability-based shortcuts:** Knot's growing abilities can reveal or activate alternate routes and new connections through the dungeon.
+- **Hidden passages:** Careful observation and exploration can uncover secret routes and unexpected links between spaces.
+- **Progressive interconnection:** Shortcuts should reduce unnecessary backtracking and make navigation more efficient as players advance, while preserving meaningful exploration.
+- **Satisfying connections:** Dungeon layouts should create moments when players recognize that formerly separate rooms or routes are now connected, reinforcing their growing understanding of the space.
+
+Shortcuts should support a coherent dungeon layout and reward exploration without making essential progression dependent on arbitrary hidden passages.
