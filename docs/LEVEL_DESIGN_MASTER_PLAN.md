@@ -121,3 +121,16 @@ Exploration rewards will offer several different kinds of value, so discovery re
 - **Secrets:** concealed routes, unusual locations, and surprises that reward observant and curious players.
 
 Rewards should vary in purpose and significance. Some should affect gameplay, some should enrich the story or world, and others should make exploration memorable in their own right. Not every discovery needs to provide a combat advantage. Specific reward types, quantities, and progression systems remain open for later design.
+
+
+## 12. Approved optional exploration world-impact principles
+
+Optional exploration should be capable of producing meaningful, lasting effects throughout the Greenwood. Knot's discoveries and actions can change places and opportunities, rather than functioning only as personal rewards:
+
+- **Environmental restoration:** actions may help revive damaged natural areas, reopen waterways, repair neglected structures, and support the recovery of local ecosystems.
+- **Community improvements:** helping inhabitants can strengthen settlements, build relationships, and improve residents' circumstances.
+- **Historical understanding:** discoveries can reveal forgotten stories, explain ancient structures, and deepen understanding of the Heartroot and the Greenwood's past.
+- **New opportunities:** exploration and assistance can unlock routes, services, activities, and additional places to visit.
+- **Visible lasting change:** revisiting locations should allow players to recognize the results of Knot's efforts through appropriate changes in the environment, communities, and available interactions.
+
+The overall goal is for optional exploration to make the Greenwood feel increasingly alive, interconnected, and responsive to the player's actions—not merely like a checklist of collectibles. The scale, persistence, and specific implementation of individual world changes remain open for later design.
