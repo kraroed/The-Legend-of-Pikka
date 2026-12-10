@@ -894,3 +894,18 @@ Merchants and shops throughout the Greenwood will combine traditional buying and
 - **World continuity:** Changes to a settlement should be reflected in its shops and services when appropriate, reinforcing the visible benefits of helping the Greenwood.
 
 Exact currency values, price balancing, stock refresh rules, and merchant interface remain open for detailed economy and systems design.
+
+
+## 68. Currency, Bartering, and Regional Economy
+
+The Greenwood will use one primary currency for straightforward transactions, supported by occasional bartering, special exchanges, and quest-based trades.
+
+- **Primary currency:** Use one consistent currency for ordinary purchases and services so players do not need to manage several competing currencies.
+- **Bartering:** Allow selected merchants and residents to exchange useful materials, goods, or supplies directly when appropriate.
+- **Special trades:** Rare items and unique opportunities may require specific resources or goods instead of currency.
+- **Quest exchanges:** Helping characters and communities may unlock special goods, services, or mutually beneficial trades.
+- **Regional character:** Different communities may value particular materials or goods according to local needs, culture, and available resources. These differences should add character without making ordinary commerce confusing.
+- **Clear transactions:** Show the player what is being offered and what is required before confirming a trade. Avoid hidden costs or obscure exchange rules.
+- **Balanced economy:** Currency and trade should support exploration and preparation without making players grind repetitive activities or hoard excessive resources.
+
+The name and source of the primary currency, earning rates, prices, and specific barter systems remain open for detailed economy and worldbuilding design.
