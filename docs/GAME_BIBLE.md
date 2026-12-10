@@ -1761,3 +1761,12 @@ The player's current position on the world map is primarily shown with a small i
 Exact marker artwork, scale, animation, indicator design, and contextual variations remain undecided.
 
 | 8.02 | 2026-12-09 | Approved illustrated Knot as the primary world-map position marker, with subtle supporting directional or positional guidance when useful. |
+
+
+## 2.101 Contextual variations for Knot's world-map marker — CANON DIRECTION
+
+Knot's illustrated position marker may reflect meaningful activities, including exploring, visiting settlements, and investigating discoveries. These context-based variations add personality and communicate what Knot is doing on the map. Knot must remain recognizable in every variation, and the marker must retain its clarity as a position indicator.
+
+Exact activity categories, poses, expressions, and visual treatments remain undecided.
+
+| 8.03 | 2026-12-09 | Approved context-based variations to Knot's world-map marker for meaningful activities, while keeping him recognizable. |
