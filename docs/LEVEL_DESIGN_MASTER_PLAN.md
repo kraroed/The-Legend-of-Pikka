@@ -60,6 +60,7 @@ As planning progresses, this document or linked design documents should track:
 |---|---|---|
 | World structure | Structured Zelda-style main adventure within a large interconnected world, with exploration freedom, optional routes, secrets, shortcuts, ability-driven access, and meaningful revisits. | Approved |
 | World geography | Natural geography forms the foundation; settlements, roads, ruins, and ancient civilizations give the land history; the Heartroot network connects places through underground roots, springs, groves, and forgotten passages. | Approved |
+| Exploration experience | A varied combination of intimate, secret-filled areas; expansive landscapes that invite longer journeys; and layered above-ground/underground spaces interconnected by caves, ancient structures, and Heartroot passages. The balance may vary by region. | Approved |
 
 ## 6. Open design work
 
@@ -74,3 +75,13 @@ The Greenwood's macro geography will combine three complementary layers:
 - **Heartroot connections:** ancient roots, underground springs, groves, and forgotten passages link distant places beneath the surface, creating opportunities for exploration, discovery, and routes that may become accessible as Knot progresses.
 
 These are guiding principles, not a finalized map. Specific region names, locations, routes, and their arrangement remain open for later design.
+
+## 8. Approved exploration experience
+
+Exploration across the Greenwood will combine three complementary spatial experiences:
+
+- **Dense and intimate spaces:** winding woodland paths, hidden clearings, compact settlements, and secrets tucked close to the main routes reward close observation.
+- **Wide and adventurous spaces:** open valleys, expansive forests, mountain routes, rivers, and distant landmarks create a sense of travel, scale, and discovery.
+- **Layered and interconnected spaces:** caves, underground chambers, ancient structures, and Heartroot passages add vertical and subterranean depth and can connect otherwise distant places.
+
+The balance will vary by region to keep the world from feeling uniform. These principles guide the feel and structure of exploration; they do not yet determine specific region layouts or dimensions.
