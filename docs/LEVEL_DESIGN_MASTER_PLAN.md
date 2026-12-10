@@ -689,3 +689,19 @@ Knot's inventory should support a growing collection of tools and equipment with
 - **Player control:** Convenience features should not make consequential choices unexpectedly. Players should retain clear control over equipment selection and important item use.
 
 The goal is to preserve satisfying tool-based Zelda-style gameplay while keeping inventory management intuitive, accessible, and unobtrusive.
+
+
+## 54. Knot's Health, Healing, and Recovery
+
+Knot's health and recovery should combine familiar Zelda-style progression with consumable supplies and restorative opportunities throughout the Greenwood. The system should make preparation and exploration rewarding while preserving meaningful danger and challenge.
+
+- **Heart containers:** Major progression rewards can permanently increase Knot's maximum health, providing a clear and satisfying sense of growth.
+- **Food and potions:** Consumable items offer player-controlled healing during exploration and appropriate encounters. Their effects, availability, and carrying limits should support thoughtful preparation without creating excessive inventory friction.
+- **Safe locations:** Suitable resting places provide opportunities to recover between dangerous adventures and give players reassuring places to regroup.
+- **Friendly inhabitants:** Helpful characters and communities may provide healing, supplies, or restorative services, reflecting relationships Knot has built.
+- **Environmental recovery:** Restored springs, healthy groves, and other special locations may offer healing connected to the Greenwood and its recovery.
+- **Balanced resources:** Healing opportunities and consumable supplies should be balanced so players can prepare and recover without making hazards, enemies, or difficult encounters meaningless.
+- **Clear feedback:** Health, healing effects, and resource use should be easy to understand through readable visual and audio feedback.
+
+Recovery should reinforce the relationship between Knot, the communities he helps, and the natural world, while keeping player decisions about risk and preparation meaningful.
+
