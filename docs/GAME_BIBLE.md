@@ -1689,3 +1689,12 @@ Discovered destinations use a layered visual language: attractive illustrated ic
 The combination must remain clear and uncluttered, with navigation information easy to identify. Exact icon designs, symbol meanings, handwriting treatment, annotation triggers, and the selection of discoveries that receive notes remain undecided.
 
 | 7.94 | 2026-12-09 | Approved illustrated location icons with clear supporting symbols and occasional handwritten notes or sketches from Knot. |
+
+
+## 2.93 World map quest and activity information — CANON DIRECTION
+
+The world map displays clear markers for important active quests and objectives. Optional details in Knot's adventure journal provide additional context for objectives, discoveries, and clues. Smaller optional activities are represented through subtle visual hints rather than prominent markers that crowd the map.
+
+The map and journal are complementary: the map communicates location and supports travel, while the journal offers optional remembered context. The system should remain helpful without turning exploration into a checklist. Exact marker hierarchy, journal structure, hint treatment, and filtering controls remain undecided.
+
+| 7.95 | 2026-12-09 | Approved important quest markers, optional journal details, and subtle hints for side activities on the world map. |
