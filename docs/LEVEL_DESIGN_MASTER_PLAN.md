@@ -506,3 +506,17 @@ Dungeon rewards should support both meaningful gameplay progression and rewardin
 
 The central adventure should provide the progression Knot needs, while optional rewards make curiosity worthwhile and allow players to engage more deeply with the world. Dungeon rewards should feel connected to the place and its history rather than like interchangeable prizes.
 
+
+
+## 42. Dungeon Endings, Exits, and Regional Connections
+
+Dungeon completion should make returning to the wider Greenwood convenient while allowing discoveries to open meaningful new routes.
+
+- **Convenient return routes:** Dungeons should generally provide a practical way for Knot to return to the surrounding region after completing the main challenge, avoiding unnecessary repetition of the entire route.
+- **Unlockable shortcuts:** Completing major mechanisms or making important discoveries can open passages that connect previously separated rooms, dungeon sections, or nearby areas.
+- **Multiple exits:** Some dungeons may contain several exits leading to different destinations, including hidden or previously inaccessible places.
+- **World and regional consequences:** Newly opened exits can change travel options, connect communities or environments, and create opportunities for further exploration.
+- **Context-sensitive exceptions:** Special dungeons may use unusual exit arrangements when those arrangements serve a clear narrative, gameplay, or world-design purpose.
+
+Dungeon exits should feel like meaningful spatial discoveries. Completing a dungeon should often make the world feel more connected and open, not simply return Knot to the point where he entered.
+
