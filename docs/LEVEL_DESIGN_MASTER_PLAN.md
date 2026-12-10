@@ -627,3 +627,18 @@ Dungeon layouts should vary according to their themes, histories, environments, 
 
 The goal is to create memorable dungeon spaces with meaningful variety while retaining clear navigation, fair puzzles, and the rewarding interconnected structure expected from a Zelda-style adventure.
 
+
+
+## 50. Dungeon Difficulty, Accessibility, and Player Assistance
+
+Dungeon difficulty should balance a carefully paced main adventure with optional challenges and adjustable accessibility support. The goal is to preserve meaningful challenge and the satisfaction of discovery while allowing different players to enjoy Knot's adventure comfortably.
+
+- **Main-story progression:** Dungeons should gradually introduce and build upon mechanics, puzzles, combat encounters, and traversal challenges. New concepts should be taught clearly before they are combined into more demanding situations.
+- **Optional difficulty:** Hidden rooms, advanced puzzles, dangerous routes, and optional encounters can provide additional challenges for players seeking greater complexity without making those challenges mandatory for the central story.
+- **Adjustable assistance:** Accessibility options may provide puzzle hints, navigation support, and combat assistance. Players should be able to use support where they need it without being forced to lower the overall challenge.
+- **Preserved experience:** Assistance should reduce unnecessary frustration without automatically solving every puzzle or removing the satisfaction of observation, experimentation, and discovery.
+- **Consistent fairness:** Essential progression should remain understandable and achievable, with clear feedback, reasonable opportunities to learn, and controls and visual communication that support accessibility.
+- **Optional challenge integrity:** Additional difficulty should come from more demanding decisions, layered mechanics, and mastery rather than unfair surprises or arbitrary punishment.
+
+The intended experience is welcoming and flexible without sacrificing the identity, depth, or meaningful challenge of Zelda-style dungeon exploration.
+
