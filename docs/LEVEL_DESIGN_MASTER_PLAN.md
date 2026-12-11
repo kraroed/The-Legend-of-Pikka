@@ -1406,3 +1406,18 @@ The Greenwood's history will be communicated through environmental details, disc
 - **Journal support:** Knot's journal can preserve sketches, quotations, observations, locations, and related clues so players can revisit and compare evidence they have found.
 - **Meaningful consequences:** Historical discoveries can deepen character relationships, reveal forgotten locations and routes, inform quests, and change how players understand the Greenwood and its communities.
 - **Storytelling through exploration:** Important history should be discoverable through the world and its inhabitants, integrated naturally into exploration rather than delivered only through long exposition.
+
+
+## 102. Knot's Illustrated and Interactive Journal
+
+Knot's journal will be an evolving personal record of his adventures, observations, relationships, and discoveries. It should combine practical adventure tracking with illustrated entries and tools for connecting evidence, while preserving the player's role in interpreting mysteries.
+
+- **Adventure records:** The journal can record important discoveries, quests, conversations, milestones, and significant changes Knot encounters during his travels.
+- **Illustrated entries:** Knot's sketches, maps, symbols, observations, and drawings of unusual creatures, objects, structures, and places give the journal a personal visual identity.
+- **Historical evidence:** Inscriptions, documents, artifacts, records, and accounts gathered from residents and guardians can be preserved for later reference. Where useful, entries should retain source and location context.
+- **Connected clues:** Players can associate related characters, locations, events, symbols, and pieces of evidence. These connections help organize investigations across different regions and points in the adventure.
+- **Knot's personal observations:** Entries can include his own notes, questions, tentative interpretations, and understated personality. His observations should be distinguishable from confirmed facts or another character's account.
+- **Player-led investigation:** The journal should help players organize and revisit evidence without automatically solving mysteries, declaring uncertain interpretations to be facts, or removing the satisfaction of discovery.
+- **Useful navigation:** Clear categories, search or filtering where appropriate, and links between related entries can make a growing journal easy to use without turning it into an overwhelming database.
+- **Natural integration:** Journal entries should arise from meaningful exploration and interactions. Avoid requiring players to manually transcribe routine information or maintain the journal as a chore.
+- **Accessible presentation:** Text, sketches, symbols, and important clues should remain readable and understandable. Essential information must not rely on color alone or on interpreting tiny visual details.
