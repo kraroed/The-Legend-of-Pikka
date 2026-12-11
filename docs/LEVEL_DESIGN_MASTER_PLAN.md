@@ -1624,3 +1624,17 @@ Knot and Pikka should have distinct strengths and abilities that can occasionall
 - **Clear communication:** Cooperative opportunities should be readable through character behavior, environmental cues, and appropriate feedback, without requiring players to guess hidden coordination rules.
 
 Their abilities should feel complementary rather than interchangeable, making shared moments distinctive while preserving each character's independence.
+
+
+## 118. Companion Cooperation Controls
+
+Cooperation between Knot and Pikka should feel natural and easy to manage. The control approach combines automatic assistance, contextual prompts, and limited direct commands without burdening the player with constant micromanagement.
+
+- **Automatic cooperation:** When an opportunity is straightforward and safe, a companion may recognize it and assist naturally without requiring a command.
+- **Contextual prompts:** Clear, simple prompts appear when a cooperative action is available and player input is useful. Prompts should explain the relevant opportunity without cluttering the screen.
+- **Limited direct commands:** In selected situations where precision or player intent matters, players may request a specific companion action through a simple, context-appropriate control.
+- **Simple controls:** Avoid complicated command menus, excessive button combinations, and constant micromanagement. Companion controls must remain practical for touchscreens as well as controller or keyboard play.
+- **Predictable behavior:** Automatic assistance should be readable and reliable. Companions should not unexpectedly interrupt player actions, trigger consequential mechanisms without consent, or create avoidable hazards.
+- **Player agency:** Important cooperative decisions remain understandable and under player control. Essential progression should not depend on issuing a hidden or easily missed command.
+
+This approach supports fluid teamwork while keeping the player focused on exploration, puzzles, and Knot's adventure.
