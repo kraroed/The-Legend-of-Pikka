@@ -1554,3 +1554,17 @@ Knot should grow through the experiences of the adventure while retaining the re
 - **Preserved identity:** Growth does not make Knot boastful, arrogant, or fundamentally different. Increased confidence should coexist with humility, and greater understanding should deepen rather than erase his curiosity.
 
 Character development should be visible through evolving animations, nonverbal responses, interactions, relationships, and story moments, without requiring a numerical personality or morality system.
+
+
+## 113. Knot and Pikka's Relationship Development During Gameplay
+
+Knot and Pikka's relationship should develop through major story moments, shared gameplay experiences, and meaningful player choices. Their connection should feel earned over time while preserving both characters' independence and agency.
+
+- **Story moments:** Important scenes explore their growing friendship, trust, understanding, and emotional connection. These moments should arise naturally from what they experience together.
+- **Gameplay interactions:** When they share an adventure, they can interact during exploration, discoveries, puzzles, challenges, and other shared activities. Their exchanges should enrich play without interrupting it constantly.
+- **Player influence:** Meaningful player choices shape their trust, cooperation, and responses to one another. Consequences should be reflected in later interactions and story moments.
+- **Independent personalities:** Pikka retains her own motivations, responsibilities, opinions, relationships, and agency. She can disagree with Knot, make independent decisions, and pursue important goals of her own.
+- **Balanced partnership:** Pikka remains an important supporting character with meaningful story presence, but Knot remains the central playable hero and the primary focus of gameplay. Pikka's importance must not displace Knot as the protagonist.
+- **Earned connection:** Their relationship grows through shared experiences, mutual respect, challenges, and demonstrated care rather than being assumed or advanced solely through exposition.
+
+Their partnership should feel personal and evolving while supporting the wider adventure and preserving each character's distinct role.
