@@ -1421,3 +1421,16 @@ Knot's journal will be an evolving personal record of his adventures, observatio
 - **Useful navigation:** Clear categories, search or filtering where appropriate, and links between related entries can make a growing journal easy to use without turning it into an overwhelming database.
 - **Natural integration:** Journal entries should arise from meaningful exploration and interactions. Avoid requiring players to manually transcribe routine information or maintain the journal as a chore.
 - **Accessible presentation:** Text, sketches, symbols, and important clues should remain readable and understandable. Essential information must not rely on color alone or on interpreting tiny visual details.
+
+
+## 103. Knot's Personality During Gameplay
+
+Knot's personality should emerge naturally through expressive animation, occasional commentary, and meaningful contextual reactions. He remains understated, naturally curious, modest, resilient, and approachable throughout the adventure.
+
+- **Expressive animation:** Facial expressions, gestures, posture, and physical reactions communicate curiosity, surprise, concern, amusement, determination, and other appropriate emotions.
+- **Occasional commentary:** Short, natural observations and understated humor add personality without constant chatter or interrupting exploration.
+- **Contextual reactions:** Knot responds meaningfully to characters, creatures, discoveries, environments, and changing situations. Reactions should reflect what he has experienced and learned.
+- **Sincere emotional moments:** Significant events allow quiet, heartfelt reactions. Humor should not undermine moments that call for empathy, concern, or reflection.
+- **Consistent characterization:** Knot remains modest and never becomes boastful or excessively talkative. His personality is conveyed through a balanced combination of animation, dialogue, and player-facing interactions.
+
+These elements reinforce Knot as the central playable hero and make exploration feel personal without forcing commentary into every interaction.
