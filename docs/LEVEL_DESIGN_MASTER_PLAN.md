@@ -1486,3 +1486,17 @@ Knot's facial animation should communicate a broad emotional range while preserv
 - **Consistent characterization:** Expressions remain readable and emotionally sincere. Avoid constant exaggeration, distracting facial movement, or reactions that undermine serious moments.
 
 Facial animation should work together with Knot's body language, tail movement, and occasional dialogue so that players can understand his reactions even when he says nothing.
+
+
+## 108. Knot's Voice, Dialogue, and Nonverbal Communication
+
+Knot is a fully silent protagonist. He does not speak dialogue and does not produce character vocalizations. His personality, intentions, and emotional responses are communicated through visual performance and the surrounding presentation.
+
+- **No spoken dialogue:** Knot never speaks words, including during major story scenes, conversations, or emotional moments.
+- **No character vocalizations:** Knot does not make grunts, gasps, laughter, effort sounds, or other voiced character sounds.
+- **Expressive animation:** Facial expressions, eye movement, ear position, gestures, posture, body language, and tail movement communicate his feelings and reactions.
+- **Environmental communication:** Knot's actions and responses to people, creatures, objects, and places help players understand his intentions without spoken explanation.
+- **Emotional storytelling:** Important moments rely on expressive performance, music, atmosphere, visual composition, and the reactions of other characters rather than giving Knot a voice.
+- **Consistent presentation:** Gameplay and story scenes both preserve this silent-hero identity. Do not add spoken lines or vocalizations for convenience or dramatic emphasis.
+
+Knot's silence is an intentional characterization choice, not an absence of personality. His expressive physical performance should make him emotionally understandable and memorable.
