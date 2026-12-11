@@ -1362,3 +1362,17 @@ Weather will primarily enrich the atmosphere of the Greenwood while also creatin
 - **Predictability and player understanding:** Important weather-driven interactions should provide visual, audio, or contextual clues. Avoid making critical outcomes depend on hidden or arbitrary weather rules.
 - **Fair progression:** Essential routes, required objectives, and main-story progression must not be blocked by unpredictable weather or inconvenient random conditions. Where weather affects access, provide a reliable alternative or a clear way to respond.
 - **Atmosphere before obstruction:** Weather should generally deepen immersion and create opportunities rather than act as a constant penalty or source of frustration.
+
+
+## 99. Day-Night Cycle and Time-Based Exploration
+
+The Greenwood will have a meaningful daily rhythm. Changes in time should affect atmosphere, wildlife, NPC routines, and selected exploration opportunities, making familiar locations feel different across the day and night.
+
+- **Atmospheric changes:** Lighting, sky colors, shadows, ambient sounds, and environmental details should evolve through morning, daytime, evening, and night. Regional settings should influence how these changes appear and feel.
+- **Wildlife routines:** Different species can become active, rest, forage, gather, or move between habitats at different times. Routines should reflect species behavior and local environments.
+- **NPC schedules:** Residents follow recognizable daily routines, visiting homes, workplaces, shops, and gathering places. Some characters, services, and community activities may be available at particular times.
+- **Time-specific discoveries:** Selected secrets, events, natural phenomena, characters, and opportunities can appear or become easier to discover at certain times. Clues should help players understand when timing matters.
+- **Revisiting locations:** Familiar places may offer different encounters, wildlife behavior, scenery, and activities after dark or at other times of day, rewarding players who return.
+- **Player control and clarity:** The passage of time and any relevant time-based requirements should be understandable. Avoid hidden timing rules or excessive waiting.
+- **Fair progression:** Essential quests, required characters, and main-story objectives must remain accessible without frustrating waiting requirements. Where timing matters, provide reasonable ways to advance time or alternative opportunities.
+- **Integration with other systems:** Day and night can complement weather, seasons, community routines, wildlife recovery, and regional events without creating unpredictable barriers to essential gameplay.
