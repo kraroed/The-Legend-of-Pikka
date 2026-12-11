@@ -1223,3 +1223,17 @@ Hidden treasure clues will combine environmental observation, information shared
 - **Progressive discovery:** Clues can become clearer as Knot explores, gains abilities, revisits places, or learns more about Greenwood's history. New information should enrich earlier observations rather than invalidate them without explanation.
 - **Optional assistance:** Where appropriate, journal organization or optional hints can help players revisit known evidence without automatically revealing every solution.
 - **Rewarding curiosity:** Treasure clues should feel like part of the world's natural history and character stories, not disconnected scavenger-hunt instructions.
+
+
+## 89. Environmental Interactions and Object Manipulation
+
+Environmental interaction will combine intuitive everyday actions, ability-specific mechanics, and selected physics-based experimentation. The Greenwood should feel responsive and coherent without becoming a complicated physics simulator.
+
+- **Everyday interactions:** Knot can inspect, move, break, activate, carry, and collect suitable objects when the context supports those actions.
+- **Ability-based interactions:** Tools and abilities acquired through the adventure can reveal new ways to affect objects, mechanisms, natural features, and environmental systems.
+- **Creative object manipulation:** Selected objects may be pushed, pulled, carried, stacked, floated, redirected, or combined. These behaviors should be consistent enough for players to learn and experiment.
+- **Connected gameplay:** Environmental interactions can contribute to exploration, puzzles, combat, traversal, shortcuts, treasure discovery, and restoration.
+- **Readable affordances:** Visual, animation, and contextual clues should help players recognize which objects can be manipulated and suggest plausible interactions without spelling out every solution.
+- **Meaningful experimentation:** Allow multiple sensible approaches where appropriate, while ensuring required puzzle solutions remain fair and understandable.
+- **Controlled simulation scope:** Use physics where it adds clear gameplay value. Avoid requiring precise simulation knowledge, unpredictable object behavior, or excessive object-management chores.
+- **Responsive feedback:** Interactions should produce clear visual, audio, and environmental responses so players understand what changed and whether their action succeeded.
