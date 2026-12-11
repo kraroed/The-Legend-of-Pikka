@@ -1568,3 +1568,17 @@ Knot and Pikka's relationship should develop through major story moments, shared
 - **Earned connection:** Their relationship grows through shared experiences, mutual respect, challenges, and demonstrated care rather than being assumed or advanced solely through exposition.
 
 Their partnership should feel personal and evolving while supporting the wider adventure and preserving each character's distinct role.
+
+
+## 114. Pikka's Gameplay Participation When Accompanying Knot
+
+When Pikka accompanies Knot, she should be a meaningful, active companion whose contributions enrich the adventure without taking control away from the main playable hero.
+
+- **Supportive companion:** Pikka offers encouragement, observations, useful information, and occasional practical assistance in ways appropriate to the situation.
+- **Active partner:** She can contribute her own abilities, help solve puzzles, interact with mechanisms, and recognize details or possibilities Knot might overlook.
+- **Situational participation:** Her involvement varies naturally according to the location, story, challenge, and circumstances. Not every encounter requires her to participate, and she need not accompany Knot throughout the entire adventure.
+- **Knot remains the leader:** Knot remains the primary playable character and leads exploration, combat, and progression. Pikka's contributions support the experience rather than displacing Knot's role.
+- **Independent agency:** Pikka can make suggestions, take initiative, and occasionally disagree with Knot. She is a character with her own judgment and motivations, not simply a follower who waits for instructions.
+- **Balanced implementation:** Companion actions should be clear and useful without creating unnecessary micromanagement or making essential progression depend on unreliable companion behavior.
+
+Pikka's presence should make shared adventures richer while preserving the game's central focus on Knot.
