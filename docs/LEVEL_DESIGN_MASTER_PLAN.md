@@ -1473,3 +1473,16 @@ Knot's large curled, cream-tipped tail is a defining part of his silhouette and 
 - **Gameplay restraint:** Tail-related actions complement Knot's established tools and movement abilities. They should not introduce a burdensome extra input system or make essential progression depend on obscure tail mechanics.
 
 The tail contributes to personality, animation quality, and occasional meaningful interactions while keeping Knot's primary controls clear and responsive.
+
+
+## 107. Knot's Facial Expressions and Emotional Readability
+
+Knot's facial animation should communicate a broad emotional range while preserving his established character design and understated personality. Expressions should feel natural, appealing, and appropriate to the situation rather than constantly exaggerated.
+
+- **Subtle expressions:** Small changes in the eyes, eyebrows, ears, and mouth communicate curiosity, thoughtfulness, uncertainty, amusement, and other everyday reactions.
+- **Expressive range:** More pronounced expressions convey surprise, excitement, fear, determination, sadness, joy, and other strong emotions when the moment warrants them.
+- **Context-sensitive animation:** Facial expressions respond to conversations, exploration, combat, discoveries, danger, character interactions, and meaningful story moments.
+- **Expressive eyes and ears:** Knot's expressive eyes and pointed squirrel-like ears are especially important tools for communicating emotion and reinforcing his personality.
+- **Consistent characterization:** Expressions remain readable and emotionally sincere. Avoid constant exaggeration, distracting facial movement, or reactions that undermine serious moments.
+
+Facial animation should work together with Knot's body language, tail movement, and occasional dialogue so that players can understand his reactions even when he says nothing.
