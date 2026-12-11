@@ -1500,3 +1500,16 @@ Knot is a nonverbal protagonist. He never speaks words, but he may use natural, 
 - **Consistent presentation:** Gameplay and story scenes preserve this nonverbal identity. Vocalizations must not become words, dialogue, or excessive chatter.
 
 Knot's lack of spoken dialogue is an intentional characterization choice, not an absence of personality. His expressive physical performance and carefully used nonverbal sounds should make him emotionally understandable and memorable.
+
+
+## 109. How Characters Respond to Knot's Nonverbal Communication
+
+Characters should respond to Knot's silence naturally and respectfully. His lack of spoken dialogue is a distinctive part of his characterization, but it should not become the focus of every interaction.
+
+- **Natural acceptance:** Most characters interact with Knot without making an issue of his silence. Conversations and shared activities should feel comfortable and believable.
+- **Occasional curiosity:** Some characters may briefly wonder why Knot does not speak, particularly when meeting him for the first time. Such moments should be occasional and handled with sensitivity rather than becoming a recurring joke.
+- **Learning his communication:** Friends, companions, and familiar residents gradually recognize his expressions, gestures, posture, actions, and nonverbal vocalizations.
+- **Relationship development:** Characters who know Knot well may understand subtle reactions that strangers or new acquaintances might miss. Their understanding grows through shared experiences rather than an explanatory dialogue system.
+- **Respectful portrayal:** Knot's silence is not treated as a disability, weakness, lack of intelligence, or source of ridicule. It does not prevent him from forming meaningful relationships, making choices, or leading his own adventures.
+
+This approach lets Knot's relationships develop through attention, trust, and shared experience while preserving his nonverbal identity.
