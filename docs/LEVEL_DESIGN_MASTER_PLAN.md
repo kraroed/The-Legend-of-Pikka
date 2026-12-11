@@ -1460,3 +1460,16 @@ Knot's animation system should combine smooth visual continuity, immediate playe
 - **Gameplay priority:** Transition blending and animation polish must not delay essential input, obscure action feedback, or prevent timely reactions during exploration and combat.
 
 The result should make Knot feel fluid and alive while preserving the precise, dependable controls expected of an action-adventure game.
+
+
+## 106. Knot's Tail: Expression, Physicality, and Gameplay
+
+Knot's large curled, cream-tipped tail is a defining part of his silhouette and character identity. It should feel like a living, expressive part of his body and may contribute to selected gameplay situations without becoming an unnecessary control mechanic.
+
+- **Visual personality:** Tail posture and movement reinforce Knot's emotions and intentions, including curiosity, excitement, uncertainty, confidence, surprise, and concern. These cues complement facial expressions and body language rather than replacing them.
+- **Physical movement:** The tail responds naturally to momentum, jumping, falling, landing, turning, acceleration, and changes in balance. Its movement should support the impression that Knot is an agile, physically grounded squirrel.
+- **Gameplay utility:** In selected, context-appropriate situations, the tail may help Knot balance, stabilize a landing, or assist with a specific environmental interaction. Such uses should be intuitive and clearly communicated.
+- **Character consistency:** Tail animation preserves its distinctive large curled shape, cream-colored tip, and established visual design. It should remain readable during movement and action.
+- **Gameplay restraint:** Tail-related actions complement Knot's established tools and movement abilities. They should not introduce a burdensome extra input system or make essential progression depend on obscure tail mechanics.
+
+The tail contributes to personality, animation quality, and occasional meaningful interactions while keeping Knot's primary controls clear and responsive.
