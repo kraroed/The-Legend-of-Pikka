@@ -1513,3 +1513,17 @@ Characters should respond to Knot's silence naturally and respectfully. His lack
 - **Respectful portrayal:** Knot's silence is not treated as a disability, weakness, lack of intelligence, or source of ridicule. It does not prevent him from forming meaningful relationships, making choices, or leading his own adventures.
 
 This approach lets Knot's relationships develop through attention, trust, and shared experience while preserving his nonverbal identity.
+
+
+## 110. Conversation Choices and Knot's Nonverbal Responses
+
+Players should retain meaningful control over Knot's conversational decisions even though he never speaks words. Player-selected responses are expressed through natural nonverbal behavior and should remain clear to the player and other characters.
+
+- **Simple gestures:** Knot can nod, shake his head, point, shrug, and use facial expressions to communicate straightforward responses.
+- **Physical responses:** Context-appropriate actions and body language communicate agreement, disagreement, curiosity, concern, enthusiasm, hesitation, and other intentions.
+- **Player-directed choices:** During meaningful conversations, players can select responses that shape Knot's interactions, relationships, information received, and opportunities. Choices should reflect what Knot would plausibly communicate without giving him spoken dialogue.
+- **Natural presentation:** The selected response is conveyed through appropriate gestures, expressions, posture, nonverbal sounds where suitable, and physical actions rather than spoken words.
+- **Clear consequences:** Important choices provide enough context for players to understand their likely significance. The game should acknowledge meaningful decisions through character reactions and later developments.
+- **Consistent characterization:** Knot's nonverbal responses preserve his modest, curious, understated personality. Avoid reducing every conversation to a repetitive yes/no gesture or making his silence prevent nuanced choices.
+
+This approach preserves player agency and conversational depth while making Knot's nonverbal identity an integral part of the experience.
