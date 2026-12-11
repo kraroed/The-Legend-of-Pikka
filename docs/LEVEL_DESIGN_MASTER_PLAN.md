@@ -971,3 +971,16 @@ Fishing will be a simple, optional activity that gives Knot a relaxed way to gat
 - **Clear feedback:** The interaction should communicate when Knot has caught a fish and what was collected without unnecessary complexity.
 
 Exact fishing controls, fish species, location-specific availability, and catch rates remain open for detailed activity and item design.
+
+
+## 73. Farming, Gardening, and Plant-Growing Systems
+
+There will be no player-managed farming or gardening system for Knot. The game's central focus remains his adventures, exploration, and interactions with the Greenwood rather than maintaining crops or managing a homestead.
+
+- **No player farming loop:** Do not require or provide a routine system of crop plots, planting schedules, watering chores, crop timers, or harvest management for Knot.
+- **Natural resource gathering:** Ingredients and plant materials should come from appropriate exploration and gathering, fishing, merchants, quests, and other established activities.
+- **Living communities:** Residents may maintain gardens, farms, orchards, and cultivated spaces as part of the world's visual identity, daily routines, food traditions, and local economy. These are world elements, not a required player management system.
+- **Environmental restoration:** Knot can help restore damaged land, waterways, and ecosystems through meaningful story and exploration activities. These actions may encourage natural plant growth and improve local environments without introducing crop management.
+- **Cooking connection:** Cooking should use ingredients obtained through the established gathering, fishing, trading, and quest systems rather than requiring Knot to grow them himself.
+
+Any future plant-growing interaction should be a specific, meaningful exploration or restoration moment, not an ongoing farming mechanic.
