@@ -1117,3 +1117,19 @@ Knot will retain a recognizable core set of weapons and equipment while gaining 
 - **Preserve Knot's identity:** New gear should complement his established character, visual design, agility, and adventurous style rather than turning him into a generic heavily armed hero.
 
 Exact weapon categories, upgrade tiers, abilities, acquisition paths, and equipment statistics remain open for detailed item and combat design.
+
+
+## 82. Armor, Defensive Equipment, and Appearance
+
+Knot will have a manageable selection of distinctive armor sets and defensive accessories. Equipment should offer meaningful protection and situational benefits while keeping inventory decisions understandable and allowing room for visual customization.
+
+- **Distinctive armor sets:** Provide a small, curated range of armor or outfit sets with recognizable visual identities and different defensive strengths. Sets should fit the Greenwood's cultures, regions, and adventure themes.
+- **Meaningful defensive upgrades:** Armor can improve Knot's protection as the adventure progresses. Upgrade differences should be clear and noticeable without relying on excessive statistical complexity.
+- **Specialized accessories:** Selected accessories may provide useful situational benefits, including resistance to particular environmental hazards or protection against specific effects. Their purposes and limitations should be communicated clearly.
+- **Exploration applications:** Some defensive equipment may help Knot navigate particular environments or withstand hazards, complementing traversal abilities and tools. Essential routes should not require obscure optional equipment.
+- **Balanced choices:** No single armor set should make every alternative irrelevant. Different options should have understandable strengths and trade-offs, encouraging players to choose equipment suited to their preferences or current challenges.
+- **Cosmetic freedom:** Where practical, allow players to customize Knot's appearance without forcing them to give up useful defensive protection. Visual choices should remain consistent with Knot's established character design and art direction.
+- **Simple equipment management:** Keep armor and accessory selection easy to understand and quick to change. Avoid excessive item slots, overlapping effects, and complicated combinations that create unnecessary menu work.
+- **Progression and acquisition:** Armor and accessories may be discovered through exploration, earned through quests, purchased from merchants, or improved through crafting and skilled residents. Essential defensive progression should remain fair and understandable.
+
+Exact armor sets, defensive values, accessory effects, cosmetic options, and acquisition paths remain open for detailed equipment and balance design.
