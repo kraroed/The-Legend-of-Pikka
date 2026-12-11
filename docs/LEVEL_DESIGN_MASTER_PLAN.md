@@ -1032,3 +1032,20 @@ A small selection of special animals may provide Knot with optional ways to trav
 - **Knot remains central:** Mounted travel is still an extension of Knot's adventure. It should not turn the game into a mount-management or racing system unless a specific optional activity calls for it.
 
 Exact mount species, movement capabilities, availability, controls, and any related activities remain open for later creature and traversal design.
+
+
+## 77. Swimming, Diving, and Underwater Exploration
+
+Knot can swim naturally from the beginning of the adventure. Later equipment or abilities can expand his ability to dive and explore deeper underwater spaces, making waterways another meaningful layer of the Greenwood without introducing frustrating survival pressure.
+
+- **Accessible surface swimming:** Basic swimming should be available early and allow Knot to move through suitable rivers, ponds, lakes, and other bodies of water. Surface swimming should feel responsive and intuitive.
+- **Progressive diving capabilities:** Equipment, tools, or abilities acquired through the adventure may let Knot dive deeper or interact with underwater environments in new ways. Progression should expand exploration rather than make ordinary swimming unnecessarily restrictive.
+- **Underwater discoveries:** Underwater spaces may contain hidden caves, aquatic life, treasures, ancient structures, submerged passages, and other discoveries that reward curiosity.
+- **Underwater puzzles and mechanisms:** Selected locations may introduce puzzles, environmental interactions, and mechanisms designed around underwater movement and abilities. These should have clear visual feedback and fair solutions.
+- **Aquatic ecosystems:** Underwater environments should feel like living habitats. Wildlife, vegetation, water clarity, currents, and available resources may reflect the condition of the surrounding waterway and the wider ecosystem.
+- **Connections to the world:** Underwater passages and submerged structures can connect to surface locations, dungeons, forgotten routes, and the ancient water systems of the Greenwood where appropriate.
+- **Readable navigation and hazards:** Underwater spaces should communicate depth, routes, obstacles, and points of interest clearly. Important navigation cues must not rely on color alone.
+- **No frustrating oxygen pressure:** Avoid routine oxygen meters, short mandatory dive timers, or repeated forced returns to the surface that interrupt exploration. If a particular story or puzzle situation introduces a temporary environmental constraint, it should be clearly communicated, fair, and used sparingly.
+- **Optional exploration:** The central adventure should remain completable without finding every underwater secret or mastering every optional diving challenge.
+
+Exact swimming controls, diving equipment, abilities, underwater hazards, and location designs remain open for detailed traversal and level design.
