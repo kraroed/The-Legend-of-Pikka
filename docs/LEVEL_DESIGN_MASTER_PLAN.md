@@ -1638,3 +1638,17 @@ Cooperation between Knot and Pikka should feel natural and easy to manage. The c
 - **Player agency:** Important cooperative decisions remain understandable and under player control. Essential progression should not depend on issuing a hidden or easily missed command.
 
 This approach supports fluid teamwork while keeping the player focused on exploration, puzzles, and Knot's adventure.
+
+
+## 119. Pikka's Evolving Companion Behavior
+
+Pikka's behavior as Knot's companion should develop naturally throughout the adventure, combining a consistent personality with story-driven growth and an increasingly coordinated relationship with Knot.
+
+- **Consistent personality:** Pikka retains recognizable habits, values, independence, judgment, and motivations. Her behavior should remain true to her character even as she changes.
+- **Story progression:** Her knowledge, abilities, confidence, and understanding develop through important story events and discoveries. New capabilities should be earned and consistent with her established connection to the First Tree and Heartroot.
+- **Relationship development:** As trust and understanding between Knot and Pikka grow, their teamwork can become more natural, coordinated, and responsive to one another.
+- **Contextual behavior:** Pikka responds appropriately to familiar locations, new discoveries, dangers, puzzles, characters, and changing circumstances. Her knowledge of a place or situation may inform her observations without making her omniscient.
+- **Independent agency:** Pikka remains capable of forming her own opinions, making decisions, taking initiative, and disagreeing with Knot. She does not become an increasingly obedient companion or lose her own goals.
+- **Readable evolution:** Changes in her behavior and cooperation should be communicated through dialogue, nonverbal reactions, actions, and gameplay feedback rather than hidden companion statistics.
+
+Pikka's development should make the partnership feel earned and alive while preserving her independent identity and Knot's central role as the primary playable hero.
