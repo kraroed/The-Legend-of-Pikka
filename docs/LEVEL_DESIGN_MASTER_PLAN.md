@@ -1706,3 +1706,16 @@ Knot and Pikka's friendship should develop not only through danger, conflict, an
 - **Varied emotional tone:** These moments can include warmth, humor, reflection, uncertainty, reassurance, and comfortable companionship. Not every quiet interaction needs to be deeply emotional or consequential.
 
 The intended result is a believable friendship with room to breathe: players experience the bond through how Knot and Pikka spend time together, respond to one another, and share the ordinary parts of their adventure.
+
+
+## 124. Pikka's Reactions to Knot's Humor
+
+Knot's understated humor should become a natural part of his friendship with Pikka, creating moments of warmth and playfulness while preserving both characters' established personalities.
+
+- **Playful responses:** Pikka sometimes jokes back, offers a witty observation, or gently teases Knot. These exchanges should feel spontaneous and arise from their shared experiences.
+- **Warm amusement:** She may respond with smiles, laughter, affectionate expressions, or playful gestures. Her reactions help communicate familiarity and growing comfort with Knot.
+- **Situational variation:** Pikka's responses depend on her mood, the circumstances, and the seriousness of the moment. She need not find every joke amusing, and she can respond differently as their relationship develops.
+- **Character consistency:** Pikka retains her own sense of humor, judgment, and personality. She is not merely a reaction to Knot, and her playfulness should not diminish her responsibilities or independence.
+- **Emotional balance:** Humor can ease tension and provide welcome relief, but it should never trivialize danger, suffering, or significant emotional moments. Serious scenes should retain their sincerity.
+
+The intended result is natural playful chemistry between two distinct characters, with humor emerging from their companionship rather than becoming a constant performance.
