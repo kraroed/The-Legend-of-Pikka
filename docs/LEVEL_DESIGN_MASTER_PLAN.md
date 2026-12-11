@@ -1447,3 +1447,16 @@ Knot's interactions with the Greenwood should feel physical, expressive, polishe
 - **Consistent character identity:** Knot's movement retains his agility, squirrel-like physicality, expressive personality, and established visual design.
 
 The overall interaction language should make Knot feel like a living character physically engaging with the world, while remaining clear, consistent, and enjoyable during repeated gameplay.
+
+
+## 105. Animation Transitions, Responsiveness, and Context
+
+Knot's animation system should combine smooth visual continuity, immediate player responsiveness, and context-sensitive movement. Polished animation must support gameplay rather than make controls feel sluggish.
+
+- **Immediate responsiveness:** Movement and essential actions respond promptly to player input. The player should retain reliable control, with appropriate allowances for committed actions where interrupting would undermine readability or fairness.
+- **Smooth transitions:** Walking, running, jumping, landing, attacking, interacting, and returning to idle should blend naturally without jarring visual changes.
+- **Context-sensitive transitions:** Animation transitions account for terrain, momentum, direction, movement speed, and the current action. Starting, stopping, turning, and changing movement modes should feel physically coherent.
+- **Grounded physicality:** Knot's feet, body, large curled tail, and carried equipment respond naturally to changes in movement, balance, acceleration, and contact with the environment.
+- **Gameplay priority:** Transition blending and animation polish must not delay essential input, obscure action feedback, or prevent timely reactions during exploration and combat.
+
+The result should make Knot feel fluid and alive while preserving the precise, dependable controls expected of an action-adventure game.
