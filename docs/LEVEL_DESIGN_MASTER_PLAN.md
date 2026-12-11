@@ -1776,3 +1776,17 @@ Reunions between Knot and Pikka should acknowledge what each experienced while a
 - **Preserve gameplay flow:** Emotional scenes and information exchanges should be paced appropriately and should not unnecessarily interrupt exploration or force repetitive dialogue.
 
 The intended result is for reunions to feel earned and varied: sometimes quiet and personal, sometimes emotionally significant, and sometimes the point at which separate discoveries combine into a new way forward.
+
+
+## 129. Presenting Pikka's Independent Adventures
+
+Pikka's independent experiences should be presented through a combination of dedicated playable chapters, shorter interwoven sequences, and occasional parallel storytelling. These approaches give her meaningful agency and perspective while keeping Knot central to the main adventure.
+
+- **Playable story chapters:** Selected, carefully designed chapters temporarily place the player in control of Pikka. These sequences should have a clear narrative and gameplay purpose and showcase her distinct knowledge, abilities, and approach to challenges.
+- **Interwoven sequences:** Shorter Pikka sequences may appear between or within Knot's main gameplay sections when a brief change of perspective adds useful context, emotional depth, or a meaningful development.
+- **Parallel storytelling:** Occasional sequences can show events unfolding elsewhere through Pikka's perspective. They may reveal information, decisions, or consequences that Knot does not yet know, while preserving appropriate mysteries and continuity.
+- **Distinct gameplay identity:** Pikka's sections should make use of her established strengths, including royal and historical knowledge, her developing connection to the First Tree and Heartroot, investigation, diplomacy, and relationships. They should not simply duplicate Knot's gameplay with a different character model.
+- **Purposeful pacing:** The length, frequency, and placement of Pikka's sequences should serve the story and gameplay rhythm. Avoid excessive interruptions or repeated perspective changes that weaken the player's connection to Knot's journey.
+- **Preserve Knot's central role:** Knot remains the primary playable hero. Pikka's chapters and parallel perspective enrich the main adventure, but do not create a competing full-length protagonist progression or displace Knot's central exploration and gameplay role.
+
+The intended result is a richer adventure in which players understand Pikka's independent choices and experiences, while the overall game remains unmistakably Knot's adventure.
