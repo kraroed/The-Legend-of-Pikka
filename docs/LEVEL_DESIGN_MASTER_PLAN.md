@@ -1265,3 +1265,16 @@ Environmental restoration will combine careful recovery of ancient systems, prac
 - **Meaningful consequences:** Restoration can unlock routes, services, discoveries, and story opportunities, while also requiring attention to connected places and downstream effects. A local improvement should not silently create harm elsewhere.
 - **Shared responsibility:** Ancient mechanisms are not automatic solutions. Their history, limitations, and effects on different communities should be considered, with long-term stewardship shared among the people and groups who depend on them.
 - **Gameplay variety:** Restoration should emerge naturally from exploration, puzzles, quests, environmental interaction, and relationships. Avoid turning it into repetitive repair chores or a resource-grinding checklist.
+
+
+## 92. Communicating Environmental Restoration Progress
+
+Players will understand Greenwood's recovery primarily by seeing and experiencing changes in the world. Knot's journal and map, along with the reactions of residents, provide complementary context and recognition.
+
+- **Visual world changes:** Restored waterways, healthier vegetation, recovering soil, returning wildlife, repaired structures, safer paths, and improved settlements provide the clearest evidence that restoration has taken place.
+- **Journal records:** Knot's journal can preserve discoveries, explain restoration milestones, record local history, and connect related developments without reducing recovery to a checklist.
+- **Map updates:** The world map can reflect meaningful changes to known locations, routes, landmarks, and opportunities while retaining its illustrated, discovery-oriented character.
+- **NPC reactions:** Residents can acknowledge improvements, share personal experiences, describe practical benefits, and discuss remaining concerns or work. Their responses should reflect their individual perspectives and community circumstances.
+- **Gradual developments:** Some changes may be immediate after a successful action, while ecological recovery, new activities, and community improvements can unfold over time. Feedback should make the relationship to Knot's actions understandable.
+- **Emotional meaning:** Restoration feedback should show how actions improve people's lives and the natural world, making the results feel earned and shared.
+- **World-first communication:** Avoid relying on prominent progress bars, repetitive completion notifications, or generic percentage counters. The world itself is the primary indicator of recovery; interface records are supportive rather than dominant.
