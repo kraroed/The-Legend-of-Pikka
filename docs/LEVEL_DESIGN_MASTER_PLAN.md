@@ -1209,3 +1209,17 @@ Collectible rewards will use a combination of milestone progression, individual 
 - **Fair requirements:** Milestones and exchanges should be achievable through ordinary exploration without repetitive grinding or excessive duplicate collection.
 - **Optional completion:** Collecting every item is not required to complete the main adventure. Completion rewards should recognize dedication without withholding essential story progression or required abilities.
 - **Clear feedback:** Knot's journal or collection records should communicate meaningful progress, discovered connections, available exchanges, and earned rewards without turning exploration into a checklist.
+
+
+## 88. Hidden Treasure Clues and Discovery
+
+Hidden treasure clues will combine environmental observation, information shared by Greenwood's inhabitants, and records preserved in Knot's journal and map.
+
+- **Environmental clues:** Markings, unusual terrain, distinctive landmarks, architectural details, suspicious objects, and changes in the natural environment can suggest that a treasure or concealed route is nearby.
+- **NPC knowledge:** Residents may share rumors, local stories, family memories, historical accounts, or practical hints about forgotten treasures. Their knowledge should reflect their experiences; no single character needs to know the complete answer.
+- **Knot's journal and map:** Knot can preserve sketches, observations, symbols, conversations, and location leads. These records help players connect discoveries made at different times and places.
+- **Connected evidence:** Common treasures may have straightforward clues, while rare discoveries can require combining evidence from multiple people, locations, environmental details, or historical sources.
+- **Fair reasoning:** Clues should provide enough information for a thoughtful player to work out the solution. Avoid arbitrary guessing, unexplained interactions, or relying on a single easily missed pixel or sound.
+- **Progressive discovery:** Clues can become clearer as Knot explores, gains abilities, revisits places, or learns more about Greenwood's history. New information should enrich earlier observations rather than invalidate them without explanation.
+- **Optional assistance:** Where appropriate, journal organization or optional hints can help players revisit known evidence without automatically revealing every solution.
+- **Rewarding curiosity:** Treasure clues should feel like part of the world's natural history and character stories, not disconnected scavenger-hunt instructions.
