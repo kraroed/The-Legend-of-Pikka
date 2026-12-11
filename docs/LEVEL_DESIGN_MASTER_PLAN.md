@@ -984,3 +984,19 @@ There will be no player-managed farming or gardening system for Knot. The game's
 - **Cooking connection:** Cooking should use ingredients obtained through the established gathering, fishing, trading, and quest systems rather than requiring Knot to grow them himself.
 
 Any future plant-growing interaction should be a specific, meaningful exploration or restoration moment, not an ongoing farming mechanic.
+
+
+## 74. Wildlife Behavior and Interaction
+
+Wildlife will be an active part of the Greenwood's living ecosystems. Knot can observe and sometimes interact with animals, but creatures should retain their own instincts, needs, and independence. Not every animal is a collectible, companion, or willing participant.
+
+- **Natural behavior and habitats:** Wildlife should have recognizable species-specific behaviors, habitats, routines, and reactions to the environment. Animals should feel like inhabitants of the Greenwood rather than props placed only for the player.
+- **Observation and learning:** Knot can watch creatures and learn about their habits, needs, and relationships with their surroundings. Environmental clues and animal behavior may reward patient observation.
+- **Selective friendly interaction:** Certain creatures may allow Knot to approach, offer food, help them, or gradually earn their trust. The opportunity should depend on the animal and situation, not a universal taming mechanic.
+- **Wild independence:** Many animals should remain wild, avoid Knot, or defend themselves or their territory when threatened. Respecting distance and behavior should be part of interacting with the ecosystem.
+- **Meaningful assistance and discovery:** In appropriate situations, wildlife may indirectly help Knot by revealing a route, drawing attention to a discovery, or responding to a local environmental change. Such moments should feel natural and occasional rather than a guaranteed reward for every encounter.
+- **Ecological relationships:** Wildlife presence and behavior can respond to habitat condition, seasons, available water, disturbance, and restoration. Helping an environment recover may allow native creatures to return or behave more naturally.
+- **No compulsory collection:** Wildlife interaction should not require catching, taming, cataloguing, or befriending every species. Optional discoveries may document creatures, but completion should not become a checklist requirement.
+- **Respectful world-building:** Animal interactions should reinforce the Greenwood as a shared living environment. Knot's actions should support coexistence and understanding rather than treating wildlife as resources to exploit.
+
+Exact species, behaviors, interaction opportunities, and any creature-recording features remain open for detailed creature and world design.
