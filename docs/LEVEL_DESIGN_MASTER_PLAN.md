@@ -1335,3 +1335,16 @@ Walking and direct exploration remain central to Knot's adventures. The wider Gr
 - **Meaningful geography:** Transportation should respect terrain, distance, waterways, and regional identity. Travel options should make the world feel interconnected without making every journey instantaneous.
 - **Exploration remains valuable:** Faster or alternative transportation should complement rather than replace discovery. Important optional locations, environmental details, and encounters should remain rewarding to reach through ordinary exploration.
 - **Clear access and safety:** Routes and transport systems should communicate their destinations, limitations, and relevant risks. Essential story access should not depend on obscure optional transportation discoveries.
+
+
+## 97. Regional Transitions and the Travel Experience
+
+Travel between regions should preserve the feeling of an interconnected Greenwood while giving important destinations a recognizable identity and memorable sense of arrival.
+
+- **Seamless transitions:** Regions should connect naturally wherever practical, minimizing unnecessary loading screens and abrupt interruptions. Paths, waterways, mountain passes, and other routes should feel like continuous parts of the world.
+- **Distinct regional entrances:** Important boundaries and entrances should use recognizable landmarks, architecture, vegetation, terrain, lighting, sound, and other environmental details to establish a region's identity.
+- **Scenic journeys:** Longer trips may include occasional scenic travel sequences, environmental storytelling, wildlife encounters, and character interactions. These moments should enrich the journey rather than become mandatory delays.
+- **Sense of arrival:** Entering a new region should communicate its atmosphere, geography, and cultural identity through the environment and presentation, allowing players to recognize meaningful changes.
+- **Immersion and continuity:** Transitions should reinforce that the Greenwood is one connected world with natural and historical links between its regions.
+- **Player pacing and control:** Travel should not be unnecessarily slow or repeatedly interrupt exploration. Scenic sequences should be appropriately brief, skippable when suitable, or reserved for meaningful journeys.
+- **Technical practicality:** Where seamless streaming is not practical, use well-designed transitions that preserve spatial continuity and avoid making loading boundaries feel arbitrary.
