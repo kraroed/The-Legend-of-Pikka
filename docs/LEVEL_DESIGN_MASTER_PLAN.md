@@ -1527,3 +1527,17 @@ Players should retain meaningful control over Knot's conversational decisions ev
 - **Consistent characterization:** Knot's nonverbal responses preserve his modest, curious, understated personality. Avoid reducing every conversation to a repetitive yes/no gesture or making his silence prevent nuanced choices.
 
 This approach preserves player agency and conversational depth while making Knot's nonverbal identity an integral part of the experience.
+
+
+## 111. Knot's Emotions and Their Gameplay Influence
+
+Knot's emotions should enrich the adventure through expressive performance, contextual reactions, and occasional meaningful effects on interactions. Emotion is part of his characterization, not a separate resource or management system.
+
+- **Expressive presentation:** Emotions influence Knot's facial expressions, eye movement, ear position, tail movement, posture, gestures, and overall animation.
+- **Environmental reactions:** Knot responds naturally to creatures, characters, discoveries, environmental changes, danger, and the consequences of his actions.
+- **Meaningful consequences:** In appropriate situations, emotional responses and the way Knot communicates them can influence conversations, relationships, character trust, and available opportunities.
+- **Player agency:** Players influence important responses through their choices and actions. The game should not arbitrarily assign a fixed emotional state that overrides the player's intended response.
+- **No emotion meters:** Do not introduce happiness, fear, anger, friendship, or similar emotional statistics that players must monitor or manage.
+- **Natural characterization:** Emotional reactions remain believable and consistent with Knot's understated, curious, modest personality. Significant moments may carry sincere emotional weight without making every small interaction dramatic.
+
+Emotional systems should support character relationships and narrative consequences organically while keeping the focus on exploration, adventure, and player choice.
