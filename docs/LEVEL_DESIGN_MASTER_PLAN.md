@@ -1320,3 +1320,18 @@ Each region and settlement will have a recognizable cultural identity expressed 
 - **Living cultures:** Traditions can adapt as communities recover, meet other groups, and respond to changing circumstances. Restoration and new cooperation may create opportunities for shared celebrations or evolving customs without erasing local identity.
 - **Respectful representation:** Cultural differences should be treated with nuance and care. Avoid reducing a community to a single trait, costume, accent, or stereotype.
 - **Gameplay integration:** Cultural identity should inform exploration, quests, services, puzzles, local knowledge, and environmental storytelling while remaining a natural part of the world rather than a separate exposition system.
+
+
+## 96. Regional Travel and Transportation
+
+Walking and direct exploration remain central to Knot's adventures. The wider Greenwood will support a varied transportation network shaped by natural geography, regional communities, special mounts, and rediscovered ancient routes.
+
+- **Natural travel routes:** Roads, trails, bridges, mountain passes, riverside paths, and natural passages form the everyday network connecting settlements, landmarks, and wilderness areas. Their condition and accessibility can reflect regional circumstances and restoration.
+- **Water transportation:** Boats, rafts, and other suitable watercraft allow Knot to travel along rivers, across lakes, and through navigable waterways. Water routes should reflect the geography and condition of the aquatic environment.
+- **Animal mounts:** Special mounts provide alternative movement and access to suitable terrain, complementing the established mount system. Mounts remain optional; the main adventure must remain playable on foot.
+- **Regional transportation:** Ferries, lifts, cable systems, and other locally developed transportation can reflect the ingenuity, resources, and needs of individual communities. Not every region needs the same systems.
+- **Ancient routes and mechanisms:** Forgotten roads, abandoned passages, underground waterways, ancient transportation mechanisms, and Heartroot connections can provide unusual shortcuts and reveal historical links between distant places.
+- **Discovery and restoration:** Knot can discover, investigate, repair, and reopen routes through exploration, puzzles, abilities, quests, and cooperation with residents. Reopened connections should create persistent changes in travel options.
+- **Meaningful geography:** Transportation should respect terrain, distance, waterways, and regional identity. Travel options should make the world feel interconnected without making every journey instantaneous.
+- **Exploration remains valuable:** Faster or alternative transportation should complement rather than replace discovery. Important optional locations, environmental details, and encounters should remain rewarding to reach through ordinary exploration.
+- **Clear access and safety:** Routes and transport systems should communicate their destinations, limitations, and relevant risks. Essential story access should not depend on obscure optional transportation discoveries.
