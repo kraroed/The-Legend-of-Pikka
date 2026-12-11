@@ -1596,3 +1596,17 @@ Knot remains the primary playable hero. Players may temporarily control Pikka du
 - **Balanced scope:** Pikka's playable sections should be distinct and satisfying without creating a second full progression system that competes with Knot's adventure.
 
 These limited sequences allow players to experience important moments through Pikka's perspective while preserving Knot as the game's central playable protagonist.
+
+
+## 116. Pikka's Distinct Playable Identity
+
+Pikka's limited playable sequences should feel meaningfully different from Knot's adventures, reflecting her own knowledge, developing abilities, experiences, and responsibilities. These sections complement Knot's role rather than creating a competing main protagonist.
+
+- **Royal knowledge:** Pikka can draw on historical knowledge, royal education, ancient traditions, and her understanding of forgotten agreements. Knowledge should help her interpret evidence and navigate situations, while remaining incomplete enough to preserve discovery and investigation.
+- **Unique abilities:** Her developing connection with the First Tree and Heartroot may grant her abilities and interactions distinct from Knot's. These abilities should emerge consistently with the story and should not simply duplicate Knot's tools.
+- **Investigation and diplomacy:** Pikka's approach emphasizes research, observation, communication, negotiation, and relationships. Her strengths can open paths through understanding people, history, and ancient systems.
+- **Distinct gameplay:** Her sequences should emphasize her particular strengths and offer appropriate challenges, rather than merely reproducing Knot's combat and exploration mechanics.
+- **Story consistency:** Pikka's knowledge, confidence, and abilities develop naturally through established story events. She should not suddenly possess complete knowledge or unrestricted control over the Heartroot.
+- **Balanced roles:** Pikka's playable sections remain limited and purposeful. Knot remains the primary playable hero, and the main adventure continues to center on his exploration, progression, and actions.
+
+Pikka's temporary playable identity should deepen the story and broaden the gameplay experience while preserving the distinct roles of both characters.
