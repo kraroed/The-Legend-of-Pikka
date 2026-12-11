@@ -1762,3 +1762,17 @@ Knot and Pikka will usually adventure together when the story and circumstances 
 - **Avoid unnecessary frustration:** Separation should not rely on repetitive forced waiting, arbitrary communication barriers, or prolonged loss of access to established gameplay without a strong narrative reason.
 
 The intended result is a partnership that remains important when the characters are together and continues to develop when circumstances require them to act separately.
+
+
+## 128. Reunions After Knot and Pikka's Separation
+
+Reunions between Knot and Pikka should acknowledge what each experienced while apart. They can carry emotional meaning, bring together discoveries, and sometimes create new gameplay opportunities without making every reunion an elaborate scripted event.
+
+- **Emotional reunions:** Relief, concern, happiness, and reassurance should be expressed through each character's established personality. Knot communicates nonverbally through expressions, gestures, posture, actions, and selective nonverbal vocalizations; he does not speak words.
+- **Shared discoveries:** Knot and Pikka can exchange information, clues, observations, and experiences gathered independently. Their different knowledge and perspectives may help them understand a situation more fully.
+- **Gameplay opportunities:** Some reunions can make cooperative abilities, routes, puzzle solutions, mechanisms, or other opportunities available when their complementary skills come together. These benefits should fit the specific situation rather than appear automatically after every separation.
+- **Context-sensitive presentation:** The tone and length of a reunion should reflect the circumstances and duration of the separation. A brief separation may call for a small gesture or quick exchange; a difficult or consequential separation may deserve a more substantial moment.
+- **Character growth and independence:** Time apart can strengthen their trust and appreciation for one another while showing that both are resourceful and capable independently. Neither character should become dependent on the other to function.
+- **Preserve gameplay flow:** Emotional scenes and information exchanges should be paced appropriately and should not unnecessarily interrupt exploration or force repetitive dialogue.
+
+The intended result is for reunions to feel earned and varied: sometimes quiet and personal, sometimes emotionally significant, and sometimes the point at which separate discoveries combine into a new way forward.
