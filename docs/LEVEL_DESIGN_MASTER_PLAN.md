@@ -1306,3 +1306,17 @@ Communities will evolve visibly, practically, and socially as the Greenwood reco
 - **Resident agency:** Residents identify their priorities and participate in decisions about their future. Knot helps through exploration, problem-solving, and cooperation, but does not dictate what a community should become.
 - **Gradual, persistent change:** Improvements may occur in stages and should remain visible across revisits and continued play. Not every service or activity needs to unlock immediately after a single restoration action.
 - **Meaningful opportunities:** Community development can open useful services, character stories, local activities, routes, and new discoveries without making every improvement mandatory for the main adventure.
+
+
+## 95. Regional Cultures and Traditions
+
+Each region and settlement will have a recognizable cultural identity expressed through its environment, architecture, everyday activities, traditions, and inhabitants. Communities should feel distinct and lived-in rather than interchangeable.
+
+- **Visual identity:** Regional architecture, building materials, clothing, decorations, tools, craftsmanship, art, and settlement layouts should reflect local history, environment, resources, and values.
+- **Cultural activities:** Local food, music, festivals, celebrations, crafts, markets, games, and community traditions can provide distinctive activities and opportunities for Knot to participate.
+- **Character storytelling:** Residents share local history, customs, beliefs, memories, and perspectives through natural conversations, personal stories, work, and community life. Different residents may remember or interpret events differently.
+- **Knot's participation:** Knot can learn about traditions, take part in appropriate activities, help with preparations, and discover the stories and relationships behind local customs. Participation should be welcoming and meaningful, not a mandatory checklist.
+- **Regional relationships:** Communities have histories of cooperation, trade, migration, disagreement, and shared responsibility. Their relationships should influence how they understand one another and respond to events affecting the wider Greenwood.
+- **Living cultures:** Traditions can adapt as communities recover, meet other groups, and respond to changing circumstances. Restoration and new cooperation may create opportunities for shared celebrations or evolving customs without erasing local identity.
+- **Respectful representation:** Cultural differences should be treated with nuance and care. Avoid reducing a community to a single trait, costume, accent, or stereotype.
+- **Gameplay integration:** Cultural identity should inform exploration, quests, services, puzzles, local knowledge, and environmental storytelling while remaining a natural part of the world rather than a separate exposition system.
