@@ -1788,3 +1788,14 @@ A further visual exploration sheet was generated on 2026-12-10 and preserved in 
 The next production pass remains three separately generated, tightly controlled sheets (idle, walk, and sword attack), with fixed cell dimensions, consistent character scale and ground/pivot alignment, four directions in the agreed order (down/front, left, right, up/rear), and verified frame boundaries. Each frame must be independently inspectable before integration.
 
 | 8.05 | 2026-12-10 | Archived Knot animation exploration v03 as a reference only; visible backdrop treatment and embedded labels disqualify it as a production sprite atlas. |
+
+
+## 2.104 Knot idle direction study v04 — REFERENCE ONLY
+
+Generated 2026-12-10 and preserved in ChatGPT Library at `/The Legend of Pikka/Rendered Artwork/Knot Idle Direction Study v04.png`. The image explores front, left, right, and rear views of Knot in his canonical copper-red clothing, brown fur, cream curled tail, belt, and boots.
+
+**Status: REFERENCE ONLY — NOT A TRANSPARENT PRODUCTION SHEET.** Inspection confirms the PNG is RGB (1536×1024), not RGBA; the checkerboard transparency pattern is baked into the image. The four frames in each direction also have only very subtle pose variation and are not yet a convincing idle animation cycle. The image may guide direction and character appearance, but must not be sliced, keyed, or integrated into runtime.
+
+Production acceptance remains: genuine alpha transparency (not a checkerboard simulation), no labels/background, isolated consistent cells, a readable breathing/tail idle cycle, consistent scale and ground pivot, clear front/left/right/rear views, and verified cell boundaries. If any criterion fails, preserve as reference only.
+
+| 8.06 | 2026-12-10 | Archived idle direction study v04; checkerboard is baked into RGB pixels and pose variation is insufficient for production. |
