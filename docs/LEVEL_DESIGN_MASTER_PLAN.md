@@ -1164,3 +1164,20 @@ Equipment progression will combine meaningful adventure milestones with optional
 - **Optional depth:** Further refinements and specialized upgrades may reward dedicated exploration, but the central adventure should remain completable without acquiring every improvement.
 
 Exact upgrade tiers, material recipes, specialization branches, costs, and service locations remain open for detailed equipment and economy design.
+
+
+## 85. Collectibles, Treasures, and Optional Collections
+
+The Greenwood will contain a varied selection of optional collectibles and discoveries that reward curiosity, exploration, and revisiting familiar places. Collecting should add depth and meaningful rewards without becoming a mandatory completion checklist.
+
+- **Varied collectible categories:** Include appropriate discoveries such as regional treasures, rare natural finds, historical artifacts, keepsakes, and character-related items. Each category should have a clear identity and fit the world.
+- **Regional identity:** Collectibles can reflect the environments, history, cultures, and communities of different regions. Sets may encourage players to explore places they might otherwise overlook.
+- **Meaningful collection rewards:** Completing selected collections may unlock useful rewards, additional lore, cosmetic items, upgrades, services, or special opportunities. Rewards should suit the collection and feel worthwhile.
+- **Historical and narrative discoveries:** Artifacts and keepsakes can reveal fragments of Greenwood's past, personal stories, and connections between communities. They should complement environmental storytelling rather than replace it.
+- **Character and community connections:** Certain collectibles may matter to individual residents or local traditions. Returning an item or completing a related collection can create meaningful interactions and outcomes.
+- **Exploration and revisiting:** Some collectibles may become reachable only after Knot gains new abilities or restores an area. Revisiting earlier regions should reveal fresh opportunities without making previous exploration feel wasted.
+- **Fair discovery:** Use environmental clues, rumors, maps, journals, and visual details to suggest where optional treasures may be found. Avoid relying on arbitrary pixel hunting or unexplained random drops.
+- **Optional completion:** The central adventure must remain completable without finding every collectible or completing every collection. Missing an optional item should not permanently block essential story progression.
+- **Readable tracking:** Knot's journal or collection records may organize discovered items and show meaningful progress without turning exploration into a demanding checklist.
+
+Exact collectible categories, individual items, collection sizes, rewards, and tracking presentation remain open for detailed world, narrative, and item design.
