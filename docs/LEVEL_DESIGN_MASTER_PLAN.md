@@ -1490,13 +1490,13 @@ Facial animation should work together with Knot's body language, tail movement, 
 
 ## 108. Knot's Voice, Dialogue, and Nonverbal Communication
 
-Knot is a fully silent protagonist. He does not speak dialogue and does not produce character vocalizations. His personality, intentions, and emotional responses are communicated through visual performance and the surrounding presentation.
+Knot is a nonverbal protagonist. He never speaks words, but he may use natural, expressive nonverbal vocalizations to communicate emotion and physical effort. These sounds complement, rather than replace, his visual performance.
 
 - **No spoken dialogue:** Knot never speaks words, including during major story scenes, conversations, or emotional moments.
-- **No character vocalizations:** Knot does not make grunts, gasps, laughter, effort sounds, or other voiced character sounds.
-- **Expressive animation:** Facial expressions, eye movement, ear position, gestures, posture, body language, and tail movement communicate his feelings and reactions.
+- **Nonverbal vocalizations:** Knot may make appropriate grunts, gasps, laughter, effort sounds, and other subtle expressive reactions. Use them selectively and naturally rather than constantly.
+- **Expressive animation:** Facial expressions, eye movement, ear position, gestures, posture, body language, and tail movement remain his primary means of communicating feelings and reactions.
 - **Environmental communication:** Knot's actions and responses to people, creatures, objects, and places help players understand his intentions without spoken explanation.
-- **Emotional storytelling:** Important moments rely on expressive performance, music, atmosphere, visual composition, and the reactions of other characters rather than giving Knot a voice.
-- **Consistent presentation:** Gameplay and story scenes both preserve this silent-hero identity. Do not add spoken lines or vocalizations for convenience or dramatic emphasis.
+- **Emotional storytelling:** Important moments rely on expressive performance, appropriate nonverbal sounds, music, atmosphere, visual composition, and the reactions of other characters rather than spoken lines.
+- **Consistent presentation:** Gameplay and story scenes preserve this nonverbal identity. Vocalizations must not become words, dialogue, or excessive chatter.
 
-Knot's silence is an intentional characterization choice, not an absence of personality. His expressive physical performance should make him emotionally understandable and memorable.
+Knot's lack of spoken dialogue is an intentional characterization choice, not an absence of personality. His expressive physical performance and carefully used nonverbal sounds should make him emotionally understandable and memorable.
