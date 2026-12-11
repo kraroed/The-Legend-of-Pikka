@@ -1652,3 +1652,16 @@ Pikka's behavior as Knot's companion should develop naturally throughout the adv
 - **Readable evolution:** Changes in her behavior and cooperation should be communicated through dialogue, nonverbal reactions, actions, and gameplay feedback rather than hidden companion statistics.
 
 Pikka's development should make the partnership feel earned and alive while preserving her independent identity and Knot's central role as the primary playable hero.
+
+
+## 120. Pikka's Responses When Knot Is in Danger
+
+Pikka's responses to danger should communicate genuine concern and meaningful partnership while preserving Knot's role as the main playable hero and the player's responsibility for overcoming challenges.
+
+- **Protective assistance:** When Knot is threatened, Pikka can offer practical support using her own abilities and judgment. Her assistance should fit the situation and the capabilities established for her.
+- **Emotional reactions:** Pikka expresses concern, fear, relief, and encouragement through natural expressions, gestures, posture, dialogue, and actions. Her reactions should reflect the seriousness of the situation and the relationship she shares with Knot.
+- **Situational intervention:** In selected meaningful moments, Pikka may intervene directly when her abilities or the circumstances make doing so appropriate. Interventions should feel earned and context-sensitive rather than automatic or constant.
+- **Preserve player agency and challenge:** Pikka must not make Knot invulnerable, automatically resolve his encounters, or remove the need for the player to use Knot's abilities and judgment. Her support complements the player's actions rather than replacing them.
+- **Maintain character independence:** Pikka's decisions should remain consistent with her personality, knowledge, abilities, and independent agency. She is a partner who can help, not a protective mechanism that exists solely to prevent failure.
+
+The intended result is a believable partnership: Pikka cares deeply about Knot and is willing to help when it matters, while Knot remains capable, vulnerable, and central to the adventure.
