@@ -1292,3 +1292,17 @@ Wildlife will respond to environmental restoration as part of the Greenwood's in
 - **Gradual and regional recovery:** Wildlife responses should unfold at believable rates and reflect each region's ecology. Some species may return quickly; others may need more extensive or sustained recovery.
 - **Observation-led feedback:** Knot should be able to notice changes through exploration, animal behavior, environmental clues, and resident observations. Avoid relying on generic wildlife counts or progress bars.
 - **Respect for wild behavior:** Returning animals remain living creatures with their own instincts and needs. Restoration does not make all wildlife tame, friendly, or automatically available as companions.
+
+
+## 94. Community Recovery and Development
+
+Communities will evolve visibly, practically, and socially as the Greenwood recovers. Their development should reflect local needs, culture, resources, history, and the choices of the people who live there.
+
+- **Visual improvements:** Buildings, roads, gardens, gathering places, waterways, and shared facilities can be repaired, renewed, or adapted as residents rebuild. Changes should be visible when Knot revisits.
+- **New and improved services:** Shops, craftspeople, healers, specialists, and other useful services may become available or expand as communities recover. Services should reflect local skills and needs rather than follow one identical upgrade path in every settlement.
+- **Community activities:** Festivals, gatherings, local traditions, markets, shared projects, and other activities can emerge as people regain stability and confidence. These activities may create new opportunities for exploration and interaction.
+- **Character and social development:** Residents can acknowledge Knot's contributions, pursue their own goals, form new relationships, and respond to changing community circumstances. Dialogue and routines should reflect meaningful developments.
+- **Distinct settlement identities:** Each community should develop in ways that suit its history, environment, culture, resources, and relationships with neighboring regions. Avoid making every settlement a copy of the same generic restored village.
+- **Resident agency:** Residents identify their priorities and participate in decisions about their future. Knot helps through exploration, problem-solving, and cooperation, but does not dictate what a community should become.
+- **Gradual, persistent change:** Improvements may occur in stages and should remain visible across revisits and continued play. Not every service or activity needs to unlock immediately after a single restoration action.
+- **Meaningful opportunities:** Community development can open useful services, character stories, local activities, routes, and new discoveries without making every improvement mandatory for the main adventure.
