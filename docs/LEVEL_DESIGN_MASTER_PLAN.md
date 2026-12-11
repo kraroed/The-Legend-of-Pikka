@@ -1082,3 +1082,20 @@ Knot should have responsive, expressive basic movement from the beginning, with 
 - **Movement remains satisfying:** New abilities should expand Knot's options without making walking, running, and basic jumping obsolete. The controls should remain coherent as the moveset grows.
 
 Exact movement techniques, unlock order, equipment interactions, input mapping, and movement tuning remain open for detailed character-control and progression design.
+
+
+## 80. Combat Movement, Techniques, and Player Skill
+
+Knot's combat should combine accessible action controls with additional depth as players learn techniques and acquire equipment, tools, and abilities. Combat should reward observation, timing, positioning, and adaptation rather than repetitive button-mashing.
+
+- **Responsive basic actions:** Attacks, dodging, and blocking should be intuitive, reliable, and available through a coherent control scheme. Basic combat should be understandable to new players.
+- **Expanded attack techniques:** Players may learn combos, directional attacks, follow-up moves, and other techniques that add variety and reward deliberate inputs without requiring long or difficult button sequences.
+- **Equipment and tool variety:** Weapons, tools, and acquired abilities can create different combat approaches. Each option should have a clear role and useful applications rather than adding complexity without meaningful choices.
+- **Observation and adaptation:** Enemies should have recognizable behaviors, attack patterns, defenses, and opportunities. Players should be encouraged to observe and adapt their tactics instead of relying on one repeated attack.
+- **Timing and positioning:** Dodging, defensive choices, spacing, and identifying openings should matter. Enemy attacks and important cues must be readable and fair.
+- **Environmental and ability interactions:** Knot may use suitable surroundings, tools, and ability combinations to create openings or solve combat challenges in creative ways. Such options should enrich combat without making every encounter dependent on a specific trick.
+- **Progressive mastery:** New techniques should be introduced clearly and practiced in appropriate encounters. Later challenges can combine familiar skills in fresh ways instead of relying only on stronger enemies or larger health pools.
+- **Accessible complexity:** Keep the basic controls manageable as the moveset grows. Optional challenge and mastery can reward experienced players without making the main adventure depend on advanced execution.
+- **Consistent character identity:** Combat should feel appropriate to Knot's size, agility, equipment, and personality. His wooden sword and returning acorn boomerang remain recognizable parts of his established character design, with room for progression and additional tools.
+
+Exact combo lists, weapon categories, defensive timing, control mapping, and combat balance remain open for detailed combat-system design.
