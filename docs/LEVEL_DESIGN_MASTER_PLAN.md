@@ -1133,3 +1133,18 @@ Knot will have a manageable selection of distinctive armor sets and defensive ac
 - **Progression and acquisition:** Armor and accessories may be discovered through exploration, earned through quests, purchased from merchants, or improved through crafting and skilled residents. Essential defensive progression should remain fair and understandable.
 
 Exact armor sets, defensive values, accessory effects, cosmetic options, and acquisition paths remain open for detailed equipment and balance design.
+
+
+## 83. Accessories, Charms, and Equipment Slots
+
+Knot will have a small number of accessory slots and a curated selection of useful charms and equipment. Accessories should provide meaningful customization and situational benefits without creating complicated loadouts or constant inventory management.
+
+- **Limited, understandable slots:** Provide a small number of accessory slots so each equipped item represents a meaningful choice. Avoid excessive slots and overlapping systems.
+- **Distinct effects:** Charms and accessories may improve defense, support exploration, offer situational protection, or provide other clearly defined benefits. Each effect should have a recognizable purpose.
+- **Flexible player choices:** Players can change accessories to suit their preferred play style, current challenges, or particular environments. Choices should offer useful trade-offs without making one combination universally best.
+- **Simple management:** Accessory descriptions should clearly explain effects and relevant limitations. Selection and swapping should be intuitive and efficient on touch and controller interfaces.
+- **No constant micromanagement:** Avoid complicated loadout spreadsheets, excessive combinations, frequent forced equipment changes, or situations that require players to repeatedly open menus during ordinary play.
+- **Discovery and rewards:** Special accessories may be found through exploration, quests, hidden locations, merchants, crafting, and meaningful character interactions. Optional discoveries can provide interesting customization without becoming mandatory progression gates.
+- **Integration with other equipment:** Accessories should complement armor, weapons, tools, and abilities rather than duplicate their functions or create confusing layers of statistics.
+
+The exact number of slots, accessory categories, effects, and acquisition methods remain open for detailed equipment and balance design.
