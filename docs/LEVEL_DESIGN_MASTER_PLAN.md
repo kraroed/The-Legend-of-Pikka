@@ -1049,3 +1049,19 @@ Knot can swim naturally from the beginning of the adventure. Later equipment or 
 - **Optional exploration:** The central adventure should remain completable without finding every underwater secret or mastering every optional diving challenge.
 
 Exact swimming controls, diving equipment, abilities, underwater hazards, and location designs remain open for detailed traversal and level design.
+
+
+## 78. Climbing and Vertical Exploration
+
+Climbing will be an important part of Knot's movement and exploration. Basic climbing is available on clearly designated surfaces, while later abilities and equipment expand access to more challenging vertical routes and discoveries.
+
+- **Natural designated climbing:** Knot can climb suitable marked or visually readable surfaces such as ladders, vines, sturdy roots, and appropriate rock faces. Climbable surfaces should be communicated consistently through their appearance and context.
+- **Progression-based access:** New abilities or equipment can expand the range of surfaces and structures Knot can traverse, including taller cliffs, walls, trees, and ancient architecture. New capabilities should create meaningful opportunities in both new and previously explored locations.
+- **Vertical exploration rewards:** Elevated ledges, overlooks, hidden routes, secret areas, unusual treasures, and connections between different elevations should reward curiosity and careful observation.
+- **Environmental and traversal puzzles:** Climbing can combine with switches, movable objects, roots, platforms, environmental mechanisms, and Knot's other abilities. Challenges should teach their rules clearly and build toward creative combinations.
+- **Responsive movement:** Climbing, jumping onto surfaces, transitioning between climbing and ordinary movement, and reaching ledges should feel reliable and readable.
+- **Fair stamina and challenge:** Avoid excessive stamina restrictions that interrupt ordinary traversal or make exploration tedious. If a specific advanced route introduces a resource or timing challenge, it should be clearly signaled and used purposefully rather than imposed everywhere.
+- **World connectivity:** Vertical routes can connect elevations, shortcuts, dungeons, settlements, and previously inaccessible areas. New abilities should make revisiting familiar places interesting by revealing routes that were not available earlier.
+- **Optional challenge:** Advanced or difficult climbs may reward skilled exploration, but essential progression should provide fair and understandable routes appropriate to the abilities already available.
+
+Exact climbing controls, surface rules, equipment, abilities, stamina behavior, and vertical route designs remain open for detailed traversal and level design.
