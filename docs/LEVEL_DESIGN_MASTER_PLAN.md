@@ -957,3 +957,17 @@ Cooking will be an accessible supporting activity that helps Knot prepare for ad
 - **Character and community connections:** Residents may teach recipes, share family or regional traditions, offer cooking opportunities, or introduce special dishes through meaningful interactions and quests.
 
 Exact recipes, ingredient lists, meal effects, experimentation rules, cooking interfaces, and balance values remain open for detailed item and progression design.
+
+
+## 72. Fishing and Aquatic Resource Gathering
+
+Fishing will be a simple, optional activity that gives Knot a relaxed way to gather fish and interact with the Greenwood's waterways. It should be easy to understand and should not become a demanding skill challenge or a required progression system.
+
+- **Straightforward interaction:** Let Knot cast a line and catch fish through a simple, accessible interaction. Avoid complex reeling, demanding timing windows, or elaborate fish-fighting mechanics.
+- **Suitable locations:** Fishing can take place at appropriate rivers, ponds, lakes, and other waterways. Different locations may naturally offer different kinds of fish.
+- **Useful catches:** Fish can provide ingredients for cooking, useful supplies, or items requested by characters and quests.
+- **World and ecosystem consistency:** Fish availability should reflect local waterways and their condition. Restoring damaged water systems may support healthier aquatic life and make fishing more rewarding in appropriate places.
+- **Optional and low-pressure:** Fishing is an activity for relaxation, exploration, and resource gathering. No essential story or progression requirement should depend on fishing, rare catches, or repetitive attempts.
+- **Clear feedback:** The interaction should communicate when Knot has caught a fish and what was collected without unnecessary complexity.
+
+Exact fishing controls, fish species, location-specific availability, and catch rates remain open for detailed activity and item design.
