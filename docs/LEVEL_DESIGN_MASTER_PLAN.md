@@ -1678,3 +1678,17 @@ Knot's response when Pikka is threatened should reflect his care for her, preser
 - **Mutual partnership:** Knot's care for Pikka complements her care for him. Both retain independent judgment and agency, and neither exists solely to rescue or protect the other.
 
 The intended result is an emotionally believable partnership in which the player's actions express Knot's concern, while his established personality and the central role of the player remain intact.
+
+
+## 122. Disagreements and Decision-Making Between Knot and Pikka
+
+Knot and Pikka should retain independent perspectives and be able to disagree in ways that deepen their partnership, create meaningful player choices, and support believable problem-solving.
+
+- **Independent perspectives:** Each character brings distinct experiences, knowledge, responsibilities, priorities, and values. Their different backgrounds can lead them to interpret the same situation differently.
+- **Respectful disagreement:** They may question one another's assumptions, express concern, and explain their reasoning through dialogue, gestures, and actions. Disagreement should not automatically become hostility or undermine their mutual respect.
+- **Meaningful player choices:** Important disagreements can create opportunities for the player to influence Knot's response and the approach the pair takes. Choices should be grounded in what Knot knows and can reasonably understand.
+- **No automatic right answer:** Knot may recognize something Pikka has overlooked; Pikka may understand something Knot does not; or both may have incomplete information. Outcomes should follow the circumstances rather than always validating one character.
+- **Collaborative resolution:** They can reconsider their positions, seek additional evidence, compromise, or respectfully proceed with different views when agreement is not possible. Not every disagreement needs an immediate or perfectly tidy resolution.
+- **Relationship development:** How they handle disagreements should reflect and gradually strengthen their trust, understanding, and ability to work together, without erasing their individual identities.
+
+The intended result is a partnership based on mutual respect and honest differences, not unquestioning agreement or one character routinely directing the other.
