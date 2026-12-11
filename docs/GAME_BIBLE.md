@@ -1777,3 +1777,14 @@ Exact activity categories, poses, expressions, and visual treatments remain unde
 Knot's illustrated world-map marker communicates his location and may reflect meaningful contextual activity, but it does not show or track which direction he is facing. No facing-direction indicator is needed; the map should remain visually clean and focused on clear position information.
 
 | 8.04 | 2026-12-09 | Approved no facing-direction indicator for Knot's world-map marker. |
+
+
+## 2.103 Knot animation exploration sheet v03 — REFERENCE ONLY
+
+A further visual exploration sheet was generated on 2026-12-10 and preserved in ChatGPT Library as `/The Legend of Pikka/Rendered Artwork/Knot Animation Exploration Sheet v03.png`. It depicts Knot in the established reddish-copper tunic and cap, with his brown fur, cream-tipped curled tail, belt, boots, and wooden sword. The sheet explores idle, walking, sword-attack, and hurt/damage poses across four labeled directions.
+
+**Status: REFERENCE ONLY — NOT APPROVED FOR PRODUCTION OR RUNTIME.** The render includes a visible brown backdrop treatment and embedded section/direction labels. Although the PNG is RGBA and contains transparent pixels, it is not a clean isolated-frame atlas. Frame cells, spacing, pivots, and boundaries have not been validated for slicing. Do not import it into the game, derive runtime frames from it, or replace any existing sprite until a clean, consistent, transparent, unlabelled sheet passes the production acceptance checks.
+
+The next production pass remains three separately generated, tightly controlled sheets (idle, walk, and sword attack), with fixed cell dimensions, consistent character scale and ground/pivot alignment, four directions in the agreed order (down/front, left, right, up/rear), and verified frame boundaries. Each frame must be independently inspectable before integration.
+
+| 8.05 | 2026-12-10 | Archived Knot animation exploration v03 as a reference only; visible backdrop treatment and embedded labels disqualify it as a production sprite atlas. |
