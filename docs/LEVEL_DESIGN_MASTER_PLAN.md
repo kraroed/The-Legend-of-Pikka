@@ -1747,3 +1747,18 @@ Knot and Pikka's relationship should remain personally meaningful while having a
 - **Proportionate consequences:** The wider-world influence of their relationship should be contextual and understated. Not every community needs to comment on it, and not every act of cooperation should be attributed to them.
 
 The intended result is a relationship that matters deeply to the characters and can positively influence others without turning them into celebrated symbols or diminishing the agency of the people they meet.
+
+
+## 127. Knot and Pikka's Separation During the Adventure
+
+Knot and Pikka will usually adventure together when the story and circumstances bring them together, but carefully designed periods of separation can create distinct gameplay opportunities, emotional stakes, and individual character development.
+
+- **Rare and purposeful separation:** The pair generally travel together when appropriate. Separation should serve a clear gameplay or narrative purpose rather than become a routine device.
+- **Gameplay separation:** Selected levels or sequences may place Knot and Pikka in different areas, allowing each to explore, solve challenges, or respond to circumstances independently. These sequences should make meaningful use of their distinct abilities and perspectives.
+- **Story-driven separation:** Important events may separate them for a time, creating emotional stakes and opportunities for each character to grow, make decisions, and act independently. Such events should be grounded in believable circumstances.
+- **Meaningful reunions:** Reuniting should feel earned and emotionally satisfying. Their reactions can reflect what each experienced while apart, using established characterization, nonverbal communication for Knot, and natural expressions of relief, concern, and renewed trust.
+- **Preserve character agency:** Neither character should exist merely as someone to be rescued. Both can demonstrate resourcefulness and make consequential decisions while separated.
+- **Maintain Knot's central role:** Knot remains the primary playable hero and leads the main adventure. Pikka's independent sequences and growth complement rather than displace his central role.
+- **Avoid unnecessary frustration:** Separation should not rely on repetitive forced waiting, arbitrary communication barriers, or prolonged loss of access to established gameplay without a strong narrative reason.
+
+The intended result is a partnership that remains important when the characters are together and continues to develop when circumstances require them to act separately.
