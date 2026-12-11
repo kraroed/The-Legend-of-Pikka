@@ -1250,3 +1250,18 @@ Destructible objects will combine familiar breakable props, useful rewards, and 
 - **Selective destructibility:** Not every object or piece of scenery should be breakable. Important structures and story-relevant objects should communicate their status clearly and behave consistently.
 - **Fair visual feedback:** Materials, cracks, animation, sound, and contextual clues can help distinguish fragile objects from permanent scenery and structures that require a particular ability.
 - **Purposeful restraint:** Destruction should be one interaction among several. Players should also have reasons to inspect, move, activate, repair, or leave objects intact.
+
+
+## 91. Environmental Restoration and Regional Recovery
+
+Environmental restoration will combine careful recovery of ancient systems, practical rebuilding, community cooperation, and the gradual healing of natural environments. Knot's actions help make restoration possible, but lasting recovery depends on local knowledge, shared decisions, and continued care.
+
+- **Ancient systems:** Knot can discover, investigate, repair, and cautiously reactivate forgotten mechanisms that support waterways, protective structures, and other parts of the Greenwood's interconnected natural systems. Their operation and consequences should be understood before major changes are made.
+- **Practical rebuilding:** Damaged bridges, channels, structures, paths, and local protections can be repaired or rebuilt through exploration, appropriate materials, specialist knowledge, and cooperation with residents.
+- **Community participation:** Residents contribute their skills, experience, priorities, and decisions. Knot supports their efforts rather than replacing their agency or unilaterally deciding what a community needs.
+- **Natural recovery:** Restored water flow, healthier soil, recovering vegetation, and renewed wildlife habitats develop over time. Ecological recovery should feel gradual and credible rather than appearing as an instant transformation.
+- **Regional identity:** Each region has distinct environmental conditions, history, resources, and community needs. Restoration challenges and solutions should reflect those differences instead of repeating one generic activity.
+- **Visible lasting change:** Revisited places can show repaired infrastructure, healthier ecosystems, safer routes, new activities, changed wildlife behavior, and improved community spaces as recovery progresses.
+- **Meaningful consequences:** Restoration can unlock routes, services, discoveries, and story opportunities, while also requiring attention to connected places and downstream effects. A local improvement should not silently create harm elsewhere.
+- **Shared responsibility:** Ancient mechanisms are not automatic solutions. Their history, limitations, and effects on different communities should be considered, with long-term stewardship shared among the people and groups who depend on them.
+- **Gameplay variety:** Restoration should emerge naturally from exploration, puzzles, quests, environmental interaction, and relationships. Avoid turning it into repetitive repair chores or a resource-grinding checklist.
