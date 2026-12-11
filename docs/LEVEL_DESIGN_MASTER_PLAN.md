@@ -1541,3 +1541,16 @@ Knot's emotions should enrich the adventure through expressive performance, cont
 - **Natural characterization:** Emotional reactions remain believable and consistent with Knot's understated, curious, modest personality. Significant moments may carry sincere emotional weight without making every small interaction dramatic.
 
 Emotional systems should support character relationships and narrative consequences organically while keeping the focus on exploration, adventure, and player choice.
+
+
+## 112. Knot's Character Development Across the Adventure
+
+Knot should grow through the experiences of the adventure while retaining the recognizable core personality established at the beginning. Character development is gradual, earned, and responsive to meaningful player choices.
+
+- **Consistent identity:** Knot remains modest, curious, resilient, approachable, and understated. His defining personality and nonverbal communication style remain recognizable throughout the story.
+- **Gradual growth:** Adventures, challenges, discoveries, friendships, and setbacks develop his confidence, capabilities, emotional maturity, and understanding of the Greenwood and its communities.
+- **Player-influenced growth:** Meaningful player choices shape Knot's relationships, willingness to trust, approach to difficult situations, and the ways he responds to other characters.
+- **Earned development:** Changes emerge through accumulated experiences and consequences rather than abrupt personality shifts or unexplained transformations.
+- **Preserved identity:** Growth does not make Knot boastful, arrogant, or fundamentally different. Increased confidence should coexist with humility, and greater understanding should deepen rather than erase his curiosity.
+
+Character development should be visible through evolving animations, nonverbal responses, interactions, relationships, and story moments, without requiring a numerical personality or morality system.
