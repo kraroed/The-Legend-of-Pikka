@@ -1278,3 +1278,17 @@ Players will understand Greenwood's recovery primarily by seeing and experiencin
 - **Gradual developments:** Some changes may be immediate after a successful action, while ecological recovery, new activities, and community improvements can unfold over time. Feedback should make the relationship to Knot's actions understandable.
 - **Emotional meaning:** Restoration feedback should show how actions improve people's lives and the natural world, making the results feel earned and shared.
 - **World-first communication:** Avoid relying on prominent progress bars, repetitive completion notifications, or generic percentage counters. The world itself is the primary indicator of recovery; interface records are supportive rather than dominant.
+
+
+## 93. Wildlife Responses to Habitat Restoration
+
+Wildlife will respond to environmental restoration as part of the Greenwood's interconnected living ecosystem. Recovery should be reflected in habitat suitability, animal behavior, species presence, and new opportunities for discovery rather than simply increasing the number of animals in an area.
+
+- **Habitat recovery:** As forests, waterways, wetlands, and other environments recover, conditions can again support wildlife that was displaced or unable to thrive there.
+- **Returning species:** Some animals may gradually return when food, water, shelter, and other habitat needs are met. Different species should respond at different rates and under different conditions.
+- **Behavioral changes:** Wildlife already present may develop healthier routines, expand or shift territories, forage in new places, become more active, or interact differently as their surroundings improve.
+- **Ecological relationships:** Changes should reflect relationships among species and their environment, including food sources, water availability, shelter, seasonal conditions, and interactions between animals. Restoration should not simply cause every species to increase.
+- **New discoveries:** Recovery may reveal previously inaccessible habitats, hidden nesting or gathering places, unusual species, and new opportunities for Knot to observe or interact with wildlife.
+- **Gradual and regional recovery:** Wildlife responses should unfold at believable rates and reflect each region's ecology. Some species may return quickly; others may need more extensive or sustained recovery.
+- **Observation-led feedback:** Knot should be able to notice changes through exploration, animal behavior, environmental clues, and resident observations. Avoid relying on generic wildlife counts or progress bars.
+- **Respect for wild behavior:** Returning animals remain living creatures with their own instincts and needs. Restoration does not make all wildlife tame, friendly, or automatically available as companions.
