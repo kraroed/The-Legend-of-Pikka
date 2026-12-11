@@ -1348,3 +1348,17 @@ Travel between regions should preserve the feeling of an interconnected Greenwoo
 - **Immersion and continuity:** Transitions should reinforce that the Greenwood is one connected world with natural and historical links between its regions.
 - **Player pacing and control:** Travel should not be unnecessarily slow or repeatedly interrupt exploration. Scenic sequences should be appropriately brief, skippable when suitable, or reserved for meaningful journeys.
 - **Technical practicality:** Where seamless streaming is not practical, use well-designed transitions that preserve spatial continuity and avoid making loading boundaries feel arbitrary.
+
+
+## 98. Weather Effects on Gameplay and the Environment
+
+Weather will primarily enrich the atmosphere of the Greenwood while also creating selected, meaningful effects on traversal, wildlife, puzzles, and environmental interactions. Weather behavior should be understandable, regionally appropriate, and fair.
+
+- **Atmospheric effects:** Rain, wind, fog, snow, and other suitable conditions can change lighting, scenery, sound, surface appearance, and regional mood.
+- **Traversal effects:** Selected conditions may influence movement, visibility, climbing, swimming, water travel, or other environmental interactions. Effects should be readable and should not make basic controls unreliable.
+- **Wildlife responses:** Animals can seek shelter, change activity, move between habitats, or behave differently as weather changes. Responses should reflect species and local conditions.
+- **Environmental puzzles:** Weather can influence water levels, wind-driven mechanisms, plants, natural hazards, and other puzzle elements. These interactions should be introduced clearly and remain solvable through observation and reasoning.
+- **Regional variation:** Weather patterns and their gameplay effects should reflect local geography, climate, elevation, and ecosystems. Not every condition needs to occur in every region.
+- **Predictability and player understanding:** Important weather-driven interactions should provide visual, audio, or contextual clues. Avoid making critical outcomes depend on hidden or arbitrary weather rules.
+- **Fair progression:** Essential routes, required objectives, and main-story progression must not be blocked by unpredictable weather or inconvenient random conditions. Where weather affects access, provide a reliable alternative or a clear way to respond.
+- **Atmosphere before obstruction:** Weather should generally deepen immersion and create opportunities rather than act as a constant penalty or source of frustration.
