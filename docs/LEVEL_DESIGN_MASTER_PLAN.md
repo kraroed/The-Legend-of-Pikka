@@ -1148,3 +1148,19 @@ Knot will have a small number of accessory slots and a curated selection of usef
 - **Integration with other equipment:** Accessories should complement armor, weapons, tools, and abilities rather than duplicate their functions or create confusing layers of statistics.
 
 The exact number of slots, accessory categories, effects, and acquisition methods remain open for detailed equipment and balance design.
+
+
+## 84. Equipment Upgrades and Specialization
+
+Equipment progression will combine meaningful adventure milestones with optional material-based improvements and selected player choices. Upgrades should reward exploration and community relationships while avoiding repetitive grinding.
+
+- **Adventure-earned upgrades:** Important improvements may be awarded through dungeons, story milestones, major discoveries, and meaningful accomplishments. Core progression should not depend on excessive resource farming.
+- **Material-based improvements:** Knot can gather appropriate materials and work with skilled residents, craftspeople, and specialists to improve weapons, armor, tools, and other equipment.
+- **Player-selected specialization:** Selected equipment may offer distinct upgrade paths or choices that emphasize different strengths, combat approaches, defensive benefits, or exploration uses. Choices should be understandable and meaningful.
+- **Noticeable benefits:** Each upgrade should provide a clear, useful improvement, unlock a relevant capability, or change how equipment can be used. Avoid upgrades that add complexity without a perceptible benefit.
+- **Fair material requirements:** Required materials should be reasonably obtainable through normal exploration, quests, and established gathering activities. Do not require repetitive grinding, rare random drops, or exhaustive optional content for essential upgrades.
+- **Community expertise:** Skilled residents and specialized merchants can contribute knowledge, services, and regional techniques. Equipment improvement can therefore strengthen Knot's relationships with communities and give restored settlements useful roles.
+- **Clear costs and outcomes:** Before committing materials or currency, players should understand the cost, expected result, and any meaningful trade-off. Avoid hidden fees or irreversible choices without clear warning.
+- **Optional depth:** Further refinements and specialized upgrades may reward dedicated exploration, but the central adventure should remain completable without acquiring every improvement.
+
+Exact upgrade tiers, material recipes, specialization branches, costs, and service locations remain open for detailed equipment and economy design.
