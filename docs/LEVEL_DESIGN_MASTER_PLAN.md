@@ -1000,3 +1000,19 @@ Wildlife will be an active part of the Greenwood's living ecosystems. Knot can o
 - **Respectful world-building:** Animal interactions should reinforce the Greenwood as a shared living environment. Knot's actions should support coexistence and understanding rather than treating wildlife as resources to exploit.
 
 Exact species, behaviors, interaction opportunities, and any creature-recording features remain open for detailed creature and world design.
+
+
+## 75. Special Animal Friendships and Companionship
+
+A small number of animals may form meaningful friendships with Knot, while most wildlife remains independent. Companionship should be uncommon, character-driven, and rooted in trust or shared experiences rather than a broad creature-collection system.
+
+- **Rare, meaningful bonds:** Only selected animals should become special friends. Relationships should develop through appropriate story events, helpful actions, trust, and shared experiences rather than automatically befriending any creature.
+- **Temporary companionship:** Some animals may accompany Knot for a particular journey, challenge, or story moment. Their presence should fit their nature and the circumstances rather than imply that every friendship creates a permanent follower.
+- **Distinctive assistance:** A companion may help with a specific environmental challenge, draw attention to an opportunity, reveal a route, or interact with something in a way Knot cannot. Assistance should be contextual and should not replace Knot as the central playable character.
+- **Habitat- and situation-aware help:** Animal assistance should make sense for the creature's natural abilities, location, and behavior. A creature should not be expected to help in environments or situations that are unsuitable for it.
+- **Individual personality and story:** Each special animal friendship should have its own recognizable character, motivations, and relationship moments. Companions should feel like living individuals, not interchangeable tools.
+- **No collection or roster management:** Do not build a large recruitable-creature collection, companion roster, or requirement to gather animals. Most wildlife should remain wild and independent.
+- **No mandatory companion gates:** The main adventure should remain completable without finding or befriending optional animal companions. Essential progression must not depend on a rare friendship or an easily missed animal.
+- **Knot remains the hero:** Companions can enrich exploration and selected challenges, but Knot remains the main playable character and the focus of the game's adventures.
+
+The identities of special animal friends, their stories, abilities, and specific appearances remain open for later character and level design.
