@@ -1434,3 +1434,16 @@ Knot's personality should emerge naturally through expressive animation, occasio
 - **Consistent characterization:** Knot remains modest and never becomes boastful or excessively talkative. His personality is conveyed through a balanced combination of animation, dialogue, and player-facing interactions.
 
 These elements reinforce Knot as the central playable hero and make exploration feel personal without forcing commentary into every interaction.
+
+
+## 104. Knot's Environmental Interaction Animations
+
+Knot's interactions with the Greenwood should feel physical, expressive, polished, and responsive. Animations communicate the action clearly while preserving satisfying player control.
+
+- **Clear action animations:** Provide readable, well-timed animations for collecting, opening, pushing, pulling, climbing, activating mechanisms, and manipulating environmental objects.
+- **Expressive physical reactions:** Knot responds naturally to object weight and resistance, unusual discoveries, surprises, and dangerous situations. Reactions should support the moment without becoming unnecessarily theatrical.
+- **Ability-specific animations:** Give distinct movement and animation language to sword techniques, the returning acorn boomerang, tools, swimming, climbing, and abilities introduced later in the adventure.
+- **Responsive control:** Keep ordinary interactions quick and intuitive. Animation timing must not make routine actions feel slow or take control away from the player unnecessarily. Important committed actions may have appropriate anticipation and follow-through.
+- **Consistent character identity:** Knot's movement retains his agility, squirrel-like physicality, expressive personality, and established visual design.
+
+The overall interaction language should make Knot feel like a living character physically engaging with the world, while remaining clear, consistent, and enjoyable during repeated gameplay.
