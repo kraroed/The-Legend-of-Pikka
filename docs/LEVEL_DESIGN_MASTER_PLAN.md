@@ -1391,3 +1391,18 @@ Seasonal changes will transform the Greenwood's appearance, influence wildlife a
 - **Player understanding:** Seasonal effects and any relevant requirements should be communicated through the environment, journal, NPC knowledge, or other natural clues. Avoid arbitrary or unexplained seasonal restrictions.
 - **Fair progression:** Essential story objectives, required routes, and main-story access must never depend on waiting through an entire season. Where seasonal access matters for optional discoveries, provide clear expectations and reasonable alternatives when appropriate.
 - **Purposeful scope:** Seasonal systems should add variety and atmosphere without requiring constant chores, resource schedules, or repetitive seasonal maintenance from the player.
+
+
+## 101. Environmental Storytelling and Historical Discovery
+
+The Greenwood's history will be communicated through environmental details, discoverable historical records, and the living memories of its inhabitants. Players should gradually piece together the past by comparing these complementary sources rather than receiving a single complete explanation.
+
+- **Visual and environmental storytelling:** Ruins, abandoned buildings, damaged landscapes, ancient structures, altered waterways, architecture, and ordinary objects can reveal traces of earlier events and the people who lived through them.
+- **Discoverable historical evidence:** Inscriptions, records, artifacts, journals, maps, tablets, and forgotten documents can provide written or otherwise preserved accounts of the past. Their condition, authorship, context, and omissions may matter to interpretation.
+- **Living memories:** Residents, guardians, specialists, and other characters can share personal experiences, inherited traditions, local histories, and interpretations. Their knowledge reflects their perspective and may be incomplete or shaped by community experience.
+- **Complementary evidence:** Physical discoveries, written records, and living memories should contribute different kinds of information. No single source is automatically complete or authoritative.
+- **Contradictions and uncertainty:** Sources may disagree, omit important context, contain mistaken recollections, or reflect conflicting interests. Contradictions should invite investigation and careful interpretation rather than feel like arbitrary inconsistencies.
+- **Player-led understanding:** Knot's discoveries help players connect evidence over time. The game should support thoughtful conclusions without requiring every historical question to have an immediate or definitive answer.
+- **Journal support:** Knot's journal can preserve sketches, quotations, observations, locations, and related clues so players can revisit and compare evidence they have found.
+- **Meaningful consequences:** Historical discoveries can deepen character relationships, reveal forgotten locations and routes, inform quests, and change how players understand the Greenwood and its communities.
+- **Storytelling through exploration:** Important history should be discoverable through the world and its inhabitants, integrated naturally into exploration rather than delivered only through long exposition.
