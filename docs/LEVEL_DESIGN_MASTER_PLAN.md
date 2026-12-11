@@ -1665,3 +1665,16 @@ Pikka's responses to danger should communicate genuine concern and meaningful pa
 - **Maintain character independence:** Pikka's decisions should remain consistent with her personality, knowledge, abilities, and independent agency. She is a partner who can help, not a protective mechanism that exists solely to prevent failure.
 
 The intended result is a believable partnership: Pikka cares deeply about Knot and is willing to help when it matters, while Knot remains capable, vulnerable, and central to the adventure.
+
+
+## 121. Knot's Responses When Pikka Is in Danger
+
+Knot's response when Pikka is threatened should reflect his care for her, preserve the player's agency, and remain consistent with his established understated, nonverbal personality.
+
+- **Protective instincts:** Knot naturally wants to help Pikka when she is in danger. His concern can motivate him to move toward her, assist her, or seek a safe way through the situation.
+- **Player-directed responses:** In meaningful situations, the player determines how Knot responds through gameplay and consequential choices. The game should not automatically resolve every situation through a scripted rescue.
+- **Nonverbal emotional expression:** Knot communicates concern, fear, determination, urgency, and relief through his eyes, ears, facial expressions, posture, gestures, tail movement, actions, and selective nonverbal vocalizations. He does not speak words.
+- **Consistent characterization:** Even under pressure, Knot remains thoughtful, modest, resilient, and understated. Courage does not mean recklessness, and concern for Pikka does not require an abrupt personality change.
+- **Mutual partnership:** Knot's care for Pikka complements her care for him. Both retain independent judgment and agency, and neither exists solely to rescue or protect the other.
+
+The intended result is an emotionally believable partnership in which the player's actions express Knot's concern, while his established personality and the central role of the player remain intact.
