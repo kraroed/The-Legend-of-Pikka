@@ -1799,3 +1799,14 @@ Generated 2026-12-10 and preserved in ChatGPT Library at `/The Legend of Pikka/R
 Production acceptance remains: genuine alpha transparency (not a checkerboard simulation), no labels/background, isolated consistent cells, a readable breathing/tail idle cycle, consistent scale and ground pivot, clear front/left/right/rear views, and verified cell boundaries. If any criterion fails, preserve as reference only.
 
 | 8.06 | 2026-12-10 | Archived idle direction study v04; checkerboard is baked into RGB pixels and pose variation is insufficient for production. |
+
+
+## 2.105 Knot multi-animation exploration sheet v05 — REFERENCE ONLY
+
+Generated 2026-12-10 and preserved in ChatGPT Library at `/The Legend of Pikka/Rendered Artwork/Knot Multi-Animation Exploration Sheet v05.png`. The 1536×1024 RGBA image presents idle, walk, run, wooden-sword attack, hurt/damage, jump, and item-use concepts with direction labels. Knot retains the copper-red outfit, brown fur, cream tail, belt, boots, and wooden sword.
+
+**Status: REFERENCE ONLY — NOT A PRODUCTION ATLAS.** The render is another broad overview rather than the requested isolated idle study. Its labeled, dense multi-animation layout and apparent brown backdrop treatment make it unsuitable for direct slicing. The PNG has an alpha channel (alpha range 0–254), but this alone does not establish a clean transparent background or valid frame boundaries. Do not integrate it into runtime.
+
+The next attempt should remain narrowly scoped to idle only: four separate direction rows (down/front, left, right, up/rear), a small fixed number of genuinely distinct breathing/tail frames per row, no text, no backdrop, no effects, and no other animation categories. Validate the image's alpha channel and cell boundaries before treating it as production art.
+
+| 8.07 | 2026-12-10 | Archived broad multi-animation exploration v05 as reference only; it does not satisfy the isolated idle-sheet milestone. |
