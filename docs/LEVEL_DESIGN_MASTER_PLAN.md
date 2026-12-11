@@ -1099,3 +1099,21 @@ Knot's combat should combine accessible action controls with additional depth as
 - **Consistent character identity:** Combat should feel appropriate to Knot's size, agility, equipment, and personality. His wooden sword and returning acorn boomerang remain recognizable parts of his established character design, with room for progression and additional tools.
 
 Exact combo lists, weapon categories, defensive timing, control mapping, and combat balance remain open for detailed combat-system design.
+
+
+## 81. Weapon and Equipment Progression
+
+Knot will retain a recognizable core set of weapons and equipment while gaining meaningful upgrades, selected new options, and special abilities throughout the adventure. Progression should deepen his combat and exploration choices without overwhelming the player with redundant gear.
+
+- **Recognizable core weapons:** Preserve Knot's wooden sword and returning acorn boomerang as signature parts of his identity. Their roles and usefulness should remain recognizable as the adventure progresses.
+- **Meaningful upgrades:** Existing weapons and equipment may be improved through discoveries, crafting, quests, and the expertise of skilled residents. Upgrades should provide understandable benefits or new applications rather than merely changing statistics without noticeable effect.
+- **Selected new weapon types:** Introduce additional weapons only when they provide a genuinely distinct combat style, tactical option, or exploration application. Avoid a large collection of interchangeable weapons.
+- **Special weapon abilities:** Weapons and equipment may unlock distinctive attacks, defensive techniques, projectile behaviors, or interactions with environmental mechanisms. New abilities should be introduced clearly and offer opportunities for practice.
+- **Distinct purposes and trade-offs:** Each weapon or equipment option should have a clear reason to use it. Choices may depend on enemy behavior, range, environment, puzzle requirements, or player preference, without making earlier signature equipment obsolete.
+- **Exploration beyond combat:** Equipment should have useful applications in puzzles, traversal, environmental interactions, and discovery wherever appropriate. This reinforces the established principle that Knot's abilities are valuable throughout the adventure, not only in fights.
+- **Readable progression:** Communicate what an upgrade or new item changes, how it is used, and where it may be useful. Avoid hidden effects or confusingly similar equipment descriptions.
+- **Manageable inventory and controls:** Keep weapon selection, quick access, and switching intuitive for both touch and controller play. The growing equipment set should not require cumbersome menus during action.
+- **Balanced availability:** Essential progression tools should be acquired through understandable main-adventure milestones. Optional upgrades and specialized equipment can reward side quests and exploration without making them mandatory for completing the central story.
+- **Preserve Knot's identity:** New gear should complement his established character, visual design, agility, and adventurous style rather than turning him into a generic heavily armed hero.
+
+Exact weapon categories, upgrade tiers, abilities, acquisition paths, and equipment statistics remain open for detailed item and combat design.
