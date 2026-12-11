@@ -1582,3 +1582,17 @@ When Pikka accompanies Knot, she should be a meaningful, active companion whose 
 - **Balanced implementation:** Companion actions should be clear and useful without creating unnecessary micromanagement or making essential progression depend on unreliable companion behavior.
 
 Pikka's presence should make shared adventures richer while preserving the game's central focus on Knot.
+
+
+## 115. Temporary Player Control of Pikka
+
+Knot remains the primary playable hero. Players may temporarily control Pikka during a limited number of carefully designed story sequences when her distinct perspective, abilities, or circumstances make her the right character for that moment.
+
+- **Special story moments:** Pikka becomes playable only in selected sequences that have a clear narrative or gameplay purpose.
+- **Distinct abilities and perspective:** These sequences may showcase skills, interactions, or approaches unique to Pikka and not available to Knot.
+- **Purposeful design:** Each playable Pikka sequence should contribute meaningfully to the story, exploration, or character development rather than exist as a novelty.
+- **Knot remains central:** The main adventure, primary exploration, combat progression, and overall gameplay remain centered on Knot.
+- **No free character switching:** Players cannot freely switch between Knot and Pikka. Temporary control of Pikka is limited to intentionally designed sections, with a clear return to Knot when the sequence concludes.
+- **Balanced scope:** Pikka's playable sections should be distinct and satisfying without creating a second full progression system that competes with Knot's adventure.
+
+These limited sequences allow players to experience important moments through Pikka's perspective while preserving Knot as the game's central playable protagonist.
