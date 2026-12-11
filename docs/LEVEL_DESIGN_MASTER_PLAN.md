@@ -1692,3 +1692,17 @@ Knot and Pikka should retain independent perspectives and be able to disagree in
 - **Relationship development:** How they handle disagreements should reflect and gradually strengthen their trust, understanding, and ability to work together, without erasing their individual identities.
 
 The intended result is a partnership based on mutual respect and honest differences, not unquestioning agreement or one character routinely directing the other.
+
+
+## 123. Quiet Moments in Knot and Pikka's Friendship
+
+Knot and Pikka's friendship should develop not only through danger, conflict, and major story events, but also through ordinary shared experiences and quieter moments that allow their connection to feel natural and earned.
+
+- **Subtle interactions:** Shared glances, small gestures, smiles, expressive reactions, comfortable silences, and occasional natural humor communicate growing familiarity and affection without requiring constant dialogue.
+- **Personal conversations:** Pikka and other characters may share private conversations with Knot about experiences, worries, hopes, responsibilities, memories, and uncertainties. Knot responds through his established nonverbal communication: expressions, gestures, posture, actions, and selective nonverbal vocalizations, never spoken words.
+- **Shared activities:** Their friendship grows through exploring together, resting after difficult journeys, helping residents, participating in local traditions, and enjoying peaceful everyday experiences.
+- **Natural emotional development:** Quiet moments should arise from character and context rather than feeling forced or appearing only to announce relationship milestones. Their connection develops gradually through accumulated shared experiences.
+- **Character consistency and independence:** Knot remains modest, understated, curious, and nonverbal. Pikka retains her own personality, responsibilities, opinions, and agency. Their growing closeness does not erase their individual identities.
+- **Varied emotional tone:** These moments can include warmth, humor, reflection, uncertainty, reassurance, and comfortable companionship. Not every quiet interaction needs to be deeply emotional or consequential.
+
+The intended result is a believable friendship with room to breathe: players experience the bond through how Knot and Pikka spend time together, respond to one another, and share the ordinary parts of their adventure.
