@@ -1195,3 +1195,17 @@ Treasure discovery will combine the satisfying clarity of traditional Zelda-styl
 - **Contextual reward design:** Treasure contents should suit the location, its history, inhabitants, and challenge. Not every reward needs to be equipment or currency.
 - **Fair progression:** Essential story progression and required equipment must not depend on obscure optional treasures. Valuable optional discoveries reward curiosity without making exhaustive searching mandatory.
 - **Revisitation:** New abilities and world changes can make previously inaccessible treasure locations reachable, giving earlier areas renewed discovery value.
+
+
+## 87. Collectible Rewards, Exchanges, and Milestones
+
+Collectible rewards will use a combination of milestone progression, individual exchanges, and discovery-based collection outcomes so that different kinds of finds have distinct purposes.
+
+- **Milestone rewards:** Selected collections can provide rewards when Knot reaches clear, reasonable milestones. These may include useful upgrades, equipment improvements, or other meaningful benefits.
+- **Individual exchanges:** Certain collectibles can be exchanged with merchants, craftspeople, specialists, or other residents for appropriate rewards. Exchanges should make contextual sense and be clearly explained.
+- **Discovery-based rewards:** Special collections may unlock rewards when Knot finds related locations, completes connected quests, uncovers historical context, or brings related discoveries together.
+- **Varied outcomes:** Rewards can include upgrades, useful items, cosmetic options, lore, character stories, and unique opportunities. Not every collection needs to reward combat power.
+- **Collection identity:** Different collectible types should have understandable purposes. Avoid making every collectible feed into one generic completion counter or currency.
+- **Fair requirements:** Milestones and exchanges should be achievable through ordinary exploration without repetitive grinding or excessive duplicate collection.
+- **Optional completion:** Collecting every item is not required to complete the main adventure. Completion rewards should recognize dedication without withholding essential story progression or required abilities.
+- **Clear feedback:** Knot's journal or collection records should communicate meaningful progress, discovered connections, available exchanges, and earned rewards without turning exploration into a checklist.
