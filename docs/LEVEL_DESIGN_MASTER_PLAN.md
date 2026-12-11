@@ -1181,3 +1181,17 @@ The Greenwood will contain a varied selection of optional collectibles and disco
 - **Readable tracking:** Knot's journal or collection records may organize discovered items and show meaningful progress without turning exploration into a demanding checklist.
 
 Exact collectible categories, individual items, collection sizes, rewards, and tracking presentation remain open for detailed world, narrative, and item design.
+
+
+## 86. Treasure Chests and Hidden Rewards
+
+Treasure discovery will combine the satisfying clarity of traditional Zelda-style chests with deeper rewards earned through exploration, puzzles, abilities, and clues.
+
+- **Traditional chests:** Chests provide useful, understandable rewards such as currency, supplies, materials, equipment, and upgrades. Their contents should feel worthwhile and appropriate to their location and context.
+- **Exploration-based treasures:** More valuable or unusual rewards may require finding concealed routes, reaching challenging locations, revisiting areas with newly acquired abilities, or following environmental clues.
+- **Puzzle-protected rewards:** Some treasures are earned by solving environmental mechanisms, interpreting clues, or completing multi-step puzzles. These challenges should be fair, readable, and satisfying rather than arbitrary.
+- **Visible and concealed discoveries:** Some rewards are deliberately visible and invite players to work out how to reach them; others are hidden through observation, exploration, or the use of Knot's abilities.
+- **Rare discoveries:** Exceptional treasures may reveal historical lore, character stories, forgotten places, unique opportunities, or other meaningful discoveries in addition to tangible rewards.
+- **Contextual reward design:** Treasure contents should suit the location, its history, inhabitants, and challenge. Not every reward needs to be equipment or currency.
+- **Fair progression:** Essential story progression and required equipment must not depend on obscure optional treasures. Valuable optional discoveries reward curiosity without making exhaustive searching mandatory.
+- **Revisitation:** New abilities and world changes can make previously inaccessible treasure locations reachable, giving earlier areas renewed discovery value.
