@@ -1237,3 +1237,16 @@ Environmental interaction will combine intuitive everyday actions, ability-speci
 - **Meaningful experimentation:** Allow multiple sensible approaches where appropriate, while ensuring required puzzle solutions remain fair and understandable.
 - **Controlled simulation scope:** Use physics where it adds clear gameplay value. Avoid requiring precise simulation knowledge, unpredictable object behavior, or excessive object-management chores.
 - **Responsive feedback:** Interactions should produce clear visual, audio, and environmental responses so players understand what changed and whether their action succeeded.
+
+
+## 90. Destructible Environmental Objects
+
+Destructible objects will combine familiar breakable props, useful rewards, and selected environmental consequences. Destruction should add purpose to exploration and problem-solving rather than encourage players to smash every object indiscriminately.
+
+- **Familiar breakables:** Knot can break appropriate objects such as pots, crates, barrels, and selected fragile obstacles using suitable attacks or abilities.
+- **Useful contents:** Some breakable objects may reveal currency, materials, supplies, collectibles, or concealed items. Rewards should be balanced and contextually appropriate; not every object needs to contain something.
+- **Puzzle interactions:** Selected destructible objects can expose switches or mechanisms, reveal passages, remove obstructions, or change how nearby environmental systems function.
+- **Meaningful consequences:** Certain structures and objects can influence routes, object behavior, or local environmental conditions when broken. These interactions should be intentional, readable, and designed to avoid accidental softlocks.
+- **Selective destructibility:** Not every object or piece of scenery should be breakable. Important structures and story-relevant objects should communicate their status clearly and behave consistently.
+- **Fair visual feedback:** Materials, cracks, animation, sound, and contextual clues can help distinguish fragile objects from permanent scenery and structures that require a particular ability.
+- **Purposeful restraint:** Destruction should be one interaction among several. Players should also have reasons to inspect, move, activate, repair, or leave objects intact.
