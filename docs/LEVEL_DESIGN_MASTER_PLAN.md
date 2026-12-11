@@ -1733,3 +1733,17 @@ Knot and Pikka should express affection and appreciation through sincere, charac
 - **Sincere emotional balance:** Affection can be playful, quiet, reassuring, or deeply meaningful depending on the moment. It should complement the adventure without overwhelming its other relationships and themes.
 
 The intended result is a believable bond in which affection is visible in how Knot and Pikka treat one another, respect each other's boundaries, and choose to be there for each other.
+
+
+## 126. How Knot and Pikka's Relationship Influences Greenwood
+
+Knot and Pikka's relationship should remain personally meaningful while having a gentle, believable influence on the wider world through the way others observe and respond to their partnership.
+
+- **Personal connection:** Their friendship and affection remain meaningful in their own right. Private experiences, quiet exchanges, and shared memories belong to them and do not need to become public events or symbols.
+- **Character recognition:** Friends, residents, and other characters may gradually notice their growing trust, affection, and ability to work together. Reactions should be varied and appropriate to each character rather than universal commentary.
+- **Community influence:** Their cooperation can occasionally encourage others to listen, bridge differences, share knowledge, and work together. These effects should emerge naturally from specific situations and relationships.
+- **Avoid celebrity treatment:** Knot and Pikka should not become glorified figures whose relationship overshadows the contributions, agency, or accomplishments of Greenwood's communities. Their partnership is an example, not a replacement for local leadership.
+- **Shared responsibility:** Their actions may help create opportunities for cooperation, but lasting improvements depend on residents and communities making their own decisions and sustaining their work.
+- **Proportionate consequences:** The wider-world influence of their relationship should be contextual and understated. Not every community needs to comment on it, and not every act of cooperation should be attributed to them.
+
+The intended result is a relationship that matters deeply to the characters and can positively influence others without turning them into celebrated symbols or diminishing the agency of the people they meet.
