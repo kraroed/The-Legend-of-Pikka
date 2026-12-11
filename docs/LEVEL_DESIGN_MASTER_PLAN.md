@@ -1065,3 +1065,20 @@ Climbing will be an important part of Knot's movement and exploration. Basic cli
 - **Optional challenge:** Advanced or difficult climbs may reward skilled exploration, but essential progression should provide fair and understandable routes appropriate to the abilities already available.
 
 Exact climbing controls, surface rules, equipment, abilities, stamina behavior, and vertical route designs remain open for detailed traversal and level design.
+
+
+## 79. Jumping, Movement Techniques, and Mobility Progression
+
+Knot should have responsive, expressive basic movement from the beginning, with additional techniques introduced through equipment, abilities, and adventure progression. Movement growth should expand exploration, puzzles, and combat while keeping ordinary controls intuitive.
+
+- **Basic movement foundation:** Walking, running, and jumping should be available from the start. Directional control, acceleration, stopping, and landing should feel responsive and consistent.
+- **Progressive movement techniques:** Adventure progression may unlock techniques such as dashing, rolling, double jumping, or other fitting movement abilities. Each should have a clear purpose and be introduced with opportunities to learn and practice.
+- **Equipment-based mobility:** Special tools or equipment may provide additional ways to cross gaps, reach ledges, traverse obstacles, or interact with the environment. These abilities should complement Knot's natural movement rather than make basic movement feel incomplete.
+- **Exploration applications:** New techniques should open meaningful routes, secrets, shortcuts, and discoveries in both newly reached regions and previously explored locations.
+- **Puzzle applications:** Movement abilities can become part of environmental puzzles and traversal challenges. Their rules should be readable, and combinations should reward experimentation without requiring obscure inputs.
+- **Combat applications:** Selected techniques may support dodging, repositioning, closing distance, escaping danger, or creating openings in combat. Movement should remain useful beyond traversal.
+- **Creative combinations:** Later challenges may invite players to combine movement techniques with tools, environmental elements, and other abilities. These combinations should feel earned and understandable.
+- **Fair and accessible controls:** Avoid unnecessary stamina restrictions, overly complex button sequences, or precision demands that make ordinary movement frustrating. Essential routes should be designed around abilities the player has reasonably acquired.
+- **Movement remains satisfying:** New abilities should expand Knot's options without making walking, running, and basic jumping obsolete. The controls should remain coherent as the moveset grows.
+
+Exact movement techniques, unlock order, equipment interactions, input mapping, and movement tuning remain open for detailed character-control and progression design.
