@@ -1719,3 +1719,17 @@ Knot's understated humor should become a natural part of his friendship with Pik
 - **Emotional balance:** Humor can ease tension and provide welcome relief, but it should never trivialize danger, suffering, or significant emotional moments. Serious scenes should retain their sincerity.
 
 The intended result is natural playful chemistry between two distinct characters, with humor emerging from their companionship rather than becoming a constant performance.
+
+
+## 125. How Knot and Pikka Express Affection and Appreciation
+
+Knot and Pikka should express affection and appreciation through sincere, character-appropriate gestures and meaningful actions. Their bond should feel earned and natural rather than dependent on constant declarations or forced sentimental scenes.
+
+- **Small gestures:** They check on one another, offer help, share meaningful glances, notice when the other is tired or troubled, and provide reassurance through ordinary actions.
+- **Physical affection:** Occasional appropriate gestures, such as hugs, a reassuring touch on the shoulder, or comforting contact, may express closeness when the situation and their relationship make it natural. Such gestures should respect each character's comfort and boundaries.
+- **Actions over words:** Trust, cooperation, thoughtful sacrifices, remembering important details, showing up when needed, and standing by one another communicate care as strongly as dialogue.
+- **Natural development:** Their expressions of affection grow through shared experiences and changing circumstances. They should vary in tone and intensity rather than appearing as repetitive scripted rewards.
+- **Character consistency:** Knot remains nonverbal and expresses himself through gestures, expressions, posture, actions, and selective nonverbal vocalizations. Pikka retains her own personality, judgment, and independence.
+- **Sincere emotional balance:** Affection can be playful, quiet, reassuring, or deeply meaningful depending on the moment. It should complement the adventure without overwhelming its other relationships and themes.
+
+The intended result is a believable bond in which affection is visible in how Knot and Pikka treat one another, respect each other's boundaries, and choose to be there for each other.
