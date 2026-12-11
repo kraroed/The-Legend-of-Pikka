@@ -1376,3 +1376,18 @@ The Greenwood will have a meaningful daily rhythm. Changes in time should affect
 - **Player control and clarity:** The passage of time and any relevant time-based requirements should be understandable. Avoid hidden timing rules or excessive waiting.
 - **Fair progression:** Essential quests, required characters, and main-story objectives must remain accessible without frustrating waiting requirements. Where timing matters, provide reasonable ways to advance time or alternative opportunities.
 - **Integration with other systems:** Day and night can complement weather, seasons, community routines, wildlife recovery, and regional events without creating unpredictable barriers to essential gameplay.
+
+
+## 100. Seasonal Changes and Regional Gameplay
+
+Seasonal changes will transform the Greenwood's appearance, influence wildlife and community life, and create selected exploration opportunities. Their effects should reflect regional geography and ecosystems while supporting the world's ongoing recovery.
+
+- **Visual transformations:** Vegetation, foliage, flowers, waterways, ground cover, lighting, and regional scenery can change across seasons. Each region should express seasonal change according to its climate, elevation, and natural character.
+- **Wildlife behavior:** Animals may adapt their activity, feeding, shelter, migration, and habitat use to seasonal conditions. Different species should respond in distinct and believable ways.
+- **Community life:** Residents can change clothing, routines, work, food traditions, festivals, gatherings, and seasonal activities. Local customs should reflect each community's culture and environment.
+- **Exploration opportunities:** Seasonal conditions may reveal or alter selected paths, resources, environmental puzzles, wildlife encounters, and special discoveries. Clues should communicate when a seasonal condition matters.
+- **Regional variation:** Seasons need not affect every region in the same way. Local geography, climate, waterways, and ecosystems determine the kinds and degree of change.
+- **Persistent world development:** Seasonal changes should complement environmental restoration, wildlife recovery, and community growth. A recovering region can show both the passage of seasons and the lasting results of Knot's actions.
+- **Player understanding:** Seasonal effects and any relevant requirements should be communicated through the environment, journal, NPC knowledge, or other natural clues. Avoid arbitrary or unexplained seasonal restrictions.
+- **Fair progression:** Essential story objectives, required routes, and main-story access must never depend on waiting through an entire season. Where seasonal access matters for optional discoveries, provide clear expectations and reasonable alternatives when appropriate.
+- **Purposeful scope:** Seasonal systems should add variety and atmosphere without requiring constant chores, resource schedules, or repetitive seasonal maintenance from the player.
