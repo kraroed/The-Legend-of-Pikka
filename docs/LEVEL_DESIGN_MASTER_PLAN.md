@@ -1610,3 +1610,17 @@ Pikka's limited playable sequences should feel meaningfully different from Knot'
 - **Balanced roles:** Pikka's playable sections remain limited and purposeful. Knot remains the primary playable hero, and the main adventure continues to center on his exploration, progression, and actions.
 
 Pikka's temporary playable identity should deepen the story and broaden the gameplay experience while preserving the distinct roles of both characters.
+
+
+## 117. Complementary Abilities and Cooperation Between Knot and Pikka
+
+Knot and Pikka should have distinct strengths and abilities that can occasionally complement one another. Cooperation creates memorable opportunities without becoming a constant requirement or displacing Knot's central role.
+
+- **Independent abilities:** Each character retains a distinct set of abilities, tools, knowledge, and approaches to challenges. Their capabilities should reflect their personalities and established story development.
+- **Cooperative abilities:** Selected puzzles, mechanisms, traversal challenges, and environmental situations reward combining their abilities in ways neither character could accomplish as effectively alone.
+- **Situational cooperation:** Characters assist one another when circumstances make teamwork useful. Cooperation should feel natural to the location, challenge, and relationship rather than being forced into every encounter.
+- **Relationship progression:** As trust and understanding develop, their coordination and willingness to help one another may be reflected in contextual interactions and more effective teamwork.
+- **Knot remains central:** Knot's abilities support the main adventure and progression. Essential story progression must never require simultaneous control of both characters or make Pikka's limited playable sequences mandatory for ordinary Knot progression.
+- **Clear communication:** Cooperative opportunities should be readable through character behavior, environmental cues, and appropriate feedback, without requiring players to guess hidden coordination rules.
+
+Their abilities should feel complementary rather than interchangeable, making shared moments distinctive while preserving each character's independence.
