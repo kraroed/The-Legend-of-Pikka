@@ -940,3 +940,20 @@ Resource gathering will combine convenient collection of common materials with m
 - **World consistency:** Resource availability should reflect regional environments, seasons, restoration, and local ecology where appropriate. Gathering should not undermine the Greenwood's recovery or encourage indiscriminate damage to healthy habitats.
 
 Exact material types, gathering interactions, tool requirements, and resource rates remain open for detailed item, ecology, and economy design.
+
+
+## 71. Cooking, Recipes, and Prepared Meals
+
+Cooking will be an accessible supporting activity that helps Knot prepare for adventures, recover, and engage with the food traditions of Greenwood's communities. It should be rewarding and useful without becoming a demanding survival system.
+
+- **Accessible cooking locations:** Allow Knot to cook at suitable campfires, kitchens, settlement facilities, and other appropriate locations throughout the world. The availability and presentation of cooking should make sense within each location.
+- **Discoverable recipes:** Recipes can be learned through exploration, conversations with residents, quests, books or records, merchants, and other meaningful discoveries. Communities and individual characters may preserve distinctive local dishes and cooking knowledge.
+- **Ingredient experimentation:** Let players combine ingredients and experiment with plausible combinations. Discovery should be enjoyable and understandable, with useful feedback when an experiment succeeds or produces an unexpected result.
+- **Useful meal effects:** Prepared food can restore health and provide other appropriate benefits that help Knot prepare for exploration, encounters, or particular environmental challenges. Effects should be clear to the player and balanced with other recovery and equipment systems.
+- **Ingredient variety and regional identity:** Local ingredients and food traditions can reflect the Greenwood's different environments, seasons, and communities. Gathering ingredients should connect naturally to exploration and the resource-gathering system.
+- **Optional preparation:** Cooking should provide helpful choices, not become a mandatory step before ordinary travel or every encounter. Players should be able to complete the central adventure without mastering every recipe.
+- **Simple, readable interaction:** The cooking interface should make ingredients, known recipes, likely results, and completed meals easy to understand. Avoid excessive menu steps, arbitrary ingredient restrictions, and repetitive preparation.
+- **No survival pressure:** Do not require Knot to eat on a schedule or manage hunger, thirst, spoilage, or other routine survival meters. Cooking is an adventure-support and world-building activity, not a punishment system.
+- **Character and community connections:** Residents may teach recipes, share family or regional traditions, offer cooking opportunities, or introduce special dishes through meaningful interactions and quests.
+
+Exact recipes, ingredient lists, meal effects, experimentation rules, cooking interfaces, and balance values remain open for detailed item and progression design.
