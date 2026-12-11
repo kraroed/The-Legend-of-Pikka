@@ -1790,3 +1790,17 @@ Pikka's independent experiences should be presented through a combination of ded
 - **Preserve Knot's central role:** Knot remains the primary playable hero. Pikka's chapters and parallel perspective enrich the main adventure, but do not create a competing full-length protagonist progression or displace Knot's central exploration and gameplay role.
 
 The intended result is a richer adventure in which players understand Pikka's independent choices and experiences, while the overall game remains unmistakably Knot's adventure.
+
+
+## 130. Transitions Between Knot's and Pikka's Playable Sequences
+
+Transitions between Knot's and Pikka's playable experiences should use a combination of seamless gameplay transitions, purposeful cinematic moments, and clear chapter or sequence boundaries. The transition method should fit the narrative moment rather than follow one rigid format.
+
+- **Seamless transitions:** When events naturally move from one character's perspective to the other's, gameplay may transition smoothly without an unnecessary pause or elaborate cutscene. Preserve continuity of place, time, and action wherever practical.
+- **Cinematic transitions:** Use concise, carefully directed scenes when a change in perspective carries important emotional weight, reveals a significant event, or establishes the context for the next sequence. These moments should support the playable experience rather than routinely replace it.
+- **Clear chapter boundaries:** Larger changes in location, time, or narrative focus may use clear chapter or sequence introductions. Communicate the shift in perspective and establish the situation before asking the player to act.
+- **Player clarity:** Always make it clear whose perspective is being experienced and which character the player controls. Avoid confusing handoffs, unexplained changes in abilities, or transitions that make the player think control has been lost.
+- **Continuity and pacing:** Preserve relevant progress and context across transitions. Avoid excessive loading-like pauses, repeated exposition, or interruptions that break the flow of Knot's main adventure.
+- **Narrative purpose:** Choose the lightest transition that communicates the moment effectively. Reserve more elaborate presentation for changes that genuinely benefit from it.
+
+These transitions should make Pikka's independent experiences feel like an integrated part of the adventure while keeping Knot's journey coherent and central.
