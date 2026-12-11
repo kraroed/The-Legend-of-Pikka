@@ -1016,3 +1016,19 @@ A small number of animals may form meaningful friendships with Knot, while most 
 - **Knot remains the hero:** Companions can enrich exploration and selected challenges, but Knot remains the main playable character and the focus of the game's adventures.
 
 The identities of special animal friends, their stories, abilities, and specific appearances remain open for later character and level design.
+
+
+## 76. Animal Mounts and Alternative Travel
+
+A small selection of special animals may provide Knot with optional ways to travel through the Greenwood. Mounts should add variety and make certain journeys more enjoyable without replacing the core experience of exploring on foot.
+
+- **Rare, meaningful mounts:** Knot may discover or earn the trust of selected animals suited to carrying him. Mounts should feel like special relationships or discoveries, not a large purchasable collection.
+- **Distinct movement abilities:** Different mounts may offer faster travel, distinctive movement, or advantages across particular terrain. Any special traversal ability should have a clear purpose and fit the animal's natural capabilities.
+- **Habitat and world consistency:** Mount species, availability, and behavior should make sense within the Greenwood's regions and ecosystems. Their use should respect the creatures as living inhabitants rather than treating them as interchangeable vehicles.
+- **Optional transportation:** The main adventure and essential exploration should remain fully playable on foot. Mounts enhance convenience and create alternate experiences but must not be mandatory for central progression.
+- **Connection to animal friendships:** Where appropriate, a mount may also be a special animal friend. Trust, personality, and believable behavior should matter; not every friendly animal needs to be rideable, and not every mount needs to function as a permanent companion.
+- **Distinct from fast travel:** Mounts provide an alternative way to experience travel through the world, while established shortcuts and fast travel remain useful for longer-distance journeys. Mounts should complement rather than invalidate those systems.
+- **Readable controls and safe transitions:** Mounting, dismounting, and riding should be intuitive and responsive. The game should handle unsuitable terrain and transitions gracefully without trapping Knot or making ordinary movement cumbersome.
+- **Knot remains central:** Mounted travel is still an extension of Knot's adventure. It should not turn the game into a mount-management or racing system unless a specific optional activity calls for it.
+
+Exact mount species, movement capabilities, availability, controls, and any related activities remain open for later creature and traversal design.
