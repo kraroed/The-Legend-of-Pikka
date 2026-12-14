@@ -2280,3 +2280,18 @@ Journal interactions should add a little atmosphere without slowing or distracti
 
 All journal actions must remain responsive. Players should be able to open, navigate, and close the journal promptly; decorative effects must never become mandatory waits or interfere with gameplay.
 
+
+
+## 162. Journal Favorites and Custom Bookmarks
+
+**Approved direction: Combination — Favorite individual entries and create custom bookmarks grouping related discoveries.**
+
+Players may optionally organize useful journal information for quick reference in two ways:
+
+- **Favorites:** Mark individual entries so they can be found quickly later.
+- **Custom bookmarks:** Create named groups of related discoveries, clues, evidence, people, or locations for a personal investigation or other reference purpose.
+- **Independent use:** Players may use either feature, both, or neither.
+- **Lightweight organization:** Favorites and bookmarks remain optional conveniences, not required objectives, completion tasks, or a separate management burden.
+
+These tools should make it easier to return to relevant information, especially when a mystery involves evidence spread across Greenwood, while preserving the journals' primary role as concise reference and remembrance tools.
+
