@@ -2311,3 +2311,19 @@ Knot and Pikka may share knowledge beyond their personal journals in ways that f
 
 This gives discoveries lasting value in Greenwood and lets communities preserve knowledge for the future without making personal journals public or turning every discovery into an administrative task.
 
+
+
+## 164. Location and Organization of Greenwood's Community Archive
+
+**Approved direction: Combination — Establish a central archive in Greenwood's shared community hub, supported by collections and contributions from individual settlements and regions.**
+
+Greenwood's community archive will have a central, accessible home within the shared gathering place. It will serve as a place where significant discoveries and knowledge can be preserved and explored.
+
+- **Central archive:** The main archive is located in Greenwood's central community hub, making shared knowledge accessible to residents and visitors.
+- **Regional contributions:** Individual settlements and regions can contribute historical records, cultural knowledge, artifacts, maps, and discoveries.
+- **Distinct local identities:** Regional collections retain their own traditions, perspectives, and context rather than being flattened into one uniform account of Greenwood's history.
+- **Shared preservation:** The central archive connects the contributions into a broader record of Greenwood while recognizing the communities that preserved and provided them.
+- **Natural growth:** The archive develops as meaningful discoveries are shared and communities choose to contribute. It is not a checklist or a requirement to collect every possible record.
+
+This structure creates a common place for Greenwood's knowledge while respecting the histories, voices, and contributions of its different communities.
+
