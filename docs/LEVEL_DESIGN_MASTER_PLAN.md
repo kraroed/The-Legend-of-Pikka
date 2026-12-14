@@ -2233,3 +2233,19 @@ The journals should be convenient reference tools that players can consult witho
 
 The interface should be responsive and straightforward, with controls suitable for the supported input methods. Journal access must not become a cumbersome menu process or compromise gameplay responsiveness.
 
+
+
+## 159. Journal Interface Visual Design
+
+**Approved direction: Combination — An illustrated fantasy journal with the warmth of a handwritten field notebook and the usability of a modern game interface.**
+
+The journal interface should feel like a personal object that belongs in Greenwood while remaining practical and easy to use.
+
+- **Fantasy book presentation:** Illustrated parchment pages, natural textures, restrained decorative details, and a sense of a well-used adventurer's book.
+- **Handwritten character:** Personal notes, sketches, annotations, markings, and illustrations that feel created by Knot or Pikka rather than generated as generic encyclopedia entries.
+- **Field-notebook functionality:** Clearly organized sections, maps, diagrams, evidence, and reference material suited to use during exploration.
+- **Modern usability:** Clear navigation, readable text, responsive controls, and convenient search and cross-referencing. Decorative styling must not obscure information or slow common tasks.
+- **Distinct character identities:** Knot's and Pikka's journals share a coherent visual design language but use individual details, handwriting, illustration styles, and emphasis to reflect their personalities and experiences.
+
+The design balances atmosphere with legibility and efficient interaction. It should not become an elaborate book simulation that makes simple reference tasks cumbersome.
+
