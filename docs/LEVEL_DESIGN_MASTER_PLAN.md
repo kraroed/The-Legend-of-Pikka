@@ -2397,3 +2397,17 @@ Knot and Pikka can contribute their own interpretations to Greenwood's community
 - Retain each character's distinct perspective and allow respectful disagreement; the archive should not force them to reach the same conclusion.
 
 The archive can therefore document not only what Greenwood discovers, but how its people interpret and rethink their shared history.
+
+
+## 170. Community Responses to Archive Contributions
+
+Greenwood's residents and communities can respond to contributions made by Knot and Pikka, allowing the archive to become an evolving exchange of knowledge and perspectives.
+
+- Residents may add personal memories and recollections that relate to an existing contribution.
+- They may contribute supporting evidence, historical records, artifacts, or alternative interpretations.
+- Responses retain their authorship and regional or personal perspective rather than being merged into a single anonymous account.
+- Differing accounts and respectful disagreements remain visible, with evidence and uncertainty clearly distinguished.
+- New contributions may prompt Knot and Pikka to reconsider or revise their own interpretations, while preserving earlier versions and the reasons for changes.
+- Participation should emerge naturally through meaningful discoveries and community relationships, not become a repetitive comment or collection task.
+
+The archive is a shared resource shaped by Greenwood's many voices, with no single character or community holding exclusive authority over its history.
