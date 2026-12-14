@@ -2105,3 +2105,18 @@ A shared timeline or comparison view represents only information they have actua
 
 This keeps both characters' knowledge believable and independent while making their time together meaningful to exploration, investigation, and their relationship.
 
+
+
+## 150. Organization and Navigation of Knot's and Pikka's Journals
+
+**Approved direction: Combination — Organize entries by category, region, and chronology, with search and cross-references.**
+
+Each character's personal journal supports several complementary ways to find and understand recorded discoveries:
+
+- **By category:** Group entries such as locations, creatures, history, puzzles, characters, items, mechanisms, and other relevant subjects.
+- **By region:** Group discoveries according to where they occurred, allowing players to review what they have learned in a particular part of Greenwood.
+- **Chronologically:** Preserve the order in which the character encountered, recorded, and later developed discoveries.
+- **Search and cross-references:** Help players connect related people, places, evidence, events, and discoveries across categories and regions.
+
+These organizational views should make the journals useful without turning them into burdensome completion checklists. Each character retains an individual journal and perspective. Shared entries and cross-character comparisons may include only information the characters have actually exchanged while together and able to communicate.
+
