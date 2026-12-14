@@ -2355,3 +2355,17 @@ Greenwood's community archive supports both straightforward exhibit inspection a
 - Interactions should be intuitive, optional, and proportionate to the significance of the exhibit.
 
 This creates an archive that is easy to browse while giving major discoveries opportunities for richer presentation.
+
+
+## 167. Resident Recollections and Historical Voices in the Archive
+
+Greenwood's community archive preserves history through resident perspectives as well as artifacts and written records.
+
+- Include written recollections, memories, and personal accounts from residents across Greenwood's communities and regions.
+- Selected important exhibits may include voiced or reconstructed historical perspectives when appropriate to the discovery and available evidence.
+- Preserve differing, incomplete, or conflicting viewpoints rather than forcing every account into one authoritative version.
+- Clearly identify reconstructed historical perspectives as interpretations, not authentic recordings or verified first-person testimony.
+- Use voiced and audio presentations selectively, reserving them for meaningful exhibits so archive exploration remains comfortable and concise.
+- Keep original written accounts and source records available alongside any audio or reconstruction.
+
+These perspectives give Greenwood's history human depth while respecting uncertainty, regional differences, and the distinction between evidence and interpretation.
