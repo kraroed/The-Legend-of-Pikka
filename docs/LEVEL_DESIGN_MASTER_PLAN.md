@@ -1865,3 +1865,18 @@ Pikka's Heartroot abilities will interact with the environment through three con
 - **Complementary roles:** Pikka's environmental connection enriches her independent playable sequences and the wider story, while Knot remains the main playable hero and central focus of the adventure.
 
 Pikka's environmental abilities therefore connect living nature, ancient Heartroot systems, and restoration into one consistent, evolving gameplay identity.
+
+
+## 135. Pikka's Communication with the Heartroot
+
+Pikka's communication with the Heartroot will use a combination of sensory impressions, visible responses in the natural world, and occasional fragments of ancient memory. The Heartroot is a living network, not an ordinary speaking character; its communication should remain mysterious, incomplete, and open to interpretation.
+
+- **Sensory impressions:** Pikka may experience feelings, images, sounds, and fleeting impressions associated with places, living systems, or events. These are not spoken sentences or direct explanations. They may communicate urgency, calm, distress, recognition, or a sense of connection without explaining every cause.
+- **Responses in nature:** The Heartroot may respond through visible changes in roots, plants, light, water, and nearby wildlife. These responses should be subtle but readable, grounded in the condition of the local environment rather than functioning as arbitrary magical signals.
+- **Fragments of ancient memory:** At significant moments, Pikka may experience partial impressions of events preserved within the network. Such fragments can include images, sensations, sounds, or disconnected moments, but should not provide a complete historical account or automatically identify every person, motive, or cause.
+- **Interpretation and investigation:** Pikka must learn to interpret what she senses. She can compare impressions with physical evidence, historical records, local knowledge, and the perspectives of others. Her understanding may develop over time and can remain uncertain when evidence is incomplete.
+- **Mystery and limits:** The Heartroot does not answer questions on demand, explain the past in full, or provide a convenient solution to every problem. Its responses are shaped by its living condition, connections, and the limits of what it can convey.
+- **Consistent presentation:** Sensory and environmental communication should use recognizable cues so players can learn to notice them, while preserving enough ambiguity for discovery. Essential gameplay information must remain accessible through other clues and must not rely solely on color or sound.
+- **Narrative responsibility:** Pikka's connection helps her listen to and understand Greenwood, but it does not make her the unquestionable authority on the Heartroot or the history of its communities. She should continue seeking evidence and listening to people affected by its systems.
+
+This approach gives Pikka a distinctive relationship with the Heartroot while preserving its ancient, living mystery and the importance of observation, interpretation, and shared knowledge.
