@@ -2071,3 +2071,19 @@ The journals should feel personally created by their respective characters, not 
 
 Illustrations complement observation and interpretation; they do not automatically solve mysteries or replace the need to investigate evidence. Entries remain readable and useful during exploration without turning the journals into mandatory completion checklists.
 
+
+
+## 148. Evolving Journal Entries and Interpretations
+
+**Approved direction: Combination — Preserve original entries, add dated follow-ups, and make changed interpretations visible.**
+
+Knot's and Pikka's journal entries evolve as their knowledge grows, while preserving the history of what each character originally observed and believed.
+
+- Original observations, sketches, and first impressions remain part of the record rather than being silently overwritten.
+- New discoveries can be added as dated follow-up notes, illustrations, evidence, or connections.
+- Characters may revise or deepen their interpretations when later evidence changes their understanding.
+- Meaningful corrections remain visible and explain what new evidence prompted the change.
+- Entries should distinguish direct observations from assumptions, memories, testimony, and interpretations where useful.
+
+This system lets players follow the development of discoveries and see how Knot's and Pikka's understanding changes over the adventure. It supports mysteries with incomplete or conflicting evidence without automatically resolving them for the player. Journal updates should remain readable and useful, not become an overwhelming audit trail or checklist.
+
