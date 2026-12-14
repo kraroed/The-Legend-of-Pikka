@@ -2513,3 +2513,15 @@ The archive curator inherited the responsibility of maintaining Greenwood's hist
 - The curator's commitment should express care and responsibility, not an expectation that every record must be recovered or every historical question must be solved.
 
 This motivation connects the curator personally to the game's themes of memory, stewardship, and shared history.
+
+
+## 178. The Previous Curator's Role in the Story
+
+The previous curator is mentioned only in passing and does not become an active supporting character.
+
+- Their legacy establishes how the current curator inherited responsibility for Greenwood's archive.
+- They may be referenced through a brief recollection or historical mention where relevant.
+- Do not give the previous curator recurring appearances, a mentor storyline, or a separate character arc.
+- Keep the current curator's personality, personal motivation, and relationships with Knot, Pikka, and Greenwood's communities at the center of the archive-related character story.
+
+This preserves the inherited-stewardship context without introducing another character who competes for narrative attention.
