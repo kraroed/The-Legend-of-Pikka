@@ -2087,3 +2087,21 @@ Knot's and Pikka's journal entries evolve as their knowledge grows, while preser
 
 This system lets players follow the development of discoveries and see how Knot's and Pikka's understanding changes over the adventure. It supports mysteries with incomplete or conflicting evidence without automatically resolving them for the player. Journal updates should remain readable and useful, not become an overwhelming audit trail or checklist.
 
+
+
+## 149. Contextual Sharing and Comparison of Knot's and Pikka's Journals
+
+**Approved direction: Journal sharing and comparison occur only when the characters are together and could reasonably exchange the information during gameplay.**
+
+Knot's and Pikka's journals remain independent records while they are apart. Their discoveries, notes, sketches, and interpretations are not magically synchronized across distance.
+
+When the characters are together during gameplay and have a reasonable opportunity to communicate, they may:
+- Exchange relevant observations, sketches, maps, evidence, and historical records.
+- Discuss discoveries and compare different interpretations.
+- Add genuinely shared information to a shared discovery timeline or comparison view.
+- Correct or deepen their understanding through conversation and examination of evidence.
+
+A shared timeline or comparison view represents only information they have actually exchanged. It must not reveal discoveries known exclusively to a separated character. Sharing should arise naturally from their circumstances and interactions, not from an unexplained remote connection or automatic background synchronization.
+
+This keeps both characters' knowledge believable and independent while making their time together meaningful to exploration, investigation, and their relationship.
+
