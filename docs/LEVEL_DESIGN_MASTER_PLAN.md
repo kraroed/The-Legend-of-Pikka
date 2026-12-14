@@ -2022,3 +2022,19 @@ Pikka's discoveries will be preserved through a combination of her personal jour
 - **Continuity:** Records should remain available as the story progresses, helping players revisit clues, recognize connections, and understand how knowledge changes over time.
 
 This approach gives Pikka's discoveries personal meaning, practical value for exploration, and lasting importance to Greenwood's shared history.
+
+
+## 145. Distinct but Connected Journals for Knot and Pikka
+
+Knot and Pikka should have distinct journal perspectives while sharing discoveries that matter to their common adventure. Their records reflect different experiences, priorities, and ways of understanding Greenwood, without creating disconnected information systems.
+
+- **Knot's journal:** Emphasizes practical exploration notes, routes, map sketches, puzzles, equipment and ability discoveries, environmental observations, and details useful during his adventures. Entries reflect what Knot notices and learns through direct exploration.
+- **Pikka's journal:** Emphasizes historical evidence, Heartroot knowledge, community perspectives, personal reflections, and interpretations of ancient places and events. Her entries may compare sources, preserve uncertainty, and record questions that require further investigation.
+- **Shared discoveries:** Important findings relevant to both characters may be accessible in both journals. Each character can record different details, impressions, sketches, or interpretations of the same event.
+- **Different perspectives:** Shared information should not make their journals identical. Knot may focus on a practical route or mechanism, while Pikka records its historical significance or its relationship to the Heartroot.
+- **Personal expression:** Writing style, sketches, observations, and emotional responses should reflect each character's personality and experiences. Knot's nonverbal nature remains consistent; his journal can use illustrations, symbols, concise notes, and observations without giving him spoken dialogue.
+- **Knowledge boundaries:** Neither character should automatically know everything the other discovers. Information becomes shared when they communicate, compare findings, or otherwise have a believable opportunity to exchange it.
+- **Usability:** The player should be able to find shared information without navigating two needlessly complicated systems. Clear organization and cross-references can connect related entries while preserving each character's perspective.
+- **Narrative value:** Differences between their interpretations can enrich investigation and conversation. Neither journal is automatically authoritative; evidence and other perspectives remain important.
+
+Their journals should therefore feel like two personal records of the same unfolding adventure: connected where knowledge is shared, distinct where their experiences and understanding differ.
