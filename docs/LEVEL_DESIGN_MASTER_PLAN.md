@@ -2525,3 +2525,18 @@ The previous curator is mentioned only in passing and does not become an active 
 - Keep the current curator's personality, personal motivation, and relationships with Knot, Pikka, and Greenwood's communities at the center of the archive-related character story.
 
 This preserves the inherited-stewardship context without introducing another character who competes for narrative attention.
+
+
+## 179. The Curator's Established Name and Visual Identity
+
+The community archive curator has a distinctive, recognizable identity from their first appearance, while their personal history is revealed gradually.
+
+- Establish a memorable name that fits Greenwood's setting and culture.
+- Give the curator a recognizable silhouette, expressive features, and visual details that make them easy to identify.
+- Design distinctive clothing appropriate to their role as an archivist and historian, grounded in Greenwood's world and material culture.
+- Establish a clear personality, temperament, habits, and mannerisms through their appearance and interactions.
+- Reveal personal history and deeper motivations gradually through conversations, discoveries, and meaningful story moments.
+- Keep the design memorable but not overly elaborate; the curator should complement rather than visually compete with Knot and Pikka.
+- Develop the specific name and final visual design consistently with the wider character and art direction.
+
+Players should recognize the curator immediately while still having reasons to get to know them over time.
