@@ -2054,3 +2054,20 @@ Knot and Pikka exchange discoveries through a combination of shared journal info
 - **Character agency:** Pikka and Knot can contribute discoveries and insights in ways consistent with their abilities and personalities. Knot remains nonverbal, communicating through gestures, expressions, actions, and written or illustrated journal records rather than spoken dialogue.
 
 Their exchange of knowledge should feel like an evolving partnership: sometimes a quick observation, sometimes a thoughtful conversation, and sometimes the careful examination of evidence together.
+
+
+## 147. Illustrated Journals for Knot and Pikka
+
+**Approved direction: Combination — Hand-drawn illustrations supported by written and visual records.**
+
+Knot's and Pikka's journals use personal illustrations as a central part of how discoveries are recorded and remembered. Entries may combine:
+- Hand-drawn sketches of locations, creatures, objects, landmarks, and discoveries.
+- Written observations, notes, questions, and personal reflections.
+- Diagrams that explain mechanisms, puzzles, natural systems, and relationships between discoveries.
+- Maps, symbols, and visual details copied or interpreted from places and evidence.
+- Selected visual records of especially important discoveries.
+
+The journals should feel personally created by their respective characters, not like generic polished encyclopedia entries. Their illustration styles and the subjects they emphasize should reflect their different personalities, experiences, and interests. Knot's practical exploration sketches and Pikka's historical, cultural, and Heartroot-focused illustrations should remain distinct while supporting shared understanding.
+
+Illustrations complement observation and interpretation; they do not automatically solve mysteries or replace the need to investigate evidence. Entries remain readable and useful during exploration without turning the journals into mandatory completion checklists.
+
