@@ -2161,3 +2161,19 @@ Revisiting an already recorded discovery, location, piece of evidence, or replay
 
 New information is earned through the adventure itself, not by repeatedly reopening or replaying completed discoveries. Revisits serve reflection, reference, and continuity while preserving the distinction between reviewing known material and making a genuinely new discovery.
 
+
+
+## 154. Special Journal Presentation for Important Discoveries
+
+**Approved direction: Combination — Distinctive illustrations and presentation while preserving original notes and evidence.**
+
+Especially meaningful discoveries receive a more distinctive journal presentation so their importance is clear and memorable.
+
+- **Distinctive illustrations:** Major discoveries may receive larger, more detailed artwork than ordinary entries.
+- **Special layouts:** Important entries may use highlighted notes, diagrams, visual emphasis, and contextual storytelling appropriate to the discovery.
+- **Preserved evidence:** Original sketches, observations, source records, and supporting evidence remain accessible alongside the special presentation.
+- **Consistent journal identity:** Everyday discoveries retain simpler, readable entries. Special treatment is reserved for discoveries whose narrative, historical, or gameplay significance warrants it.
+- **Character-specific expression:** Knot's and Pikka's special entries retain their individual illustration styles, interests, and perspectives.
+
+The enhanced presentation should help important moments stand out without making every entry elaborate or obscuring the evidence and personal observations behind it.
+
