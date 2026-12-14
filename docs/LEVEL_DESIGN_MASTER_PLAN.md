@@ -1958,3 +1958,19 @@ Pikka's Heartroot abilities will have a distinctive audio identity combining nat
 - **Consistent identity:** Recurring tones and textures should help players recognize Pikka's connection to the Heartroot while allowing individual regions and interactions to retain their own character.
 
 The audio identity of Pikka's abilities should feel natural, ancient, and alive, with restrained effects for everyday use and memorable sound for truly significant moments.
+
+
+## 141. Pikka's Influence on Wildlife
+
+Pikka's connection to the Heartroot may help her understand, assist, and occasionally cooperate with wildlife. These interactions should express empathy and respect for living creatures, never control over them. Animals remain independent beings with their own instincts, personalities, habitats, and choices.
+
+- **Understanding wildlife:** Pikka may sense signs of distress, recognize changes in animal behavior, and interpret natural signals connected to an animal's condition or habitat. This helps her notice that something may be wrong, but does not grant perfect knowledge of an animal's thoughts or intentions.
+- **Helping wildlife:** She may calm frightened animals through patience and appropriate behavior, assist injured creatures where safe and suitable, or help address habitat conditions affecting them. These interactions should respect species-specific needs and avoid making every animal automatically friendly.
+- **Wildlife cooperation:** Certain animals may choose to respond to Pikka's presence or cooperate during particular environmental challenges, discoveries, or story moments. Cooperation should arise from context, trust, and the animal's natural capabilities, not from commands or magical compulsion.
+- **Independent animal behavior:** Animals may approach, ignore, avoid, or defend themselves against Pikka according to their instincts, prior experiences, and surroundings. They remain free to leave, and their cooperation is never guaranteed.
+- **Ecological context:** Wildlife responses should reflect habitat health, food, water, shelter, seasons, and regional conditions. Helping one animal should not unrealistically solve broader ecological problems.
+- **Consistent Heartroot limits:** Pikka's influence should respect the physical, environmental, and knowledge-based limitations of her abilities. She cannot use the connection to control creatures, override their instincts, or summon wildlife on demand.
+- **Meaningful, restrained gameplay:** Wildlife interactions should enrich observation, exploration, restoration, and selected challenges without becoming a compulsory animal-collection, taming, or command system.
+- **Distinct from Knot's relationships with animals:** Pikka's sensitivity may offer a different way to understand wildlife, but it should complement the world's broader animal behavior and preserve the independence of any special animal companions or mounts.
+
+Pikka's influence on wildlife should therefore be based on understanding, care, and earned cooperation, while Greenwood's animals remain believable and independent.
