@@ -1926,3 +1926,19 @@ Pikka's abilities should evolve alongside the recovery of the Heartroot and Gree
 - **Shared recovery:** Pikka's contribution is important, but the Heartroot's restoration also depends on communities, guardians, natural processes, and the choices of people throughout Greenwood. Her abilities support that shared work rather than replacing it.
 
 Pikka's evolving abilities will therefore mirror the Heartroot's recovery: growing through experience, revealing new possibilities, and responding meaningfully to the distinct condition of each region.
+
+
+## 139. Visual Identity of Pikka's Heartroot Abilities
+
+Pikka's Heartroot abilities will have a recognizable visual identity combining natural beauty, ancient symbolism, and living organic energy. The presentation should make her connection distinct from ordinary spellcasting while remaining grounded in Greenwood's established visual language.
+
+- **Natural visual effects:** Soft green light, gently moving roots, glowing leaves, subtle changes in nearby plants, and other environmental responses can communicate interaction with living nature. Effects should feel integrated into the surroundings rather than appearing as detached magical projectiles.
+- **Ancient visual effects:** Distinctive patterns, symbols, and luminous lines may appear when Pikka interacts with ancient structures, forgotten mechanisms, or historical Heartroot pathways. Their forms should feel connected to the network's age and history, not like generic interface graphics.
+- **Living organic effects:** Pulses, flowing energy, gradual growth, and responsive movement can suggest that the Heartroot is alive. Effects should feel organic and purposeful, not mechanical or like an unrestricted stream of energy.
+- **Context-sensitive presentation:** The balance of natural, ancient, and living elements should change according to the action and location. A quiet sensory impression should be subtle; a major restoration or significant connection may be more visually expressive.
+- **Regional character:** Effects may reflect local vegetation, materials, environmental conditions, and the health of the Heartroot in each region while retaining recognizable shared visual cues.
+- **Readable feedback:** Visual effects should communicate what is happening, what Pikka is affecting, and whether an interaction is succeeding or limited. Important information must not depend on color alone; shape, motion, sound, and contextual cues should support clarity.
+- **Restraint and hierarchy:** Routine interactions should not become constant flashes or large displays that obscure the environment. Reserve stronger effects for meaningful discoveries, major changes, and exceptional story moments.
+- **Consistent world rules:** The visual language should reinforce that Pikka is listening to, understanding, and cooperating with a living network rather than simply casting conventional spells.
+
+Pikka's Heartroot abilities should therefore look natural, ancient, and unmistakably alive, with visual intensity suited to the importance and context of each interaction.
