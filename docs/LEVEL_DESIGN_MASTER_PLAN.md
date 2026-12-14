@@ -1834,3 +1834,18 @@ Pikka's connection to the Heartroot should develop gradually through a combinati
 - **Distinct character progression:** Pikka's abilities should express her own perspective and strengths, complementing rather than duplicating Knot's toolkit. They should enrich her selected playable sequences without displacing Knot as the main playable hero.
 
 Pikka's Heartroot abilities therefore emerge from the interaction of story, discovery, and mentorship, with each step reflecting her growing knowledge, confidence, and sense of responsibility.
+
+
+## 133. Limitations of Pikka's Heartroot Abilities
+
+Pikka's Heartroot abilities should have clear, consistent limitations grounded in her physical circumstances, the condition of the surrounding environment, and her understanding of what she is trying to affect. These constraints create thoughtful challenges and reinforce that the Heartroot is a living system, not an unlimited source of magic.
+
+- **Physical limitations:** Some abilities may require Pikka to be within a reasonable proximity, maintain concentration, or have a suitable opportunity to act. Physical demands should be communicated clearly and should not introduce arbitrary timers or excessive resource management.
+- **Environmental limitations:** The condition of the local Heartroot network matters. A healthy, connected area may respond differently from a damaged, dormant, obstructed, or unfamiliar one. Environmental limitations should reflect understandable world conditions and may create opportunities to investigate, restore, or find another approach.
+- **Knowledge limitations:** Pikka may need to observe, investigate, learn a mechanism's purpose, or understand a place's history before she can interact with it effectively. Clues should be discoverable and fair; the game should not expect unexplained trial and error.
+- **Clear feedback:** When an ability cannot achieve the intended result, visual, audio, or contextual feedback should help the player understand why and what might be needed. Essential information must not rely on color or sound alone.
+- **Meaningful alternatives:** A limitation should encourage another approach, further discovery, assistance from others, or a change in circumstances. It should not create an arbitrary dead end or require an optional upgrade to continue the central story.
+- **No unreliable power system:** Abilities should not fail randomly. Their requirements and boundaries should remain consistent, learnable, and appropriate to the situation.
+- **Narrative responsibility:** Pikka's growing knowledge should include awareness that changing one part of the Heartroot can affect other places and communities. Some situations call for restraint, consultation, or careful investigation rather than immediate use of power.
+
+These limitations make Pikka's abilities thoughtful and situational while keeping them reliable, understandable, and fair to play.
