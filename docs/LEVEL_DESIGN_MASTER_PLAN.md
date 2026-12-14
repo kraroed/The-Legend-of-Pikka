@@ -2295,3 +2295,19 @@ Players may optionally organize useful journal information for quick reference i
 
 These tools should make it easier to return to relevant information, especially when a mystery involves evidence spread across Greenwood, while preserving the journals' primary role as concise reference and remembrance tools.
 
+
+
+## 163. Sharing Discoveries with Characters and Greenwood's Community Archive
+
+**Approved direction: Combination — Share selected discoveries with individual characters and contribute significant findings to a shared community archive when appropriate.**
+
+Knot and Pikka may share knowledge beyond their personal journals in ways that fit the situation and respect the nature of each discovery.
+
+- **Individual sharing:** They can show selected sketches, evidence, notes, and discoveries to other characters through appropriate conversations and interactions.
+- **Community archive:** Significant historical, cultural, or otherwise valuable discoveries may be contributed to a shared archive in Greenwood.
+- **Selective sharing:** Personal observations, private reflections, and information not intended for others remain in the character's own journal unless the character chooses to share them.
+- **Community ownership:** Once contributed, important records become part of Greenwood's collective knowledge rather than belonging exclusively to Knot or Pikka.
+- **Context and consent:** Sharing should make sense for the character, discovery, and circumstances. Not every entry needs to be shown or archived.
+
+This gives discoveries lasting value in Greenwood and lets communities preserve knowledge for the future without making personal journals public or turning every discovery into an administrative task.
+
