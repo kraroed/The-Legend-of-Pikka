@@ -2120,3 +2120,19 @@ Each character's personal journal supports several complementary ways to find an
 
 These organizational views should make the journals useful without turning them into burdensome completion checklists. Each character retains an individual journal and perspective. Shared entries and cross-character comparisons may include only information the characters have actually exchanged while together and able to communicate.
 
+
+
+## 151. Connecting Clues and Evidence in the Journals
+
+**Approved direction: Combination — Suggest possible connections, allow player-created links, and preserve investigations without automatically solving mysteries.**
+
+Knot's and Pikka's journals support active investigation while leaving interpretation and conclusions to the player.
+
+- **Suggested connections:** The journal may surface possible relationships among discovered people, places, symbols, events, records, mechanisms, and other evidence.
+- **Player-created connections:** Players may manually link clues, record theories, and note questions or contradictions they want to investigate.
+- **Persistent investigation:** Connections and personal theories remain available as new evidence is found, allowing players to revisit and revise their thinking.
+- **Uncertainty remains visible:** Suggested relationships are possibilities, not confirmed facts. The journal distinguishes evidence from character interpretation where useful.
+- **No automatic solutions:** The journal does not resolve mysteries merely by collecting enough entries. Players must examine evidence, consider perspectives, and draw conclusions.
+
+This system makes the journals useful investigative tools without replacing observation, reasoning, or the satisfaction of discovery. Knot's and Pikka's independent knowledge remains respected; any shared investigation reflects only information they have actually exchanged while together and able to communicate.
+
