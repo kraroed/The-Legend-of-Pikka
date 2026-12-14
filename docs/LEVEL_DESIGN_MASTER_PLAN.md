@@ -2471,3 +2471,17 @@ Greenwood's central community archive is maintained by a primary curator who is 
 - The role should support the archive's accessibility and continuity without becoming a burdensome management system or repetitive player task.
 
 This structure gives the archive consistent stewardship while ensuring Greenwood's many communities help shape and preserve its shared history.
+
+
+## 175. The Archive Curator as a Supporting Character
+
+The primary curator is a recognizable supporting character with a distinct personality, personal history, and meaningful connections throughout Greenwood.
+
+- Give the curator recognizable habits, mannerisms, interests, and a personality that emerges naturally through interaction.
+- Establish a personal history meaningfully connected to Greenwood's past and the preservation of its records.
+- Develop relationships between the curator, regional representatives, and other residents, reflecting the archive's shared stewardship.
+- Include the curator in a small number of memorable story moments connected to discoveries, historical disagreements, or community cooperation.
+- Let players get to know the curator through occasional, context-sensitive conversations without requiring constant archive visits or repetitive interactions.
+- The curator remains a supporting character and steward of the archive, not the sole authority on history or a replacement for the voices of Greenwood's communities.
+
+The curator should make the archive feel like a living part of Greenwood, grounded in a person players can come to recognize and trust.
