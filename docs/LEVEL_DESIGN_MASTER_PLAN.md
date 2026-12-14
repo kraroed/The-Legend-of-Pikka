@@ -2249,3 +2249,18 @@ The journal interface should feel like a personal object that belongs in Greenwo
 
 The design balances atmosphere with legibility and efficient interaction. It should not become an elaborate book simulation that makes simple reference tasks cumbersome.
 
+
+
+## 160. Visual Differences Between Knot's and Pikka's Journals
+
+**Approved direction: Combination — A shared overall journal design with distinct character-specific page layouts and visual treatments where appropriate.**
+
+Knot's and Pikka's journals belong to the same visual family and share a recognizable foundation, while expressing each character's individual identity.
+
+- **Shared foundation:** Consistent parchment, navigation conventions, typography, visual language, and overall interface structure establish that both journals belong to the same adventure and world.
+- **Knot's journal:** Emphasizes practical field notes, exploration sketches, route drawings, landmarks, equipment, and direct observations from his travels.
+- **Pikka's journal:** Emphasizes historical illustrations, symbols, archival details, cultural records, Heartroot observations, and interpretations of evidence.
+- **Contextual page treatments:** Layouts and visual emphasis may vary according to the kind of discovery being recorded, while remaining part of the shared design language.
+
+The journals should be immediately recognizable as belonging to the same adventure, but each should feel personally created by its character. Their differences should communicate perspective and personality without making either journal harder to navigate or use.
+
