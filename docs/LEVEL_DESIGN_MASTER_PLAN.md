@@ -1942,3 +1942,19 @@ Pikka's Heartroot abilities will have a recognizable visual identity combining n
 - **Consistent world rules:** The visual language should reinforce that Pikka is listening to, understanding, and cooperating with a living network rather than simply casting conventional spells.
 
 Pikka's Heartroot abilities should therefore look natural, ancient, and unmistakably alive, with visual intensity suited to the importance and context of each interaction.
+
+
+## 140. Sound Design for Pikka's Heartroot Abilities
+
+Pikka's Heartroot abilities will have a distinctive audio identity combining natural sounds, ancient resonances, and living organic tones. Their sound should complement the visual language of her abilities and the wider soundtrack without overwhelming either.
+
+- **Natural sounds:** Gentle rustling leaves, flowing water, wooden creaks, soft wind, and other organic environmental tones can accompany interactions with living nature. These sounds should feel connected to the place and its conditions.
+- **Ancient sounds:** Deep resonances, mysterious harmonics, and distinctive tones can accompany forgotten mechanisms, ancient structures, and historical Heartroot pathways. They should suggest age and significance without relying on generic ominous effects.
+- **Living sounds:** Soft pulses, rhythmic vibrations, and evolving tones can suggest that the Heartroot is responsive and alive. These sounds may subtly change as an interaction develops or a connection is restored.
+- **Context-sensitive layering:** The balance of natural, ancient, and living sounds should adapt to the ability, location, and condition of the network. Not every interaction needs all three layers.
+- **Dynamic intensity:** Ordinary interactions should use restrained, unobtrusive effects. Important discoveries, significant connections, and major restoration moments may receive more distinctive audio treatment appropriate to their importance.
+- **Musical integration:** Ability sounds should complement regional and character music, leaving space for quiet exploration and important dialogue or environmental cues. They should not become repetitive musical stingers or obscure other important sounds.
+- **Clear gameplay feedback:** Audio can reinforce whether an interaction begins, succeeds, changes, or encounters a limitation. Essential information must also be communicated visually or contextually so players who cannot hear the cue are not disadvantaged.
+- **Consistent identity:** Recurring tones and textures should help players recognize Pikka's connection to the Heartroot while allowing individual regions and interactions to retain their own character.
+
+The audio identity of Pikka's abilities should feel natural, ancient, and alive, with restrained effects for everyday use and memorable sound for truly significant moments.
