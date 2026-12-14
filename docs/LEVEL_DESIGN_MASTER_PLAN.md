@@ -2551,3 +2551,17 @@ The primary community archive curator is an owl.
 - Their visual design should feel warm and approachable rather than distant, severe, or stereotypically mysterious.
 - Practical archivist clothing should fit Greenwood's setting and the curator's daily work.
 - Maintain a distinctive silhouette and personality that complement Knot and Pikka without competing with them.
+
+
+## 181. The Owl Curator's Personality
+
+The owl curator combines warmth, scholarly knowledge, meticulous habits, and understated humor.
+
+- They are gentle, patient, and welcoming, helping visitors feel comfortable exploring Greenwood's history.
+- They are deeply knowledgeable and careful with records, sources, dates, and the distinction between evidence and interpretation.
+- Their meticulous nature appears through thoughtful organization and attention to historical detail, without making them rigid or dismissive.
+- Occasional dry humor, eccentric habits, and unusual observations give them a memorable personality.
+- Their humor should feel natural and kind, never belittling residents or making light of painful histories.
+- Their warmth and curiosity should support conversations with Knot and Pikka while allowing the curator to have independent opinions and occasional disagreements.
+
+The curator should feel like a trusted, engaging keeper of Greenwood's shared history rather than a distant or overly formal scholar.
