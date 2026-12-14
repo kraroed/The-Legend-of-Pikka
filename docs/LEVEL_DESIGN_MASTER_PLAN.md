@@ -2006,3 +2006,19 @@ Pikka's discoveries may lead to lasting changes throughout Greenwood. These cons
 - **Persistent world feedback:** Where appropriate, the game should preserve the consequences of important discoveries through environmental details, changed routes, community activities, dialogue, and journal or map updates. These should reinforce the living world without turning every outcome into a checklist.
 
 Pikka's discoveries should therefore matter beyond the moment of revelation, creating proportionate and lasting environmental, historical, and community consequences through shared effort.
+
+
+## 144. Recording Pikka's Discoveries
+
+Pikka's discoveries will be preserved through a combination of her personal journal, the world map, and shared historical archives. Each record serves a different purpose: personal understanding, practical navigation, and knowledge preserved for communities and future generations.
+
+- **Personal journal:** Pikka records observations, sketches, memories, clues, and her own interpretations. Entries may include uncertainty or questions when evidence is incomplete. The journal reflects her perspective rather than presenting every interpretation as established fact.
+- **World map:** Newly discovered locations, pathways, landmarks, and possible connections are added to the map as appropriate. The map supports navigation and exploration while preserving unexplored areas and mysteries rather than automatically revealing the entire world.
+- **Shared historical archive:** Significant discoveries may be contributed to community records, local archives, or other appropriate repositories. These records preserve knowledge that could otherwise be lost and allow residents to compare new evidence with existing accounts.
+- **Distinct purposes:** The journal is personal and interpretive; the map is practical and spatial; shared archives preserve knowledge for others. They should complement one another without simply duplicating every entry.
+- **Player understanding and agency:** The player should be able to distinguish Pikka's observations from confirmed facts and from interpretations offered by other people. Important historical discoveries may remain incomplete or contested.
+- **Community participation:** Pikka should share significant findings with relevant residents and communities when appropriate, listening to their knowledge and respecting their role in deciding how shared records are maintained.
+- **Proportionate recording:** Not every minor observation needs a formal archive entry or map marker. The amount of detail should reflect the discovery's practical, personal, or historical significance.
+- **Continuity:** Records should remain available as the story progresses, helping players revisit clues, recognize connections, and understand how knowledge changes over time.
+
+This approach gives Pikka's discoveries personal meaning, practical value for exploration, and lasting importance to Greenwood's shared history.
