@@ -1974,3 +1974,19 @@ Pikka's connection to the Heartroot may help her understand, assist, and occasio
 - **Distinct from Knot's relationships with animals:** Pikka's sensitivity may offer a different way to understand wildlife, but it should complement the world's broader animal behavior and preserve the independence of any special animal companions or mounts.
 
 Pikka's influence on wildlife should therefore be based on understanding, care, and earned cooperation, while Greenwood's animals remain believable and independent.
+
+
+## 142. Pikka's Ability to Reveal Hidden Things
+
+Pikka's connection to the Heartroot may gradually help her perceive hidden features and connections within Greenwood. This ability combines natural discoveries, traces of ancient history, and dormant links in the living network. It should support investigation and exploration without automatically exposing every secret.
+
+- **Hidden natural features:** Pikka may notice concealed roots, underground springs, unusual plant growth, natural passages, and other features that are difficult to perceive through ordinary observation. These clues can point toward places worth investigating.
+- **Traces of ancient history:** Her connection may reveal faint symbols, buried structures, forgotten markings, or other traces of earlier civilizations and their relationship with the Heartroot. Such impressions should be partial clues, not complete historical explanations.
+- **Living connections:** Pikka may sense dormant or weakened Heartroot pathways and subtle connections between places that appear unrelated. These perceptions can suggest routes, shared systems, or environmental relationships that the player can investigate.
+- **Gradual understanding:** Her ability develops through story milestones, exploration, and Guardian guidance. The player should learn to recognize different kinds of impressions and understand that they may require further evidence.
+- **Clue rather than automatic solution:** Pikka's perception should reveal hints, outlines, sensations, or points of interest, not automatically open every passage, activate every mechanism, or identify every secret. Observation, reasoning, and sometimes Knot's practical exploration remain important.
+- **Consistent limits:** The clarity of a perception may depend on Pikka's proximity, the condition of the local Heartroot, and her knowledge of what she is sensing. These limits must be understandable and should not cause random failures.
+- **Fair communication:** Important discoveries should have readable visual or contextual cues and should not rely exclusively on color or sound. Optional secrets may be subtle, but their clues should remain fair.
+- **Complementary roles:** Pikka's perceptions provide a distinctive investigative perspective in her selected sequences and occasional shared moments. They do not replace Knot's exploration or make Pikka necessary for every secret in the main adventure.
+
+Pikka's ability to reveal hidden things should make Greenwood feel layered and interconnected, rewarding curiosity while preserving mystery and the importance of player discovery.
