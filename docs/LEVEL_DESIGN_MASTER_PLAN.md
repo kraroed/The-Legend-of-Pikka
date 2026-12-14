@@ -2208,3 +2208,13 @@ Appropriate examples include:
 
 Captured references are occasional supplements, not the default presentation for every discovery. They should help players recognize and remember important details without replacing the characters' own sketches, observations, or interpretations. The journals remain concise reference and remembrance tools, not storybooks or exhaustive visual catalogs.
 
+
+
+## 157. Journal Completion Indicators
+
+**Approved direction: Option 1 — No journal completion percentage or completion indicators.**
+
+Knot's and Pikka's journals simply record what each character has discovered, observed, and learned. They do not display an overall completion percentage, category completion percentages, or other measures that imply the player should fill every page.
+
+The journals are reference and remembrance tools, not collection challenges or achievement checklists. Their value comes from the information, illustrations, evidence, and personal observations they preserve—not from how full they become. Players should be free to use them naturally without feeling pressured to find every possible entry.
+
