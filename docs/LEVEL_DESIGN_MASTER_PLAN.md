@@ -2218,3 +2218,18 @@ Knot's and Pikka's journals simply record what each character has discovered, ob
 
 The journals are reference and remembrance tools, not collection challenges or achievement checklists. Their value comes from the information, illustrations, evidence, and personal observations they preserve—not from how full they become. Players should be free to use them naturally without feeling pressured to find every possible entry.
 
+
+
+## 158. Accessing the Journals During Gameplay
+
+**Approved direction: Combination — Quick access during safe exploration, full management through the pause menu, and temporary restrictions during critical moments.**
+
+The journals should be convenient reference tools that players can consult without unnecessarily interrupting exploration.
+
+- **Quick access:** Players can open the relevant journal directly during safe exploration using a dedicated, intuitive control.
+- **Full management:** The pause menu provides access to the complete journal, including categories, regional and chronological organization, search, cross-references, and clue connections.
+- **Temporary restrictions:** Journal access is unavailable during combat, immediate danger, and other critical gameplay moments when attention and control are needed.
+- **Smooth return:** Closing the journal returns the player to the previous gameplay situation without losing progress or creating an unfair interruption.
+
+The interface should be responsive and straightforward, with controls suitable for the supported input methods. Journal access must not become a cumbersome menu process or compromise gameplay responsiveness.
+
