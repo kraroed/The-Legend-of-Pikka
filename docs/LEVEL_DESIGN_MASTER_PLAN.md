@@ -2565,3 +2565,14 @@ The owl curator combines warmth, scholarly knowledge, meticulous habits, and und
 - Their warmth and curiosity should support conversations with Knot and Pikka while allowing the curator to have independent opinions and occasional disagreements.
 
 The curator should feel like a trusted, engaging keeper of Greenwood's shared history rather than a distant or overly formal scholar.
+
+
+## 182. The Owl Curator's Age and Appearance
+
+The owl curator appears visibly older and distinguished, while remaining energetic, expressive, and actively involved in archive work.
+
+- Give the curator mature facial features, carefully maintained feathers, and subtle visual signs of age.
+- Their presence is calm, dignified, and reassuring, conveying experience without making them seem frail or withdrawn.
+- They remain physically active, curious, and enthusiastic about research, preservation, and helping visitors.
+- Use expressive eyes, animated feather movements, and warm gestures to communicate their personality.
+- Their age should suggest accumulated knowledge and experience, while their energy keeps them engaging and approachable.
