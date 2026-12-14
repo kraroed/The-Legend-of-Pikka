@@ -2136,3 +2136,18 @@ Knot's and Pikka's journals support active investigation while leaving interpret
 
 This system makes the journals useful investigative tools without replacing observation, reasoning, or the satisfaction of discovery. Knot's and Pikka's independent knowledge remains respected; any shared investigation reflects only information they have actually exchanged while together and able to communicate.
 
+
+
+## 152. Revisiting Important Discoveries
+
+**Approved direction: Combination — Journal records, selected replayable story moments, and interactive revisits to significant evidence or locations.**
+
+Players should be able to return to meaningful discoveries through several complementary methods:
+
+- **Journal records:** Review original notes, illustrations, evidence, follow-up entries, and evolving interpretations.
+- **Replayable story moments:** Revisit selected important scenes or memories without replaying entire chapters or repeating lengthy gameplay sections.
+- **Interactive revisits:** Return to significant locations, examine important evidence, and explore selected interactive recreations of discoveries where this adds value.
+- **Preserved context:** Revisited material reflects what Knot and Pikka actually experienced and learned. Their separate knowledge remains distinct, and shared recollections or records reflect only information they have genuinely exchanged.
+
+These features should support reflection, understanding, and continuity without becoming mandatory replays or replacing the original discovery experience. The scope and presentation of individual revisits may vary according to their narrative and gameplay importance.
+
