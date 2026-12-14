@@ -2327,3 +2327,17 @@ Greenwood's community archive will have a central, accessible home within the sh
 
 This structure creates a common place for Greenwood's knowledge while respecting the histories, voices, and contributions of its different communities.
 
+
+
+## 165. Living, Evolving Community Archive
+
+Greenwood's central community archive evolves as the world recovers and its communities contribute to shared knowledge.
+
+- New discoveries, historical records, artifacts, maps, and regional contributions are added over time.
+- The archive's physical spaces, displays, and collections visibly develop as communities recover and contribute.
+- Its growth reflects changing relationships and renewed cooperation among Greenwood's communities and regions.
+- Regional histories and cultural identities remain represented within the shared archive.
+- Previously contributed records are preserved as the archive grows, allowing players to see how Greenwood's understanding of its past develops.
+- Archive changes should feel meaningful and contextual, not like a repetitive collection checklist or a requirement to gather every possible item.
+
+The archive serves as a living record of Greenwood's recovery, shared stewardship, and growing understanding of its history.
