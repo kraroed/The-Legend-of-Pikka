@@ -2587,3 +2587,16 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - Add tasteful historical accessories that feel personal and meaningful rather than excessively decorative.
 - Writing tools and small archival items may be carried naturally as part of the outfit.
 - The overall design should feel welcoming, scholarly, practical, and visually distinctive, consistent with the curator's active role.
+
+
+## 184. The Owl Curator's Spectacles
+
+**Decision:** The curator wears small, elegant spectacles regularly, with a practical way to move them while working.
+
+- The spectacles are a recognizable part of the curator's visual identity and complement their mature, scholarly appearance.
+- They can be pushed up onto the forehead when handling larger artifacts or speaking with visitors.
+- They are lowered for close examination of delicate writing, maps, and historical documents.
+- Their expressive eyes and facial movements remain important to the character's warmth and readability.
+- The glasses should feel like a natural, useful personal detail rather than a visual gimmick.
+
+**Design intent:** Give the owl curator a memorable scholarly detail while preserving expressiveness and practical character animation.
