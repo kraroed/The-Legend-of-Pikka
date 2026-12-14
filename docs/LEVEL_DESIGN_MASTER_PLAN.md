@@ -2456,3 +2456,18 @@ Discoveries recorded and shared through Greenwood's community archive can influe
 - Residents retain their own agency and perspectives. Sharing evidence can inform discussion and decisions without automatically dictating how every character responds.
 
 The archive therefore connects historical investigation to living community relationships and the gradual development of Greenwood.
+
+
+## 174. Community Archive Curator and Regional Representatives
+
+Greenwood's central community archive is maintained by a primary curator who is supported by representatives from different regions and communities.
+
+- The primary curator manages the archive's day-to-day operation, organization, preservation, and visitor access.
+- Regional representatives contribute local historical knowledge, records, artifacts, cultural perspectives, and community recollections.
+- Responsibility is shared: neither the curator nor any single settlement has exclusive authority over Greenwood's collective history.
+- Preserve differing regional accounts and interpretations rather than forcing contributions into one official narrative.
+- Residents remain able to contribute discoveries, memories, and evidence through the established community contribution process.
+- The curator helps organize and contextualize contributions while respecting their authorship, provenance, and uncertainty.
+- The role should support the archive's accessibility and continuity without becoming a burdensome management system or repetitive player task.
+
+This structure gives the archive consistent stewardship while ensuring Greenwood's many communities help shape and preserve its shared history.
