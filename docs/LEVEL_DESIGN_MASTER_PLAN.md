@@ -2540,3 +2540,14 @@ The community archive curator has a distinctive, recognizable identity from thei
 - Develop the specific name and final visual design consistently with the wider character and art direction.
 
 Players should recognize the curator immediately while still having reasons to get to know them over time.
+
+
+## 180. The Archive Curator's Species: Owl
+
+The primary community archive curator is an owl.
+
+- The owl's thoughtful, observant nature supports their role as a historian and keeper of Greenwood's records.
+- Give the curator a scholarly appearance with expressive eyes and distinctive feather details.
+- Their visual design should feel warm and approachable rather than distant, severe, or stereotypically mysterious.
+- Practical archivist clothing should fit Greenwood's setting and the curator's daily work.
+- Maintain a distinctive silhouette and personality that complement Knot and Pikka without competing with them.
