@@ -2369,3 +2369,17 @@ Greenwood's community archive preserves history through resident perspectives as
 - Keep original written accounts and source records available alongside any audio or reconstruction.
 
 These perspectives give Greenwood's history human depth while respecting uncertainty, regional differences, and the distinction between evidence and interpretation.
+
+
+## 168. Conflicting Historical Accounts and Evidence Comparison
+
+Greenwood's archive preserves differing accounts of the past and gives players ways to investigate disagreements.
+
+- Preserve conflicting recollections, records, and regional interpretations rather than replacing them with a single simplified official history.
+- Allow players to compare accounts and examine relevant artifacts, maps, documents, and other supporting evidence.
+- New discoveries may clarify some disagreements, explain why communities remember events differently, or reveal that an earlier interpretation was incomplete.
+- Some historical questions may remain unresolved and open to interpretation.
+- Clearly distinguish confirmed evidence from personal memory, theory, uncertain records, and reconstructed perspectives.
+- Comparisons should support thoughtful investigation without automatically solving every mystery or declaring one community's perspective invalid.
+
+This approach makes historical inquiry meaningful while respecting Greenwood's varied communities and the limits of what can be known about the past.
