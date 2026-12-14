@@ -2576,3 +2576,14 @@ The owl curator appears visibly older and distinguished, while remaining energet
 - They remain physically active, curious, and enthusiastic about research, preservation, and helping visitors.
 - Use expressive eyes, animated feather movements, and warm gestures to communicate their personality.
 - Their age should suggest accumulated knowledge and experience, while their energy keeps them engaging and approachable.
+
+
+## 183. The Owl Curator's Clothing Style
+
+The curator wears a combination of traditional scholarly clothing and practical archivist attire.
+
+- Use layered traditional fabrics and a dignified silhouette that suit an experienced historian.
+- Include practical elements such as a fitted vest or layered garment with useful pockets for everyday archive work.
+- Add tasteful historical accessories that feel personal and meaningful rather than excessively decorative.
+- Writing tools and small archival items may be carried naturally as part of the outfit.
+- The overall design should feel welcoming, scholarly, practical, and visually distinctive, consistent with the curator's active role.
