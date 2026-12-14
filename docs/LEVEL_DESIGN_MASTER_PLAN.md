@@ -2151,3 +2151,13 @@ Players should be able to return to meaningful discoveries through several compl
 
 These features should support reflection, understanding, and continuity without becoming mandatory replays or replacing the original discovery experience. The scope and presentation of individual revisits may vary according to their narrative and gameplay importance.
 
+
+
+## 153. Whether Revisiting Discoveries Reveals New Information
+
+**Approved direction: Option 1 — No new information on revisits.**
+
+Revisiting an already recorded discovery, location, piece of evidence, or replayable moment allows players to review and remember what they have already learned. A revisit does not reveal additional clues, facts, or discoveries that were unavailable during the original experience.
+
+New information is earned through the adventure itself, not by repeatedly reopening or replaying completed discoveries. Revisits serve reflection, reference, and continuity while preserving the distinction between reviewing known material and making a genuinely new discovery.
+
