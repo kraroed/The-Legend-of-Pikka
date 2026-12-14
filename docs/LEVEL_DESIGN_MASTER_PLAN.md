@@ -1910,3 +1910,19 @@ Pikka's Heartroot abilities may occasionally affect Knot in ways that strengthen
 - **Complementary partnership:** When these interactions occur, they should demonstrate that Knot and Pikka contribute in different ways and can accomplish more together without either character losing agency.
 
 Pikka's abilities can therefore create occasional protective, cooperative, and emotional connections with Knot while keeping their partnership balanced and Knot's role as the central playable hero clear.
+
+
+## 138. How Pikka's Abilities Change as the Heartroot Is Restored
+
+Pikka's abilities should evolve alongside the recovery of the Heartroot and Greenwood. This evolution combines gradual development of existing abilities, the discovery of new capabilities, and meaningful regional variation. Restoration should deepen Pikka's understanding and expand how she cooperates with the living world, not simply make her increasingly powerful.
+
+- **Progressive growth:** As Pikka gains experience and the Heartroot recovers, familiar abilities may become more reliable, more precise, or gain additional applications. Growth should be noticeable and understandable, with each development connected to story, discovery, practice, or a meaningful change in the network.
+- **New capabilities through restoration and discovery:** Repaired connections, renewed natural systems, and important discoveries may reveal interactions that were previously inaccessible or impossible. New capabilities should be introduced through fair story and environmental cues, not granted automatically whenever a restoration milestone is completed.
+- **Regional variation:** The condition, history, and characteristics of each region can influence how Pikka's abilities behave. A healthy, connected area may respond differently from a damaged, dormant, altered, or unfamiliar one. Regional differences should be consistent and learnable rather than random.
+- **Restoration is not a power meter:** Healing the Heartroot does not simply increase every ability's strength. A restored system may offer new forms of cooperation, clearer responses, or safer interactions, while a damaged area may require patience, investigation, or a different approach.
+- **Respect established limitations:** Physical, environmental, and knowledge-based requirements continue to apply. Recovery can change circumstances, but it does not remove all limits or allow Pikka to control the Heartroot without understanding it.
+- **Visible world feedback:** Changes in Pikka's interactions should be reflected through the environment, recognizable effects, and contextual feedback. Players should be able to understand why an ability behaves differently in a particular place.
+- **Meaningful gameplay variety:** Regional and restoration-related changes should create fresh opportunities for exploration, puzzles, investigation, and community problem-solving without making previously learned abilities obsolete.
+- **Shared recovery:** Pikka's contribution is important, but the Heartroot's restoration also depends on communities, guardians, natural processes, and the choices of people throughout Greenwood. Her abilities support that shared work rather than replacing it.
+
+Pikka's evolving abilities will therefore mirror the Heartroot's recovery: growing through experience, revealing new possibilities, and responding meaningfully to the distinct condition of each region.
