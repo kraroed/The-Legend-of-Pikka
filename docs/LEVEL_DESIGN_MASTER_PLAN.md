@@ -2485,3 +2485,17 @@ The primary curator is a recognizable supporting character with a distinct perso
 - The curator remains a supporting character and steward of the archive, not the sole authority on history or a replacement for the voices of Greenwood's communities.
 
 The curator should make the archive feel like a living part of Greenwood, grounded in a person players can come to recognize and trust.
+
+
+## 176. The Curator's Relationships with Knot and Pikka
+
+The archive curator initially meets Knot and Pikka as new acquaintances. Meaningful individual connections develop gradually through shared discoveries and experiences.
+
+- Do not impose an artificial childhood connection, prior acquaintance, or coincidence between the curator and either character.
+- Let the curator's relationship with Knot develop through his discoveries, practical contributions, and distinctive way of communicating without spoken words.
+- Let the curator's relationship with Pikka develop through her historical knowledge, investigations, and contributions, while respecting what she chooses to reveal about herself and her identity.
+- Give each relationship its own character and progression; the curator should recognize Knot and Pikka as individuals rather than treating them only as a pair.
+- Shared work in the archive can create trust, mutual respect, occasional disagreement, and meaningful moments over time.
+- Keep the relationships natural and story-driven, without relationship meters, forced intimacy, or repetitive interaction requirements.
+
+Their connections should grow from what they do together and what they come to understand about one another.
