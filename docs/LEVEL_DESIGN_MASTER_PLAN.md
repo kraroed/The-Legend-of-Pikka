@@ -1819,3 +1819,18 @@ Pikka's selected playable sequences will have a distinctive gameplay identity, s
 - **Distinct but connected roles:** Pikka's sequences should feel recognizably different from Knot's main adventure while contributing discoveries, relationships, and story developments that enrich the larger journey. Knot remains the primary playable hero.
 
 Pikka's unique gameplay is therefore a blend of special abilities, exploration, investigation, puzzles, diplomacy, and community problem-solving, selected according to the needs of each sequence.
+
+
+## 132. Development of Pikka's Heartroot Abilities
+
+Pikka's connection to the Heartroot should develop gradually through a combination of personal story milestones, exploration discoveries, and guidance from the Guardian of the First Tree. Her abilities are earned through experience and understanding rather than appearing as automatic upgrades.
+
+- **Story milestones:** Significant events in Pikka's independent journey can awaken, deepen, or test aspects of her connection. Each development should have an understandable emotional or narrative context.
+- **Exploration discoveries:** Ancient places, forgotten mechanisms, traces of earlier agreements, and encounters with the living Heartroot can reveal new possibilities. Discoveries should reward observation and investigation, not arbitrary searching.
+- **Guardian guidance:** The Guardian can help Pikka interpret what she experiences, practice safely, understand limitations, and consider the responsibilities that come with using these abilities. Guidance should support her learning rather than simply grant powers.
+- **Gradual mastery:** A newly discovered capability may initially be limited or uncertain. Pikka can become more confident and capable through meaningful use and understanding, without requiring repetitive training or grinding.
+- **Narrative and gameplay integration:** Each ability should have a clear purpose in Pikka's sequences, such as perceiving traces of the past, understanding or interacting with selected Heartroot systems, or helping address a local problem. Specific powers and their limits remain to be designed.
+- **Responsible use:** The Heartroot is a living network with consequences beyond one location. Pikka's growing understanding should reinforce care, caution, and awareness of communities and environments that may be affected.
+- **Distinct character progression:** Pikka's abilities should express her own perspective and strengths, complementing rather than duplicating Knot's toolkit. They should enrich her selected playable sequences without displacing Knot as the main playable hero.
+
+Pikka's Heartroot abilities therefore emerge from the interaction of story, discovery, and mentorship, with each step reflecting her growing knowledge, confidence, and sense of responsibility.
