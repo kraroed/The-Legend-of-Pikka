@@ -2427,3 +2427,17 @@ Greenwood's community archive organizes contributions into meaningful categories
 - Categories and presentation should help players browse naturally, not create rankings, completion pressure, or arbitrary value scores.
 
 The archive balances clear organization with respect for the many scales and perspectives through which Greenwood's history is remembered.
+
+
+## 172. Archive Exhibits Connected to Game-World Locations
+
+Community archive exhibits connect historical discoveries and records to the actual places they concern in Greenwood.
+
+- Exhibits identify relevant settlements, ruins, landmarks, natural locations, and other places associated with a discovery or historical account.
+- Entries provide map references so players can understand where events occurred and how locations relate to one another.
+- When appropriate, players can use archive entries to revisit associated locations conveniently.
+- Travel and revisit options continue to obey established world rules, including discovered safe destinations and applicable story, environmental, or access restrictions.
+- Revisiting a location helps players connect archival records with the physical world, but does not automatically reveal new facts or clues merely because the place is visited again.
+- Location links should preserve context, support exploration, and make the archive a useful companion to the world map without replacing discovery.
+
+This integration makes Greenwood's history feel rooted in its places and landscapes, connecting what players learn in the archive with the world they explore.
