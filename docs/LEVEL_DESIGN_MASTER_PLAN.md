@@ -2177,3 +2177,18 @@ Especially meaningful discoveries receive a more distinctive journal presentatio
 
 The enhanced presentation should help important moments stand out without making every entry elaborate or obscuring the evidence and personal observations behind it.
 
+
+
+## 155. Personal Reactions and Contextual Notes in Journal Entries
+
+**Approved direction: Combination — Include factual records, brief personal reactions, and concise context, while keeping journals focused on reference and remembrance rather than storytelling.**
+
+Knot's and Pikka's journals may include three complementary kinds of content:
+- **Information:** Concise facts, sketches, discoveries, observations, and supporting evidence.
+- **Personal reactions:** Brief thoughts, feelings, questions, or impressions expressed in each character's distinct style.
+- **Contextual commentary:** Short notes explaining why a discovery matters to Greenwood, its history, a community, or its inhabitants.
+
+**Important scope boundary:** The journals are reference and remembrance tools, not full storybooks or substitutes for the game's narrative.
+
+Entries should be concise, readable, easy to revisit, and organized for practical reference. Major story scenes, lengthy conversations, and extended narrative passages belong in the game itself rather than being retold in journal pages. Personal expression should add character and memory without overwhelming the useful information players came to review.
+
