@@ -2192,3 +2192,19 @@ Knot's and Pikka's journals may include three complementary kinds of content:
 
 Entries should be concise, readable, easy to revisit, and organized for practical reference. Major story scenes, lengthy conversations, and extended narrative passages belong in the game itself rather than being retold in journal pages. Personal expression should add character and memory without overwhelming the useful information players came to review.
 
+
+
+## 156. Captured Visual References in Journal Entries
+
+**Approved direction: Combination — Hand-drawn illustrations remain primary, with occasional captured visual references where accuracy is especially useful.**
+
+Knot's and Pikka's journals remain primarily personal, hand-illustrated records. In selected cases, an entry may also include a captured or faithfully recorded visual reference for something whose exact appearance is important to remember.
+
+Appropriate examples include:
+- Unusual objects, artifacts, and mechanisms.
+- Distinctive symbols, inscriptions, and markings.
+- Creatures or plants with identifying features.
+- Places or structures whose details are difficult to convey through a quick sketch.
+
+Captured references are occasional supplements, not the default presentation for every discovery. They should help players recognize and remember important details without replacing the characters' own sketches, observations, or interpretations. The journals remain concise reference and remembrance tools, not storybooks or exhaustive visual catalogs.
+
