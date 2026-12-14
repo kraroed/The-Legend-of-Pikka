@@ -2411,3 +2411,19 @@ Greenwood's residents and communities can respond to contributions made by Knot 
 - Participation should emerge naturally through meaningful discoveries and community relationships, not become a repetitive comment or collection task.
 
 The archive is a shared resource shaped by Greenwood's many voices, with no single character or community holding exclusive authority over its history.
+
+
+## 171. Archive Categories and Contextual Historical Prominence
+
+Greenwood's community archive organizes contributions into meaningful categories while giving especially significant discoveries prominent presentation without diminishing smaller stories.
+
+- Organize contributions into categories such as major history, regional history, personal recollections, and ongoing research.
+- Major history includes significant events and discoveries with broad consequences for Greenwood.
+- Regional history preserves local events, traditions, and contributions from individual settlements and communities.
+- Personal recollections preserve residents' memories and lived experiences as valuable parts of Greenwood's shared history.
+- Ongoing research includes unresolved questions, competing interpretations, and investigations that may develop as new evidence appears.
+- Especially significant discoveries may receive prominent displays, interactive presentations, or special placement when context warrants it.
+- Prominence must not imply that personal or regional stories are less meaningful; preserve their visibility and make them discoverable through appropriate categories and connections.
+- Categories and presentation should help players browse naturally, not create rankings, completion pressure, or arbitrary value scores.
+
+The archive balances clear organization with respect for the many scales and perspectives through which Greenwood's history is remembered.
