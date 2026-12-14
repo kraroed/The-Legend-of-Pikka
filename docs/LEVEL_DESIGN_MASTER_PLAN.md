@@ -1880,3 +1880,18 @@ Pikka's communication with the Heartroot will use a combination of sensory impre
 - **Narrative responsibility:** Pikka's connection helps her listen to and understand Greenwood, but it does not make her the unquestionable authority on the Heartroot or the history of its communities. She should continue seeking evidence and listening to people affected by its systems.
 
 This approach gives Pikka a distinctive relationship with the Heartroot while preserving its ancient, living mystery and the importance of observation, interpretation, and shared knowledge.
+
+
+## 136. Emotional Effects of Pikka's Heartroot Connection
+
+Pikka's growing connection to the Heartroot should influence her emotional development through greater empathy, the strain of responsibility, and gradually earned personal growth. The connection deepens her understanding of Greenwood without making her responsible for solving every problem or carrying every burden alone.
+
+- **Deepened empathy:** Pikka becomes more sensitive to the wellbeing and suffering of living things and communities connected to the Heartroot. This may help her recognize distress or appreciate the consequences of environmental changes, while still requiring her to listen to people and investigate what they need.
+- **Emotional strain and responsibility:** At times, the scale or intensity of what she senses may feel overwhelming, particularly when she encounters damage or suffering she cannot immediately resolve. These moments should be meaningful and occasional, not a constant source of distress or a punitive gameplay mechanic.
+- **Growth through experience:** Pikka gradually develops patience, confidence, and wisdom as she learns to interpret her connection, recognize its limits, and make thoughtful decisions. Growth comes through experience, relationships, mistakes, and reflection rather than a sudden transformation.
+- **Learning shared responsibility:** Pikka comes to understand that caring does not mean acting alone or taking responsibility for everything. She can seek help, share knowledge, respect community decisions, and support others as they take part in caring for their own homes and environments.
+- **Strength and independence:** Emotional sensitivity should coexist with Pikka's resolve, judgment, humor, and ability to act independently. She is not defined by vulnerability or by her connection alone.
+- **Story and gameplay expression:** Emotional effects may appear through expression, posture, choices, brief sensory experiences, and how Pikka responds to people and places. They should enrich her characterization without adding an emotion meter, compulsory management system, or arbitrary penalty.
+- **Respect for others:** Her connection may help her notice that something is wrong, but it does not tell her exactly what every person feels or what solution they want. Empathy is a reason to listen, not a substitute for consent, evidence, or community agency.
+
+Pikka's emotional journey should show her becoming more compassionate and capable while learning that lasting care for Greenwood is a shared responsibility.
