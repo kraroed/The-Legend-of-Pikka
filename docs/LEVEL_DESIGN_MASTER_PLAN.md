@@ -2038,3 +2038,19 @@ Knot and Pikka should have distinct journal perspectives while sharing discoveri
 - **Narrative value:** Differences between their interpretations can enrich investigation and conversation. Neither journal is automatically authoritative; evidence and other perspectives remain important.
 
 Their journals should therefore feel like two personal records of the same unfolding adventure: connected where knowledge is shared, distinct where their experiences and understanding differ.
+
+
+## 146. How Knot and Pikka Exchange Discoveries
+
+Knot and Pikka exchange discoveries through a combination of shared journal information, personal conversations, and physical evidence. This keeps important knowledge accessible while preserving the sense that they are two independent people learning from one another.
+
+- **Appropriate journal sharing:** Important discoveries can become available in both journals when the characters have a believable opportunity to share them. The system should avoid making every observation instantly known to both characters.
+- **Personal conversations:** Knot and Pikka discuss findings, compare interpretations, ask questions, and sometimes disagree. These exchanges can deepen their understanding of a place, event, character, or historical mystery.
+- **Physical evidence:** Maps, sketches, artifacts, inscriptions, documents, and other tangible records can be shown, carried, examined together, or exchanged when appropriate to the scene and gameplay.
+- **Knowledge boundaries:** Each character's knowledge should reflect where they have been, what they have witnessed, and what has actually been communicated. The player should not be given unexplained access to information neither character has learned.
+- **Different interpretations:** Sharing evidence does not require agreement. Knot and Pikka may notice different details or draw different conclusions, and those differences can prompt further investigation rather than an automatic answer.
+- **Gameplay relevance:** Some exchanges may reveal a useful route, clarify a puzzle clue, connect historical evidence, or suggest a new investigation. These moments should feel natural and purposeful rather than like mandatory administrative tasks.
+- **Player clarity:** When information becomes shared, the journals should make its source and context understandable. The player should be able to distinguish a witnessed fact, a shared record, and an interpretation.
+- **Character agency:** Pikka and Knot can contribute discoveries and insights in ways consistent with their abilities and personalities. Knot remains nonverbal, communicating through gestures, expressions, actions, and written or illustrated journal records rather than spoken dialogue.
+
+Their exchange of knowledge should feel like an evolving partnership: sometimes a quick observation, sometimes a thoughtful conversation, and sometimes the careful examination of evidence together.
