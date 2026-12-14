@@ -1990,3 +1990,19 @@ Pikka's connection to the Heartroot may gradually help her perceive hidden featu
 - **Complementary roles:** Pikka's perceptions provide a distinctive investigative perspective in her selected sequences and occasional shared moments. They do not replace Knot's exploration or make Pikka necessary for every secret in the main adventure.
 
 Pikka's ability to reveal hidden things should make Greenwood feel layered and interconnected, rewarding curiosity while preserving mystery and the importance of player discovery.
+
+
+## 143. Permanent Effects of Pikka's Discoveries
+
+Pikka's discoveries may lead to lasting changes throughout Greenwood. These consequences can affect the environment, historical understanding, and the lives and decisions of communities. Their scale should suit the discovery: some effects are subtle and local, while others may unfold across a wider region.
+
+- **Environmental changes:** Discoveries may reveal hidden springs, allow damaged root connections to be restored, reopen natural passages, or help plants and wildlife return as habitats recover. Environmental consequences should follow understandable ecological and Heartroot conditions rather than appearing as instant magical transformations.
+- **Historical changes:** Recovering forgotten knowledge, uncovering ancient places, and connecting fragmented evidence may change how communities understand their past. New information can deepen or challenge existing accounts without automatically resolving every historical uncertainty.
+- **Community changes:** Discoveries may inspire residents to rebuild, reconnect with other communities, revive local practices, share knowledge, or reconsider their relationship with the Heartroot. Residents retain agency over how they respond; Pikka can support and inform their decisions but should not dictate them.
+- **Consequences over time:** Some effects may be visible immediately, while others unfold gradually as residents, natural systems, and connected regions respond. Revisiting places should allow players to recognize meaningful changes.
+- **Shared responsibility:** Pikka's discoveries can make restoration possible, but lasting improvements depend on cooperation among residents, specialists, guardians, and others affected by the network. No single character should be portrayed as solely responsible for healing Greenwood.
+- **Proportionate outcomes:** Not every discovery needs to produce a large reward or permanent transformation. Small clues, personal understanding, local improvements, and opportunities for future action are also meaningful outcomes.
+- **Connected consequences:** Changes to one part of the Heartroot or an ancient system may affect other places. Important interventions should account for downstream communities and environmental effects, encouraging investigation and consultation before major changes.
+- **Persistent world feedback:** Where appropriate, the game should preserve the consequences of important discoveries through environmental details, changed routes, community activities, dialogue, and journal or map updates. These should reinforce the living world without turning every outcome into a checklist.
+
+Pikka's discoveries should therefore matter beyond the moment of revelation, creating proportionate and lasting environmental, historical, and community consequences through shared effort.
