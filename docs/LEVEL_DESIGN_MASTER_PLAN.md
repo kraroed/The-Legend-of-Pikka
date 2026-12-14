@@ -2341,3 +2341,17 @@ Greenwood's central community archive evolves as the world recovers and its comm
 - Archive changes should feel meaningful and contextual, not like a repetitive collection checklist or a requirement to gather every possible item.
 
 The archive serves as a living record of Greenwood's recovery, shared stewardship, and growing understanding of its history.
+
+
+## 166. Interactive Community Archive Exhibits
+
+Greenwood's community archive supports both straightforward exhibit inspection and selected deeper interactive experiences.
+
+- Every exhibit can be inspected, with concise descriptions and relevant historical context.
+- Important discoveries may unlock interactive maps, reconstructed scenes, and historical demonstrations.
+- Special displays become available through meaningful exploration, research, and community contributions rather than arbitrary completion requirements.
+- Interactive reconstructions help players understand the evidence while distinguishing established facts from incomplete records, theories, or interpretations.
+- Original artifacts and records remain accessible; demonstrations supplement rather than replace the source material.
+- Interactions should be intuitive, optional, and proportionate to the significance of the exhibit.
+
+This creates an archive that is easy to browse while giving major discoveries opportunities for richer presentation.
