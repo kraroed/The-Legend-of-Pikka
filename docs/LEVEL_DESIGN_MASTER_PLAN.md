@@ -1895,3 +1895,18 @@ Pikka's growing connection to the Heartroot should influence her emotional devel
 - **Respect for others:** Her connection may help her notice that something is wrong, but it does not tell her exactly what every person feels or what solution they want. Empathy is a reason to listen, not a substitute for consent, evidence, or community agency.
 
 Pikka's emotional journey should show her becoming more compassionate and capable while learning that lasting care for Greenwood is a shared responsibility.
+
+
+## 137. How Pikka's Heartroot Abilities Affect Knot
+
+Pikka's Heartroot abilities may occasionally affect Knot in ways that strengthen their partnership while preserving his independence as the main playable hero. These interactions should be purposeful, understandable, and grounded in the established rules of the Heartroot.
+
+- **Protective effects:** In selected dangerous situations, Pikka may use her abilities to protect or stabilize Knot, such as briefly shielding him from an environmental effect or helping steady an unstable situation. Protection should be situational, clearly communicated, and never make Knot invulnerable or remove the challenge from combat and traversal.
+- **Cooperative environmental interactions:** Pikka may help Knot interact with particular Heartroot-connected mechanisms, environmental systems, or obstacles. Such cooperation should create interesting shared solutions and reinforce their complementary strengths. It should not become a constant requirement for ordinary exploration.
+- **Subtle emotional connection:** Their shared experiences and connection to the Heartroot may occasionally allow them to sense one another's emotional state or respond to a moment of concern, reassurance, or recognition. These impressions should remain subtle and personal, not become unrestricted telepathy or a source of perfect information.
+- **Clear limits and context:** These effects should occur only when the situation, proximity, and condition of the Heartroot make them plausible. They should respect the physical, environmental, and knowledge-based limitations already established for Pikka's abilities.
+- **Meaningful but restrained use:** Not every challenge or emotional moment needs a Heartroot interaction. Their relationship should also be expressed through ordinary actions, trust, communication, and cooperation.
+- **Knot's independence:** Pikka's abilities must not become a routine substitute for Knot's own skills or make him dependent on her to explore, fight, or progress. The central adventure remains designed around Knot, with any required cooperation clearly introduced and fairly supported.
+- **Complementary partnership:** When these interactions occur, they should demonstrate that Knot and Pikka contribute in different ways and can accomplish more together without either character losing agency.
+
+Pikka's abilities can therefore create occasional protective, cooperative, and emotional connections with Knot while keeping their partnership balanced and Knot's role as the central playable hero clear.
