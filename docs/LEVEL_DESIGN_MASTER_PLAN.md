@@ -2441,3 +2441,18 @@ Community archive exhibits connect historical discoveries and records to the act
 - Location links should preserve context, support exploration, and make the archive a useful companion to the world map without replacing discovery.
 
 This integration makes Greenwood's history feel rooted in its places and landscapes, connecting what players learn in the archive with the world they explore.
+
+
+## 173. Archive Discoveries Influence Community Interactions
+
+Discoveries recorded and shared through Greenwood's community archive can influence the wider world and its residents.
+
+- Residents may acknowledge important discoveries in dialogue, with responses reflecting what they know and how their understanding has changed.
+- Historical findings may reveal personal stories, family histories, forgotten connections, and regional memories.
+- Appropriate discoveries may unlock meaningful community activities, gatherings, restoration efforts, cultural events, or opportunities for cooperation.
+- Some discoveries may deepen trust or change how characters understand one another, without introducing relationship meters or repetitive approval tasks.
+- Significant findings may influence community decisions and cooperation between Greenwood's regions.
+- Effects should arise naturally from the subject and significance of each discovery; not every archive entry needs to become a quest, reward, or relationship trigger.
+- Residents retain their own agency and perspectives. Sharing evidence can inform discussion and decisions without automatically dictating how every character responds.
+
+The archive therefore connects historical investigation to living community relationships and the gradual development of Greenwood.
