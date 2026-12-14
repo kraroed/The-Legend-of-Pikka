@@ -1849,3 +1849,19 @@ Pikka's Heartroot abilities should have clear, consistent limitations grounded i
 - **Narrative responsibility:** Pikka's growing knowledge should include awareness that changing one part of the Heartroot can affect other places and communities. Some situations call for restraint, consultation, or careful investigation rather than immediate use of power.
 
 These limitations make Pikka's abilities thoughtful and situational while keeping them reliable, understandable, and fair to play.
+
+
+## 134. Pikka's Environmental Interactions
+
+Pikka's Heartroot abilities will interact with the environment through three connected areas: living nature, ancient systems, and ecological restoration. These are different expressions of her growing relationship with the same living network, not unrelated magic systems.
+
+- **Living nature:** Pikka may sense nearby living things, notice natural signals, and encourage selected plants or natural processes to respond. These interactions should feel like attentive communication and cooperation with living systems, not unrestricted control over nature or wildlife.
+- **Ancient systems:** Pikka may perceive, understand, or interact with forgotten mechanisms, Heartroot pathways, and structures connected to the network's history. Understanding their purpose and condition can matter as much as having the ability to activate them.
+- **Restoration:** Pikka may help heal damaged areas, reconnect weakened roots, and support the recovery of natural balance. Restoration should respect local conditions and the needs of affected communities; it should not instantly cure complex damage or replace the work and decisions of residents.
+- **One coherent ability language:** The three areas should share recognizable visual, audio, and interaction cues tied to the Heartroot, while each has distinct effects appropriate to the situation.
+- **Consistent established rules:** Environmental responses must respect the physical, environmental, and knowledge-based limitations already established for Pikka. Abilities should not work arbitrarily or solve every problem.
+- **Gradual discovery:** New interactions can become available through story milestones, exploration, and Guardian guidance. The player should learn what is possible through fair clues and clear feedback.
+- **Purposeful gameplay:** These interactions should support Pikka's investigation, puzzles, relationships, and selected restoration challenges. They should create meaningful choices and discoveries without making her abilities a universal shortcut.
+- **Complementary roles:** Pikka's environmental connection enriches her independent playable sequences and the wider story, while Knot remains the main playable hero and central focus of the adventure.
+
+Pikka's environmental abilities therefore connect living nature, ancient Heartroot systems, and restoration into one consistent, evolving gameplay identity.
