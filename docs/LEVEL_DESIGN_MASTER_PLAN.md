@@ -2499,3 +2499,17 @@ The archive curator initially meets Knot and Pikka as new acquaintances. Meaning
 - Keep the relationships natural and story-driven, without relationship meters, forced intimacy, or repetitive interaction requirements.
 
 Their connections should grow from what they do together and what they come to understand about one another.
+
+
+## 177. The Curator's Inherited Responsibility and Personal Motivation
+
+The archive curator inherited the responsibility of maintaining Greenwood's history, but a personal experience gives that duty deeper emotional meaning.
+
+- The curator continues a stewardship role passed down by a previous curator.
+- A meaningful experience in the curator's own past involved important memories, records, or stories being lost, forgotten, or overlooked.
+- That experience shaped their determination to help ensure every community has an opportunity to preserve and share its history.
+- Reveal the curator's motivation gradually through natural conversations, relationships, and relevant story moments rather than delivering the entire backstory at once.
+- The exact event and its details should be developed consistently with the wider story and established Greenwood history; do not introduce contradictions or make the curator's experience overshadow the main story.
+- The curator's commitment should express care and responsibility, not an expectation that every record must be recovered or every historical question must be solved.
+
+This motivation connects the curator personally to the game's themes of memory, stewardship, and shared history.
