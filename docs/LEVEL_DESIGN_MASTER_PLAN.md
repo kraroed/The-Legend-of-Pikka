@@ -1804,3 +1804,18 @@ Transitions between Knot's and Pikka's playable experiences should use a combina
 - **Narrative purpose:** Choose the lightest transition that communicates the moment effectively. Reserve more elaborate presentation for changes that genuinely benefit from it.
 
 These transitions should make Pikka's independent experiences feel like an integrated part of the adventure while keeping Knot's journey coherent and central.
+
+
+## 131. Pikka's Unique Gameplay Mechanics
+
+Pikka's selected playable sequences will have a distinctive gameplay identity, shaped by her own abilities, knowledge, relationships, and responsibilities. These sequences should complement Knot's central adventure while offering meaningful experiences that could not simply be exchanged for his.
+
+- **Unique abilities:** Pikka can use abilities associated with her growing connection to the First Tree and Heartroot. These abilities should have their own clear rules, uses, and visual language, distinct from Knot's combat and exploration toolkit.
+- **Story-focused exploration and investigation:** Her sequences can emphasize examining places, following historical clues, comparing evidence, learning local traditions, and uncovering events from her own perspective.
+- **Puzzles and practical problem-solving:** Challenges should draw on Pikka's abilities, knowledge, observation, and capacity to work through unfamiliar situations. Puzzles may involve ancient systems, environmental interactions, and understanding the needs of a place or community.
+- **Diplomacy and relationships:** Pikka's gameplay can involve listening to different perspectives, earning trust, gathering information, negotiating, coordinating residents and specialists, and helping communities address problems.
+- **Meaningful variety:** Not every Pikka sequence needs every mechanic. The balance should suit the particular story moment and avoid turning diplomacy or investigation into repetitive menus or chores.
+- **Accessible, purposeful design:** Her mechanics should be understandable through play and contextual feedback. Challenges should be fair, support the narrative, and avoid unnecessary complexity.
+- **Distinct but connected roles:** Pikka's sequences should feel recognizably different from Knot's main adventure while contributing discoveries, relationships, and story developments that enrich the larger journey. Knot remains the primary playable hero.
+
+Pikka's unique gameplay is therefore a blend of special abilities, exploration, investigation, puzzles, diplomacy, and community problem-solving, selected according to the needs of each sequence.
