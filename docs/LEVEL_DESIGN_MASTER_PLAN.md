@@ -2264,3 +2264,19 @@ Knot's and Pikka's journals belong to the same visual family and share a recogni
 
 The journals should be immediately recognizable as belonging to the same adventure, but each should feel personally created by its character. Their differences should communicate perspective and personality without making either journal harder to navigate or use.
 
+
+
+## 161. Journal Animations and Sound Design
+
+**Approved direction: Combination — Subtle page transitions, gentle paper sounds, and occasional special effects, with options to reduce or disable them.**
+
+Journal interactions should add a little atmosphere without slowing or distracting from reference and navigation.
+
+- **Page transitions:** Smooth, restrained page-turning animations that communicate movement through the journal without delaying access.
+- **Paper sounds:** Gentle page-turning and paper-handling sounds used where appropriate.
+- **Writing details:** Occasional quiet pencil, quill, or page-marking sounds when notes or illustrations are added.
+- **Important discoveries:** Selective visual or audio emphasis may accompany especially significant entries, used sparingly so ordinary journal use remains calm.
+- **Player control:** Provide settings to reduce or disable journal animations and sounds independently.
+
+All journal actions must remain responsive. Players should be able to open, navigate, and close the journal promptly; decorative effects must never become mandatory waits or interfere with gameplay.
+
