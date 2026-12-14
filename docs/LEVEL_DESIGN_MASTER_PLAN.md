@@ -2383,3 +2383,17 @@ Greenwood's archive preserves differing accounts of the past and gives players w
 - Comparisons should support thoughtful investigation without automatically solving every mystery or declaring one community's perspective invalid.
 
 This approach makes historical inquiry meaningful while respecting Greenwood's varied communities and the limits of what can be known about the past.
+
+
+## 169. Knot and Pikka's Interpretations in the Community Archive
+
+Knot and Pikka can contribute their own interpretations to Greenwood's community archive while keeping personal conclusions distinct from established evidence.
+
+- Both characters may contribute observations, theories, and personal interpretations of discoveries.
+- Each interpretation remains linked to the artifacts, records, observations, or other evidence that informed it.
+- Clearly label personal opinions and theories so they are never mistaken for verified historical facts.
+- Allow Knot and Pikka to revise their interpretations when new evidence changes their understanding.
+- Preserve earlier conclusions and make meaningful revisions visible, including what new evidence prompted the change.
+- Retain each character's distinct perspective and allow respectful disagreement; the archive should not force them to reach the same conclusion.
+
+The archive can therefore document not only what Greenwood discovers, but how its people interpret and rethink their shared history.
