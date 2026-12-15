@@ -2807,3 +2807,16 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - The community continues to own and shape its tradition. Knot and Pikka's discovery enriches its meaning without making them its center.
 
 **Design intent:** Create an emotional payoff through a familiar place and event experienced with new understanding, rewarding the player's memory and attention rather than relying on exposition alone.
+
+
+## 201. Emotional Tone of the Second Annual Gathering
+
+**Decision:** The second gathering is a warm celebration that retains familiar customs, includes a quiet moment of remembrance, and lets residents acknowledge the rediscovered history naturally.
+
+- Residents continue familiar customs and share food, music, and companionship.
+- A quieter moment acknowledges the people whose kindness and sacrifice helped preserve the tradition.
+- Residents can discuss what the rediscovered history means to them in natural conversations, with different personal responses.
+- The gathering remains a celebration of community and generosity rather than becoming a solemn memorial service.
+- Its hopeful tone reflects how the original spirit of the tradition survived and can continue into future generations.
+
+**Design intent:** Let new understanding deepen the celebration without replacing its warmth, showing that remembrance and joy can coexist.
