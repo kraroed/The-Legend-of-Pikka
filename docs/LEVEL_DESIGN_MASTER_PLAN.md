@@ -2779,3 +2779,17 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - The old tree remains weathered and recognizable; it does not magically transform or lose the scars that express its history.
 
 **Design intent:** Let the grove become a visible reflection of Greenwood's recovery through shared effort and renewed appreciation of its past, while preserving the tree's established identity.
+
+
+## 199. Showing the Annual Gathering During Gameplay
+
+**Decision:** The annual gathering is a playable community event with optional conversations and activities, followed by a meaningful story moment when the pendant's history is understood.
+
+- Knot can move through the memorial grove and participate in the gathering as part of normal gameplay.
+- Residents offer optional conversations and small community activities that express the tradition.
+- Players can observe symbolic offerings and acts of kindness without being required to complete a checklist or participate in every activity.
+- The gathering is first experienced as a living community tradition; its deeper historical meaning becomes clear later, after the pendant's connection has been uncovered.
+- A focused story moment then connects the present-day gathering with the sacrifice made by earlier generations.
+- The event should preserve the warmth and agency of the community rather than turning residents into an audience for the protagonists.
+
+**Design intent:** Let players experience the tradition before fully understanding it, so the later historical revelation deepens an already familiar and emotionally grounded event.
