@@ -2663,3 +2663,16 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - The curator remains an important supporting character; the pendant's significance does not make them the center of the adventure.
 
 **Design intent:** Give the keepsake a satisfying narrative payoff while keeping its importance personal, grounded, and proportionate to the wider story.
+
+
+## 190. Discovering the Pendant's Historical Connection
+
+**Decision:** The pendant's historical connection is uncovered through complementary contributions from Pikka, Knot, and the curator.
+
+- Pikka recognizes the symbol's significance while researching old archive records.
+- Knot discovers a matching clue through exploration, such as an inscription or an ancient object.
+- The curator contributes knowledge of the archive and its history, helping interpret how the evidence fits together.
+- No one character solves the mystery alone; each contributes according to their established strengths.
+- The discovery should feel earned through research, exploration, and shared interpretation rather than coincidence or sudden exposition.
+
+**Design intent:** Give all three characters a meaningful role in the reveal and reinforce their distinct abilities and cooperative relationships.
