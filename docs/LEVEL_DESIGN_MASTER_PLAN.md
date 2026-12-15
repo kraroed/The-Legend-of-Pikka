@@ -2844,3 +2844,12 @@ He also chooses to leave a personal offering at the memorial tree. This is an op
 During the community's reflections, Knot and Pikka share a quiet moment together. Knot communicates through his established nonverbal expressions, posture, and gestures rather than spoken dialogue. Their moment acknowledges the significance of what they have learned and experienced without displacing the residents' voices or making the gathering revolve around the heroes.
 
 The scene should balance Knot's practical participation, personal remembrance, and bond with Pikka while keeping the community and its renewed understanding of the tradition at the center.
+
+
+## 204. Pikka's Participation in the Second Annual Gathering
+
+Pikka contributes through a combination of personal reflection, historical context, and attentive community engagement. She briefly shares what the rediscovered history means to her, keeping the reflection sincere and grounded in her own experience rather than turning it into a formal explanation.
+
+She then helps residents connect their memories, family recollections, and familiar gathering customs with the historical evidence uncovered by the characters. Pikka listens as much as she speaks, making space for residents to offer their own interpretations and questions.
+
+Pikka does not claim authority over the community's history or present uncertain conclusions as settled fact. The residents remain active participants in interpreting what the tradition means to them now. Her role is to help bring evidence and memories into conversation while respecting different perspectives.
