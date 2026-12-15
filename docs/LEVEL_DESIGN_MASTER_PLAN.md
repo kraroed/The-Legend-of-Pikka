@@ -2676,3 +2676,16 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - The discovery should feel earned through research, exploration, and shared interpretation rather than coincidence or sudden exposition.
 
 **Design intent:** Give all three characters a meaningful role in the reveal and reinforce their distinct abilities and cooperative relationships.
+
+
+## 191. What the Pendant's Historical Connection Reveals
+
+**Decision:** The discovery combines an overlooked historical truth, an act of kindness, and a meaningful family sacrifice.
+
+- The evidence reveals an overlooked account from Greenwood's past that adds important context to how an earlier event is understood.
+- It shows that a previous generation of the curator's family made a personal sacrifice to protect shared knowledge and preserve an important connection between communities.
+- An act of kindness helped safeguard something valuable for future generations.
+- The account should add nuance to history rather than imply that the family secretly caused or controlled the wider history of the Heartroot.
+- The discovery reinforces that historical records can be incomplete, that preservation can require sacrifice, and that Greenwood's well-being has long depended on cooperation.
+
+**Design intent:** Give the pendant's reveal emotional weight and historical value while keeping the curator's family story meaningful but proportionate to the larger adventure.
