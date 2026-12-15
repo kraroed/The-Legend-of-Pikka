@@ -2820,3 +2820,16 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - Its hopeful tone reflects how the original spirit of the tradition survived and can continue into future generations.
 
 **Design intent:** Let new understanding deepen the celebration without replacing its warmth, showing that remembrance and joy can coexist.
+
+
+## 202. The Curator's Public Acknowledgment at the Second Gathering
+
+**Decision:** The curator gives a brief, heartfelt acknowledgment of the rediscovered history, then invites residents to share their own memories and reflections.
+
+- The curator offers a short personal reflection recognizing the kindness and sacrifice of earlier generations.
+- The moment is sincere and concise, not a lengthy historical lecture or formal address.
+- The curator invites residents to contribute their own memories, thoughts, and responses.
+- Community members respond in individual ways, preserving the range of personal perspectives.
+- The curator helps open the moment, but the community remains at its heart.
+
+**Design intent:** Give the curator a meaningful character moment while emphasizing shared remembrance and ensuring the community, rather than its archivist, owns the gathering.
