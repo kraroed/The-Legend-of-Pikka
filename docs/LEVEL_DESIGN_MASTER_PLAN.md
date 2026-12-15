@@ -2637,3 +2637,16 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - The previous keeper remains a figure from the past, not an active supporting character or recurring mentor.
 
 **Design intent:** Give the pendant a meaningful personal history that connects generations of stewardship while preserving the established supporting role of the former curator.
+
+
+## 188. The Curator's Response to Questions About the Pendant
+
+**Decision:** The curator responds warmly and shares a little of the pendant's history at first, while its deeper meaning emerges gradually as relationships develop.
+
+- When asked, the curator openly acknowledges that the pendant is important to them.
+- They share a small amount of its family and archive history rather than withholding everything.
+- More personal details emerge naturally through later conversations and relevant discoveries.
+- What the curator shares should reflect the developing relationships with Knot and Pikka and what each character already knows.
+- The reveal should feel conversational and earned, not like a forced mystery or a single long exposition scene.
+
+**Design intent:** Keep the curator approachable and sincere while allowing the pendant's layered history to unfold at a natural pace.
