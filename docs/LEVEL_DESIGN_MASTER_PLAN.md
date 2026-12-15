@@ -2766,3 +2766,16 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - Leaving an offering is never mandatory and is not treated as a checklist item, collectible requirement, or completion objective.
 
 **Design intent:** Make the grove rewarding to explore and revisit through meaningful environmental storytelling, while keeping participation sincere and pressure-free.
+
+
+## 198. The Memorial Grove's Evolution Through the Story
+
+**Decision:** The grove changes gradually through new offerings, community care, and the preservation of its history.
+
+- New offerings appear naturally as residents continue the annual tradition.
+- Residents gradually clean, maintain, and restore the surrounding area.
+- Historical carvings and markings receive careful preservation as their significance becomes understood.
+- The community's renewed understanding is reflected in how people care for and use the grove.
+- The old tree remains weathered and recognizable; it does not magically transform or lose the scars that express its history.
+
+**Design intent:** Let the grove become a visible reflection of Greenwood's recovery through shared effort and renewed appreciation of its past, while preserving the tree's established identity.
