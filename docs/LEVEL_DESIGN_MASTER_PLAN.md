@@ -2793,3 +2793,17 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - The event should preserve the warmth and agency of the community rather than turning residents into an audience for the protagonists.
 
 **Design intent:** Let players experience the tradition before fully understanding it, so the later historical revelation deepens an already familiar and emotionally grounded event.
+
+
+## 200. Knot and Pikka's Visits to the Annual Gathering
+
+**Decision:** Knot and Pikka attend the annual gathering twice: first before they understand its history, and later after the pendant's historical connection has been uncovered.
+
+- Their first visit takes place earlier in the adventure, when they experience the gathering as a living community tradition without knowing its original meaning.
+- They can observe the offerings, speak with residents, and take part in optional activities during this first visit.
+- After Pikka's research, Knot's exploration, and the curator's archival knowledge reveal the pendant's connection, the characters return to the grove for a later gathering.
+- On the second visit, familiar customs and offerings carry a deeper meaning because the characters understand the act of kindness and sacrifice behind them.
+- The return should build on the first experience rather than repeat it unchanged; conversations, character reactions, and the presentation of the tradition reflect what has since been learned.
+- The community continues to own and shape its tradition. Knot and Pikka's discovery enriches its meaning without making them its center.
+
+**Design intent:** Create an emotional payoff through a familiar place and event experienced with new understanding, rewarding the player's memory and attention rather than relying on exposition alone.
