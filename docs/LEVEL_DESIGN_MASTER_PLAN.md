@@ -2833,3 +2833,14 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - The curator helps open the moment, but the community remains at its heart.
 
 **Design intent:** Give the curator a meaningful character moment while emphasizing shared remembrance and ensuring the community, rather than its archivist, owns the gathering.
+
+
+## 203. Knot's Participation in the Second Annual Gathering
+
+Knot participates actively but in a personal, understated way. He helps residents with the gathering's preparations and joins its activities, remaining part of the community celebration rather than standing apart as an observer.
+
+He also chooses to leave a personal offering at the memorial tree. This is an optional, sincere gesture that reflects his understanding of the tradition's rediscovered history; it is not presented as a required task or collectible.
+
+During the community's reflections, Knot and Pikka share a quiet moment together. Knot communicates through his established nonverbal expressions, posture, and gestures rather than spoken dialogue. Their moment acknowledges the significance of what they have learned and experienced without displacing the residents' voices or making the gathering revolve around the heroes.
+
+The scene should balance Knot's practical participation, personal remembrance, and bond with Pikka while keeping the community and its renewed understanding of the tradition at the center.
