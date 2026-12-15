@@ -2715,3 +2715,16 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - When Knot, Pikka, and the curator uncover the history behind it, the gathering takes on a deeper meaning without requiring the community to abandon or replace its existing custom.
 
 **Design intent:** Give the tradition a visible, participatory presence in Greenwood and show how the spirit of an act can survive across generations even when its original story is forgotten.
+
+
+## 194. Location of the Annual Community Gathering
+
+**Decision:** The annual tradition takes place in a small memorial grove.
+
+- The grove is peaceful and centered around an old tree with historical significance.
+- It includes a place where residents leave their symbolic offerings.
+- There is enough open space for residents from different settlements to gather.
+- The setting feels intimate, natural, and genuinely used by the community rather than like a grand formal monument.
+- As Knot, Pikka, and the curator uncover the history behind the tradition, the grove's significance becomes clearer while it remains a living community place.
+
+**Design intent:** Establish a memorable location whose meaning deepens through discovery, while keeping the tradition grounded in everyday community life.
