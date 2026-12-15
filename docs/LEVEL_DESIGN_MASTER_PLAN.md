@@ -2753,3 +2753,16 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - Their meaning is discovered through observation, research, and the stories connected to the grove.
 
 **Design intent:** Use layered environmental storytelling to let players read the tree's history through its appearance and the objects residents have left behind.
+
+
+## 197. Player Interaction with the Memorial Tree
+
+**Decision:** The memorial tree supports interactive inspection, contextual historical discoveries, and an optional opportunity for Knot to leave an offering.
+
+- Players can examine individual carvings, natural scars, and objects left in the hollow.
+- Inspection can reveal concise contextual details about the tree, the tradition, and the people who maintained it.
+- Relevant findings can connect naturally with Pikka's research and the curator's archive.
+- Knot may optionally leave a small offering as a personal gesture of respect.
+- Leaving an offering is never mandatory and is not treated as a checklist item, collectible requirement, or completion objective.
+
+**Design intent:** Make the grove rewarding to explore and revisit through meaningful environmental storytelling, while keeping participation sincere and pressure-free.
