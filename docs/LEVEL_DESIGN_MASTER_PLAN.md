@@ -2689,3 +2689,16 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - The discovery reinforces that historical records can be incomplete, that preservation can require sacrifice, and that Greenwood's well-being has long depended on cooperation.
 
 **Design intent:** Give the pendant's reveal emotional weight and historical value while keeping the curator's family story meaningful but proportionate to the larger adventure.
+
+
+## 192. How the Historical Sacrifice Is Remembered
+
+**Decision:** The sacrifice survives through a combination of a forgotten archive record, a community tradition, and a family memory.
+
+- An overlooked or damaged archive document preserves part of the historical account.
+- A small community tradition has continued over generations, although its original meaning has been lost.
+- The curator's family has preserved personal details through stories and memories passed down between generations.
+- Knot, Pikka, and the curator bring these separate forms of evidence together to reconstruct what happened.
+- No single source provides the complete explanation; each contributes a different perspective and level of certainty.
+
+**Design intent:** Make the discovery feel earned through investigation and cooperation, while showing how history can survive in records, customs, and family memories even when parts of it are forgotten.
