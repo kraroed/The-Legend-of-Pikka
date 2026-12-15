@@ -2624,3 +2624,16 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - The pendant remains a personal keepsake and meaningful symbol; it does not signify magical powers, a chosen destiny, or special authority.
 
 **Design intent:** Connect the curator's personal keepsake to Greenwood's history and the archive's values without elevating the curator above the community.
+
+
+## 187. The Pendant's Personal History
+
+**Decision:** The pendant is an old family heirloom that was once entrusted to an earlier archive keeper and eventually returned to the curator.
+
+- The pendant has been passed down through generations of the curator's family.
+- At an earlier point in its history, a family member entrusted it to a previous keeper of the archive.
+- It eventually returned to the curator, linking family history with the archive's continuing responsibility to preserve shared memory.
+- The pendant's history and emotional significance should emerge gradually through conversations and discoveries, not through one lengthy explanation.
+- The previous keeper remains a figure from the past, not an active supporting character or recurring mentor.
+
+**Design intent:** Give the pendant a meaningful personal history that connects generations of stewardship while preserving the established supporting role of the former curator.
