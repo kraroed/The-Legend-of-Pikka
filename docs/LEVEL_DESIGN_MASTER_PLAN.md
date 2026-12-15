@@ -2702,3 +2702,16 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - No single source provides the complete explanation; each contributes a different perspective and level of certainty.
 
 **Design intent:** Make the discovery feel earned through investigation and cooperation, while showing how history can survive in records, customs, and family memories even when parts of it are forgotten.
+
+
+## 193. The Surviving Community Tradition
+
+**Decision:** The tradition combines an annual gathering, a symbolic offering, and a shared act of kindness.
+
+- Residents gather once a year at a meaningful community location.
+- They leave small objects or tokens as a symbolic offering.
+- Participants also perform a simple act of generosity for another family or settlement.
+- The tradition has continued even though residents no longer remember its original historical reason.
+- When Knot, Pikka, and the curator uncover the history behind it, the gathering takes on a deeper meaning without requiring the community to abandon or replace its existing custom.
+
+**Design intent:** Give the tradition a visible, participatory presence in Greenwood and show how the spirit of an act can survive across generations even when its original story is forgotten.
