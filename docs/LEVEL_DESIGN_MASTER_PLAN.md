@@ -2612,3 +2612,15 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - It should add a memorable visual detail without competing with the curator's expressive face, spectacles, or practical scholarly clothing.
 
 **Design intent:** Give the curator a meaningful keepsake that quietly connects their personal history to the archive's legacy.
+
+
+## 186. The Pendant's Symbol
+
+**Decision:** The pendant bears an original symbol combining an owl motif with the roots of the First Tree.
+
+- The owl represents observation, wisdom, and careful stewardship.
+- The roots represent shared history, memory, and the living connections that sustain Greenwood.
+- Together, the motifs express the responsibility to preserve history for the whole community.
+- The pendant remains a personal keepsake and meaningful symbol; it does not signify magical powers, a chosen destiny, or special authority.
+
+**Design intent:** Connect the curator's personal keepsake to Greenwood's history and the archive's values without elevating the curator above the community.
