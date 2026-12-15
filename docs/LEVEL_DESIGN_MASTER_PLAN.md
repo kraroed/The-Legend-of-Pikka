@@ -2650,3 +2650,16 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - The reveal should feel conversational and earned, not like a forced mystery or a single long exposition scene.
 
 **Design intent:** Keep the curator approachable and sincere while allowing the pendant's layered history to unfold at a natural pace.
+
+
+## 189. The Pendant's Role in the Main Story
+
+**Decision:** The pendant remains primarily a personal keepsake, but eventually helps uncover a meaningful historical connection and contributes to an emotional story moment involving the curator.
+
+- The pendant may help identify an old archive record or forgotten historical connection.
+- That discovery reveals a meaningful piece of Greenwood's history and adds context to the archive's legacy.
+- Its role also supports an emotional moment for the curator, deepening the player's understanding of their personal history and sense of stewardship.
+- The pendant is not a magical key, powerful artifact, or solution to the central conflict.
+- The curator remains an important supporting character; the pendant's significance does not make them the center of the adventure.
+
+**Design intent:** Give the keepsake a satisfying narrative payoff while keeping its importance personal, grounded, and proportionate to the wider story.
