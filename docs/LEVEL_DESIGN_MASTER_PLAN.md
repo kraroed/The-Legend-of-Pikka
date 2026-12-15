@@ -2728,3 +2728,15 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - As Knot, Pikka, and the curator uncover the history behind the tradition, the grove's significance becomes clearer while it remains a living community place.
 
 **Design intent:** Establish a memorable location whose meaning deepens through discovery, while keeping the tradition grounded in everyday community life.
+
+
+## 195. Appearance of the Memorial Grove Tree
+
+**Decision:** The memorial grove centers on a weathered, partially hollow tree whose appearance reflects age and survival.
+
+- Its trunk shows visible scars, weathering, and natural imperfections accumulated over generations.
+- A partially hollow section reveals the effects of age and environmental change without making the tree seem lifeless.
+- Strong branches and signs of continued growth communicate resilience.
+- Its presence is quiet and enduring rather than grand or ornamental.
+
+**Design intent:** Let the tree embody Greenwood's history: changed and marked by hardship, yet still living. Its appearance should support the themes of survival, memory, and renewal.
