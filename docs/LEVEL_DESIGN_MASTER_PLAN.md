@@ -2600,3 +2600,15 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - The glasses should feel like a natural, useful personal detail rather than a visual gimmick.
 
 **Design intent:** Give the owl curator a memorable scholarly detail while preserving expressiveness and practical character animation.
+
+
+## 185. The Owl Curator's Signature Accessory
+
+**Decision:** The curator wears a small pendant bearing an old symbol connected to the archive's history.
+
+- The pendant is understated and personal, not a conspicuous badge of office or authority.
+- Its symbol should feel rooted in the archive's past and fit the wider visual language of Greenwood.
+- The pendant's personal significance can be revealed gradually through the curator's story.
+- It should add a memorable visual detail without competing with the curator's expressive face, spectacles, or practical scholarly clothing.
+
+**Design intent:** Give the curator a meaningful keepsake that quietly connects their personal history to the archive's legacy.
