@@ -2740,3 +2740,16 @@ The curator wears a combination of traditional scholarly clothing and practical 
 - Its presence is quiet and enduring rather than grand or ornamental.
 
 **Design intent:** Let the tree embody Greenwood's history: changed and marked by hardship, yet still living. Its appearance should support the themes of survival, memory, and renewal.
+
+
+## 196. Distinctive Features of the Memorial Grove Tree
+
+**Decision:** The tree combines natural scars, faded historical carvings, and carefully placed community offerings.
+
+- Natural weathering, old wounds, and growth patterns show the tree's age and endurance.
+- Faded symbols and markings left by earlier generations provide historical clues.
+- Small tokens placed in the hollow by generations of residents show that the community tradition has continued.
+- These features should feel physically and historically grounded, without glowing, obvious magical effects, or supernatural behavior.
+- Their meaning is discovered through observation, research, and the stories connected to the grove.
+
+**Design intent:** Use layered environmental storytelling to let players read the tree's history through its appearance and the objects residents have left behind.
